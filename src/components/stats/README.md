@@ -8,34 +8,37 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
 
 **Files:** `stats.css`, `stats.js`
 
-**Used in 8 versions:** [admin-dashboard-v15](../../../versions/admin-dashboard-v15/), [admin-dashboard-v5](../../../versions/admin-dashboard-v5/), [admin-dashboard-v7](../../../versions/admin-dashboard-v7/), [dashboard-v16](../../../versions/dashboard-v16/), [dashboard-v22](../../../versions/dashboard-v22/), [glassy-crm-dashboard](../../../versions/glassy-crm-dashboard/), [glassy-dashboard-v30](../../../versions/glassy-dashboard-v30/), [glassy-dashboard-v7](../../../versions/glassy-dashboard-v7/)
+**Used in 7 versions:** [admin-dashboard-v5](../../../versions/admin-dashboard-v5/), [admin-dashboard-v7](../../../versions/admin-dashboard-v7/), [dashboard-v16](../../../versions/dashboard-v16/), [dashboard-v22](../../../versions/dashboard-v22/), [glassy-crm-dashboard](../../../versions/glassy-crm-dashboard/), [glassy-dashboard-v30](../../../versions/glassy-dashboard-v30/), [glassy-dashboard-v7](../../../versions/glassy-dashboard-v7/)
 
-## Example (from `admin-dashboard-v15`)
+## Example (from `admin-dashboard-v5`)
 
 ```json
 {
   "type": "stats",
-  "span": 12,
+  "span": 4,
+  "title": "Reports",
   "items": [
     {
-      "label": "New",
-      "value": 48,
-      "icon": "plus"
+      "label": "Clients",
+      "value": 32,
+      "delta": 6
     },
     {
-      "label": "Processing",
-      "value": 23,
-      "icon": "clock"
+      "label": "Retainers",
+      "value": 18,
+      "delta": 12
     },
     {
-      "label": "Shipped",
-      "value": 112,
-      "icon": "truck"
+      "label": "Churn",
+      "value": 1,
+      "delta": -50,
+      "invert": true
     },
     {
-      "label": "Refunds",
-      "value": 3,
-      "icon": "undo"
+      "label": "MRR",
+      "value": 64200,
+      "format": "currency",
+      "delta": 8
     }
   ]
 }

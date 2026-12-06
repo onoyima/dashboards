@@ -8,30 +8,32 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
 
 **Files:** `matrix.css`, `matrix.js`
 
-**Used in 1 versions:** [admin-dashboard-v20](../../../versions/admin-dashboard-v20/)
+**Used in 2 versions:** [admin-dashboard-v15](../../../versions/admin-dashboard-v15/), [admin-dashboard-v20](../../../versions/admin-dashboard-v20/)
 
-## Example (from `admin-dashboard-v20`)
+## Example (from `admin-dashboard-v15`)
 
 ```json
 {
   "type": "matrix",
-  "span": 12,
+  "span": 8,
   "title": "Permissions",
   "rows": [
     "Owner",
     "Admin",
-    "Fulfilment",
+    "Editor",
     "Support"
   ],
   "cols": [
+    "View users",
+    "Delete users",
     "View orders",
-    "Refund",
-    "Edit products",
-    "Manage coupons",
-    "Billing"
+    "Fulfil & ship",
+    "Issue refunds",
+    "Export data"
   ],
   "values": [
     [
+      1,
       1,
       1,
       1,
@@ -43,20 +45,23 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
       1,
       1,
       1,
+      1,
+      1
+    ],
+    [
+      1,
+      0,
+      1,
+      0,
+      0,
       0
     ],
     [
       1,
       0,
-      0,
-      0,
-      0
-    ],
-    [
-      1,
       1,
       0,
-      0,
+      1,
       0
     ]
   ]

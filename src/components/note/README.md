@@ -8,16 +8,20 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
 
 **Files:** `note.css`, `note.js`
 
-**Used in 7 versions:** [ai-admin-dashboard](../../../versions/ai-admin-dashboard/), [dashboard-v21](../../../versions/dashboard-v21/), [dashboard-v40](../../../versions/dashboard-v40/), [dashboard-v5](../../../versions/dashboard-v5/), [dashboard-v60](../../../versions/dashboard-v60/), [dashboard-v62](../../../versions/dashboard-v62/), [dashboard-v63](../../../versions/dashboard-v63/)
+**Used in 8 versions:** [admin-dashboard-v15](../../../versions/admin-dashboard-v15/), [ai-admin-dashboard](../../../versions/ai-admin-dashboard/), [dashboard-v21](../../../versions/dashboard-v21/), [dashboard-v40](../../../versions/dashboard-v40/), [dashboard-v5](../../../versions/dashboard-v5/), [dashboard-v60](../../../versions/dashboard-v60/), [dashboard-v62](../../../versions/dashboard-v62/), [dashboard-v63](../../../versions/dashboard-v63/)
 
-## Example (from `ai-admin-dashboard`)
+## Example (from `admin-dashboard-v15`)
 
 ```json
 {
   "type": "note",
   "span": 4,
+  "accent": true,
   "icon": "sparkle",
-  "title": "Insight",
-  "text": "Cash runway is 14 months at the current burn. Moving $40k to the reserve account earns ~$1.6k/yr."
+  "title": "Grow without limits",
+  "text": "Unlimited admins, marketplace sync and automated payouts.",
+  "cta": {
+    "label": "Upgrade"
+  }
 }
 ```

@@ -16,29 +16,24 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
 {
   "type": "donut",
   "span": 4,
-  "title": "Revenue by region",
+  "title": "Traffic sources",
   "items": [
     {
-      "label": "North America",
-      "value": 48
+      "label": "Search",
+      "value": 41
     },
     {
-      "label": "Europe",
-      "value": 31
+      "label": "Social",
+      "value": 27
     },
     {
-      "label": "Asia Pacific",
-      "value": 15
+      "label": "Direct",
+      "value": 19
     },
     {
-      "label": "Other",
-      "value": 6
+      "label": "Email",
+      "value": 13
     }
-  ],
-  "format": "percent",
-  "center": {
-    "label": "Share",
-    "value": 100
-  }
+  ]
 }
 ```

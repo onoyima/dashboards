@@ -1515,6 +1515,51 @@ html, body { margin: 0; height: 100%; }
 .dk-root[data-skin="haven"] .dk-btn:not(.dk-btn-sec):not(.dk-btn-ghost) { color: var(--panel-solid) !important; }
 .dk-root[data-skin="haven"] .dk-btn-sec, .dk-root[data-skin="haven"] .dk-btn-ghost { color: var(--text) !important; }
 
+/* ---- src/skins/iris.css ---- */
+/* Skin "iris" (admin-dashboard-v15): pale lavender page in a rounded frame with soft violet / lime glows, a narrow floating
+   indigo rail (active = lavender glowing circle with a notch), Geist-style headings, white r24 cards with a deep soft
+   shadow, a dark indigo radial hero, dark indigo segmented pills and a lime send key. */
+.dk-root.dk-root[data-skin="iris"] {
+  --bg: #e9e7f4; --bg-image: radial-gradient(30% 35% at 95% 0%, rgba(214, 240, 120, .45), transparent 70%), radial-gradient(35% 40% at 0% 100%, rgba(150, 130, 255, .35), transparent 70%), linear-gradient(#f1f0f8, #ebe9f5);
+  --frame: #f4f3fa; --panel: #fefeff; --panel-solid: #fefeff; --panel-border: transparent; --tile: #f4f3fa; --chip: #efedf8;
+  --panel-shadow: 0 22px 44px -36px rgba(20, 14, 60, .45); --text: #16122f; --muted: #75718f; --line: #ecebf3; --track: #ecebf5; --ink: #16122f; --radius: 24px; --gap: 16px;
+  --accent: #2d2474; --accent-2: #6b5cf5; --s1: #6b5cf5; --s2: #2d2474; --s3: #7fa61a; --s4: #f59e0b; --s5: #ec4899; --s6: #14b8a6;
+  --hero-bg: radial-gradient(70% 90% at 85% 10%, #5a4bd1, transparent 65%), radial-gradient(60% 80% at 10% 100%, #3a2f9a, transparent 60%), #1c1652; --hero-ink: #fff; --dark-card: #1c1652;
+  --tab-active: #2d2474; --tab-active-ink: #fff; --font: Geist, "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+.dk-root.dk-root[data-skin="iris"][data-mode="dark"] {
+  --bg: #0c0a1c; --bg-image: radial-gradient(30% 35% at 95% 0%, rgba(150, 190, 60, .14), transparent 70%), radial-gradient(35% 40% at 0% 100%, rgba(110, 90, 255, .22), transparent 70%), linear-gradient(#100e24, #0b091a);
+  --frame: #121028; --panel: #1a1734; --panel-solid: #1a1734; --tile: #221f40; --chip: #26224a; --panel-shadow: 0 22px 44px -36px #000; --text: #eeecff; --muted: #a29ec4; --line: #2a2650; --track: #2a2650; --ink: #eeecff; --accent: #8b7dff; --tab-active: #8b7dff; --dark-card: #0f0c2c;
+}
+.dk-root[data-skin="iris"] { background: var(--bg-image) fixed, var(--bg); }
+.dk-root[data-skin="iris"] .dk-app { grid-template-columns: 66px minmax(0, 1fr); gap: 26px; margin: 18px; padding: 18px 26px 30px 18px; background: color-mix(in srgb, var(--frame) 80%, transparent); border-radius: 38px; min-height: calc(100vh - 36px); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .7); }
+.dk-root[data-skin="iris"][data-mode="dark"] .dk-app { box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .06); }
+.dk-root[data-skin="iris"] .dk-main { padding: 6px 0 0; }
+.dk-root[data-skin="iris"] .dk-nav { position: sticky; top: 18px; height: calc(100vh - 72px); width: 66px; padding: 14px 0; gap: 6px; align-items: center; border-radius: 34px; background: linear-gradient(#2d2474, #1c1652 60%, #0e0b30); border: 0; box-shadow: 0 24px 40px -20px rgba(28, 22, 82, .6); overflow: visible; }
+.dk-root[data-skin="iris"] .dk-nav > .dk-brand { padding: 0 0 12px; justify-content: center; }
+.dk-root[data-skin="iris"] .dk-nav > .dk-brand b, .dk-root[data-skin="iris"] .dk-nav-i > span, .dk-root[data-skin="iris"] .dk-nav-g, .dk-root[data-skin="iris"] .dk-nav-user, .dk-root[data-skin="iris"] .dk-promo, .dk-root[data-skin="iris"] .dk-collapse { display: none; }
+.dk-root[data-skin="iris"] .dk-brand-img { width: 42px; height: 42px; border-radius: 14px; background: #fff; display: grid; place-items: center; overflow: hidden; } .dk-root[data-skin="iris"] .dk-brand-img .dk-logo-i { width: 36px; height: auto; }
+.dk-root[data-skin="iris"] .dk-nav-list, .dk-root[data-skin="iris"] .dk-nav-end { align-items: center; gap: 6px; }
+.dk-root[data-skin="iris"] .dk-nav-i { width: 44px; height: 44px; padding: 0; border-radius: 50%; justify-content: center; color: rgba(230, 226, 255, .7); position: relative; }
+.dk-root[data-skin="iris"] .dk-nav-i:hover { background: rgba(255, 255, 255, .08); color: #fff; }
+.dk-root[data-skin="iris"] .dk-nav-i.on { background: #e6e2ff; color: #2d2474; box-shadow: 0 0 22px rgba(170, 155, 255, .75); }
+.dk-root[data-skin="iris"] .dk-nav-i.on::after { content: ""; position: absolute; right: -11px; top: 50%; width: 6px; height: 18px; margin-top: -9px; border-radius: 4px; background: #e6e2ff; }
+.dk-root[data-skin="iris"] .dk-nav-i em { position: absolute; top: -2px; right: -3px; min-width: 16px; height: 16px; line-height: 16px; padding: 0 4px; font-size: 9.5px; background: #c7f25a; color: #16122f; border-radius: 99px; }
+.dk-root[data-skin="iris"] .dk-head { flex-wrap: nowrap; } .dk-root[data-skin="iris"] .dk-head-t { flex: 1; min-width: 0; }
+.dk-root[data-skin="iris"] .dk-head-t h1 { font-size: 33px; font-weight: 500; letter-spacing: -.03em; }
+.dk-root[data-skin="iris"] .dk-head-a { flex-wrap: nowrap; gap: 8px; }
+.dk-root[data-skin="iris"] .dk-search { width: 240px; height: 46px; border-radius: 99px; background: var(--panel-solid); border: 0; box-shadow: var(--panel-shadow); }
+.dk-root[data-skin="iris"] .dk-icon-btn { width: 46px; height: 46px; border-radius: 50%; background: var(--panel-solid); border: 0; box-shadow: var(--panel-shadow); }
+.dk-root[data-skin="iris"] .dk-head-user div { display: none; }
+.dk-root[data-skin="iris"] .dk-btn { border-radius: 99px; }
+.dk-root[data-skin="iris"] .dk-btn-sec { background: var(--panel-solid); color: var(--text); border: 1px solid var(--line); }
+.dk-root[data-skin="iris"] .dk-seg button.on, .dk-root[data-skin="iris"] .dk-seg.sm button.on { background: var(--accent); color: #fff; }
+.dk-root[data-skin="iris"] .dk-w-hero .dk-btn-inv, .dk-root[data-skin="iris"] .dk-dark .dk-btn { background: #c7f25a; --accent-ink: #16122f; color: #16122f !important; }
+.dk-root[data-skin="iris"] .dk-chatw .dk-btn[aria-label="Send"] { background: #c7f25a; --accent-ink: #16122f; border-radius: 50%; width: 42px; padding: 0; }
+.dk-root[data-skin="iris"] .dk-card.dk-dark { background: var(--dark-card); }
+.dk-root[data-skin="iris"] .dk-accent p { color: inherit; opacity: .85; }
+.dk-root[data-skin="iris"] .dk-accent .dk-btn { background: #c7f25a; --accent-ink: #16122f; }
+
 /* ---- src/skins/nova.css ---- */
 /* Skin "nova" (admin-dashboard-v25): a dark smoked-glass "device" floating over a warm blurred backdrop. Glass window (r30)
    with an inset light ring, a separate glass pill rail of round keys (active = electric blue), a voice-search pill with a

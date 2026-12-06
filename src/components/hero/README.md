@@ -8,23 +8,48 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
 
 **Files:** `hero.css`, `hero.js`
 
-**Used in 9 versions:** [dashboard-v17](../../../versions/dashboard-v17/), [dashboard-v20](../../../versions/dashboard-v20/), [dashboard-v29](../../../versions/dashboard-v29/), [dashboard-v55](../../../versions/dashboard-v55/), [dashboard-v60](../../../versions/dashboard-v60/), [dashboard-v63](../../../versions/dashboard-v63/), [glassy-analytics-dashboard](../../../versions/glassy-analytics-dashboard/), [glassy-dashboard-v42](../../../versions/glassy-dashboard-v42/), [glassy-dashboard-v58](../../../versions/glassy-dashboard-v58/)
+**Used in 10 versions:** [admin-dashboard-v15](../../../versions/admin-dashboard-v15/), [dashboard-v17](../../../versions/dashboard-v17/), [dashboard-v20](../../../versions/dashboard-v20/), [dashboard-v29](../../../versions/dashboard-v29/), [dashboard-v55](../../../versions/dashboard-v55/), [dashboard-v60](../../../versions/dashboard-v60/), [dashboard-v63](../../../versions/dashboard-v63/), [glassy-analytics-dashboard](../../../versions/glassy-analytics-dashboard/), [glassy-dashboard-v42](../../../versions/glassy-dashboard-v42/), [glassy-dashboard-v58](../../../versions/glassy-dashboard-v58/)
 
-## Example (from `dashboard-v17`)
+## Example (from `admin-dashboard-v15`)
 
 ```json
 {
   "type": "hero",
   "span": 8,
-  "eyebrow": "Sunday, December 6",
-  "title": "Plan a calm, focused day",
-  "text": "3 meetings, 4 tasks and a 2-hour focus block before lunch.",
+  "eyebrow": "4 admins online",
+  "title": "Your store is having a *great week*",
+  "text": "6 orders are waiting to ship and 3 support tickets need a reply.",
+  "stats": [
+    {
+      "label": "to ship",
+      "value": 6
+    },
+    {
+      "label": "open tickets",
+      "value": 3
+    },
+    {
+      "label": "orders this week",
+      "value": 118
+    }
+  ],
   "cta": {
-    "label": "Start focus"
+    "label": "Invite admin"
   },
   "secondary": {
-    "label": "Add task"
+    "label": "View orders"
   },
-  "icon": "sun"
+  "ring": {
+    "value": 82,
+    "label": "weekly goal"
+  },
+  "avatars": [
+    "Clinton Boniface",
+    "Sana Mirza",
+    "Bilal Khan",
+    "Hira Aziz",
+    "Omar Farooq",
+    "Zoya Ali"
+  ]
 }
 ```

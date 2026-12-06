@@ -8,37 +8,48 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
 
 **Files:** `cards.css`, `cards.js`
 
-**Used in 3 versions:** [admin-dashboard-v20](../../../versions/admin-dashboard-v20/), [dashboard-v55](../../../versions/dashboard-v55/), [dashboard-v60](../../../versions/dashboard-v60/)
+**Used in 4 versions:** [admin-dashboard-v15](../../../versions/admin-dashboard-v15/), [admin-dashboard-v20](../../../versions/admin-dashboard-v20/), [dashboard-v55](../../../versions/dashboard-v55/), [dashboard-v60](../../../versions/dashboard-v60/)
 
-## Example (from `admin-dashboard-v20`)
+## Example (from `admin-dashboard-v15`)
 
 ```json
 {
   "type": "cards",
-  "span": 8,
-  "title": "Plans",
-  "cols": 3,
+  "span": 12,
+  "cols": 4,
   "items": [
     {
-      "title": "Brew Box",
-      "text": "$24 / month · 1 kg coffee every month",
-      "tag": "96 subscribers",
+      "title": "Owner",
+      "tag": "13 / 13 permissions",
+      "progress": 100,
+      "meta": "1 person",
       "actions": [
         "Edit"
       ]
     },
     {
-      "title": "Home Ritual",
-      "text": "$48 / month · coffee, candle and a ceramic",
-      "tag": "51 subscribers",
+      "title": "Admin",
+      "tag": "10 / 13 permissions",
+      "progress": 77,
+      "meta": "2 people",
       "actions": [
         "Edit"
       ]
     },
     {
-      "title": "Studio Collector",
-      "text": "$89 / month · limited ceramics",
-      "tag": "15 subscribers",
+      "title": "Editor",
+      "tag": "4 / 13 permissions",
+      "progress": 31,
+      "meta": "1 person",
+      "actions": [
+        "Edit"
+      ]
+    },
+    {
+      "title": "Support",
+      "tag": "4 / 13 permissions",
+      "progress": 31,
+      "meta": "2 people",
       "actions": [
         "Edit"
       ]

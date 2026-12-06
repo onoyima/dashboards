@@ -8,35 +8,32 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
 
 **Files:** `segbar.css`, `segbar.js`
 
-**Used in 3 versions:** [dashboard-v60](../../../versions/dashboard-v60/), [dashboard-v62](../../../versions/dashboard-v62/), [dashboard-v64](../../../versions/dashboard-v64/)
+**Used in 4 versions:** [admin-dashboard-v15](../../../versions/admin-dashboard-v15/), [dashboard-v60](../../../versions/dashboard-v60/), [dashboard-v62](../../../versions/dashboard-v62/), [dashboard-v64](../../../versions/dashboard-v64/)
 
-## Example (from `dashboard-v60`)
+## Example (from `admin-dashboard-v15`)
 
 ```json
 {
   "type": "segbar",
-  "span": 12,
-  "title": "Stage share",
+  "span": 4,
+  "title": "Revenue · today",
+  "subtitle": "$12.4k across 3 channels",
   "items": [
     {
-      "label": "New lead",
-      "value": 20
+      "label": "Online store",
+      "value": 7200
     },
     {
-      "label": "Qualified",
-      "value": 16
+      "label": "Marketplace",
+      "value": 3600
     },
     {
-      "label": "Proposal",
-      "value": 23
-    },
-    {
-      "label": "Negotiation",
-      "value": 42
+      "label": "Wholesale",
+      "value": 1600
     }
   ],
-  "max": 100,
-  "caption": "27 open deals",
-  "format": "percent"
+  "max": 12400,
+  "format": "currency",
+  "usedLabel": "today"
 }
 ```

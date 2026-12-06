@@ -8,9 +8,9 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
 
 **Files:** `heatmap.css`, `heatmap.js`
 
-**Used in 23 versions:** [admin-dashboard-v15](../../../versions/admin-dashboard-v15/), [admin-dashboard-v2](../../../versions/admin-dashboard-v2/), [admin-dashboard-v5](../../../versions/admin-dashboard-v5/), [admin-dashboard-v7](../../../versions/admin-dashboard-v7/), [ai-admin-dashboard](../../../versions/ai-admin-dashboard/), [crm-dashboard-v2](../../../versions/crm-dashboard-v2/), [dashboard-v10](../../../versions/dashboard-v10/), [dashboard-v16](../../../versions/dashboard-v16/), [dashboard-v17](../../../versions/dashboard-v17/), [dashboard-v28](../../../versions/dashboard-v28/), [dashboard-v29](../../../versions/dashboard-v29/), [dashboard-v40](../../../versions/dashboard-v40/), [dashboard-v55](../../../versions/dashboard-v55/), [dashboard-v62](../../../versions/dashboard-v62/), [dashboard-v63](../../../versions/dashboard-v63/), [dashboard-v64](../../../versions/dashboard-v64/), [dashboard-v8](../../../versions/dashboard-v8/), [glassy-analytics-dashboard](../../../versions/glassy-analytics-dashboard/), [glassy-dashboard-v24](../../../versions/glassy-dashboard-v24/), [glassy-dashboard-v30](../../../versions/glassy-dashboard-v30/), [glassy-dashboard-v31](../../../versions/glassy-dashboard-v31/), [glassy-dashboard-v4](../../../versions/glassy-dashboard-v4/), [glassy-dashboard-v58](../../../versions/glassy-dashboard-v58/)
+**Used in 22 versions:** [admin-dashboard-v2](../../../versions/admin-dashboard-v2/), [admin-dashboard-v5](../../../versions/admin-dashboard-v5/), [admin-dashboard-v7](../../../versions/admin-dashboard-v7/), [ai-admin-dashboard](../../../versions/ai-admin-dashboard/), [crm-dashboard-v2](../../../versions/crm-dashboard-v2/), [dashboard-v10](../../../versions/dashboard-v10/), [dashboard-v16](../../../versions/dashboard-v16/), [dashboard-v17](../../../versions/dashboard-v17/), [dashboard-v28](../../../versions/dashboard-v28/), [dashboard-v29](../../../versions/dashboard-v29/), [dashboard-v40](../../../versions/dashboard-v40/), [dashboard-v55](../../../versions/dashboard-v55/), [dashboard-v62](../../../versions/dashboard-v62/), [dashboard-v63](../../../versions/dashboard-v63/), [dashboard-v64](../../../versions/dashboard-v64/), [dashboard-v8](../../../versions/dashboard-v8/), [glassy-analytics-dashboard](../../../versions/glassy-analytics-dashboard/), [glassy-dashboard-v24](../../../versions/glassy-dashboard-v24/), [glassy-dashboard-v30](../../../versions/glassy-dashboard-v30/), [glassy-dashboard-v31](../../../versions/glassy-dashboard-v31/), [glassy-dashboard-v4](../../../versions/glassy-dashboard-v4/), [glassy-dashboard-v58](../../../versions/glassy-dashboard-v58/)
 
-## Example (from `admin-dashboard-v15`)
+## Example (from `admin-dashboard-v2`)
 
 ```json
 {
@@ -41,95 +41,95 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
   ],
   "values": [
     [
-      14,
-      22,
-      26,
-      32,
-      30,
+      21,
       27,
-      20,
-      11,
-      14,
+      24,
+      29,
+      25,
+      28,
+      19,
+      16,
       8,
+      8,
+      8
+    ],
+    [
+      15,
+      23,
+      25,
+      31,
+      23,
+      24,
+      22,
+      12,
+      11,
+      4,
       9
     ],
     [
+      16,
       21,
-      26,
-      26,
-      32,
-      28,
-      24,
-      19,
-      13,
-      9,
-      11,
-      10
-    ],
-    [
-      14,
-      21,
-      30,
-      26,
-      27,
-      26,
-      20,
-      14,
-      8,
-      7,
-      5
-    ],
-    [
-      20,
-      26,
-      30,
-      24,
-      28,
-      24,
-      18,
-      12,
-      9,
-      6,
-      12
-    ],
-    [
-      14,
-      23,
-      24,
       28,
       25,
-      22,
-      16,
-      16,
-      14,
+      29,
+      21,
+      18,
+      13,
       11,
+      5,
       6
     ],
     [
-      8,
-      12,
-      12,
-      14,
-      11,
-      11,
+      17,
+      20,
+      27,
+      24,
+      28,
+      23,
+      23,
+      17,
+      7,
       5,
-      4,
-      6,
-      5,
-      4
+      11
     ],
     [
-      4,
-      7,
-      14,
-      15,
+      17,
+      25,
+      28,
+      29,
+      29,
+      22,
+      21,
+      18,
       13,
-      6,
-      7,
-      11,
-      6,
+      5,
+      9
+    ],
+    [
       9,
-      7
+      10,
+      8,
+      14,
+      14,
+      8,
+      10,
+      7,
+      9,
+      8,
+      2
+    ],
+    [
+      6,
+      12,
+      11,
+      13,
+      11,
+      13,
+      7,
+      10,
+      9,
+      2,
+      5
     ]
   ],
   "legend": [

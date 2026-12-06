@@ -243,10 +243,10 @@
   },
   {
     "id": "admin-dashboard-v15",
-    "name": "Console",
-    "category": "E-commerce operations",
-    "style": "Midnight dark console, channel breakdowns, approvals",
-    "bestFor": "Multi-channel commerce ops: marketplaces, DTC brands with retail + online, fulfilment teams.",
+    "name": "Iris",
+    "category": "E-commerce admin",
+    "style": "Pale lavender frame with a floating indigo rail, white cards with deep soft shadows, dark indigo radial hero, dark segmented pills and a lime send key",
+    "bestFor": "Store admin consoles and marketplaces: users, orders, products, analytics, roles & permissions and a support inbox.",
     "source": {
       "name": "Admin Dashboard v15",
       "url": "https://codexrui.com/components/admin-dashboard-v15"

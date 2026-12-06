@@ -133,7 +133,7 @@ Each version id matches the dashboard name on the inspiration site, so "Glassy D
 |---|---|---|---|
 | [`glassy-dashboard-v7`](versions/glassy-dashboard-v7/) | Crystal Store | Light glass with mint accent, category donut | Simple store dashboards: sales, orders, customers and category breakdown. |
 | [`admin-dashboard-v20`](versions/admin-dashboard-v20/) | Ember Admin | Frosted pale-blue glass on a deep cobalt wallpaper: glass sidebar card with group labels and counts, one long glass top bar, quick-action tiles, revenue bars with an average line, dark navy live feed | Store admins and DTC brands: orders, products, customers, subscriptions, coupons, reviews, goals, support and a roadmap. |
-| [`admin-dashboard-v15`](versions/admin-dashboard-v15/) | Console | Midnight dark console, channel breakdowns, approvals | Multi-channel commerce ops: marketplaces, DTC brands with retail + online, fulfilment teams. |
+| [`admin-dashboard-v15`](versions/admin-dashboard-v15/) | Iris | Pale lavender frame with a floating indigo rail, white cards with deep soft shadows, dark indigo radial hero, dark segmented pills and a lime send key | Store admin consoles and marketplaces: users, orders, products, analytics, roles & permissions and a support inbox. |
 | [`admin-dashboard-v7`](versions/admin-dashboard-v7/) | Shopfront | Clean light, blue accent, target gauge | Standard online store admins: revenue, target tracking, product stats, recent orders. |
 
 ### Analytics (3)

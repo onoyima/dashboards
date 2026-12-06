@@ -16,118 +16,125 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
 {
   "type": "table",
   "span": 12,
-  "title": "All orders",
+  "title": "Users",
   "columns": [
     {
-      "key": "id",
-      "label": "Order",
-      "type": "mono"
-    },
-    {
-      "key": "customer",
-      "label": "Customer",
+      "key": "name",
+      "label": "User",
       "type": "person"
     },
     {
-      "key": "product",
-      "label": "Product"
-    },
-    {
-      "key": "date",
-      "label": "Date"
+      "key": "role",
+      "label": "Role",
+      "type": "badge"
     },
     {
       "key": "status",
       "label": "Status",
-      "type": "badge"
+      "type": "chip"
     },
     {
-      "key": "total",
-      "label": "Total",
+      "key": "orders",
+      "label": "Orders",
+      "type": "number"
+    },
+    {
+      "key": "spent",
+      "label": "Spent",
       "type": "money"
+    },
+    {
+      "key": "last",
+      "label": "Last active"
     }
   ],
   "rows": [
     {
-      "id": "#10482",
-      "customer": "Hana Sato",
-      "product": "Linen overshirt",
-      "date": "Dec 07",
-      "total": 128,
-      "status": "Processing"
+      "name": "Clinton Boniface",
+      "role": "Owner",
+      "status": "Active",
+      "orders": 0,
+      "spent": 0,
+      "last": "Now"
     },
     {
-      "id": "#10489",
-      "customer": "Noah Fischer",
-      "product": "Ceramic pour-over",
-      "date": "Dec 07",
-      "total": 46,
-      "status": "Delivered"
+      "name": "Sana Mirza",
+      "role": "Admin",
+      "status": "Active",
+      "orders": 0,
+      "spent": 0,
+      "last": "5 min"
     },
     {
-      "id": "#10496",
-      "customer": "Amara Diallo",
-      "product": "Trail runner 2",
-      "date": "Dec 06",
-      "total": 189,
-      "status": "Pending"
+      "name": "Bilal Khan",
+      "role": "Admin",
+      "status": "Active",
+      "orders": 0,
+      "spent": 0,
+      "last": "1 h"
     },
     {
-      "id": "#10503",
-      "customer": "Ivan Petrov",
-      "product": "Wool beanie",
-      "date": "Dec 06",
-      "total": 32,
-      "status": "Delivered"
+      "name": "Hira Aziz",
+      "role": "Editor",
+      "status": "Active",
+      "orders": 0,
+      "spent": 0,
+      "last": "Today"
     },
     {
-      "id": "#10510",
-      "customer": "Sofia Marin",
-      "product": "Desk lamp mini",
-      "date": "Dec 05",
-      "total": 74,
-      "status": "Refunded"
+      "name": "Omar Farooq",
+      "role": "Support",
+      "status": "Active",
+      "orders": 0,
+      "spent": 0,
+      "last": "Today"
     },
     {
-      "id": "#10517",
-      "customer": "Ethan Clarke",
-      "product": "Canvas tote",
-      "date": "Dec 05",
-      "total": 28,
-      "status": "Delivered"
+      "name": "Zoya Ali",
+      "role": "Support",
+      "status": "Active",
+      "orders": 0,
+      "spent": 0,
+      "last": "Yesterday"
     },
     {
-      "id": "#10524",
-      "customer": "Zara Haddad",
-      "product": "Bamboo cutlery set",
-      "date": "Dec 04",
-      "total": 22,
-      "status": "Processing"
+      "name": "Ayesha Raza",
+      "role": "Customer",
+      "status": "Active",
+      "orders": 7,
+      "spent": 812,
+      "last": "Today"
     },
     {
-      "id": "#10531",
-      "customer": "Kenji Mori",
-      "product": "Weekender bag",
-      "date": "Dec 04",
-      "total": 240,
-      "status": "Cancelled"
+      "name": "Daniel Ortiz",
+      "role": "Customer",
+      "status": "Active",
+      "orders": 3,
+      "spent": 284,
+      "last": "Today"
     },
     {
-      "id": "#10538",
-      "customer": "Lucia Romano",
-      "product": "Glass water bottle",
-      "date": "Dec 07",
-      "total": 128,
-      "status": "Processing"
+      "name": "Mei Lin",
+      "role": "Customer",
+      "status": "Active",
+      "orders": 11,
+      "spent": 1460,
+      "last": "Yesterday"
     },
     {
-      "id": "#10545",
-      "customer": "Omar Haidari",
-      "product": "Merino socks (3)",
-      "date": "Dec 07",
-      "total": 46,
-      "status": "Delivered"
+      "name": "Hassan Ali",
+      "role": "Customer",
+      "status": "Suspended",
+      "orders": 2,
+      "spent": 78,
+      "last": "Nov 2"
     }
+  ],
+  "tabs": [
+    "All",
+    "Customers",
+    "Staff",
+    "Suspended"
   ],
   "searchable": true
 }
