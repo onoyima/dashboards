@@ -1,0 +1,12 @@
+{
+  "id": "glassy-dashboard-v8",
+  "order": 8,
+  "name": "Arc Spatial",
+  "category": "CRM / marketing",
+  "style": "Spatial glass with curved panels, campaigns focus",
+  "bestFor": "Marketing + sales hubs: deals, campaigns, top contacts and messages; immersive demos.",
+  "source": {
+    "name": "Glassy Dashboard v8",
+    "url": "https://codexrui.com/components/glassy-dashboard-v8"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "ai-admin-dashboard",
+  "order": 35,
+  "name": "Copilot Finance",
+  "category": "Fintech with AI assistant",
+  "style": "Midnight dark, assistant panel, insight cards",
+  "bestFor": "Finance apps with an AI helper: balance, earnings, transfers and generated insights.",
+  "source": {
+    "name": "AI Admin Dashboard",
+    "url": "https://codexrui.com/components/ai-admin-dashboard"
+  }
+}

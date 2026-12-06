@@ -1,0 +1,358 @@
+{
+  "$schema": "../../docs/content.schema.json",
+  "version": "dashboard-v21",
+  "locale": "en-US",
+  "currency": "USD",
+  "notifications": [
+    {
+      "title": "New deal assigned to you",
+      "time": "2 min ago",
+      "from": "Priya Raman"
+    },
+    {
+      "title": "Invoice INV-2043 is overdue",
+      "time": "1 h ago",
+      "from": "Billing"
+    },
+    {
+      "title": "Noah Fischer mentioned you",
+      "time": "3 h ago",
+      "from": "Noah Fischer"
+    }
+  ],
+  "brand": {
+    "name": "Ledger Lite",
+    "mark": "LL"
+  },
+  "user": {
+    "name": "Hugo Lam",
+    "role": "Personal"
+  },
+  "theme": {
+    "preset": "mono",
+    "accent": "#0d0d0d",
+    "accent2": "#4d4d4d"
+  },
+  "layout": {
+    "nav": "sidebar"
+  },
+  "pages": [
+    {
+      "id": "money",
+      "title": "Money",
+      "icon": "wallet",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 4,
+          "label": "Balance",
+          "value": 18240.5,
+          "format": "currency",
+          "icon": "wallet",
+          "delta": 3.4
+        },
+        {
+          "type": "kpi",
+          "span": 4,
+          "label": "Income",
+          "value": 6200,
+          "format": "currency",
+          "icon": "download",
+          "delta": 0
+        },
+        {
+          "type": "kpi",
+          "span": 4,
+          "label": "Expenses",
+          "value": 3890,
+          "format": "currency",
+          "icon": "card",
+          "delta": 6.1,
+          "invert": true
+        },
+        {
+          "type": "bar",
+          "span": 8,
+          "title": "Expenses",
+          "labels": [
+            "Jan",
+            "Feb",
+            "Mar",
+            "Apr",
+            "May",
+            "Jun",
+            "Jul",
+            "Aug",
+            "Sep",
+            "Oct",
+            "Nov",
+            "Dec"
+          ],
+          "series": [
+            {
+              "name": "Expenses",
+              "data": [
+                3372,
+                3449,
+                3557,
+                3304,
+                3339,
+                3144,
+                3529,
+                3955,
+                3810,
+                3973,
+                3125,
+                3158
+              ]
+            }
+          ],
+          "format": "currency"
+        },
+        {
+          "type": "donut",
+          "span": 4,
+          "title": "Income sources",
+          "items": [
+            {
+              "label": "Salary",
+              "value": 5000
+            },
+            {
+              "label": "Freelance",
+              "value": 900
+            },
+            {
+              "label": "Dividends",
+              "value": 300
+            }
+          ],
+          "format": "currency"
+        },
+        {
+          "type": "note",
+          "span": 4,
+          "icon": "file",
+          "title": "Monthly report",
+          "text": "November report is ready: you saved 21% of income, 4 points better than October.",
+          "cta": {
+            "label": "Download PDF"
+          }
+        },
+        {
+          "type": "list",
+          "span": 8,
+          "title": "Recent",
+          "items": [
+            {
+              "title": "Grocery market",
+              "subtitle": "Food · Card 4821",
+              "value": -84.2,
+              "meta": "Today",
+              "icon": "cart",
+              "format": "currency"
+            },
+            {
+              "title": "Salary",
+              "subtitle": "Income · Transfer",
+              "value": 5400,
+              "meta": "Dec 05",
+              "icon": "wallet",
+              "format": "currency"
+            },
+            {
+              "title": "Streaming plan",
+              "subtitle": "Subscriptions",
+              "value": -15.99,
+              "meta": "Dec 04",
+              "icon": "play",
+              "format": "currency"
+            },
+            {
+              "title": "Coffee corner",
+              "subtitle": "Food · Card 4821",
+              "value": -6.5,
+              "meta": "Dec 04",
+              "icon": "gift",
+              "format": "currency"
+            },
+            {
+              "title": "Electric bill",
+              "subtitle": "Utilities",
+              "value": -112.4,
+              "meta": "Dec 03",
+              "icon": "zap",
+              "format": "currency"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transactions",
+      "title": "Transactions",
+      "icon": "transfer",
+      "widgets": [
+        {
+          "type": "table",
+          "span": 12,
+          "title": "Transactions",
+          "columns": [
+            {
+              "key": "title",
+              "label": "Description",
+              "type": "strong"
+            },
+            {
+              "key": "subtitle",
+              "label": "Category"
+            },
+            {
+              "key": "meta",
+              "label": "Date"
+            },
+            {
+              "key": "value",
+              "label": "Amount",
+              "type": "money"
+            }
+          ],
+          "rows": [
+            {
+              "title": "Grocery market",
+              "subtitle": "Food · Card 4821",
+              "value": -84.2,
+              "meta": "Today",
+              "icon": "cart",
+              "format": "currency"
+            },
+            {
+              "title": "Salary",
+              "subtitle": "Income · Transfer",
+              "value": 5400,
+              "meta": "Dec 05",
+              "icon": "wallet",
+              "format": "currency"
+            },
+            {
+              "title": "Streaming plan",
+              "subtitle": "Subscriptions",
+              "value": -15.99,
+              "meta": "Dec 04",
+              "icon": "play",
+              "format": "currency"
+            },
+            {
+              "title": "Coffee corner",
+              "subtitle": "Food · Card 4821",
+              "value": -6.5,
+              "meta": "Dec 04",
+              "icon": "gift",
+              "format": "currency"
+            },
+            {
+              "title": "Electric bill",
+              "subtitle": "Utilities",
+              "value": -112.4,
+              "meta": "Dec 03",
+              "icon": "zap",
+              "format": "currency"
+            },
+            {
+              "title": "Freelance payout",
+              "subtitle": "Income · Transfer",
+              "value": 1250,
+              "meta": "Dec 02",
+              "icon": "briefcase",
+              "format": "currency"
+            },
+            {
+              "title": "Airline ticket",
+              "subtitle": "Travel",
+              "value": -389,
+              "meta": "Nov 30",
+              "icon": "globe",
+              "format": "currency"
+            },
+            {
+              "title": "Gym membership",
+              "subtitle": "Health",
+              "value": -45,
+              "meta": "Nov 29",
+              "icon": "heart",
+              "format": "currency"
+            }
+          ],
+          "searchable": true
+        }
+      ]
+    },
+    {
+      "id": "settings",
+      "title": "Settings",
+      "icon": "settings",
+      "widgets": [
+        {
+          "type": "settings",
+          "span": 7,
+          "title": "Workspace",
+          "fields": [
+            {
+              "label": "Workspace name",
+              "type": "text",
+              "value": "My workspace"
+            },
+            {
+              "label": "Currency",
+              "type": "select",
+              "options": [
+                "USD",
+                "EUR",
+                "GBP",
+                "NGN"
+              ],
+              "value": "USD"
+            },
+            {
+              "label": "Email digests",
+              "help": "Weekly summary every Monday",
+              "type": "toggle",
+              "value": true
+            },
+            {
+              "label": "Two-factor sign-in",
+              "type": "toggle",
+              "value": true
+            },
+            {
+              "label": "Compact tables",
+              "type": "toggle",
+              "value": false
+            }
+          ],
+          "save": "Save changes"
+        },
+        {
+          "type": "profile",
+          "span": 5,
+          "name": "Maya Okafor",
+          "role": "Owner",
+          "stats": [
+            {
+              "label": "Projects",
+              "value": 12
+            },
+            {
+              "label": "Clients",
+              "value": 48
+            },
+            {
+              "label": "Years",
+              "value": 4
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

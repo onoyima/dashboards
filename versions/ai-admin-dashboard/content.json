@@ -1,0 +1,519 @@
+{
+  "$schema": "../../docs/content.schema.json",
+  "version": "ai-admin-dashboard",
+  "locale": "en-US",
+  "currency": "USD",
+  "notifications": [
+    {
+      "title": "New deal assigned to you",
+      "time": "2 min ago",
+      "from": "Priya Raman"
+    },
+    {
+      "title": "Invoice INV-2043 is overdue",
+      "time": "1 h ago",
+      "from": "Billing"
+    },
+    {
+      "title": "Noah Fischer mentioned you",
+      "time": "3 h ago",
+      "from": "Noah Fischer"
+    }
+  ],
+  "brand": {
+    "name": "Copilot",
+    "mark": "Co"
+  },
+  "user": {
+    "name": "Lina Haddad",
+    "role": "Finance lead"
+  },
+  "theme": {
+    "preset": "midnight",
+    "accent": "#4c6ef5",
+    "accent2": "#15aabf"
+  },
+  "layout": {
+    "nav": "sidebar"
+  },
+  "features": {
+    "commandPalette": true
+  },
+  "pages": [
+    {
+      "id": "home",
+      "title": "Home",
+      "icon": "home",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 4,
+          "label": "Balance",
+          "value": 142800.2,
+          "format": "currency",
+          "icon": "wallet",
+          "delta": 3.1,
+          "accent": true
+        },
+        {
+          "type": "kpi",
+          "span": 4,
+          "label": "Earnings",
+          "value": 28400,
+          "format": "currency",
+          "icon": "analytics",
+          "delta": 9.4
+        },
+        {
+          "type": "kpi",
+          "span": 4,
+          "label": "Transfers",
+          "value": 64,
+          "icon": "transfer",
+          "delta": -4
+        },
+        {
+          "type": "line",
+          "span": 7,
+          "title": "Earnings",
+          "labels": [
+            "Jan",
+            "Feb",
+            "Mar",
+            "Apr",
+            "May",
+            "Jun",
+            "Jul",
+            "Aug",
+            "Sep",
+            "Oct",
+            "Nov",
+            "Dec"
+          ],
+          "series": [
+            {
+              "name": "Earnings",
+              "data": [
+                22000,
+                25000,
+                27000,
+                22000,
+                23000,
+                23000,
+                28000,
+                32000,
+                33000,
+                32000,
+                26000,
+                27000
+              ]
+            }
+          ],
+          "format": "currency"
+        },
+        {
+          "type": "chat",
+          "span": 5,
+          "title": "Assistant",
+          "subtitle": "Ask anything about your data",
+          "messages": [
+            {
+              "text": "Why did earnings jump in August?",
+              "me": true
+            },
+            {
+              "text": "Two annual invoices from Halden Group and Cobalt Energy landed in August, adding $11.2k."
+            }
+          ],
+          "suggestions": [
+            "Summarise this week",
+            "Where can I save?",
+            "Forecast next month"
+          ],
+          "autoReply": "Based on your data, spending on subscriptions is up 12% this month. Cancelling two unused plans would save about $34."
+        },
+        {
+          "type": "note",
+          "span": 4,
+          "icon": "sparkle",
+          "title": "Insight",
+          "text": "Cash runway is 14 months at the current burn. Moving $40k to the reserve account earns ~$1.6k/yr."
+        },
+        {
+          "type": "note",
+          "span": 4,
+          "icon": "zap",
+          "title": "Insight",
+          "text": "Software spend rose 18% this quarter. Three tools overlap in features.",
+          "cta": {
+            "label": "Review tools"
+          }
+        },
+        {
+          "type": "note",
+          "span": 4,
+          "icon": "shield",
+          "title": "Insight",
+          "text": "No unusual transactions detected in the last 30 days."
+        }
+      ]
+    },
+    {
+      "id": "transfers",
+      "title": "Transfers",
+      "icon": "transfer",
+      "widgets": [
+        {
+          "type": "table",
+          "span": 12,
+          "title": "Transfers",
+          "columns": [
+            {
+              "key": "title",
+              "label": "Description",
+              "type": "strong"
+            },
+            {
+              "key": "subtitle",
+              "label": "Category"
+            },
+            {
+              "key": "meta",
+              "label": "Date"
+            },
+            {
+              "key": "value",
+              "label": "Amount",
+              "type": "money"
+            }
+          ],
+          "rows": [
+            {
+              "title": "Grocery market",
+              "subtitle": "Food · Card 4821",
+              "value": -84.2,
+              "meta": "Today",
+              "icon": "cart",
+              "format": "currency"
+            },
+            {
+              "title": "Salary",
+              "subtitle": "Income · Transfer",
+              "value": 5400,
+              "meta": "Dec 05",
+              "icon": "wallet",
+              "format": "currency"
+            },
+            {
+              "title": "Streaming plan",
+              "subtitle": "Subscriptions",
+              "value": -15.99,
+              "meta": "Dec 04",
+              "icon": "play",
+              "format": "currency"
+            },
+            {
+              "title": "Coffee corner",
+              "subtitle": "Food · Card 4821",
+              "value": -6.5,
+              "meta": "Dec 04",
+              "icon": "gift",
+              "format": "currency"
+            },
+            {
+              "title": "Electric bill",
+              "subtitle": "Utilities",
+              "value": -112.4,
+              "meta": "Dec 03",
+              "icon": "zap",
+              "format": "currency"
+            },
+            {
+              "title": "Freelance payout",
+              "subtitle": "Income · Transfer",
+              "value": 1250,
+              "meta": "Dec 02",
+              "icon": "briefcase",
+              "format": "currency"
+            },
+            {
+              "title": "Airline ticket",
+              "subtitle": "Travel",
+              "value": -389,
+              "meta": "Nov 30",
+              "icon": "globe",
+              "format": "currency"
+            },
+            {
+              "title": "Gym membership",
+              "subtitle": "Health",
+              "value": -45,
+              "meta": "Nov 29",
+              "icon": "heart",
+              "format": "currency"
+            }
+          ],
+          "searchable": true
+        }
+      ]
+    },
+    {
+      "id": "reports",
+      "title": "Reports",
+      "icon": "chart",
+      "widgets": [
+        {
+          "type": "bar",
+          "span": 8,
+          "title": "Revenue by quarter",
+          "labels": [
+            "Q1",
+            "Q2",
+            "Q3",
+            "Q4"
+          ],
+          "series": [
+            {
+              "name": "2025",
+              "data": [
+                182000,
+                204000,
+                221000,
+                248000
+              ]
+            },
+            {
+              "name": "2026",
+              "data": [
+                210000,
+                236000,
+                262000,
+                301000
+              ]
+            }
+          ],
+          "format": "currency"
+        },
+        {
+          "type": "donut",
+          "span": 4,
+          "title": "Revenue by region",
+          "items": [
+            {
+              "label": "North America",
+              "value": 48
+            },
+            {
+              "label": "Europe",
+              "value": 31
+            },
+            {
+              "label": "Asia Pacific",
+              "value": 15
+            },
+            {
+              "label": "Other",
+              "value": 6
+            }
+          ],
+          "format": "percent",
+          "center": {
+            "label": "Share",
+            "value": 100
+          }
+        },
+        {
+          "type": "heatmap",
+          "span": 12,
+          "title": "Activity by hour",
+          "rows": [
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri",
+            "Sat",
+            "Sun"
+          ],
+          "cols": [
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18"
+          ],
+          "values": [
+            [
+              17,
+              21,
+              23,
+              25,
+              26,
+              28,
+              19,
+              13,
+              13,
+              12,
+              10
+            ],
+            [
+              17,
+              25,
+              29,
+              30,
+              29,
+              20,
+              20,
+              14,
+              7,
+              8,
+              6
+            ],
+            [
+              18,
+              19,
+              26,
+              28,
+              26,
+              27,
+              21,
+              11,
+              8,
+              11,
+              5
+            ],
+            [
+              16,
+              20,
+              24,
+              25,
+              28,
+              25,
+              16,
+              16,
+              14,
+              11,
+              11
+            ],
+            [
+              21,
+              23,
+              28,
+              27,
+              27,
+              23,
+              23,
+              15,
+              8,
+              9,
+              6
+            ],
+            [
+              7,
+              12,
+              10,
+              15,
+              13,
+              13,
+              5,
+              9,
+              3,
+              8,
+              2
+            ],
+            [
+              8,
+              13,
+              8,
+              14,
+              10,
+              9,
+              8,
+              5,
+              7,
+              3,
+              8
+            ]
+          ],
+          "legend": [
+            "Fewer",
+            "More"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "settings",
+      "title": "Settings",
+      "icon": "settings",
+      "widgets": [
+        {
+          "type": "settings",
+          "span": 7,
+          "title": "Workspace",
+          "fields": [
+            {
+              "label": "Workspace name",
+              "type": "text",
+              "value": "My workspace"
+            },
+            {
+              "label": "Currency",
+              "type": "select",
+              "options": [
+                "USD",
+                "EUR",
+                "GBP",
+                "NGN"
+              ],
+              "value": "USD"
+            },
+            {
+              "label": "Email digests",
+              "help": "Weekly summary every Monday",
+              "type": "toggle",
+              "value": true
+            },
+            {
+              "label": "Two-factor sign-in",
+              "type": "toggle",
+              "value": true
+            },
+            {
+              "label": "Compact tables",
+              "type": "toggle",
+              "value": false
+            }
+          ],
+          "save": "Save changes"
+        },
+        {
+          "type": "profile",
+          "span": 5,
+          "name": "Maya Okafor",
+          "role": "Owner",
+          "stats": [
+            {
+              "label": "Projects",
+              "value": 12
+            },
+            {
+              "label": "Clients",
+              "value": 48
+            },
+            {
+              "label": "Years",
+              "value": 4
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

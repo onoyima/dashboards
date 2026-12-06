@@ -1,0 +1,12 @@
+{
+  "id": "dashboard-v40",
+  "order": 24,
+  "name": "Closer",
+  "category": "CRM",
+  "style": "Clean light, green accent, won vs lost focus",
+  "bestFor": "Classic B2B sales CRMs with 10+ modules: deals, contacts, companies, quotes, activities.",
+  "source": {
+    "name": "Dashboard v40",
+    "url": "https://codexrui.com/components/dashboard-v40"
+  }
+}

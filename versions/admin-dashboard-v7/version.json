@@ -1,0 +1,12 @@
+{
+  "id": "admin-dashboard-v7",
+  "order": 32,
+  "name": "Shopfront",
+  "category": "E-commerce admin",
+  "style": "Clean light, blue accent, target gauge",
+  "bestFor": "Standard online store admins: revenue, target tracking, product stats, recent orders.",
+  "source": {
+    "name": "Admin Dashboard v7",
+    "url": "https://codexrui.com/components/admin-dashboard-v7"
+  }
+}

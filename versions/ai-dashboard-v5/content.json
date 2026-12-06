@@ -1,0 +1,528 @@
+{
+  "$schema": "../../docs/content.schema.json",
+  "version": "ai-dashboard-v5",
+  "locale": "en-US",
+  "currency": "USD",
+  "notifications": [
+    {
+      "title": "New deal assigned to you",
+      "time": "2 min ago",
+      "from": "Priya Raman"
+    },
+    {
+      "title": "Invoice INV-2043 is overdue",
+      "time": "1 h ago",
+      "from": "Billing"
+    },
+    {
+      "title": "Noah Fischer mentioned you",
+      "time": "3 h ago",
+      "from": "Noah Fischer"
+    }
+  ],
+  "brand": {
+    "name": "Buddy"
+  },
+  "user": {
+    "name": "Tess Albright",
+    "role": "PM"
+  },
+  "theme": {
+    "preset": "soft",
+    "accent": "#f59f00",
+    "accent2": "#ff922b"
+  },
+  "layout": {
+    "nav": "sidebar"
+  },
+  "pages": [
+    {
+      "id": "home",
+      "title": "Home",
+      "icon": "home",
+      "widgets": [
+        {
+          "type": "progress",
+          "span": 5,
+          "title": "Projects",
+          "items": [
+            {
+              "label": "Mobile app v2",
+              "value": 72,
+              "meta": "8 tasks left"
+            },
+            {
+              "label": "Partner portal",
+              "value": 40,
+              "meta": "21 tasks left"
+            },
+            {
+              "label": "Website refresh",
+              "value": 95,
+              "meta": "Ready to ship"
+            },
+            {
+              "label": "Data warehouse",
+              "value": 18,
+              "meta": "Kick-off"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "span": 3,
+          "title": "Reminders",
+          "items": [
+            {
+              "title": "Design review at 2pm",
+              "subtitle": "Today",
+              "icon": "bell"
+            },
+            {
+              "title": "Send weekly update",
+              "subtitle": "Friday",
+              "icon": "bell"
+            },
+            {
+              "title": "Renew SSL certificate",
+              "subtitle": "In 3 days",
+              "icon": "bell"
+            }
+          ]
+        },
+        {
+          "type": "timer",
+          "span": 4,
+          "title": "Time tracker",
+          "project": "Mobile app v2",
+          "task": "Checkout flow",
+          "seconds": 5230
+        },
+        {
+          "type": "list",
+          "span": 6,
+          "title": "Team collaboration",
+          "items": [
+            {
+              "title": "Maya Okafor closed a deal",
+              "subtitle": "Brightline Labs · $48,200",
+              "meta": "5m",
+              "icon": "trophy"
+            },
+            {
+              "title": "Priya Raman commented on Q4 plan",
+              "subtitle": "“Let’s align on targets Friday”",
+              "meta": "22m",
+              "icon": "message"
+            },
+            {
+              "title": "New lead from website",
+              "subtitle": "Atlas Dental requested a demo",
+              "meta": "1h",
+              "icon": "zap"
+            },
+            {
+              "title": "Noah Fischer uploaded 3 files",
+              "subtitle": "Brand guidelines v2",
+              "meta": "3h",
+              "icon": "file"
+            }
+          ],
+          "variant": "feed"
+        },
+        {
+          "type": "chat",
+          "span": 5,
+          "title": "Assistant",
+          "subtitle": "Ask anything about your data",
+          "messages": [
+            {
+              "text": "Hi! I’m your project buddy. Want a summary of what changed overnight?"
+            }
+          ],
+          "suggestions": [
+            "Summarise this week",
+            "Where can I save?",
+            "Forecast next month"
+          ],
+          "autoReply": "Based on your data, spending on subscriptions is up 12% this month. Cancelling two unused plans would save about $34."
+        },
+        {
+          "type": "bar",
+          "span": 12,
+          "title": "Progress this week",
+          "labels": [
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri"
+          ],
+          "series": [
+            {
+              "name": "Tasks done",
+              "data": [
+                8,
+                12,
+                6,
+                14,
+                10
+              ]
+            }
+          ],
+          "height": 170
+        }
+      ]
+    },
+    {
+      "id": "tasks",
+      "title": "Tasks",
+      "icon": "check",
+      "widgets": [
+        {
+          "type": "checklist",
+          "span": 7,
+          "title": "My tasks",
+          "subtitle": "2 of 6 done",
+          "items": [
+            {
+              "title": "Send proposal to Halden Group",
+              "done": false,
+              "tag": "Sales",
+              "due": "Today"
+            },
+            {
+              "title": "Prepare Q1 forecast",
+              "done": true,
+              "tag": "Finance",
+              "due": "Done"
+            },
+            {
+              "title": "Follow up with Hana Sato",
+              "done": false,
+              "tag": "Sales",
+              "due": "Tomorrow"
+            },
+            {
+              "title": "Review onboarding flow",
+              "done": false,
+              "tag": "Product",
+              "due": "Fri"
+            },
+            {
+              "title": "Update pricing page copy",
+              "done": true,
+              "tag": "Marketing",
+              "due": "Done"
+            },
+            {
+              "title": "Book venue for offsite",
+              "done": false,
+              "tag": "Ops",
+              "due": "Next wk"
+            }
+          ]
+        },
+        {
+          "type": "agenda",
+          "span": 5,
+          "title": "Today",
+          "items": [
+            {
+              "time": "09:00",
+              "title": "Stand-up",
+              "subtitle": "Daily sync · 15 min"
+            },
+            {
+              "time": "10:30",
+              "title": "Discovery call",
+              "subtitle": "Kestrel Foods",
+              "people": [
+                "Leo Brandt",
+                "Tomás Ruiz"
+              ]
+            },
+            {
+              "time": "13:00",
+              "title": "Lunch & learn",
+              "subtitle": "Pricing strategy"
+            },
+            {
+              "time": "15:00",
+              "title": "Contract review",
+              "subtitle": "Northpeak Media",
+              "people": [
+                "Tomás Ruiz",
+                "Noah Fischer"
+              ]
+            },
+            {
+              "time": "17:30",
+              "title": "Wrap-up notes",
+              "subtitle": "Personal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "team",
+      "title": "Team",
+      "icon": "users",
+      "widgets": [
+        {
+          "type": "list",
+          "span": 6,
+          "title": "Members",
+          "items": [
+            {
+              "title": "Maya Okafor",
+              "subtitle": "Product designer",
+              "badge": "Online"
+            },
+            {
+              "title": "Leo Brandt",
+              "subtitle": "Frontend engineer",
+              "badge": "Away"
+            },
+            {
+              "title": "Priya Raman",
+              "subtitle": "Account executive",
+              "badge": "Online"
+            },
+            {
+              "title": "Tomás Ruiz",
+              "subtitle": "Data analyst",
+              "badge": "Online"
+            },
+            {
+              "title": "Hana Sato",
+              "subtitle": "Support lead",
+              "badge": "Away"
+            },
+            {
+              "title": "Noah Fischer",
+              "subtitle": "Project manager",
+              "badge": "Online"
+            },
+            {
+              "title": "Amara Diallo",
+              "subtitle": "Backend engineer",
+              "badge": "Online"
+            },
+            {
+              "title": "Ivan Petrov",
+              "subtitle": "Marketing lead",
+              "badge": "Away"
+            }
+          ]
+        },
+        {
+          "type": "progress",
+          "span": 6,
+          "title": "Capacity this week",
+          "items": [
+            {
+              "label": "Maya Okafor",
+              "value": 32,
+              "max": 40,
+              "format": "number",
+              "meta": "hours booked"
+            },
+            {
+              "label": "Leo Brandt",
+              "value": 38,
+              "max": 40,
+              "format": "number",
+              "meta": "hours booked"
+            },
+            {
+              "label": "Priya Raman",
+              "value": 24,
+              "max": 40,
+              "format": "number",
+              "meta": "hours booked"
+            },
+            {
+              "label": "Tomás Ruiz",
+              "value": 40,
+              "max": 40,
+              "format": "number",
+              "meta": "hours booked"
+            },
+            {
+              "label": "Hana Sato",
+              "value": 29,
+              "max": 40,
+              "format": "number",
+              "meta": "hours booked"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "calendar",
+      "title": "Calendar",
+      "icon": "calendar",
+      "widgets": [
+        {
+          "type": "calendar",
+          "span": 5,
+          "title": "December",
+          "today": "2026-12-07",
+          "events": [
+            {
+              "date": "2026-12-03",
+              "title": "Team sync",
+              "time": "10:00"
+            },
+            {
+              "date": "2026-12-07",
+              "title": "Client demo",
+              "time": "14:30"
+            },
+            {
+              "date": "2026-12-09",
+              "title": "Design review",
+              "time": "11:00"
+            },
+            {
+              "date": "2026-12-12",
+              "title": "Quarterly review",
+              "time": "09:00"
+            },
+            {
+              "date": "2026-12-15",
+              "title": "Launch day",
+              "time": "All day"
+            },
+            {
+              "date": "2026-12-18",
+              "title": "Board meeting",
+              "time": "16:00"
+            },
+            {
+              "date": "2026-12-22",
+              "title": "Holiday party",
+              "time": "18:00"
+            },
+            {
+              "date": "2026-12-28",
+              "title": "Year-end close",
+              "time": "12:00"
+            }
+          ],
+          "upcoming": 4
+        },
+        {
+          "type": "agenda",
+          "span": 7,
+          "title": "Today",
+          "items": [
+            {
+              "time": "09:00",
+              "title": "Stand-up",
+              "subtitle": "Daily sync · 15 min"
+            },
+            {
+              "time": "10:30",
+              "title": "Discovery call",
+              "subtitle": "Kestrel Foods",
+              "people": [
+                "Leo Brandt",
+                "Tomás Ruiz"
+              ]
+            },
+            {
+              "time": "13:00",
+              "title": "Lunch & learn",
+              "subtitle": "Pricing strategy"
+            },
+            {
+              "time": "15:00",
+              "title": "Contract review",
+              "subtitle": "Northpeak Media",
+              "people": [
+                "Tomás Ruiz",
+                "Noah Fischer"
+              ]
+            },
+            {
+              "time": "17:30",
+              "title": "Wrap-up notes",
+              "subtitle": "Personal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "settings",
+      "title": "Settings",
+      "icon": "settings",
+      "widgets": [
+        {
+          "type": "settings",
+          "span": 7,
+          "title": "Workspace",
+          "fields": [
+            {
+              "label": "Workspace name",
+              "type": "text",
+              "value": "My workspace"
+            },
+            {
+              "label": "Currency",
+              "type": "select",
+              "options": [
+                "USD",
+                "EUR",
+                "GBP",
+                "NGN"
+              ],
+              "value": "USD"
+            },
+            {
+              "label": "Email digests",
+              "help": "Weekly summary every Monday",
+              "type": "toggle",
+              "value": true
+            },
+            {
+              "label": "Two-factor sign-in",
+              "type": "toggle",
+              "value": true
+            },
+            {
+              "label": "Compact tables",
+              "type": "toggle",
+              "value": false
+            }
+          ],
+          "save": "Save changes"
+        },
+        {
+          "type": "profile",
+          "span": 5,
+          "name": "Maya Okafor",
+          "role": "Owner",
+          "stats": [
+            {
+              "label": "Projects",
+              "value": 12
+            },
+            {
+              "label": "Clients",
+              "value": 48
+            },
+            {
+              "label": "Years",
+              "value": 4
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

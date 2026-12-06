@@ -1,0 +1,12 @@
+{
+  "id": "dashboard-v3",
+  "order": 51,
+  "name": "Homebase",
+  "category": "Personal workspace",
+  "style": "Clean light with pink accent",
+  "bestFor": "Simple personal dashboards: projects, details, calendar, inbox.",
+  "source": {
+    "name": "Dashboard v3",
+    "url": "https://codexrui.com/components/dashboard-v3"
+  }
+}

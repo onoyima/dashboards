@@ -1,0 +1,8 @@
+/* Theme preset: midnight. Set "theme": {"preset": "midnight"} in content.json. */
+/* midnight: dark product UI */
+.dk-root[data-preset="midnight"] { --bg: #0b0d14; --panel: #141824; --panel-solid: #141824; --nav-bg: #0f121b; --panel-border: rgba(255,255,255,.06); --text: #e9ebf3; --muted: #8b91a5; --line: rgba(255,255,255,.07); --track: rgba(255,255,255,.08); --chip: rgba(255,255,255,.05); --panel-shadow: none; color-scheme: dark;
+  --good: #3ccf6e; --good-bg: rgba(60,207,110,.12); --bad: #ff6b6b; --bad-bg: rgba(255,107,107,.13); --warn: #f2b84b; --warn-bg: rgba(242,184,75,.14);
+  --s1: #338ced; --s2: #e76624; --s3: #00a888; --s4: #d28e05; --s5: #e24d8b; --s6: #0aac23; --s7: #9887ef; --s8: #eb6263; }
+.dk-root[data-preset="midnight"][data-mode="light"] { --bg: #eef0f6; --panel: #fff; --panel-solid: #fff; --nav-bg: #fff; --text: #171a24; --muted: #646a7c; --line: rgba(15,23,42,.08); --track: rgba(15,23,42,.07); --chip: rgba(15,23,42,.05); --panel-border: rgba(15,23,42,.07); color-scheme: light;
+  --good: #0a8a3a; --good-bg: rgba(10,138,58,.1); --bad: #d43a3a; --bad-bg: rgba(212,58,58,.1); --warn: #b26b00; --warn-bg: rgba(242,166,0,.14);
+  --s1: #257de0; --s2: #f47230; --s3: #00b894; --s4: #f2a600; --s5: #ee7fac; --s6: #008a17; --s7: #6a4ce2; --s8: #ec4647; }

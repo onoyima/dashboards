@@ -1,0 +1,12 @@
+{
+  "id": "ai-dashboard-v5",
+  "order": 36,
+  "name": "Buddy Projects",
+  "category": "Project management with AI",
+  "style": "Soft warm, mascot assistant, time tracker",
+  "bestFor": "Project and productivity apps: reminders, collaboration, progress and time tracking with an AI buddy.",
+  "source": {
+    "name": "AI Dashboard v5",
+    "url": "https://codexrui.com/components/ai-dashboard-v5"
+  }
+}

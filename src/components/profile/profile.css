@@ -1,0 +1,7 @@
+/* Component: profile. */
+.dk-profile { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px; }
+.dk-profile > b { font-size: 17px; margin-top: 8px; } .dk-profile > span { color: var(--muted); }
+.dk-profile p { color: var(--muted); font-size: 13px; margin: 8px 0; }
+.dk-tags { display: flex; gap: 6px; flex-wrap: wrap; justify-content: center; }
+.dk-profile-s { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; width: 100%; margin-top: 14px; border-top: 1px solid var(--line); padding-top: 14px; }
+.dk-profile-s b { display: block; font-size: 17px; } .dk-profile-s span { font-size: 12px; color: var(--muted); }

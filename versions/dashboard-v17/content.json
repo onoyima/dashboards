@@ -1,0 +1,461 @@
+{
+  "$schema": "../../docs/content.schema.json",
+  "version": "dashboard-v17",
+  "locale": "en-US",
+  "currency": "USD",
+  "notifications": [
+    {
+      "title": "New deal assigned to you",
+      "time": "2 min ago",
+      "from": "Priya Raman"
+    },
+    {
+      "title": "Invoice INV-2043 is overdue",
+      "time": "1 h ago",
+      "from": "Billing"
+    },
+    {
+      "title": "Noah Fischer mentioned you",
+      "time": "3 h ago",
+      "from": "Noah Fischer"
+    }
+  ],
+  "brand": {
+    "name": "Sunrise"
+  },
+  "user": {
+    "name": "Ana Silva",
+    "role": "Personal"
+  },
+  "theme": {
+    "preset": "soft",
+    "accent": "#f76707",
+    "accent2": "#fab005"
+  },
+  "layout": {
+    "nav": "rail"
+  },
+  "pages": [
+    {
+      "id": "today",
+      "title": "Today",
+      "icon": "sun",
+      "widgets": [
+        {
+          "type": "hero",
+          "span": 8,
+          "eyebrow": "Sunday, December 6",
+          "title": "Plan a calm, focused day",
+          "text": "3 meetings, 4 tasks and a 2-hour focus block before lunch.",
+          "cta": {
+            "label": "Start focus"
+          },
+          "secondary": {
+            "label": "Add task"
+          },
+          "icon": "sun"
+        },
+        {
+          "type": "timer",
+          "span": 4,
+          "title": "Focus",
+          "project": "Deep work",
+          "task": "Write Q1 plan",
+          "seconds": 1500
+        },
+        {
+          "type": "checklist",
+          "span": 5,
+          "title": "Daily plan",
+          "subtitle": "2 of 6 done",
+          "items": [
+            {
+              "title": "Send proposal to Cobalt Energy",
+              "done": false,
+              "tag": "Sales",
+              "due": "Today"
+            },
+            {
+              "title": "Prepare Q1 forecast",
+              "done": true,
+              "tag": "Finance",
+              "due": "Done"
+            },
+            {
+              "title": "Follow up with Zara Haddad",
+              "done": false,
+              "tag": "Sales",
+              "due": "Tomorrow"
+            },
+            {
+              "title": "Review onboarding flow",
+              "done": false,
+              "tag": "Product",
+              "due": "Fri"
+            },
+            {
+              "title": "Update pricing page copy",
+              "done": true,
+              "tag": "Marketing",
+              "due": "Done"
+            },
+            {
+              "title": "Book venue for offsite",
+              "done": false,
+              "tag": "Ops",
+              "due": "Next wk"
+            }
+          ]
+        },
+        {
+          "type": "agenda",
+          "span": 4,
+          "title": "Schedule",
+          "items": [
+            {
+              "time": "09:00",
+              "title": "Stand-up",
+              "subtitle": "Daily sync · 15 min"
+            },
+            {
+              "time": "10:30",
+              "title": "Discovery call",
+              "subtitle": "Bluefin Studio",
+              "people": [
+                "Ivan Petrov",
+                "Ethan Clarke"
+              ]
+            },
+            {
+              "time": "13:00",
+              "title": "Lunch & learn",
+              "subtitle": "Pricing strategy"
+            },
+            {
+              "time": "15:00",
+              "title": "Contract review",
+              "subtitle": "Marigold Retail",
+              "people": [
+                "Ethan Clarke",
+                "Kenji Mori"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heatmap",
+          "span": 3,
+          "title": "Habits",
+          "rows": [
+            "Read",
+            "Walk",
+            "Water",
+            "Sleep"
+          ],
+          "cols": [
+            "M",
+            "T",
+            "W",
+            "T",
+            "F",
+            "S",
+            "S"
+          ],
+          "values": [
+            [
+              1,
+              1,
+              0,
+              1,
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              1,
+              1,
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              1,
+              0,
+              1,
+              1,
+              1
+            ]
+          ]
+        }
+      ],
+      "greeting": "Good morning, {name}"
+    },
+    {
+      "id": "calendar",
+      "title": "Calendar",
+      "icon": "calendar",
+      "widgets": [
+        {
+          "type": "calendar",
+          "span": 5,
+          "title": "December",
+          "today": "2026-12-07",
+          "events": [
+            {
+              "date": "2026-12-03",
+              "title": "Team sync",
+              "time": "10:00"
+            },
+            {
+              "date": "2026-12-07",
+              "title": "Client demo",
+              "time": "14:30"
+            },
+            {
+              "date": "2026-12-09",
+              "title": "Design review",
+              "time": "11:00"
+            },
+            {
+              "date": "2026-12-12",
+              "title": "Quarterly review",
+              "time": "09:00"
+            },
+            {
+              "date": "2026-12-15",
+              "title": "Launch day",
+              "time": "All day"
+            },
+            {
+              "date": "2026-12-18",
+              "title": "Board meeting",
+              "time": "16:00"
+            },
+            {
+              "date": "2026-12-22",
+              "title": "Holiday party",
+              "time": "18:00"
+            },
+            {
+              "date": "2026-12-28",
+              "title": "Year-end close",
+              "time": "12:00"
+            }
+          ],
+          "upcoming": 4
+        },
+        {
+          "type": "agenda",
+          "span": 7,
+          "title": "Today",
+          "items": [
+            {
+              "time": "09:00",
+              "title": "Stand-up",
+              "subtitle": "Daily sync · 15 min"
+            },
+            {
+              "time": "10:30",
+              "title": "Discovery call",
+              "subtitle": "Kestrel Foods",
+              "people": [
+                "Leo Brandt",
+                "Tomás Ruiz"
+              ]
+            },
+            {
+              "time": "13:00",
+              "title": "Lunch & learn",
+              "subtitle": "Pricing strategy"
+            },
+            {
+              "time": "15:00",
+              "title": "Contract review",
+              "subtitle": "Northpeak Media",
+              "people": [
+                "Tomás Ruiz",
+                "Noah Fischer"
+              ]
+            },
+            {
+              "time": "17:30",
+              "title": "Wrap-up notes",
+              "subtitle": "Personal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tasks",
+      "title": "Tasks",
+      "icon": "check",
+      "widgets": [
+        {
+          "type": "checklist",
+          "span": 7,
+          "title": "My tasks",
+          "subtitle": "2 of 6 done",
+          "items": [
+            {
+              "title": "Send proposal to Cobalt Energy",
+              "done": false,
+              "tag": "Sales",
+              "due": "Today"
+            },
+            {
+              "title": "Prepare Q1 forecast",
+              "done": true,
+              "tag": "Finance",
+              "due": "Done"
+            },
+            {
+              "title": "Follow up with Zara Haddad",
+              "done": false,
+              "tag": "Sales",
+              "due": "Tomorrow"
+            },
+            {
+              "title": "Review onboarding flow",
+              "done": false,
+              "tag": "Product",
+              "due": "Fri"
+            },
+            {
+              "title": "Update pricing page copy",
+              "done": true,
+              "tag": "Marketing",
+              "due": "Done"
+            },
+            {
+              "title": "Book venue for offsite",
+              "done": false,
+              "tag": "Ops",
+              "due": "Next wk"
+            }
+          ]
+        },
+        {
+          "type": "agenda",
+          "span": 5,
+          "title": "Today",
+          "items": [
+            {
+              "time": "09:00",
+              "title": "Stand-up",
+              "subtitle": "Daily sync · 15 min"
+            },
+            {
+              "time": "10:30",
+              "title": "Discovery call",
+              "subtitle": "Bluefin Studio",
+              "people": [
+                "Ivan Petrov",
+                "Ethan Clarke"
+              ]
+            },
+            {
+              "time": "13:00",
+              "title": "Lunch & learn",
+              "subtitle": "Pricing strategy"
+            },
+            {
+              "time": "15:00",
+              "title": "Contract review",
+              "subtitle": "Marigold Retail",
+              "people": [
+                "Ethan Clarke",
+                "Kenji Mori"
+              ]
+            },
+            {
+              "time": "17:30",
+              "title": "Wrap-up notes",
+              "subtitle": "Personal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "settings",
+      "title": "Settings",
+      "icon": "settings",
+      "widgets": [
+        {
+          "type": "settings",
+          "span": 7,
+          "title": "Workspace",
+          "fields": [
+            {
+              "label": "Workspace name",
+              "type": "text",
+              "value": "My workspace"
+            },
+            {
+              "label": "Currency",
+              "type": "select",
+              "options": [
+                "USD",
+                "EUR",
+                "GBP",
+                "NGN"
+              ],
+              "value": "USD"
+            },
+            {
+              "label": "Email digests",
+              "help": "Weekly summary every Monday",
+              "type": "toggle",
+              "value": true
+            },
+            {
+              "label": "Two-factor sign-in",
+              "type": "toggle",
+              "value": true
+            },
+            {
+              "label": "Compact tables",
+              "type": "toggle",
+              "value": false
+            }
+          ],
+          "save": "Save changes"
+        },
+        {
+          "type": "profile",
+          "span": 5,
+          "name": "Maya Okafor",
+          "role": "Owner",
+          "stats": [
+            {
+              "label": "Projects",
+              "value": 12
+            },
+            {
+              "label": "Clients",
+              "value": 48
+            },
+            {
+              "label": "Years",
+              "value": 4
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

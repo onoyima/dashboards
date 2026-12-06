@@ -1,0 +1,12 @@
+{
+  "id": "dashboard-v7",
+  "order": 49,
+  "name": "Stride",
+  "category": "Fitness",
+  "style": "Neon dark, lime accent, diet plan",
+  "bestFor": "Fitness and training apps: calories, steps, runs, diet plans.",
+  "source": {
+    "name": "Dashboard v7",
+    "url": "https://codexrui.com/components/dashboard-v7"
+  }
+}

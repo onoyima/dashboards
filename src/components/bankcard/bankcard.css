@@ -1,0 +1,10 @@
+/* Component: bankcard. */
+.dk-w-bankcard .dk-card-b { gap: 14px; }
+.dk-bcard { background: var(--hero-bg); color: #fff; border-radius: calc(var(--radius) * 1.1); padding: 20px; aspect-ratio: 1.62; max-height: 230px; display: flex; flex-direction: column; position: relative; overflow: hidden; box-shadow: 0 14px 30px color-mix(in srgb, var(--accent) 30%, transparent); }
+.dk-bcard::after { content: ""; position: absolute; width: 220px; height: 220px; border-radius: 50%; background: rgba(255, 255, 255, .1); right: -70px; top: -90px; }
+.dk-bcard-t { display: flex; justify-content: space-between; opacity: .9; font-size: 13px; }
+.dk-bnet { font-style: italic; letter-spacing: .04em; }
+.dk-bcard-v { font-size: 26px; font-weight: 700; margin-top: 4px; }
+.dk-chip-gfx { width: 38px; height: 28px; border-radius: 6px; background: linear-gradient(135deg, #f6d98a, #c9a447); margin-top: auto; }
+.dk-bcard-n { letter-spacing: .14em; margin-top: 10px; font-family: ui-monospace, monospace; font-size: 14px; }
+.dk-bcard-f { display: flex; justify-content: space-between; font-size: 12px; opacity: .85; margin-top: 6px; }

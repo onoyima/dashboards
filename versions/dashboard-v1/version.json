@@ -1,0 +1,12 @@
+{
+  "id": "dashboard-v1",
+  "order": 53,
+  "name": "First Light",
+  "category": "Personal finance",
+  "style": "Clean light indigo, money flow + goals",
+  "bestFor": "Starter personal-finance dashboards: balance, income, expenses, money flow, saving goals.",
+  "source": {
+    "name": "Dashboard v1",
+    "url": "https://codexrui.com/components/dashboard-v1"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "dashboard-v13",
+  "order": 44,
+  "name": "Campus Control",
+  "category": "Education admin",
+  "style": "Clean light green, approvals queue",
+  "bestFor": "Course and school administration: approvals, admin desk, learner progress.",
+  "source": {
+    "name": "Dashboard v13",
+    "url": "https://codexrui.com/components/dashboard-v13"
+  }
+}

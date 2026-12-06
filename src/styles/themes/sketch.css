@@ -1,0 +1,12 @@
+/* Theme preset: sketch. Set "theme": {"preset": "sketch"} in content.json. */
+/* sketch: hand-drawn notebook */
+.dk-root[data-preset="sketch"] { --bg: #fbfaf5; --bg-image: radial-gradient(rgba(0,0,0,.07) 1px, transparent 1px); --panel: #fffefa; --panel-solid: #fffefa; --panel-border: #2a2a2a; --radius: 14px; --text: #1f1f1f; --muted: #5e5a52; --line: rgba(0,0,0,.14); --chip: rgba(0,0,0,.05);
+  --panel-shadow: 3px 4px 0 #2a2a2a; --font: "Segoe Print", "Bradley Hand", "Chalkboard SE", "Comic Sans MS", "Marker Felt", cursive; --nav-bg: #fffefa; }
+.dk-root[data-preset="sketch"] { background-size: 18px 18px; }
+.dk-root[data-preset="sketch"] .dk-card { border-width: 2px; border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px; }
+.dk-root[data-preset="sketch"] .dk-btn { border: 2px solid #2a2a2a; box-shadow: 2px 3px 0 #2a2a2a; border-radius: 12px 4px 12px 4px; }
+.dk-root[data-preset="sketch"] .dk-line { stroke-width: 2.6; filter: url(#dk-rough); }
+.dk-root[data-preset="sketch"] .dk-bar { stroke: #2a2a2a; stroke-width: 1.5; }
+.dk-root[data-preset="sketch"] .dk-nav { border-right: 2px solid #2a2a2a; }
+.dk-root[data-preset="sketch"] .dk-nav-i.on { background: var(--accent-soft); outline: 2px solid #2a2a2a; }
+.dk-root[data-preset="sketch"][data-mode="dark"] { --bg: #1f2622; --bg-image: radial-gradient(rgba(255,255,255,.06) 1px, transparent 1px); --panel: #26302b; --panel-solid: #26302b; --nav-bg: #26302b; --panel-border: #e8e4d8; --text: #f1ede2; --muted: #b9b4a6; --line: rgba(255,255,255,.15); --chip: rgba(255,255,255,.07); --panel-shadow: 3px 4px 0 #e8e4d8; color-scheme: dark; }

@@ -1,0 +1,12 @@
+{
+  "id": "3d-dashboard",
+  "order": 31,
+  "name": "Isometric Office",
+  "category": "Team / CRM (playful)",
+  "style": "CSS isometric office scene + dashboard panels",
+  "bestFor": "Gamified or showcase dashboards: virtual offices, team presence, demo-day wow factor.",
+  "source": {
+    "name": "3D Dashboard",
+    "url": "https://codexrui.com/components/3d-dashboard"
+  }
+}

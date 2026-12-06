@@ -1,0 +1,12 @@
+{
+  "id": "admin-dashboard-v20",
+  "order": 22,
+  "name": "Doodle Shop",
+  "category": "E-commerce admin",
+  "style": "Hand-drawn sketch: wobbly borders, marker font, rough charts",
+  "bestFor": "Friendly, playful store admins; creative brands, indie shops, kids/education commerce.",
+  "source": {
+    "name": "Admin Dashboard v20",
+    "url": "https://codexrui.com/components/admin-dashboard-v20"
+  }
+}

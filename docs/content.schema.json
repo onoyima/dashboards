@@ -1,0 +1,343 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "content.schema.json",
+  "title": "DashboardKit content",
+  "type": "object",
+  "required": [
+    "pages"
+  ],
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "version": {
+      "type": "string"
+    },
+    "locale": {
+      "type": "string"
+    },
+    "currency": {
+      "type": "string"
+    },
+    "brand": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "mark": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "name"
+      ]
+    },
+    "user": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "role": {
+          "type": "string"
+        }
+      }
+    },
+    "theme": {
+      "type": "object",
+      "properties": {
+        "preset": {
+          "enum": [
+            "clean",
+            "midnight",
+            "glass",
+            "glass-dark",
+            "spatial",
+            "clay",
+            "skeuo",
+            "sketch",
+            "soft",
+            "mono",
+            "neon"
+          ]
+        },
+        "mode": {
+          "enum": [
+            "light",
+            "dark"
+          ]
+        },
+        "accent": {
+          "type": "string"
+        },
+        "accent2": {
+          "type": "string"
+        },
+        "background": {
+          "type": "string"
+        },
+        "font": {
+          "type": "string"
+        },
+        "radius": {
+          "type": "number"
+        },
+        "density": {
+          "enum": [
+            "compact",
+            "comfortable",
+            "roomy"
+          ]
+        },
+        "panel": {
+          "type": "string"
+        },
+        "text": {
+          "type": "string"
+        },
+        "nav": {
+          "type": "string"
+        },
+        "navText": {
+          "type": "string"
+        },
+        "navBrand": {
+          "type": "string"
+        },
+        "navActive": {
+          "type": "string"
+        },
+        "navActiveText": {
+          "type": "string"
+        },
+        "heroBackground": {
+          "type": "string"
+        }
+      }
+    },
+    "layout": {
+      "type": "object",
+      "properties": {
+        "nav": {
+          "enum": [
+            "sidebar",
+            "rail",
+            "dock",
+            "topbar",
+            "bottom"
+          ]
+        },
+        "navFooter": {
+          "type": "array"
+        },
+        "promo": {
+          "type": "object"
+        }
+      }
+    },
+    "features": {
+      "type": "object",
+      "properties": {
+        "commandPalette": {
+          "type": "boolean"
+        },
+        "search": {
+          "type": "boolean"
+        },
+        "themeToggle": {
+          "type": "boolean"
+        },
+        "countUp": {
+          "type": "boolean"
+        },
+        "undo": {
+          "type": "boolean"
+        },
+        "dateRange": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "dateRangeDefault": {
+          "type": "integer"
+        },
+        "palettes": {
+          "type": "array"
+        },
+        "timer": {
+          "type": "object"
+        },
+        "signIn": {
+          "type": "object"
+        }
+      }
+    },
+    "notifications": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string"
+          },
+          "time": {
+            "type": "string"
+          },
+          "from": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "pages": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/page"
+      }
+    }
+  },
+  "$defs": {
+    "page": {
+      "type": "object",
+      "required": [
+        "id",
+        "title",
+        "widgets"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "icon": {
+          "type": "string"
+        },
+        "subtitle": {
+          "type": "string"
+        },
+        "greeting": {
+          "type": "string"
+        },
+        "badge": {
+          "type": "string"
+        },
+        "group": {
+          "type": "string"
+        },
+        "navLabel": {
+          "type": "string"
+        },
+        "actions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "label": {
+                "type": "string"
+              },
+              "icon": {
+                "type": "string"
+              },
+              "toast": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "label"
+            ]
+          }
+        },
+        "widgets": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/widget"
+          }
+        }
+      }
+    },
+    "widget": {
+      "type": "object",
+      "required": [
+        "type"
+      ],
+      "properties": {
+        "type": {
+          "enum": [
+            "kpi",
+            "stats",
+            "hero",
+            "line",
+            "area",
+            "bar",
+            "donut",
+            "gauge",
+            "funnel",
+            "progress",
+            "table",
+            "list",
+            "kanban",
+            "calendar",
+            "agenda",
+            "checklist",
+            "bankcard",
+            "heatmap",
+            "profile",
+            "actions",
+            "timer",
+            "dialer",
+            "gallery",
+            "note",
+            "chat",
+            "settings",
+            "iso"
+          ]
+        },
+        "title": {
+          "type": "string"
+        },
+        "subtitle": {
+          "type": "string"
+        },
+        "span": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 12
+        },
+        "rowSpan": {
+          "type": "integer"
+        },
+        "color": {
+          "type": "string"
+        },
+        "accent": {
+          "type": "boolean"
+        },
+        "action": {
+          "type": "string"
+        },
+        "tabs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "format": {
+          "enum": [
+            "number",
+            "currency",
+            "compactCurrency",
+            "compact",
+            "percent",
+            "duration"
+          ]
+        }
+      },
+      "additionalProperties": true
+    }
+  }
+}

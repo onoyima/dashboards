@@ -1,0 +1,12 @@
+{
+  "id": "dashboard-v2",
+  "order": 52,
+  "name": "Insight",
+  "category": "Finance analytics",
+  "style": "Midnight dark, animated stat chips",
+  "bestFor": "Fintech analytics: income, active users, transactions; investor-style overviews.",
+  "source": {
+    "name": "Dashboard v2",
+    "url": "https://codexrui.com/components/dashboard-v2"
+  }
+}

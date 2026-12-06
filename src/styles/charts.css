@@ -1,0 +1,17 @@
+/* Shared chart styles: svg, axes, grid lines, legends, tooltip. */
+.dk-chart { width: 100%; position: relative; }
+.dk-svg { display: block; overflow: visible; }
+.dk-grid line, .dk-svg .dk-grid { stroke: var(--line); stroke-width: 1; }
+.dk-axis { fill: var(--muted); font-size: 11px; font-family: var(--font); }
+.dk-line { fill: none; stroke-width: 2.25; stroke-linecap: round; stroke-linejoin: round; }
+.dk-cross { stroke: var(--muted); stroke-dasharray: 3 3; stroke-width: 1; }
+.dk-dot { fill: var(--panel-solid); stroke-width: 2.5; }
+.dk-bar { transition: fill-opacity .15s; } .dk-bar:hover { fill-opacity: .8 !important; }
+.dk-track { stroke: var(--track); }
+.dk-legend { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 10px; font-size: 12px; color: var(--muted); }
+.dk-legend span { display: inline-flex; align-items: center; gap: 6px; }
+.dk-legend i, .dk-dlegend i, .dk-tip i { width: 9px; height: 9px; border-radius: 3px; display: inline-block; flex: none; }
+.dk-tip { position: fixed; left: 0; top: 0; z-index: 1000; pointer-events: none; opacity: 0; transition: opacity .12s; background: #14161d; color: #f2f3f7; border-radius: 10px; padding: 8px 10px; font: 12px/1.4 var(--font, system-ui); box-shadow: 0 8px 24px rgba(0, 0, 0, .25); min-width: 120px; }
+.dk-tip b { display: block; margin-bottom: 3px; }
+.dk-tip div { display: flex; align-items: center; gap: 6px; } .dk-tip div span { margin-left: auto; padding-left: 12px; font-weight: 600; }
+.dk-tip-total { border-top: 1px solid rgba(255, 255, 255, .15); margin-top: 4px; padding-top: 4px; }

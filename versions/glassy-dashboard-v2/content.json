@@ -1,0 +1,401 @@
+{
+  "$schema": "../../docs/content.schema.json",
+  "version": "glassy-dashboard-v2",
+  "locale": "en-US",
+  "currency": "USD",
+  "notifications": [
+    {
+      "title": "New deal assigned to you",
+      "time": "2 min ago",
+      "from": "Priya Raman"
+    },
+    {
+      "title": "Invoice INV-2043 is overdue",
+      "time": "1 h ago",
+      "from": "Billing"
+    },
+    {
+      "title": "Noah Fischer mentioned you",
+      "time": "3 h ago",
+      "from": "Noah Fischer"
+    }
+  ],
+  "brand": {
+    "name": "Mint"
+  },
+  "user": {
+    "name": "Ezra Cole",
+    "role": "Personal"
+  },
+  "theme": {
+    "preset": "glass-dark",
+    "accent": "#12b886",
+    "accent2": "#3bc9db"
+  },
+  "layout": {
+    "nav": "rail"
+  },
+  "features": {
+    "commandPalette": true
+  },
+  "pages": [
+    {
+      "id": "wallet",
+      "title": "Wallet",
+      "icon": "wallet",
+      "widgets": [
+        {
+          "type": "bankcard",
+          "span": 4,
+          "rowSpan": 2,
+          "label": "Total balance",
+          "balance": 24890.55,
+          "last4": "7742",
+          "holder": "EZRA COLE",
+          "expiry": "11/28",
+          "network": "VISA",
+          "actions": [
+            {
+              "label": "Send",
+              "icon": "send"
+            },
+            {
+              "label": "Receive",
+              "icon": "download"
+            },
+            {
+              "label": "Swap",
+              "icon": "transfer"
+            }
+          ]
+        },
+        {
+          "type": "kpi",
+          "span": 4,
+          "label": "Income",
+          "value": 8420,
+          "format": "currency",
+          "icon": "download",
+          "delta": 4.2
+        },
+        {
+          "type": "kpi",
+          "span": 4,
+          "label": "Spending",
+          "value": 3215.4,
+          "format": "currency",
+          "icon": "card",
+          "delta": 2.8,
+          "invert": true
+        },
+        {
+          "type": "bar",
+          "span": 8,
+          "title": "Spending this week",
+          "labels": [
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri",
+            "Sat",
+            "Sun"
+          ],
+          "series": [
+            {
+              "name": "Spend",
+              "data": [
+                82,
+                140,
+                64,
+                220,
+                96,
+                310,
+                48
+              ]
+            }
+          ],
+          "format": "currency",
+          "height": 170,
+          "highlight": 5
+        },
+        {
+          "type": "list",
+          "span": 7,
+          "title": "Recent activity",
+          "items": [
+            {
+              "title": "Grocery market",
+              "subtitle": "Food · Card 4821",
+              "value": -84.2,
+              "meta": "Today",
+              "icon": "cart",
+              "format": "currency"
+            },
+            {
+              "title": "Salary",
+              "subtitle": "Income · Transfer",
+              "value": 5400,
+              "meta": "Dec 05",
+              "icon": "wallet",
+              "format": "currency"
+            },
+            {
+              "title": "Streaming plan",
+              "subtitle": "Subscriptions",
+              "value": -15.99,
+              "meta": "Dec 04",
+              "icon": "play",
+              "format": "currency"
+            },
+            {
+              "title": "Coffee corner",
+              "subtitle": "Food · Card 4821",
+              "value": -6.5,
+              "meta": "Dec 04",
+              "icon": "gift",
+              "format": "currency"
+            },
+            {
+              "title": "Electric bill",
+              "subtitle": "Utilities",
+              "value": -112.4,
+              "meta": "Dec 03",
+              "icon": "zap",
+              "format": "currency"
+            },
+            {
+              "title": "Freelance payout",
+              "subtitle": "Income · Transfer",
+              "value": 1250,
+              "meta": "Dec 02",
+              "icon": "briefcase",
+              "format": "currency"
+            }
+          ]
+        },
+        {
+          "type": "actions",
+          "span": 5,
+          "title": "Quick transfer",
+          "items": [
+            {
+              "label": "Maya",
+              "icon": "user",
+              "toast": "Send to Maya Okafor"
+            },
+            {
+              "label": "Leo",
+              "icon": "user",
+              "toast": "Send to Leo Brandt"
+            },
+            {
+              "label": "Priya",
+              "icon": "user",
+              "toast": "Send to Priya Raman"
+            },
+            {
+              "label": "Tomás",
+              "icon": "user",
+              "toast": "Send to Tomás Ruiz"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transactions",
+      "title": "Transactions",
+      "icon": "transfer",
+      "widgets": [
+        {
+          "type": "table",
+          "span": 12,
+          "title": "All transactions",
+          "columns": [
+            {
+              "key": "title",
+              "label": "Description",
+              "type": "strong"
+            },
+            {
+              "key": "subtitle",
+              "label": "Category"
+            },
+            {
+              "key": "meta",
+              "label": "Date"
+            },
+            {
+              "key": "value",
+              "label": "Amount",
+              "type": "money"
+            }
+          ],
+          "rows": [
+            {
+              "title": "Grocery market",
+              "subtitle": "Food · Card 4821",
+              "value": -84.2,
+              "meta": "Today",
+              "icon": "cart",
+              "format": "currency"
+            },
+            {
+              "title": "Salary",
+              "subtitle": "Income · Transfer",
+              "value": 5400,
+              "meta": "Dec 05",
+              "icon": "wallet",
+              "format": "currency"
+            },
+            {
+              "title": "Streaming plan",
+              "subtitle": "Subscriptions",
+              "value": -15.99,
+              "meta": "Dec 04",
+              "icon": "play",
+              "format": "currency"
+            },
+            {
+              "title": "Coffee corner",
+              "subtitle": "Food · Card 4821",
+              "value": -6.5,
+              "meta": "Dec 04",
+              "icon": "gift",
+              "format": "currency"
+            },
+            {
+              "title": "Electric bill",
+              "subtitle": "Utilities",
+              "value": -112.4,
+              "meta": "Dec 03",
+              "icon": "zap",
+              "format": "currency"
+            },
+            {
+              "title": "Freelance payout",
+              "subtitle": "Income · Transfer",
+              "value": 1250,
+              "meta": "Dec 02",
+              "icon": "briefcase",
+              "format": "currency"
+            },
+            {
+              "title": "Airline ticket",
+              "subtitle": "Travel",
+              "value": -389,
+              "meta": "Nov 30",
+              "icon": "globe",
+              "format": "currency"
+            },
+            {
+              "title": "Gym membership",
+              "subtitle": "Health",
+              "value": -45,
+              "meta": "Nov 29",
+              "icon": "heart",
+              "format": "currency"
+            }
+          ],
+          "searchable": true
+        }
+      ]
+    },
+    {
+      "id": "cards",
+      "title": "Cards",
+      "icon": "card",
+      "widgets": [
+        {
+          "type": "bankcard",
+          "span": 6,
+          "label": "Everyday",
+          "balance": 4890.55,
+          "last4": "7742",
+          "holder": "EZRA COLE",
+          "expiry": "11/28",
+          "network": "VISA"
+        },
+        {
+          "type": "bankcard",
+          "span": 6,
+          "label": "Savings",
+          "balance": 20000,
+          "last4": "1180",
+          "holder": "EZRA COLE",
+          "expiry": "03/29",
+          "network": "MC",
+          "color": "#7048e8"
+        }
+      ]
+    },
+    {
+      "id": "settings",
+      "title": "Settings",
+      "icon": "settings",
+      "widgets": [
+        {
+          "type": "settings",
+          "span": 7,
+          "title": "Workspace",
+          "fields": [
+            {
+              "label": "Workspace name",
+              "type": "text",
+              "value": "My workspace"
+            },
+            {
+              "label": "Currency",
+              "type": "select",
+              "options": [
+                "USD",
+                "EUR",
+                "GBP",
+                "NGN"
+              ],
+              "value": "USD"
+            },
+            {
+              "label": "Email digests",
+              "help": "Weekly summary every Monday",
+              "type": "toggle",
+              "value": true
+            },
+            {
+              "label": "Two-factor sign-in",
+              "type": "toggle",
+              "value": true
+            },
+            {
+              "label": "Compact tables",
+              "type": "toggle",
+              "value": false
+            }
+          ],
+          "save": "Save changes"
+        },
+        {
+          "type": "profile",
+          "span": 5,
+          "name": "Maya Okafor",
+          "role": "Owner",
+          "stats": [
+            {
+              "label": "Projects",
+              "value": 12
+            },
+            {
+              "label": "Clients",
+              "value": 48
+            },
+            {
+              "label": "Years",
+              "value": 4
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

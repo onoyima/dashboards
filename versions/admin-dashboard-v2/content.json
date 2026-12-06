@@ -1,0 +1,520 @@
+{
+  "$schema": "../../docs/content.schema.json",
+  "version": "admin-dashboard-v2",
+  "locale": "en-US",
+  "currency": "USD",
+  "notifications": [
+    {
+      "title": "New deal assigned to you",
+      "time": "2 min ago",
+      "from": "Priya Raman"
+    },
+    {
+      "title": "Invoice INV-2043 is overdue",
+      "time": "1 h ago",
+      "from": "Billing"
+    },
+    {
+      "title": "Noah Fischer mentioned you",
+      "time": "3 h ago",
+      "from": "Noah Fischer"
+    }
+  ],
+  "brand": {
+    "name": "Commission",
+    "mark": "C"
+  },
+  "user": {
+    "name": "Drew Halloway",
+    "role": "Partner"
+  },
+  "theme": {
+    "preset": "mono",
+    "mode": "dark",
+    "accent": "#a9e34b",
+    "accent2": "#69db7c"
+  },
+  "layout": {
+    "nav": "topbar"
+  },
+  "pages": [
+    {
+      "id": "overview",
+      "title": "Overview",
+      "icon": "home",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 4,
+          "label": "Commission earned",
+          "value": 48290,
+          "format": "currency",
+          "icon": "wallet",
+          "delta": 14
+        },
+        {
+          "type": "kpi",
+          "span": 4,
+          "label": "Pending payout",
+          "value": 12800,
+          "format": "currency",
+          "icon": "clock"
+        },
+        {
+          "type": "kpi",
+          "span": 4,
+          "label": "Avg rate",
+          "value": 8.5,
+          "format": "percent",
+          "icon": "tag",
+          "delta": 0.5
+        },
+        {
+          "type": "bar",
+          "span": 8,
+          "title": "Commission by month",
+          "labels": [
+            "Jan",
+            "Feb",
+            "Mar",
+            "Apr",
+            "May",
+            "Jun",
+            "Jul",
+            "Aug",
+            "Sep",
+            "Oct",
+            "Nov",
+            "Dec"
+          ],
+          "series": [
+            {
+              "name": "Commission",
+              "data": [
+                39000,
+                44000,
+                44000,
+                40000,
+                34000,
+                35000,
+                40000,
+                50000,
+                51000,
+                45000,
+                42000,
+                41000
+              ]
+            }
+          ],
+          "format": "currency"
+        },
+        {
+          "type": "donut",
+          "span": 4,
+          "title": "By product",
+          "items": [
+            {
+              "label": "Software",
+              "value": 21800
+            },
+            {
+              "label": "Services",
+              "value": 16400
+            },
+            {
+              "label": "Hardware",
+              "value": 10090
+            }
+          ],
+          "format": "currency"
+        },
+        {
+          "type": "gallery",
+          "span": 12,
+          "title": "Team",
+          "cols": 4,
+          "items": [
+            {
+              "title": "Maya Okafor",
+              "subtitle": "$14.2k earned",
+              "icon": "user",
+              "tone": 0
+            },
+            {
+              "title": "Leo Brandt",
+              "subtitle": "$12.9k earned",
+              "icon": "user",
+              "tone": 2
+            },
+            {
+              "title": "Priya Raman",
+              "subtitle": "$11.3k earned",
+              "icon": "user",
+              "tone": 4
+            },
+            {
+              "title": "Tomás Ruiz",
+              "subtitle": "$9.8k earned",
+              "icon": "user",
+              "tone": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "team",
+      "title": "Team",
+      "icon": "users",
+      "widgets": [
+        {
+          "type": "list",
+          "span": 6,
+          "title": "Members",
+          "items": [
+            {
+              "title": "Maya Okafor",
+              "subtitle": "Product designer",
+              "badge": "Online"
+            },
+            {
+              "title": "Leo Brandt",
+              "subtitle": "Frontend engineer",
+              "badge": "Away"
+            },
+            {
+              "title": "Priya Raman",
+              "subtitle": "Account executive",
+              "badge": "Online"
+            },
+            {
+              "title": "Tomás Ruiz",
+              "subtitle": "Data analyst",
+              "badge": "Online"
+            },
+            {
+              "title": "Hana Sato",
+              "subtitle": "Support lead",
+              "badge": "Away"
+            },
+            {
+              "title": "Noah Fischer",
+              "subtitle": "Project manager",
+              "badge": "Online"
+            },
+            {
+              "title": "Amara Diallo",
+              "subtitle": "Backend engineer",
+              "badge": "Online"
+            },
+            {
+              "title": "Ivan Petrov",
+              "subtitle": "Marketing lead",
+              "badge": "Away"
+            }
+          ]
+        },
+        {
+          "type": "progress",
+          "span": 6,
+          "title": "Capacity this week",
+          "items": [
+            {
+              "label": "Maya Okafor",
+              "value": 32,
+              "max": 40,
+              "format": "number",
+              "meta": "hours booked"
+            },
+            {
+              "label": "Leo Brandt",
+              "value": 38,
+              "max": 40,
+              "format": "number",
+              "meta": "hours booked"
+            },
+            {
+              "label": "Priya Raman",
+              "value": 24,
+              "max": 40,
+              "format": "number",
+              "meta": "hours booked"
+            },
+            {
+              "label": "Tomás Ruiz",
+              "value": 40,
+              "max": 40,
+              "format": "number",
+              "meta": "hours booked"
+            },
+            {
+              "label": "Hana Sato",
+              "value": 29,
+              "max": 40,
+              "format": "number",
+              "meta": "hours booked"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reports",
+      "title": "Reports",
+      "icon": "chart",
+      "widgets": [
+        {
+          "type": "bar",
+          "span": 8,
+          "title": "Revenue by quarter",
+          "labels": [
+            "Q1",
+            "Q2",
+            "Q3",
+            "Q4"
+          ],
+          "series": [
+            {
+              "name": "2025",
+              "data": [
+                182000,
+                204000,
+                221000,
+                248000
+              ]
+            },
+            {
+              "name": "2026",
+              "data": [
+                210000,
+                236000,
+                262000,
+                301000
+              ]
+            }
+          ],
+          "format": "currency"
+        },
+        {
+          "type": "donut",
+          "span": 4,
+          "title": "Revenue by region",
+          "items": [
+            {
+              "label": "North America",
+              "value": 48
+            },
+            {
+              "label": "Europe",
+              "value": 31
+            },
+            {
+              "label": "Asia Pacific",
+              "value": 15
+            },
+            {
+              "label": "Other",
+              "value": 6
+            }
+          ],
+          "format": "percent",
+          "center": {
+            "label": "Share",
+            "value": 100
+          }
+        },
+        {
+          "type": "heatmap",
+          "span": 12,
+          "title": "Activity by hour",
+          "rows": [
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri",
+            "Sat",
+            "Sun"
+          ],
+          "cols": [
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18"
+          ],
+          "values": [
+            [
+              21,
+              27,
+              24,
+              29,
+              25,
+              28,
+              19,
+              16,
+              8,
+              8,
+              8
+            ],
+            [
+              15,
+              23,
+              25,
+              31,
+              23,
+              24,
+              22,
+              12,
+              11,
+              4,
+              9
+            ],
+            [
+              16,
+              21,
+              28,
+              25,
+              29,
+              21,
+              18,
+              13,
+              11,
+              5,
+              6
+            ],
+            [
+              17,
+              20,
+              27,
+              24,
+              28,
+              23,
+              23,
+              17,
+              7,
+              5,
+              11
+            ],
+            [
+              17,
+              25,
+              28,
+              29,
+              29,
+              22,
+              21,
+              18,
+              13,
+              5,
+              9
+            ],
+            [
+              9,
+              10,
+              8,
+              14,
+              14,
+              8,
+              10,
+              7,
+              9,
+              8,
+              2
+            ],
+            [
+              6,
+              12,
+              11,
+              13,
+              11,
+              13,
+              7,
+              10,
+              9,
+              2,
+              5
+            ]
+          ],
+          "legend": [
+            "Fewer",
+            "More"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "settings",
+      "title": "Settings",
+      "icon": "settings",
+      "widgets": [
+        {
+          "type": "settings",
+          "span": 7,
+          "title": "Workspace",
+          "fields": [
+            {
+              "label": "Workspace name",
+              "type": "text",
+              "value": "My workspace"
+            },
+            {
+              "label": "Currency",
+              "type": "select",
+              "options": [
+                "USD",
+                "EUR",
+                "GBP",
+                "NGN"
+              ],
+              "value": "USD"
+            },
+            {
+              "label": "Email digests",
+              "help": "Weekly summary every Monday",
+              "type": "toggle",
+              "value": true
+            },
+            {
+              "label": "Two-factor sign-in",
+              "type": "toggle",
+              "value": true
+            },
+            {
+              "label": "Compact tables",
+              "type": "toggle",
+              "value": false
+            }
+          ],
+          "save": "Save changes"
+        },
+        {
+          "type": "profile",
+          "span": 5,
+          "name": "Maya Okafor",
+          "role": "Owner",
+          "stats": [
+            {
+              "label": "Projects",
+              "value": 12
+            },
+            {
+              "label": "Clients",
+              "value": 48
+            },
+            {
+              "label": "Years",
+              "value": 4
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,455 @@
+{
+  "$schema": "../../docs/content.schema.json",
+  "version": "dashboard-v13",
+  "locale": "en-US",
+  "currency": "USD",
+  "notifications": [
+    {
+      "title": "New deal assigned to you",
+      "time": "2 min ago",
+      "from": "Priya Raman"
+    },
+    {
+      "title": "Invoice INV-2043 is overdue",
+      "time": "1 h ago",
+      "from": "Billing"
+    },
+    {
+      "title": "Noah Fischer mentioned you",
+      "time": "3 h ago",
+      "from": "Noah Fischer"
+    }
+  ],
+  "brand": {
+    "name": "Campus"
+  },
+  "user": {
+    "name": "Dr. Ines Ward",
+    "role": "Program admin"
+  },
+  "theme": {
+    "preset": "clean",
+    "accent": "#2b8a3e",
+    "accent2": "#69db7c"
+  },
+  "layout": {
+    "nav": "sidebar"
+  },
+  "pages": [
+    {
+      "id": "desk",
+      "title": "Admin desk",
+      "icon": "grid",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Learners",
+          "value": 3840,
+          "icon": "users",
+          "delta": 6
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Courses",
+          "value": 42,
+          "icon": "book",
+          "delta": 2
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Pending approvals",
+          "value": 17,
+          "icon": "check",
+          "delta": 13,
+          "invert": true
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Completion",
+          "value": 71.4,
+          "format": "percent",
+          "icon": "trophy",
+          "delta": 3
+        },
+        {
+          "type": "checklist",
+          "span": 6,
+          "title": "Approvals queue",
+          "subtitle": "0 of 5 done",
+          "items": [
+            {
+              "title": "Course: Data Literacy 2",
+              "tag": "Course"
+            },
+            {
+              "title": "Refund: Sami Koval",
+              "tag": "Billing"
+            },
+            {
+              "title": "Instructor: Grace Lin",
+              "tag": "Staff"
+            },
+            {
+              "title": "Certificate batch #14",
+              "tag": "Certs"
+            },
+            {
+              "title": "Syllabus change: UX 101",
+              "tag": "Course"
+            }
+          ]
+        },
+        {
+          "type": "progress",
+          "span": 6,
+          "title": "Progress by cohort",
+          "items": [
+            {
+              "label": "Autumn A",
+              "value": 88
+            },
+            {
+              "label": "Autumn B",
+              "value": 74
+            },
+            {
+              "label": "Winter A",
+              "value": 41
+            },
+            {
+              "label": "Evening",
+              "value": 63
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "span": 12,
+          "title": "Enrolments",
+          "columns": [
+            {
+              "key": "name",
+              "label": "Learner",
+              "type": "person"
+            },
+            {
+              "key": "course",
+              "label": "Course"
+            },
+            {
+              "key": "progress",
+              "label": "Progress",
+              "type": "progress"
+            },
+            {
+              "key": "status",
+              "label": "Status",
+              "type": "badge"
+            }
+          ],
+          "rows": [
+            {
+              "name": "Maya Okafor",
+              "course": "UX 101",
+              "progress": 92,
+              "status": "Active"
+            },
+            {
+              "name": "Leo Brandt",
+              "course": "Data Literacy",
+              "progress": 45,
+              "status": "Active"
+            },
+            {
+              "name": "Priya Raman",
+              "course": "Python I",
+              "progress": 67,
+              "status": "Review"
+            },
+            {
+              "name": "Tomás Ruiz",
+              "course": "UX 101",
+              "progress": 100,
+              "status": "Completed"
+            },
+            {
+              "name": "Hana Sato",
+              "course": "Marketing",
+              "progress": 12,
+              "status": "Pending"
+            },
+            {
+              "name": "Noah Fischer",
+              "course": "Python I",
+              "progress": 80,
+              "status": "Active"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "calendar",
+      "title": "Calendar",
+      "icon": "calendar",
+      "widgets": [
+        {
+          "type": "calendar",
+          "span": 5,
+          "title": "December",
+          "today": "2026-12-07",
+          "events": [
+            {
+              "date": "2026-12-03",
+              "title": "Team sync",
+              "time": "10:00"
+            },
+            {
+              "date": "2026-12-07",
+              "title": "Client demo",
+              "time": "14:30"
+            },
+            {
+              "date": "2026-12-09",
+              "title": "Design review",
+              "time": "11:00"
+            },
+            {
+              "date": "2026-12-12",
+              "title": "Quarterly review",
+              "time": "09:00"
+            },
+            {
+              "date": "2026-12-15",
+              "title": "Launch day",
+              "time": "All day"
+            },
+            {
+              "date": "2026-12-18",
+              "title": "Board meeting",
+              "time": "16:00"
+            },
+            {
+              "date": "2026-12-22",
+              "title": "Holiday party",
+              "time": "18:00"
+            },
+            {
+              "date": "2026-12-28",
+              "title": "Year-end close",
+              "time": "12:00"
+            }
+          ],
+          "upcoming": 4
+        },
+        {
+          "type": "agenda",
+          "span": 7,
+          "title": "Today",
+          "items": [
+            {
+              "time": "09:00",
+              "title": "Stand-up",
+              "subtitle": "Daily sync · 15 min"
+            },
+            {
+              "time": "10:30",
+              "title": "Discovery call",
+              "subtitle": "Kestrel Foods",
+              "people": [
+                "Leo Brandt",
+                "Tomás Ruiz"
+              ]
+            },
+            {
+              "time": "13:00",
+              "title": "Lunch & learn",
+              "subtitle": "Pricing strategy"
+            },
+            {
+              "time": "15:00",
+              "title": "Contract review",
+              "subtitle": "Northpeak Media",
+              "people": [
+                "Tomás Ruiz",
+                "Noah Fischer"
+              ]
+            },
+            {
+              "time": "17:30",
+              "title": "Wrap-up notes",
+              "subtitle": "Personal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "team",
+      "title": "Team",
+      "icon": "users",
+      "widgets": [
+        {
+          "type": "list",
+          "span": 6,
+          "title": "Members",
+          "items": [
+            {
+              "title": "Maya Okafor",
+              "subtitle": "Product designer",
+              "badge": "Online"
+            },
+            {
+              "title": "Leo Brandt",
+              "subtitle": "Frontend engineer",
+              "badge": "Away"
+            },
+            {
+              "title": "Priya Raman",
+              "subtitle": "Account executive",
+              "badge": "Online"
+            },
+            {
+              "title": "Tomás Ruiz",
+              "subtitle": "Data analyst",
+              "badge": "Online"
+            },
+            {
+              "title": "Hana Sato",
+              "subtitle": "Support lead",
+              "badge": "Away"
+            },
+            {
+              "title": "Noah Fischer",
+              "subtitle": "Project manager",
+              "badge": "Online"
+            },
+            {
+              "title": "Amara Diallo",
+              "subtitle": "Backend engineer",
+              "badge": "Online"
+            },
+            {
+              "title": "Ivan Petrov",
+              "subtitle": "Marketing lead",
+              "badge": "Away"
+            }
+          ]
+        },
+        {
+          "type": "progress",
+          "span": 6,
+          "title": "Capacity this week",
+          "items": [
+            {
+              "label": "Maya Okafor",
+              "value": 32,
+              "max": 40,
+              "format": "number",
+              "meta": "hours booked"
+            },
+            {
+              "label": "Leo Brandt",
+              "value": 38,
+              "max": 40,
+              "format": "number",
+              "meta": "hours booked"
+            },
+            {
+              "label": "Priya Raman",
+              "value": 24,
+              "max": 40,
+              "format": "number",
+              "meta": "hours booked"
+            },
+            {
+              "label": "Tomás Ruiz",
+              "value": 40,
+              "max": 40,
+              "format": "number",
+              "meta": "hours booked"
+            },
+            {
+              "label": "Hana Sato",
+              "value": 29,
+              "max": 40,
+              "format": "number",
+              "meta": "hours booked"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "settings",
+      "title": "Settings",
+      "icon": "settings",
+      "widgets": [
+        {
+          "type": "settings",
+          "span": 7,
+          "title": "Workspace",
+          "fields": [
+            {
+              "label": "Workspace name",
+              "type": "text",
+              "value": "My workspace"
+            },
+            {
+              "label": "Currency",
+              "type": "select",
+              "options": [
+                "USD",
+                "EUR",
+                "GBP",
+                "NGN"
+              ],
+              "value": "USD"
+            },
+            {
+              "label": "Email digests",
+              "help": "Weekly summary every Monday",
+              "type": "toggle",
+              "value": true
+            },
+            {
+              "label": "Two-factor sign-in",
+              "type": "toggle",
+              "value": true
+            },
+            {
+              "label": "Compact tables",
+              "type": "toggle",
+              "value": false
+            }
+          ],
+          "save": "Save changes"
+        },
+        {
+          "type": "profile",
+          "span": 5,
+          "name": "Maya Okafor",
+          "role": "Owner",
+          "stats": [
+            {
+              "label": "Projects",
+              "value": 12
+            },
+            {
+              "label": "Clients",
+              "value": 48
+            },
+            {
+              "label": "Years",
+              "value": 4
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

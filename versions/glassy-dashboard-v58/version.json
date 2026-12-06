@@ -1,0 +1,12 @@
+{
+  "id": "glassy-dashboard-v58",
+  "order": 1,
+  "name": "Aurora CRM",
+  "category": "CRM (full app)",
+  "style": "Light frosted glass, floating dock, live dialer, ⌘K, undo",
+  "bestFor": "Full-featured CRMs where reps live in the app all day: pipeline, deal rooms, calling, tasks.",
+  "source": {
+    "name": "Glassy Dashboard v58",
+    "url": "https://codexrui.com/components/glassy-dashboard-v58"
+  }
+}

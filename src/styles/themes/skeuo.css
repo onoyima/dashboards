@@ -1,0 +1,22 @@
+/* Theme preset: skeuo. Set "theme": {"preset": "skeuo"} in content.json. */
+/* skeuo: leather sidebar, aluminium bar, paper cards */
+.dk-root[data-preset="skeuo"] { --bg: #d9d3c7; --bg-image: repeating-linear-gradient(45deg, rgba(0,0,0,.015) 0 2px, transparent 2px 5px), linear-gradient(180deg, #e4ded2, #cfc8ba);
+  --panel: #fbf8f1; --panel-solid: #fbf8f1; --panel-border: rgba(90,70,40,.22); --radius: 10px; --text: #2c2418; --muted: #75684f; --line: rgba(90,70,40,.15); --chip: rgba(120,95,55,.08); --track: rgba(90,70,40,.12);
+  --panel-shadow: 0 1px 0 rgba(255,255,255,.8) inset, 0 2px 0 rgba(0,0,0,.04), 0 6px 14px rgba(60,45,20,.18);
+  --nav-bg: #6b3f25; --nav-text: #f3dfc6; --nav-brand: #fff4e2; --nav-active-bg: rgba(0,0,0,.28); --nav-active-text: #fff4e2;
+  --font: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; --font-display: var(--font); }
+.dk-root[data-preset="skeuo"] .dk-nav { background-color: #6b3f25; background-image: repeating-radial-gradient(circle at 30% 20%, rgba(0,0,0,.05) 0 1px, transparent 1px 3px), linear-gradient(90deg, #7a4a2c, #5d3520); border-right: 0; box-shadow: inset -3px 0 0 #3e2414, inset -5px 0 0 rgba(255,220,180,.15); }
+.dk-root[data-preset="skeuo"] .dk-nav::after { content: ""; position: absolute; inset: 8px; border: 2px dashed rgba(255,225,190,.35); border-radius: 8px; pointer-events: none; }
+.dk-root[data-preset="skeuo"] .dk-nav { position: sticky; }
+.dk-root[data-preset="skeuo"] .dk-nav-user { border-color: rgba(255,225,190,.2); } .dk-root[data-preset="skeuo"] .dk-nav-user span { color: #e5c9a5; }
+.dk-root[data-preset="skeuo"] .dk-head { background: linear-gradient(180deg, #f2f2f2, #c9c9c9); border: 1px solid #9c9c9c; border-radius: 10px; padding: 10px 16px; box-shadow: inset 0 1px 0 #fff, 0 2px 4px rgba(0,0,0,.15); color: #222; }
+.dk-root[data-preset="skeuo"] .dk-head-t p { color: #555; }
+.dk-root[data-preset="skeuo"] .dk-btn { background: linear-gradient(180deg, color-mix(in srgb, var(--accent) 80%, #fff), var(--accent)); box-shadow: inset 0 1px 0 rgba(255,255,255,.4), 0 1px 2px rgba(0,0,0,.3); border: 1px solid color-mix(in srgb, var(--accent) 70%, #000); }
+.dk-root[data-preset="skeuo"] .dk-kcol { background: #c49a6c; background-image: radial-gradient(rgba(0,0,0,.12) 1px, transparent 1px), radial-gradient(rgba(255,255,255,.1) 1px, transparent 1px); background-size: 6px 6px, 9px 9px; box-shadow: inset 0 2px 6px rgba(0,0,0,.3); }
+.dk-root[data-preset="skeuo"] .dk-kcol-h { color: #fff8ec; text-shadow: 0 1px 0 rgba(0,0,0,.4); }
+.dk-root[data-preset="skeuo"] .dk-kcard { background: #fffbe8; transform: rotate(-.6deg); box-shadow: 0 3px 6px rgba(0,0,0,.25); border-color: rgba(0,0,0,.1); }
+.dk-root[data-preset="skeuo"] .dk-kcard:nth-child(even) { transform: rotate(.7deg); background: #eef8ff; }
+.dk-root[data-preset="skeuo"] .dk-card { background-image: repeating-linear-gradient(180deg, transparent 0 27px, rgba(80,120,180,.07) 27px 28px); }
+.dk-root[data-preset="skeuo"][data-mode="dark"] { --bg: #241d16; --bg-image: linear-gradient(180deg, #2c241b, #1b150f); --panel: #362c21; --panel-solid: #362c21; --text: #f4e8d4; --muted: #bba98a; --line: rgba(255,230,190,.1); --chip: rgba(255,230,190,.07); --track: rgba(255,230,190,.12); --panel-border: rgba(255,230,190,.12); }
+.dk-root[data-preset="skeuo"][data-mode="dark"] .dk-card { background-image: none; }
+.dk-root[data-preset="skeuo"][data-mode="dark"] .dk-head { background: linear-gradient(180deg, #555, #333); color: #eee; border-color: #222; box-shadow: inset 0 1px 0 #777; }

@@ -1,0 +1,6 @@
+/* Component: heatmap. */
+.dk-heat { display: grid; gap: 4px; align-items: center; font-size: 11px; color: var(--muted); }
+.dk-heat i { aspect-ratio: 1; border-radius: 5px; background: color-mix(in srgb, var(--accent) var(--a), var(--track)); min-height: 14px; max-height: 30px; }
+.dk-heat .hc { text-align: center; } .dk-heat .hr { padding-right: 6px; }
+.dk-heat-l { display: flex; align-items: center; gap: 8px; font-size: 11px; color: var(--muted); margin-top: 10px; justify-content: flex-end; }
+.dk-heat-l i { width: 90px; height: 8px; border-radius: 99px; background: linear-gradient(90deg, var(--track), var(--accent)); }

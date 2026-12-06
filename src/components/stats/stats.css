@@ -1,0 +1,4 @@
+/* Component: stats. */
+.dk-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 12px; }
+.dk-stat { display: flex; flex-direction: column; gap: 4px; padding: 12px; border-radius: calc(var(--radius) * .7); background: var(--chip); align-items: flex-start; }
+.dk-stat-l { color: var(--muted); font-size: 12.5px; } .dk-stat b { font-size: 20px; }

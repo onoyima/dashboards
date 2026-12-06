@@ -1,0 +1,9 @@
+/* Base element styles. */
+/* ---------------------------------------------------------------- base */
+.dk-root, .dk-root * { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+.dk-root { font-family: var(--font); color: var(--text); background: var(--bg); background-image: var(--bg-image); background-size: cover; background-attachment: fixed; min-height: 100vh; font-size: 14px; line-height: 1.45; -webkit-font-smoothing: antialiased; }
+.dk-root button { font: inherit; color: inherit; cursor: pointer; }
+.dk-root h1, .dk-root h2, .dk-root h3 { font-family: var(--font-display); margin: 0; letter-spacing: -.01em; }
+.dk-root code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; }
+.dk-ico { flex: none; display: block; }

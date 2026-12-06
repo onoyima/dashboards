@@ -1,0 +1,14 @@
+/* Theme preset: glass (also defines glass-dark). Set "theme": {"preset": "glass"} in content.json. */
+/* glass: frosted panels over a soft mesh */
+.dk-root[data-preset="glass"] { --bg: #dfe6f3; --bg-image: radial-gradient(at 12% 18%, #c7d7ff 0, transparent 45%), radial-gradient(at 88% 12%, #ffd6e8 0, transparent 42%), radial-gradient(at 70% 88%, #c9f2e6 0, transparent 45%), radial-gradient(at 20% 90%, #ffe9c7 0, transparent 40%), linear-gradient(160deg, #e8eefb, #f4eef8);
+  --panel: rgba(255,255,255,.55); --panel-solid: #fbfcff; --panel-border: rgba(255,255,255,.75); --panel-blur: blur(22px) saturate(160%); --panel-shadow: 0 8px 32px rgba(31,38,95,.08), inset 0 1px 0 rgba(255,255,255,.6); --nav-bg: rgba(255,255,255,.45); --chip: rgba(255,255,255,.55); --track: rgba(30,40,80,.08); --radius: 22px; }
+.dk-root[data-preset="glass"][data-mode="dark"], .dk-root[data-preset="glass-dark"] { --bg: #070912; --bg-image: radial-gradient(at 15% 15%, rgba(110,80,255,.45) 0, transparent 45%), radial-gradient(at 85% 20%, rgba(0,200,255,.28) 0, transparent 42%), radial-gradient(at 60% 90%, rgba(255,60,170,.3) 0, transparent 45%), linear-gradient(160deg, #0b0e1d, #120b1f);
+  --panel: rgba(255,255,255,.06); --panel-solid: #171a2b; --panel-border: rgba(255,255,255,.1); --panel-blur: blur(24px) saturate(150%); --panel-shadow: 0 10px 40px rgba(0,0,0,.35), inset 0 1px 0 rgba(255,255,255,.07); --nav-bg: rgba(255,255,255,.04);
+  --text: #eef0ff; --muted: #a0a6c4; --line: rgba(255,255,255,.08); --track: rgba(255,255,255,.1); --chip: rgba(255,255,255,.07); --radius: 22px; color-scheme: dark;
+  --good: #4ee08a; --good-bg: rgba(78,224,138,.14); --bad: #ff7a8a; --bad-bg: rgba(255,122,138,.14); --warn: #ffc75a; --warn-bg: rgba(255,199,90,.14);
+  --s1: #338ced; --s2: #e76624; --s3: #00a888; --s4: #d28e05; --s5: #e24d8b; --s6: #0aac23; --s7: #9887ef; --s8: #eb6263; }
+.dk-root[data-preset="glass-dark"][data-mode="light"] { --bg: #dfe6f3; --bg-image: radial-gradient(at 12% 18%, #c9c2ff 0, transparent 45%), radial-gradient(at 88% 12%, #bdefff 0, transparent 42%), radial-gradient(at 60% 90%, #ffc9e6 0, transparent 45%), linear-gradient(160deg, #eceffc, #f6eef8);
+  --panel: rgba(255,255,255,.55); --panel-solid: #fbfcff; --panel-border: rgba(255,255,255,.75); --nav-bg: rgba(255,255,255,.45); --text: #171a2c; --muted: #5d6380; --line: rgba(20,25,60,.08); --track: rgba(20,25,60,.08); --chip: rgba(255,255,255,.55); color-scheme: light;
+  --good: #0a8a3a; --good-bg: rgba(10,138,58,.1); --bad: #d43a3a; --bad-bg: rgba(212,58,58,.1); --warn: #b26b00; --warn-bg: rgba(242,166,0,.14);
+  --s1: #257de0; --s2: #f47230; --s3: #00b894; --s4: #f2a600; --s5: #ee7fac; --s6: #008a17; --s7: #6a4ce2; --s8: #ec4647; }
+.dk-root[data-preset="glass-dark"] .dk-card, .dk-root[data-preset="glass"][data-mode="dark"] .dk-card { box-shadow: var(--panel-shadow); }

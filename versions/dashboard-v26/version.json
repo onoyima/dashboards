@@ -1,0 +1,12 @@
+{
+  "id": "dashboard-v26",
+  "order": 27,
+  "name": "Daybook",
+  "category": "CRM / personal sales",
+  "style": "Light with lavender accent, plans-first layout",
+  "bestFor": "Personal CRMs and day planners for freelancers, consultants and account managers.",
+  "source": {
+    "name": "Dashboard v26",
+    "url": "https://codexrui.com/components/dashboard-v26"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "glassy-dashboard-v30",
+  "order": 5,
+  "name": "Halo Admin",
+  "category": "Admin + CRM hybrid",
+  "style": "Glass, sidebar with groups, 12 screens",
+  "bestFor": "Business admins that blend store and sales: orders, products, deals, inbox, invoices.",
+  "source": {
+    "name": "Glassy Dashboard v30",
+    "url": "https://codexrui.com/components/glassy-dashboard-v30"
+  }
+}

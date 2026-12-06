@@ -1,0 +1,12 @@
+{
+  "id": "crm-dashboard-v2",
+  "order": 38,
+  "name": "Contactly",
+  "category": "CRM",
+  "style": "Clean light, staggered entrance, module tabs on top",
+  "bestFor": "Straightforward CRMs: deals, contacts, companies, tasks, reports.",
+  "source": {
+    "name": "CRM Dashboard v2",
+    "url": "https://codexrui.com/components/crm-dashboard-v2"
+  }
+}

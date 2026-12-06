@@ -1,0 +1,5 @@
+/* Component: actions. */
+.dk-bactions, .dk-qactions { display: grid; grid-template-columns: repeat(auto-fit, minmax(72px, 1fr)); gap: 8px; }
+.dk-qa { border: 0; background: var(--chip); border-radius: calc(var(--radius) * .7); padding: 12px 6px; display: flex; flex-direction: column; align-items: center; gap: 6px; font-size: 12px; font-weight: 500; }
+.dk-qa span { width: 36px; height: 36px; border-radius: 50%; background: var(--panel-solid); color: var(--accent); display: grid; place-items: center; }
+.dk-qa:hover { background: var(--accent-soft); }

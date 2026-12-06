@@ -1,0 +1,12 @@
+{
+  "id": "dashboard-v62",
+  "order": 17,
+  "name": "Workbench",
+  "category": "Field service / repairs",
+  "style": "Clean light with amber accent, comparison KPIs",
+  "bestFor": "Service businesses: repair shops, maintenance teams, equipment rental, anything with jobs plus sales.",
+  "source": {
+    "name": "Dashboard v62",
+    "url": "https://codexrui.com/components/dashboard-v62"
+  }
+}

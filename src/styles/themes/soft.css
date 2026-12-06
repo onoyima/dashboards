@@ -1,0 +1,6 @@
+/* Theme preset: soft. Set "theme": {"preset": "soft"} in content.json. */
+/* soft: warm, airy, rounded */
+.dk-root[data-preset="soft"] { --bg: #f6f2ec; --panel: #fffdfa; --panel-solid: #fffdfa; --panel-border: rgba(80,60,30,.06); --radius: 24px; --chip: #f3ede4; --track: #ece4d8; --text: #23201b; --muted: #7a7266; --nav-bg: transparent; --panel-shadow: 0 2px 10px rgba(80,60,30,.05);
+  --font: ui-rounded, "SF Pro Rounded", "Nunito", system-ui, sans-serif; }
+.dk-root[data-preset="soft"] .dk-nav { border-right: 0; }
+.dk-root[data-preset="soft"][data-mode="dark"] { --bg: #171512; --panel: #221f1b; --panel-solid: #221f1b; --chip: #2c2823; --track: #35302a; --text: #f3eee6; --muted: #a59d90; --panel-border: rgba(255,240,220,.06); }

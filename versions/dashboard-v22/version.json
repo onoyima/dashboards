@@ -1,0 +1,12 @@
+{
+  "id": "dashboard-v22",
+  "order": 28,
+  "name": "Crew",
+  "category": "Team workspace",
+  "style": "Clean light, coral accent, team-first",
+  "bestFor": "Team and HR spaces: members, hours, stats, training videos, notifications.",
+  "source": {
+    "name": "Dashboard v22",
+    "url": "https://codexrui.com/components/dashboard-v22"
+  }
+}

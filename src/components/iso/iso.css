@@ -1,0 +1,8 @@
+/* Component: iso. */
+.dk-iso { height: 300px; display: grid; place-items: center; perspective: 1200px; overflow: hidden; }
+.dk-iso-floor { width: 360px; height: 360px; transform: rotateX(58deg) rotateZ(-45deg); transform-style: preserve-3d; position: relative; background: repeating-linear-gradient(0deg, var(--track) 0 1px, transparent 1px 45px), repeating-linear-gradient(90deg, var(--track) 0 1px, transparent 1px 45px), var(--chip); border-radius: 18px; }
+.dk-iso-b { position: absolute; transform-style: preserve-3d; transform: translateZ(var(--z)); width: var(--w); height: var(--d); left: var(--x); top: var(--y); background: var(--c); border-radius: 6px; box-shadow: 0 0 0 1px rgba(0,0,0,.05); transition: transform .25s; cursor: pointer; }
+.dk-iso-b::before { content: ""; position: absolute; left: 0; right: 0; top: 100%; height: var(--z); background: color-mix(in srgb, var(--c) 70%, #000); transform-origin: top; transform: rotateX(-90deg); }
+.dk-iso-b::after { content: ""; position: absolute; top: 0; bottom: 0; left: 100%; width: var(--z); background: color-mix(in srgb, var(--c) 82%, #000); transform-origin: left; transform: rotateY(90deg); }
+.dk-iso-b:hover { transform: translateZ(calc(var(--z) + 14px)); }
+.dk-iso-b span { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%) rotateZ(45deg) rotateX(-58deg) translateY(-30px); background: var(--panel-solid); color: var(--text); font-size: 11px; padding: 3px 8px; border-radius: 99px; white-space: nowrap; box-shadow: 0 4px 14px rgba(0,0,0,.15); font-weight: 600; }

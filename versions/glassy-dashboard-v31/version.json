@@ -1,0 +1,12 @@
+{
+  "id": "glassy-dashboard-v31",
+  "order": 4,
+  "name": "Tide CRM",
+  "category": "CRM (calling-first)",
+  "style": "Liquid glass, teal accent, call desk + quotes",
+  "bestFor": "Inside-sales and call-centre CRMs: dialer-first workflows, leads queues, quoting.",
+  "source": {
+    "name": "Glassy Dashboard v31",
+    "url": "https://codexrui.com/components/glassy-dashboard-v31"
+  }
+}

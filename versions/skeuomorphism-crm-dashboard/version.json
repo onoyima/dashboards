@@ -1,0 +1,12 @@
+{
+  "id": "skeuomorphism-crm-dashboard",
+  "order": 18,
+  "name": "Ledgerhouse",
+  "category": "CRM",
+  "style": "Skeuomorphic: leather sidebar, aluminium toolbar, paper cards, analog gauge, cork board",
+  "bestFor": "CRMs with personality: boutique firms, law/accounting offices, anything that should feel tactile and classic.",
+  "source": {
+    "name": "Skeuomorphism CRM Dashboard",
+    "url": "https://codexrui.com/components/skeuomorphism-crm-dashboard"
+  }
+}

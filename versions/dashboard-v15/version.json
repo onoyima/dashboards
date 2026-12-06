@@ -1,0 +1,12 @@
+{
+  "id": "dashboard-v15",
+  "order": 42,
+  "name": "Lingo",
+  "category": "Education / language learning",
+  "style": "Clay pastel, playful, streaks and friends",
+  "bestFor": "Learning apps: courses, homework, performance chart, friends leaderboard, streaks.",
+  "source": {
+    "name": "Dashboard v15",
+    "url": "https://codexrui.com/components/dashboard-v15"
+  }
+}

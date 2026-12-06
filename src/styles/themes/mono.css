@@ -1,0 +1,7 @@
+/* Theme preset: mono. Set "theme": {"preset": "mono"} in content.json. */
+/* mono: editorial black & white with one accent */
+.dk-root[data-preset="mono"] { --bg: #f4f4f1; --panel: #fff; --panel-solid: #fff; --panel-border: #111; --radius: 4px; --panel-shadow: none; --text: #0d0d0d; --muted: #5c5c5c; --line: rgba(0,0,0,.12); --chip: #efefeb; --nav-bg: #0d0d0d; --nav-text: #a5a5a5; --nav-brand: #fff; --nav-active-bg: #fff; --nav-active-text: #0d0d0d;
+  --font: "Inter", "Helvetica Neue", Arial, sans-serif; --font-display: "Helvetica Neue", Arial, sans-serif; --hero-bg: #0d0d0d; }
+.dk-root[data-preset="mono"] .dk-kpi-v, .dk-root[data-preset="mono"] .dk-head-t h1 { letter-spacing: -.04em; }
+.dk-root[data-preset="mono"] .dk-brand b { color: #fff; }
+.dk-root[data-preset="mono"][data-mode="dark"] { --bg: #0b0b0b; --panel: #141414; --panel-solid: #141414; --panel-border: #3a3a3a; --text: #f4f4f1; --muted: #9a9a9a; --line: rgba(255,255,255,.12); --chip: #1d1d1d; --nav-bg: #000; --hero-bg: #f4f4f1; --hero-ink: #0d0d0d; color-scheme: dark; }

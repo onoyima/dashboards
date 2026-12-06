@@ -1,0 +1,912 @@
+{
+  "$schema": "../../docs/content.schema.json",
+  "version": "dashboard-v28",
+  "locale": "en-US",
+  "currency": "USD",
+  "notifications": [
+    {
+      "title": "New deal assigned to you",
+      "time": "2 min ago",
+      "from": "Priya Raman"
+    },
+    {
+      "title": "Invoice INV-2043 is overdue",
+      "time": "1 h ago",
+      "from": "Billing"
+    },
+    {
+      "title": "Noah Fischer mentioned you",
+      "time": "3 h ago",
+      "from": "Noah Fischer"
+    }
+  ],
+  "brand": {
+    "name": "Lender"
+  },
+  "user": {
+    "name": "Claire Dubois",
+    "role": "Portfolio manager"
+  },
+  "theme": {
+    "preset": "clean",
+    "accent": "#1d4ed8",
+    "accent2": "#0891b2",
+    "nav": "#0c1a3a",
+    "navText": "#aab6d3",
+    "navBrand": "#ffffff",
+    "navActive": "rgba(255,255,255,.1)",
+    "navActiveText": "#ffffff"
+  },
+  "layout": {
+    "nav": "sidebar"
+  },
+  "features": {
+    "commandPalette": true
+  },
+  "pages": [
+    {
+      "id": "portfolio",
+      "title": "Portfolio",
+      "icon": "pie",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Loan book",
+          "value": 18400000,
+          "format": "compactCurrency",
+          "icon": "wallet",
+          "delta": 4.2
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Disbursed (MTD)",
+          "value": 1240000,
+          "format": "compactCurrency",
+          "icon": "send",
+          "delta": 9.8
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Default rate",
+          "value": 1.9,
+          "format": "percent",
+          "icon": "shield",
+          "delta": -0.3,
+          "invert": true
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Avg yield",
+          "value": 11.4,
+          "format": "percent",
+          "icon": "analytics",
+          "delta": 0.5
+        },
+        {
+          "type": "line",
+          "span": 8,
+          "title": "Book growth",
+          "labels": [
+            "Jan",
+            "Feb",
+            "Mar",
+            "Apr",
+            "May",
+            "Jun",
+            "Jul",
+            "Aug",
+            "Sep",
+            "Oct",
+            "Nov",
+            "Dec"
+          ],
+          "series": [
+            {
+              "name": "Loan book",
+              "data": [
+                14000000,
+                15000000,
+                15000000,
+                15000000,
+                14000000,
+                16000000,
+                16000000,
+                17000000,
+                18000000,
+                16000000,
+                17000000,
+                17000000
+              ]
+            }
+          ],
+          "format": "currency"
+        },
+        {
+          "type": "donut",
+          "span": 4,
+          "title": "Portfolio mix",
+          "items": [
+            {
+              "label": "SME loans",
+              "value": 42
+            },
+            {
+              "label": "Mortgages",
+              "value": 28
+            },
+            {
+              "label": "Auto",
+              "value": 18
+            },
+            {
+              "label": "Consumer",
+              "value": 12
+            }
+          ],
+          "format": "percent",
+          "center": {
+            "label": "Mix",
+            "value": 100
+          }
+        },
+        {
+          "type": "list",
+          "span": 5,
+          "title": "Team activity",
+          "items": [
+            {
+              "title": "Maya Okafor closed a deal",
+              "subtitle": "Brightline Labs · $48,200",
+              "meta": "5m",
+              "icon": "trophy"
+            },
+            {
+              "title": "Priya Raman commented on Q4 plan",
+              "subtitle": "“Let’s align on targets Friday”",
+              "meta": "22m",
+              "icon": "message"
+            },
+            {
+              "title": "New lead from website",
+              "subtitle": "Atlas Dental requested a demo",
+              "meta": "1h",
+              "icon": "zap"
+            },
+            {
+              "title": "Noah Fischer uploaded 3 files",
+              "subtitle": "Brand guidelines v2",
+              "meta": "3h",
+              "icon": "file"
+            }
+          ],
+          "variant": "feed"
+        },
+        {
+          "type": "table",
+          "span": 7,
+          "title": "Deal flow",
+          "columns": [
+            {
+              "key": "deal",
+              "label": "Applicant",
+              "type": "strong"
+            },
+            {
+              "key": "company",
+              "label": "Business"
+            },
+            {
+              "key": "stage",
+              "label": "Stage",
+              "type": "badge"
+            },
+            {
+              "key": "value",
+              "label": "Amount",
+              "type": "money"
+            }
+          ],
+          "rows": [
+            {
+              "deal": "Ivan Petrov",
+              "company": "Brightline Labs",
+              "owner": "Maya Okafor",
+              "value": 48200,
+              "stage": "Review",
+              "close": "Dec 12"
+            },
+            {
+              "deal": "Sofia Marin",
+              "company": "Kestrel Foods",
+              "owner": "Leo Brandt",
+              "value": 12500,
+              "stage": "Approved",
+              "close": "Dec 18"
+            },
+            {
+              "deal": "Ethan Clarke",
+              "company": "Halden Group",
+              "owner": "Priya Raman",
+              "value": 86400,
+              "stage": "Pending",
+              "close": "Jan 06"
+            },
+            {
+              "deal": "Zara Haddad",
+              "company": "Northpeak Media",
+              "owner": "Tomás Ruiz",
+              "value": 9800,
+              "stage": "Declined",
+              "close": "Dec 09"
+            },
+            {
+              "deal": "Kenji Mori",
+              "company": "Verde Logistics",
+              "owner": "Hana Sato",
+              "value": 132000,
+              "stage": "Approved",
+              "close": "Nov 28"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "contacts",
+      "title": "Borrowers",
+      "icon": "users",
+      "widgets": [
+        {
+          "type": "table",
+          "span": 12,
+          "title": "Borrowers",
+          "columns": [
+            {
+              "key": "name",
+              "label": "Name",
+              "type": "person"
+            },
+            {
+              "key": "company",
+              "label": "Company"
+            },
+            {
+              "key": "email",
+              "label": "Email"
+            },
+            {
+              "key": "status",
+              "label": "Status",
+              "type": "badge"
+            },
+            {
+              "key": "last",
+              "label": "Last touch"
+            },
+            {
+              "key": "value",
+              "label": "Lifetime value",
+              "type": "money"
+            }
+          ],
+          "rows": [
+            {
+              "name": "Maya Okafor",
+              "company": "Brightline Labs",
+              "email": "maya.okafor@example.com",
+              "status": "Active",
+              "value": 24000,
+              "last": "2h ago"
+            },
+            {
+              "name": "Leo Brandt",
+              "company": "Kestrel Foods",
+              "email": "leo.brandt@example.com",
+              "status": "Lead",
+              "value": 8000,
+              "last": "Yesterday"
+            },
+            {
+              "name": "Priya Raman",
+              "company": "Halden Group",
+              "email": "priya.raman@example.com",
+              "status": "Active",
+              "value": 52000,
+              "last": "3d ago"
+            },
+            {
+              "name": "Tomás Ruiz",
+              "company": "Northpeak Media",
+              "email": "tom.s.ruiz@example.com",
+              "status": "Away",
+              "value": 3100,
+              "last": "Today"
+            },
+            {
+              "name": "Hana Sato",
+              "company": "Verde Logistics",
+              "email": "hana.sato@example.com",
+              "status": "Lead",
+              "value": 12800,
+              "last": "1w ago"
+            },
+            {
+              "name": "Noah Fischer",
+              "company": "Quillstone",
+              "email": "noah.fischer@example.com",
+              "status": "Active",
+              "value": 41000,
+              "last": "Today"
+            },
+            {
+              "name": "Amara Diallo",
+              "company": "Atlas Dental",
+              "email": "amara.diallo@example.com",
+              "status": "Churned",
+              "value": 0,
+              "last": "2mo ago"
+            },
+            {
+              "name": "Ivan Petrov",
+              "company": "Bluefin Studio",
+              "email": "ivan.petrov@example.com",
+              "status": "Active",
+              "value": 18500,
+              "last": "4d ago"
+            },
+            {
+              "name": "Sofia Marin",
+              "company": "Cobalt Energy",
+              "email": "sofia.marin@example.com",
+              "status": "Active",
+              "value": 24000,
+              "last": "2h ago"
+            },
+            {
+              "name": "Ethan Clarke",
+              "company": "Marigold Retail",
+              "email": "ethan.clarke@example.com",
+              "status": "Lead",
+              "value": 8000,
+              "last": "Yesterday"
+            }
+          ],
+          "searchable": true
+        }
+      ],
+      "subtitle": "10 people · 8 companies",
+      "actions": [
+        {
+          "label": "Add contact"
+        },
+        {
+          "label": "Import CSV",
+          "icon": "download"
+        }
+      ]
+    },
+    {
+      "id": "pipeline",
+      "title": "Applications",
+      "icon": "kanban",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Open pipeline",
+          "value": 412800,
+          "format": "currency",
+          "icon": "briefcase",
+          "delta": 8.4
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Weighted",
+          "value": 186300,
+          "format": "currency",
+          "icon": "target",
+          "delta": 5.1
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Avg deal size",
+          "value": 18400,
+          "format": "currency",
+          "icon": "tag",
+          "delta": -2.3
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Win rate",
+          "value": 31.5,
+          "format": "percent",
+          "icon": "trophy",
+          "delta": 3.2
+        },
+        {
+          "type": "kanban",
+          "span": 12,
+          "title": "Deal board",
+          "subtitle": "Drag cards between columns",
+          "columns": [
+            {
+              "title": "Applied",
+              "cards": [
+                {
+                  "title": "Website revamp",
+                  "subtitle": "Halden Group",
+                  "value": 12000,
+                  "owner": "Tomás Ruiz",
+                  "due": "Dec 9",
+                  "tags": [
+                    "Hot"
+                  ]
+                },
+                {
+                  "title": "Fleet tracking",
+                  "subtitle": "Northpeak Media",
+                  "value": 8400,
+                  "owner": "Hana Sato",
+                  "due": "Dec 12",
+                  "tags": [
+                    "Renewal"
+                  ]
+                },
+                {
+                  "title": "POS hardware",
+                  "subtitle": "Verde Logistics",
+                  "value": 26500,
+                  "owner": "Noah Fischer",
+                  "due": "Dec 15"
+                }
+              ]
+            },
+            {
+              "title": "Underwriting",
+              "cards": [
+                {
+                  "title": "Annual audit",
+                  "subtitle": "Quillstone",
+                  "value": 4200,
+                  "owner": "Amara Diallo",
+                  "due": "Dec 19",
+                  "tags": [
+                    "Hot"
+                  ]
+                },
+                {
+                  "title": "Clinic software",
+                  "subtitle": "Atlas Dental",
+                  "value": 61000,
+                  "owner": "Ivan Petrov",
+                  "due": "Jan 4"
+                }
+              ]
+            },
+            {
+              "title": "Approved",
+              "cards": [
+                {
+                  "title": "Brand refresh",
+                  "subtitle": "Bluefin Studio",
+                  "value": 17800,
+                  "owner": "Sofia Marin",
+                  "due": "Jan 9",
+                  "tags": [
+                    "Renewal"
+                  ]
+                },
+                {
+                  "title": "Cloud backup",
+                  "subtitle": "Cobalt Energy",
+                  "value": 9300,
+                  "owner": "Ethan Clarke",
+                  "due": "Dec 9",
+                  "tags": [
+                    "Hot"
+                  ]
+                },
+                {
+                  "title": "Loyalty app",
+                  "subtitle": "Marigold Retail",
+                  "value": 33000,
+                  "owner": "Zara Haddad",
+                  "due": "Dec 12"
+                }
+              ]
+            },
+            {
+              "title": "Funded",
+              "cards": [
+                {
+                  "title": "Solar install",
+                  "subtitle": "Pinewood Health",
+                  "value": 74000,
+                  "owner": "Kenji Mori",
+                  "due": "Dec 15"
+                },
+                {
+                  "title": "Warehouse WMS",
+                  "subtitle": "Sable Motors",
+                  "value": 21000,
+                  "owner": "Lucia Romano",
+                  "due": "Dec 19",
+                  "tags": [
+                    "Hot"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "subtitle": "Move deals through stages",
+      "actions": [
+        {
+          "label": "New deal"
+        }
+      ]
+    },
+    {
+      "id": "reports",
+      "title": "Reports",
+      "icon": "chart",
+      "widgets": [
+        {
+          "type": "bar",
+          "span": 8,
+          "title": "Revenue by quarter",
+          "labels": [
+            "Q1",
+            "Q2",
+            "Q3",
+            "Q4"
+          ],
+          "series": [
+            {
+              "name": "2025",
+              "data": [
+                182000,
+                204000,
+                221000,
+                248000
+              ]
+            },
+            {
+              "name": "2026",
+              "data": [
+                210000,
+                236000,
+                262000,
+                301000
+              ]
+            }
+          ],
+          "format": "currency"
+        },
+        {
+          "type": "donut",
+          "span": 4,
+          "title": "Revenue by region",
+          "items": [
+            {
+              "label": "North America",
+              "value": 48
+            },
+            {
+              "label": "Europe",
+              "value": 31
+            },
+            {
+              "label": "Asia Pacific",
+              "value": 15
+            },
+            {
+              "label": "Other",
+              "value": 6
+            }
+          ],
+          "format": "percent",
+          "center": {
+            "label": "Share",
+            "value": 100
+          }
+        },
+        {
+          "type": "heatmap",
+          "span": 12,
+          "title": "Activity by hour",
+          "rows": [
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri",
+            "Sat",
+            "Sun"
+          ],
+          "cols": [
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18"
+          ],
+          "values": [
+            [
+              14,
+              26,
+              25,
+              28,
+              30,
+              26,
+              22,
+              13,
+              13,
+              7,
+              12
+            ],
+            [
+              21,
+              23,
+              29,
+              25,
+              25,
+              24,
+              19,
+              17,
+              11,
+              7,
+              9
+            ],
+            [
+              18,
+              23,
+              29,
+              30,
+              29,
+              24,
+              21,
+              11,
+              12,
+              5,
+              7
+            ],
+            [
+              19,
+              25,
+              27,
+              27,
+              30,
+              28,
+              16,
+              17,
+              14,
+              6,
+              6
+            ],
+            [
+              16,
+              24,
+              27,
+              32,
+              25,
+              21,
+              17,
+              13,
+              11,
+              9,
+              7
+            ],
+            [
+              5,
+              8,
+              10,
+              11,
+              12,
+              6,
+              7,
+              11,
+              2,
+              9,
+              8
+            ],
+            [
+              6,
+              13,
+              14,
+              13,
+              13,
+              14,
+              9,
+              8,
+              6,
+              8,
+              8
+            ]
+          ],
+          "legend": [
+            "Fewer",
+            "More"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "team",
+      "title": "Team",
+      "icon": "users",
+      "widgets": [
+        {
+          "type": "list",
+          "span": 6,
+          "title": "Members",
+          "items": [
+            {
+              "title": "Maya Okafor",
+              "subtitle": "Product designer",
+              "badge": "Online"
+            },
+            {
+              "title": "Leo Brandt",
+              "subtitle": "Frontend engineer",
+              "badge": "Away"
+            },
+            {
+              "title": "Priya Raman",
+              "subtitle": "Account executive",
+              "badge": "Online"
+            },
+            {
+              "title": "Tomás Ruiz",
+              "subtitle": "Data analyst",
+              "badge": "Online"
+            },
+            {
+              "title": "Hana Sato",
+              "subtitle": "Support lead",
+              "badge": "Away"
+            },
+            {
+              "title": "Noah Fischer",
+              "subtitle": "Project manager",
+              "badge": "Online"
+            },
+            {
+              "title": "Amara Diallo",
+              "subtitle": "Backend engineer",
+              "badge": "Online"
+            },
+            {
+              "title": "Ivan Petrov",
+              "subtitle": "Marketing lead",
+              "badge": "Away"
+            }
+          ]
+        },
+        {
+          "type": "progress",
+          "span": 6,
+          "title": "Capacity this week",
+          "items": [
+            {
+              "label": "Maya Okafor",
+              "value": 32,
+              "max": 40,
+              "format": "number",
+              "meta": "hours booked"
+            },
+            {
+              "label": "Leo Brandt",
+              "value": 38,
+              "max": 40,
+              "format": "number",
+              "meta": "hours booked"
+            },
+            {
+              "label": "Priya Raman",
+              "value": 24,
+              "max": 40,
+              "format": "number",
+              "meta": "hours booked"
+            },
+            {
+              "label": "Tomás Ruiz",
+              "value": 40,
+              "max": 40,
+              "format": "number",
+              "meta": "hours booked"
+            },
+            {
+              "label": "Hana Sato",
+              "value": 29,
+              "max": 40,
+              "format": "number",
+              "meta": "hours booked"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "settings",
+      "title": "Settings",
+      "icon": "settings",
+      "widgets": [
+        {
+          "type": "settings",
+          "span": 7,
+          "title": "Workspace",
+          "fields": [
+            {
+              "label": "Workspace name",
+              "type": "text",
+              "value": "My workspace"
+            },
+            {
+              "label": "Currency",
+              "type": "select",
+              "options": [
+                "USD",
+                "EUR",
+                "GBP",
+                "NGN"
+              ],
+              "value": "USD"
+            },
+            {
+              "label": "Email digests",
+              "help": "Weekly summary every Monday",
+              "type": "toggle",
+              "value": true
+            },
+            {
+              "label": "Two-factor sign-in",
+              "type": "toggle",
+              "value": true
+            },
+            {
+              "label": "Compact tables",
+              "type": "toggle",
+              "value": false
+            }
+          ],
+          "save": "Save changes"
+        },
+        {
+          "type": "profile",
+          "span": 5,
+          "name": "Maya Okafor",
+          "role": "Owner",
+          "stats": [
+            {
+              "label": "Projects",
+              "value": 12
+            },
+            {
+              "label": "Clients",
+              "value": 48
+            },
+            {
+              "label": "Years",
+              "value": 4
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

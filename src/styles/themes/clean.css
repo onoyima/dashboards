@@ -1,0 +1,3 @@
+/* Theme preset: clean. Set "theme": {"preset": "clean"} in content.json. */
+/* The default tokens in styles/tokens.css are the clean preset. This file exists so every preset has a home. */
+.dk-root[data-preset="clean"] { }

@@ -1,0 +1,812 @@
+{
+  "$schema": "../../docs/content.schema.json",
+  "version": "dashboard-v16",
+  "locale": "en-US",
+  "currency": "USD",
+  "notifications": [
+    {
+      "title": "New deal assigned to you",
+      "time": "2 min ago",
+      "from": "Priya Raman"
+    },
+    {
+      "title": "Invoice INV-2043 is overdue",
+      "time": "1 h ago",
+      "from": "Billing"
+    },
+    {
+      "title": "Noah Fischer mentioned you",
+      "time": "3 h ago",
+      "from": "Noah Fischer"
+    }
+  ],
+  "brand": {
+    "name": "Globe"
+  },
+  "user": {
+    "name": "Aiko Brandt",
+    "role": "Regional director"
+  },
+  "theme": {
+    "preset": "clean",
+    "accent": "#1971c2",
+    "accent2": "#3bc9db"
+  },
+  "layout": {
+    "nav": "sidebar"
+  },
+  "features": {
+    "commandPalette": true
+  },
+  "pages": [
+    {
+      "id": "overview",
+      "title": "Overview",
+      "icon": "globe",
+      "widgets": [
+        {
+          "type": "progress",
+          "span": 5,
+          "title": "Customers by country",
+          "items": [
+            {
+              "label": "United States",
+              "value": 4210,
+              "max": 4500,
+              "format": "number",
+              "icon": "globe"
+            },
+            {
+              "label": "United Kingdom",
+              "value": 2140,
+              "max": 4500,
+              "format": "number",
+              "icon": "globe"
+            },
+            {
+              "label": "Nigeria",
+              "value": 1820,
+              "max": 4500,
+              "format": "number",
+              "icon": "globe"
+            },
+            {
+              "label": "Germany",
+              "value": 1610,
+              "max": 4500,
+              "format": "number",
+              "icon": "globe"
+            },
+            {
+              "label": "India",
+              "value": 1290,
+              "max": 4500,
+              "format": "number",
+              "icon": "globe"
+            },
+            {
+              "label": "Brazil",
+              "value": 880,
+              "max": 4500,
+              "format": "number",
+              "icon": "globe"
+            }
+          ]
+        },
+        {
+          "type": "stats",
+          "span": 7,
+          "title": "Deal stats",
+          "items": [
+            {
+              "label": "Open",
+              "value": 182,
+              "delta": 6
+            },
+            {
+              "label": "Won",
+              "value": 64,
+              "delta": 11
+            },
+            {
+              "label": "Lost",
+              "value": 21,
+              "delta": -9,
+              "invert": true
+            },
+            {
+              "label": "Value",
+              "value": 2840000,
+              "format": "compactCurrency",
+              "delta": 7
+            }
+          ]
+        },
+        {
+          "type": "progress",
+          "span": 7,
+          "title": "Sales targets",
+          "items": [
+            {
+              "label": "Americas",
+              "value": 1120000,
+              "max": 1400000
+            },
+            {
+              "label": "EMEA",
+              "value": 840000,
+              "max": 1100000
+            },
+            {
+              "label": "APAC",
+              "value": 510000,
+              "max": 800000
+            }
+          ],
+          "format": "compactCurrency"
+        },
+        {
+          "type": "table",
+          "span": 12,
+          "title": "Recent deals",
+          "columns": [
+            {
+              "key": "deal",
+              "label": "Deal",
+              "type": "strong"
+            },
+            {
+              "key": "company",
+              "label": "Company"
+            },
+            {
+              "key": "owner",
+              "label": "Owner",
+              "type": "person"
+            },
+            {
+              "key": "stage",
+              "label": "Stage",
+              "type": "badge"
+            },
+            {
+              "key": "close",
+              "label": "Close"
+            },
+            {
+              "key": "value",
+              "label": "Value",
+              "type": "money"
+            }
+          ],
+          "rows": [
+            {
+              "deal": "Platform renewal",
+              "company": "Brightline Labs",
+              "owner": "Maya Okafor",
+              "value": 48200,
+              "stage": "Won",
+              "close": "Dec 12"
+            },
+            {
+              "deal": "Annual license",
+              "company": "Kestrel Foods",
+              "owner": "Leo Brandt",
+              "value": 12500,
+              "stage": "Negotiation",
+              "close": "Dec 18"
+            },
+            {
+              "deal": "Pilot expansion",
+              "company": "Halden Group",
+              "owner": "Priya Raman",
+              "value": 86400,
+              "stage": "Proposal",
+              "close": "Jan 06"
+            },
+            {
+              "deal": "Onboarding package",
+              "company": "Northpeak Media",
+              "owner": "Tomás Ruiz",
+              "value": 9800,
+              "stage": "Won",
+              "close": "Dec 09"
+            },
+            {
+              "deal": "Enterprise seats",
+              "company": "Verde Logistics",
+              "owner": "Hana Sato",
+              "value": 132000,
+              "stage": "Lost",
+              "close": "Nov 28"
+            },
+            {
+              "deal": "Data migration",
+              "company": "Quillstone",
+              "owner": "Noah Fischer",
+              "value": 27400,
+              "stage": "Qualified",
+              "close": "Jan 14"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pipeline",
+      "title": "Pipeline",
+      "icon": "kanban",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Open pipeline",
+          "value": 412800,
+          "format": "currency",
+          "icon": "briefcase",
+          "delta": 8.4
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Weighted",
+          "value": 186300,
+          "format": "currency",
+          "icon": "target",
+          "delta": 5.1
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Avg deal size",
+          "value": 18400,
+          "format": "currency",
+          "icon": "tag",
+          "delta": -2.3
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Win rate",
+          "value": 31.5,
+          "format": "percent",
+          "icon": "trophy",
+          "delta": 3.2
+        },
+        {
+          "type": "kanban",
+          "span": 12,
+          "title": "Deal board",
+          "subtitle": "Drag cards between columns",
+          "columns": [
+            {
+              "title": "Lead",
+              "cards": [
+                {
+                  "title": "Website revamp",
+                  "subtitle": "Halden Group",
+                  "value": 12000,
+                  "owner": "Tomás Ruiz",
+                  "due": "Dec 9",
+                  "tags": [
+                    "Hot"
+                  ]
+                },
+                {
+                  "title": "Fleet tracking",
+                  "subtitle": "Northpeak Media",
+                  "value": 8400,
+                  "owner": "Hana Sato",
+                  "due": "Dec 12",
+                  "tags": [
+                    "Renewal"
+                  ]
+                },
+                {
+                  "title": "POS hardware",
+                  "subtitle": "Verde Logistics",
+                  "value": 26500,
+                  "owner": "Noah Fischer",
+                  "due": "Dec 15"
+                }
+              ]
+            },
+            {
+              "title": "Qualified",
+              "cards": [
+                {
+                  "title": "Annual audit",
+                  "subtitle": "Quillstone",
+                  "value": 4200,
+                  "owner": "Amara Diallo",
+                  "due": "Dec 19",
+                  "tags": [
+                    "Hot"
+                  ]
+                },
+                {
+                  "title": "Clinic software",
+                  "subtitle": "Atlas Dental",
+                  "value": 61000,
+                  "owner": "Ivan Petrov",
+                  "due": "Jan 4"
+                }
+              ]
+            },
+            {
+              "title": "Proposal",
+              "cards": [
+                {
+                  "title": "Brand refresh",
+                  "subtitle": "Bluefin Studio",
+                  "value": 17800,
+                  "owner": "Sofia Marin",
+                  "due": "Jan 9",
+                  "tags": [
+                    "Renewal"
+                  ]
+                },
+                {
+                  "title": "Cloud backup",
+                  "subtitle": "Cobalt Energy",
+                  "value": 9300,
+                  "owner": "Ethan Clarke",
+                  "due": "Dec 9",
+                  "tags": [
+                    "Hot"
+                  ]
+                },
+                {
+                  "title": "Loyalty app",
+                  "subtitle": "Marigold Retail",
+                  "value": 33000,
+                  "owner": "Zara Haddad",
+                  "due": "Dec 12"
+                }
+              ]
+            },
+            {
+              "title": "Negotiation",
+              "cards": [
+                {
+                  "title": "Solar install",
+                  "subtitle": "Pinewood Health",
+                  "value": 74000,
+                  "owner": "Kenji Mori",
+                  "due": "Dec 15"
+                },
+                {
+                  "title": "Warehouse WMS",
+                  "subtitle": "Sable Motors",
+                  "value": 21000,
+                  "owner": "Lucia Romano",
+                  "due": "Dec 19",
+                  "tags": [
+                    "Hot"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Won",
+              "cards": [
+                {
+                  "title": "Payroll setup",
+                  "subtitle": "Brightline Labs",
+                  "value": 6600,
+                  "owner": "Omar Haidari",
+                  "due": "Jan 4"
+                },
+                {
+                  "title": "Training program",
+                  "subtitle": "Kestrel Foods",
+                  "value": 14500,
+                  "owner": "Grace Lin",
+                  "due": "Jan 9"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "subtitle": "Move deals through stages",
+      "actions": [
+        {
+          "label": "New deal"
+        }
+      ]
+    },
+    {
+      "id": "contacts",
+      "title": "Contacts",
+      "icon": "users",
+      "widgets": [
+        {
+          "type": "table",
+          "span": 12,
+          "title": "All contacts",
+          "columns": [
+            {
+              "key": "name",
+              "label": "Name",
+              "type": "person"
+            },
+            {
+              "key": "company",
+              "label": "Company"
+            },
+            {
+              "key": "email",
+              "label": "Email"
+            },
+            {
+              "key": "status",
+              "label": "Status",
+              "type": "badge"
+            },
+            {
+              "key": "last",
+              "label": "Last touch"
+            },
+            {
+              "key": "value",
+              "label": "Lifetime value",
+              "type": "money"
+            }
+          ],
+          "rows": [
+            {
+              "name": "Maya Okafor",
+              "company": "Brightline Labs",
+              "email": "maya.okafor@example.com",
+              "status": "Active",
+              "value": 24000,
+              "last": "2h ago"
+            },
+            {
+              "name": "Leo Brandt",
+              "company": "Kestrel Foods",
+              "email": "leo.brandt@example.com",
+              "status": "Lead",
+              "value": 8000,
+              "last": "Yesterday"
+            },
+            {
+              "name": "Priya Raman",
+              "company": "Halden Group",
+              "email": "priya.raman@example.com",
+              "status": "Active",
+              "value": 52000,
+              "last": "3d ago"
+            },
+            {
+              "name": "Tomás Ruiz",
+              "company": "Northpeak Media",
+              "email": "tom.s.ruiz@example.com",
+              "status": "Away",
+              "value": 3100,
+              "last": "Today"
+            },
+            {
+              "name": "Hana Sato",
+              "company": "Verde Logistics",
+              "email": "hana.sato@example.com",
+              "status": "Lead",
+              "value": 12800,
+              "last": "1w ago"
+            },
+            {
+              "name": "Noah Fischer",
+              "company": "Quillstone",
+              "email": "noah.fischer@example.com",
+              "status": "Active",
+              "value": 41000,
+              "last": "Today"
+            },
+            {
+              "name": "Amara Diallo",
+              "company": "Atlas Dental",
+              "email": "amara.diallo@example.com",
+              "status": "Churned",
+              "value": 0,
+              "last": "2mo ago"
+            },
+            {
+              "name": "Ivan Petrov",
+              "company": "Bluefin Studio",
+              "email": "ivan.petrov@example.com",
+              "status": "Active",
+              "value": 18500,
+              "last": "4d ago"
+            },
+            {
+              "name": "Sofia Marin",
+              "company": "Cobalt Energy",
+              "email": "sofia.marin@example.com",
+              "status": "Active",
+              "value": 24000,
+              "last": "2h ago"
+            },
+            {
+              "name": "Ethan Clarke",
+              "company": "Marigold Retail",
+              "email": "ethan.clarke@example.com",
+              "status": "Lead",
+              "value": 8000,
+              "last": "Yesterday"
+            }
+          ],
+          "searchable": true
+        }
+      ],
+      "subtitle": "10 people · 8 companies",
+      "actions": [
+        {
+          "label": "Add contact"
+        },
+        {
+          "label": "Import CSV",
+          "icon": "download"
+        }
+      ]
+    },
+    {
+      "id": "reports",
+      "title": "Reports",
+      "icon": "chart",
+      "widgets": [
+        {
+          "type": "bar",
+          "span": 8,
+          "title": "Revenue by quarter",
+          "labels": [
+            "Q1",
+            "Q2",
+            "Q3",
+            "Q4"
+          ],
+          "series": [
+            {
+              "name": "2025",
+              "data": [
+                182000,
+                204000,
+                221000,
+                248000
+              ]
+            },
+            {
+              "name": "2026",
+              "data": [
+                210000,
+                236000,
+                262000,
+                301000
+              ]
+            }
+          ],
+          "format": "currency"
+        },
+        {
+          "type": "donut",
+          "span": 4,
+          "title": "Revenue by region",
+          "items": [
+            {
+              "label": "North America",
+              "value": 48
+            },
+            {
+              "label": "Europe",
+              "value": 31
+            },
+            {
+              "label": "Asia Pacific",
+              "value": 15
+            },
+            {
+              "label": "Other",
+              "value": 6
+            }
+          ],
+          "format": "percent",
+          "center": {
+            "label": "Share",
+            "value": 100
+          }
+        },
+        {
+          "type": "heatmap",
+          "span": 12,
+          "title": "Activity by hour",
+          "rows": [
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri",
+            "Sat",
+            "Sun"
+          ],
+          "cols": [
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18"
+          ],
+          "values": [
+            [
+              14,
+              21,
+              26,
+              25,
+              28,
+              26,
+              18,
+              11,
+              12,
+              9,
+              10
+            ],
+            [
+              21,
+              21,
+              23,
+              24,
+              26,
+              28,
+              18,
+              15,
+              13,
+              8,
+              10
+            ],
+            [
+              16,
+              27,
+              25,
+              30,
+              27,
+              26,
+              16,
+              18,
+              7,
+              7,
+              5
+            ],
+            [
+              17,
+              25,
+              29,
+              29,
+              29,
+              21,
+              16,
+              14,
+              8,
+              10,
+              6
+            ],
+            [
+              16,
+              26,
+              26,
+              24,
+              31,
+              25,
+              16,
+              13,
+              9,
+              6,
+              10
+            ],
+            [
+              9,
+              9,
+              7,
+              11,
+              13,
+              8,
+              5,
+              5,
+              9,
+              3,
+              7
+            ],
+            [
+              10,
+              7,
+              9,
+              11,
+              12,
+              9,
+              11,
+              7,
+              3,
+              3,
+              7
+            ]
+          ],
+          "legend": [
+            "Fewer",
+            "More"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "settings",
+      "title": "Settings",
+      "icon": "settings",
+      "widgets": [
+        {
+          "type": "settings",
+          "span": 7,
+          "title": "Workspace",
+          "fields": [
+            {
+              "label": "Workspace name",
+              "type": "text",
+              "value": "My workspace"
+            },
+            {
+              "label": "Currency",
+              "type": "select",
+              "options": [
+                "USD",
+                "EUR",
+                "GBP",
+                "NGN"
+              ],
+              "value": "USD"
+            },
+            {
+              "label": "Email digests",
+              "help": "Weekly summary every Monday",
+              "type": "toggle",
+              "value": true
+            },
+            {
+              "label": "Two-factor sign-in",
+              "type": "toggle",
+              "value": true
+            },
+            {
+              "label": "Compact tables",
+              "type": "toggle",
+              "value": false
+            }
+          ],
+          "save": "Save changes"
+        },
+        {
+          "type": "profile",
+          "span": 5,
+          "name": "Maya Okafor",
+          "role": "Owner",
+          "stats": [
+            {
+              "label": "Projects",
+              "value": 12
+            },
+            {
+              "label": "Clients",
+              "value": 48
+            },
+            {
+              "label": "Years",
+              "value": 4
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

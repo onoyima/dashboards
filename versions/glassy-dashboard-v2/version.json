@@ -1,0 +1,12 @@
+{
+  "id": "glassy-dashboard-v2",
+  "order": 12,
+  "name": "Mint Wallet",
+  "category": "Personal / business finance",
+  "style": "Dark glass, card-first, ⌘K palette",
+  "bestFor": "Banking and wallet apps: balances, transfers, spending, recent activity.",
+  "source": {
+    "name": "Glassy Dashboard v2",
+    "url": "https://codexrui.com/components/glassy-dashboard-v2"
+  }
+}

@@ -1,0 +1,585 @@
+[
+  {
+    "id": "glassy-dashboard-v58",
+    "name": "Aurora CRM",
+    "category": "CRM (full app)",
+    "style": "Light frosted glass, floating dock, live dialer, ⌘K, undo",
+    "bestFor": "Full-featured CRMs where reps live in the app all day: pipeline, deal rooms, calling, tasks.",
+    "source": {
+      "name": "Glassy Dashboard v58",
+      "url": "https://codexrui.com/components/glassy-dashboard-v58"
+    }
+  },
+  {
+    "id": "glassy-dashboard-v57",
+    "name": "Vista",
+    "category": "Personal workspace",
+    "style": "Spatial (visionOS-like) glass, big radii, bottom dock",
+    "bestFor": "Personal hubs and “my account” areas: profile, projects, calendar, inbox in one calm screen.",
+    "source": {
+      "name": "Glassy Dashboard v57",
+      "url": "https://codexrui.com/components/glassy-dashboard-v57"
+    }
+  },
+  {
+    "id": "glassy-dashboard-v42",
+    "name": "Lounge CRM",
+    "category": "CRM",
+    "style": "Frosted glass over warm interior gradient, KPI cards with graphs",
+    "bestFor": "Mid-size CRMs that need a premium look: real estate, hospitality sales, interior/design firms.",
+    "source": {
+      "name": "Glassy Dashboard v42",
+      "url": "https://codexrui.com/components/glassy-dashboard-v42"
+    }
+  },
+  {
+    "id": "glassy-dashboard-v31",
+    "name": "Tide CRM",
+    "category": "CRM (calling-first)",
+    "style": "Liquid glass, teal accent, call desk + quotes",
+    "bestFor": "Inside-sales and call-centre CRMs: dialer-first workflows, leads queues, quoting.",
+    "source": {
+      "name": "Glassy Dashboard v31",
+      "url": "https://codexrui.com/components/glassy-dashboard-v31"
+    }
+  },
+  {
+    "id": "glassy-dashboard-v30",
+    "name": "Halo Admin",
+    "category": "Admin + CRM hybrid",
+    "style": "Glass, sidebar with groups, 12 screens",
+    "bestFor": "Business admins that blend store and sales: orders, products, deals, inbox, invoices.",
+    "source": {
+      "name": "Glassy Dashboard v30",
+      "url": "https://codexrui.com/components/glassy-dashboard-v30"
+    }
+  },
+  {
+    "id": "glassy-dashboard-v24",
+    "name": "Lens",
+    "category": "General analytics",
+    "style": "Dock sidebar, rolling counters, glass panels over a deep blurred scene",
+    "bestFor": "Showcase analytics for any product: landing-page demos, investor dashboards, status overviews.",
+    "source": {
+      "name": "Glassy Dashboard v24",
+      "url": "https://codexrui.com/components/glassy-dashboard-v24"
+    }
+  },
+  {
+    "id": "glassy-crm-dashboard",
+    "name": "Obsidian Sales",
+    "category": "Sales analytics",
+    "style": "Dark glass, monthly bars, category donut",
+    "bestFor": "Compact dark sales overviews: revenue, orders, customers, category split.",
+    "source": {
+      "name": "Glassy CRM Dashboard",
+      "url": "https://codexrui.com/components/glassy-crm-dashboard"
+    }
+  },
+  {
+    "id": "glassy-dashboard-v8",
+    "name": "Arc Spatial",
+    "category": "CRM / marketing",
+    "style": "Spatial glass with curved panels, campaigns focus",
+    "bestFor": "Marketing + sales hubs: deals, campaigns, top contacts and messages; immersive demos.",
+    "source": {
+      "name": "Glassy Dashboard v8",
+      "url": "https://codexrui.com/components/glassy-dashboard-v8"
+    }
+  },
+  {
+    "id": "glassy-dashboard-v7",
+    "name": "Crystal Store",
+    "category": "E-commerce",
+    "style": "Light glass with mint accent, category donut",
+    "bestFor": "Simple store dashboards: sales, orders, customers and category breakdown.",
+    "source": {
+      "name": "Glassy Dashboard v7",
+      "url": "https://codexrui.com/components/glassy-dashboard-v7"
+    }
+  },
+  {
+    "id": "glassy-dashboard-v5",
+    "name": "Pane",
+    "category": "Personal workspace",
+    "style": "Classic light glass, sidebar, profile + projects + calendar + inbox",
+    "bestFor": "Simple personal admin pages, freelancer portals, team member home screens.",
+    "source": {
+      "name": "Glassy Dashboard v5",
+      "url": "https://codexrui.com/components/glassy-dashboard-v5"
+    }
+  },
+  {
+    "id": "glassy-dashboard-v4",
+    "name": "Velocity",
+    "category": "CRM + revenue",
+    "style": "Dark glass, funnel + deal velocity",
+    "bestFor": "Revenue operations views: deal velocity, funnel conversion, tasks and calendar.",
+    "source": {
+      "name": "Glassy Dashboard v4",
+      "url": "https://codexrui.com/components/glassy-dashboard-v4"
+    }
+  },
+  {
+    "id": "glassy-dashboard-v2",
+    "name": "Mint Wallet",
+    "category": "Personal / business finance",
+    "style": "Dark glass, card-first, ⌘K palette",
+    "bestFor": "Banking and wallet apps: balances, transfers, spending, recent activity.",
+    "source": {
+      "name": "Glassy Dashboard v2",
+      "url": "https://codexrui.com/components/glassy-dashboard-v2"
+    }
+  },
+  {
+    "id": "glassy-analytics-dashboard",
+    "name": "Arcade Analytics",
+    "category": "Creator / gaming analytics",
+    "style": "Neon dark, banner tiles, release gallery",
+    "bestFor": "Content and channel analytics: game studios, streamers, creators, media catalogs.",
+    "source": {
+      "name": "Glassy Analytics Dashboard",
+      "url": "https://codexrui.com/components/glassy-analytics-dashboard"
+    }
+  },
+  {
+    "id": "glassy-dashboard",
+    "name": "Neon Study",
+    "category": "Student / education",
+    "style": "Dark neon glass, schedule + assignments",
+    "bestFor": "Student portals and course platforms: schedules, assignments, upgrade prompts.",
+    "source": {
+      "name": "Glassy Dashboard",
+      "url": "https://codexrui.com/components/glassy-dashboard"
+    }
+  },
+  {
+    "id": "dashboard-v64",
+    "name": "Prism",
+    "category": "Finance + Sales",
+    "style": "Clean light, colour-coded stat tiles, 4 switchable palettes",
+    "bestFor": "Products that mix money movement and a sales pipeline: agencies, B2B SaaS back-offices, small-business finance + CRM in one app.",
+    "source": {
+      "name": "Dashboard v64",
+      "url": "https://codexrui.com/components/dashboard-v64"
+    }
+  },
+  {
+    "id": "dashboard-v63",
+    "name": "Merlot",
+    "category": "Agency / project operations",
+    "style": "Burgundy glass, floating dock, rolling counters, timer pill",
+    "bestFor": "Studios and agencies tracking projects, clients, invoices and billable time in one place.",
+    "source": {
+      "name": "Dashboard v63",
+      "url": "https://codexrui.com/components/dashboard-v63"
+    }
+  },
+  {
+    "id": "dashboard-v62",
+    "name": "Workbench",
+    "category": "Field service / repairs",
+    "style": "Clean light with amber accent, comparison KPIs",
+    "bestFor": "Service businesses: repair shops, maintenance teams, equipment rental, anything with jobs plus sales.",
+    "source": {
+      "name": "Dashboard v62",
+      "url": "https://codexrui.com/components/dashboard-v62"
+    }
+  },
+  {
+    "id": "skeuomorphism-crm-dashboard",
+    "name": "Ledgerhouse",
+    "category": "CRM",
+    "style": "Skeuomorphic: leather sidebar, aluminium toolbar, paper cards, analog gauge, cork board",
+    "bestFor": "CRMs with personality: boutique firms, law/accounting offices, anything that should feel tactile and classic.",
+    "source": {
+      "name": "Skeuomorphism CRM Dashboard",
+      "url": "https://codexrui.com/components/skeuomorphism-crm-dashboard"
+    }
+  },
+  {
+    "id": "admin-dashboard-v25",
+    "name": "Orbit",
+    "category": "CRM",
+    "style": "Spatial glass, bottom navigation, quota dial",
+    "bestFor": "Touch-friendly or tablet-first CRMs and sales apps; demos that need a futuristic feel.",
+    "source": {
+      "name": "Admin Dashboard v25",
+      "url": "https://codexrui.com/components/admin-dashboard-v25"
+    }
+  },
+  {
+    "id": "dashboard-v60",
+    "name": "Nimbus",
+    "category": "All-in-one business suite",
+    "style": "Glass panels, icon dock, rolling counters, ⌘K",
+    "bestFor": "Big multi-module apps (16+ screens) such as ERPs, internal tools or all-in-one SaaS.",
+    "source": {
+      "name": "Dashboard v60",
+      "url": "https://codexrui.com/components/dashboard-v60"
+    }
+  },
+  {
+    "id": "dashboard-v55",
+    "name": "Atlas",
+    "category": "Executive analytics",
+    "style": "Light, chart-dense, top tab navigation",
+    "bestFor": "Reporting-heavy apps with many charts: exec dashboards, analytics portals, KPI reviews.",
+    "source": {
+      "name": "Dashboard v55",
+      "url": "https://codexrui.com/components/dashboard-v55"
+    }
+  },
+  {
+    "id": "admin-dashboard-v20",
+    "name": "Doodle Shop",
+    "category": "E-commerce admin",
+    "style": "Hand-drawn sketch: wobbly borders, marker font, rough charts",
+    "bestFor": "Friendly, playful store admins; creative brands, indie shops, kids/education commerce.",
+    "source": {
+      "name": "Admin Dashboard v20",
+      "url": "https://codexrui.com/components/admin-dashboard-v20"
+    }
+  },
+  {
+    "id": "admin-dashboard-v15",
+    "name": "Console",
+    "category": "E-commerce operations",
+    "style": "Midnight dark console, channel breakdowns, approvals",
+    "bestFor": "Multi-channel commerce ops: marketplaces, DTC brands with retail + online, fulfilment teams.",
+    "source": {
+      "name": "Admin Dashboard v15",
+      "url": "https://codexrui.com/components/admin-dashboard-v15"
+    }
+  },
+  {
+    "id": "dashboard-v40",
+    "name": "Closer",
+    "category": "CRM",
+    "style": "Clean light, green accent, won vs lost focus",
+    "bestFor": "Classic B2B sales CRMs with 10+ modules: deals, contacts, companies, quotes, activities.",
+    "source": {
+      "name": "Dashboard v40",
+      "url": "https://codexrui.com/components/dashboard-v40"
+    }
+  },
+  {
+    "id": "dashboard-v29",
+    "name": "Quota",
+    "category": "Sales team",
+    "style": "Soft warm light, quarter target hero, leaderboard",
+    "bestFor": "Sales team homepages: rep dashboards, SDR tools, daily selling cockpits.",
+    "source": {
+      "name": "Dashboard v29",
+      "url": "https://codexrui.com/components/dashboard-v29"
+    }
+  },
+  {
+    "id": "dashboard-v28",
+    "name": "Lender",
+    "category": "Lending / fintech CRM",
+    "style": "Clean with deep navy sidebar, portfolio donut, deal flow",
+    "bestFor": "Lending, investment and brokerage back-offices: loan books, portfolios, deal flow.",
+    "source": {
+      "name": "Dashboard v28",
+      "url": "https://codexrui.com/components/dashboard-v28"
+    }
+  },
+  {
+    "id": "dashboard-v26",
+    "name": "Daybook",
+    "category": "CRM / personal sales",
+    "style": "Light with lavender accent, plans-first layout",
+    "bestFor": "Personal CRMs and day planners for freelancers, consultants and account managers.",
+    "source": {
+      "name": "Dashboard v26",
+      "url": "https://codexrui.com/components/dashboard-v26"
+    }
+  },
+  {
+    "id": "dashboard-v22",
+    "name": "Crew",
+    "category": "Team workspace",
+    "style": "Clean light, coral accent, team-first",
+    "bestFor": "Team and HR spaces: members, hours, stats, training videos, notifications.",
+    "source": {
+      "name": "Dashboard v22",
+      "url": "https://codexrui.com/components/dashboard-v22"
+    }
+  },
+  {
+    "id": "dashboard-v21",
+    "name": "Ledger Lite",
+    "category": "Personal finance",
+    "style": "Mono editorial black & white, dot-style expenses",
+    "bestFor": "Minimal finance trackers: expenses, balances, income sources, monthly report.",
+    "source": {
+      "name": "Dashboard v21",
+      "url": "https://codexrui.com/components/dashboard-v21"
+    }
+  },
+  {
+    "id": "dashboard-v20",
+    "name": "Puffy CRM",
+    "category": "CRM",
+    "style": "Claymorphism: pastel, puffy shadows, illustrated hero",
+    "bestFor": "Friendly CRMs for small businesses, education or consumer-facing teams.",
+    "source": {
+      "name": "Dashboard v20",
+      "url": "https://codexrui.com/components/dashboard-v20"
+    }
+  },
+  {
+    "id": "3d-dashboard",
+    "name": "Isometric Office",
+    "category": "Team / CRM (playful)",
+    "style": "CSS isometric office scene + dashboard panels",
+    "bestFor": "Gamified or showcase dashboards: virtual offices, team presence, demo-day wow factor.",
+    "source": {
+      "name": "3D Dashboard",
+      "url": "https://codexrui.com/components/3d-dashboard"
+    }
+  },
+  {
+    "id": "admin-dashboard-v7",
+    "name": "Shopfront",
+    "category": "E-commerce admin",
+    "style": "Clean light, blue accent, target gauge",
+    "bestFor": "Standard online store admins: revenue, target tracking, product stats, recent orders.",
+    "source": {
+      "name": "Admin Dashboard v7",
+      "url": "https://codexrui.com/components/admin-dashboard-v7"
+    }
+  },
+  {
+    "id": "admin-dashboard-v5",
+    "name": "Studio Desk",
+    "category": "Agency admin",
+    "style": "Clean with violet accent, team spotlight + performance gauge",
+    "bestFor": "Agency and studio admins: team spotlight, performance, reports, analytics.",
+    "source": {
+      "name": "Admin Dashboard v5",
+      "url": "https://codexrui.com/components/admin-dashboard-v5"
+    }
+  },
+  {
+    "id": "admin-dashboard-v2",
+    "name": "Commission",
+    "category": "Agency / sales commissions",
+    "style": "Mono dark with lime accent, animated stats, team tiles",
+    "bestFor": "Commission and incentive tracking: affiliate programs, agency payouts, broker teams.",
+    "source": {
+      "name": "Admin Dashboard v2",
+      "url": "https://codexrui.com/components/admin-dashboard-v2"
+    }
+  },
+  {
+    "id": "ai-admin-dashboard",
+    "name": "Copilot Finance",
+    "category": "Fintech with AI assistant",
+    "style": "Midnight dark, assistant panel, insight cards",
+    "bestFor": "Finance apps with an AI helper: balance, earnings, transfers and generated insights.",
+    "source": {
+      "name": "AI Admin Dashboard",
+      "url": "https://codexrui.com/components/ai-admin-dashboard"
+    }
+  },
+  {
+    "id": "ai-dashboard-v5",
+    "name": "Buddy Projects",
+    "category": "Project management with AI",
+    "style": "Soft warm, mascot assistant, time tracker",
+    "bestFor": "Project and productivity apps: reminders, collaboration, progress and time tracking with an AI buddy.",
+    "source": {
+      "name": "AI Dashboard v5",
+      "url": "https://codexrui.com/components/ai-dashboard-v5"
+    }
+  },
+  {
+    "id": "ai-dashboard-v2",
+    "name": "Piggy",
+    "category": "Personal fintech with AI",
+    "style": "Clay pastel green, savings goals, assistant",
+    "bestFor": "Consumer money apps: balances, income vs expenses, savings goals, friendly AI tips.",
+    "source": {
+      "name": "AI Dashboard v2",
+      "url": "https://codexrui.com/components/ai-dashboard-v2"
+    }
+  },
+  {
+    "id": "crm-dashboard-v2",
+    "name": "Contactly",
+    "category": "CRM",
+    "style": "Clean light, staggered entrance, module tabs on top",
+    "bestFor": "Straightforward CRMs: deals, contacts, companies, tasks, reports.",
+    "source": {
+      "name": "CRM Dashboard v2",
+      "url": "https://codexrui.com/components/crm-dashboard-v2"
+    }
+  },
+  {
+    "id": "dashboard-v18",
+    "name": "Huddle",
+    "category": "Team workspace",
+    "style": "Midnight dark, teal accent, team stats",
+    "bestFor": "Dark-mode team hubs: members, hours, statistics, videos, notifications.",
+    "source": {
+      "name": "Dashboard v18",
+      "url": "https://codexrui.com/components/dashboard-v18"
+    }
+  },
+  {
+    "id": "dashboard-v17",
+    "name": "Sunrise",
+    "category": "Productivity / daily planner",
+    "style": "Soft warm, greeting hero, day planning",
+    "bestFor": "Personal productivity apps: greeting, focus timer, daily plan, habits.",
+    "source": {
+      "name": "Dashboard v17",
+      "url": "https://codexrui.com/components/dashboard-v17"
+    }
+  },
+  {
+    "id": "dashboard-v16",
+    "name": "Globe CRM",
+    "category": "CRM (international)",
+    "style": "Clean light, region breakdown, targets",
+    "bestFor": "International sales CRMs: customers by country, deal stats, targets, recent deals.",
+    "source": {
+      "name": "Dashboard v16",
+      "url": "https://codexrui.com/components/dashboard-v16"
+    }
+  },
+  {
+    "id": "dashboard-v15",
+    "name": "Lingo",
+    "category": "Education / language learning",
+    "style": "Clay pastel, playful, streaks and friends",
+    "bestFor": "Learning apps: courses, homework, performance chart, friends leaderboard, streaks.",
+    "source": {
+      "name": "Dashboard v15",
+      "url": "https://codexrui.com/components/dashboard-v15"
+    }
+  },
+  {
+    "id": "dashboard-v14",
+    "name": "Vault",
+    "category": "Business banking",
+    "style": "Clean light navy, limits and activity table",
+    "bestFor": "Business banking and spend management: balances, transfers, spending limits, activity.",
+    "source": {
+      "name": "Dashboard v14",
+      "url": "https://codexrui.com/components/dashboard-v14"
+    }
+  },
+  {
+    "id": "dashboard-v13",
+    "name": "Campus Control",
+    "category": "Education admin",
+    "style": "Clean light green, approvals queue",
+    "bestFor": "Course and school administration: approvals, admin desk, learner progress.",
+    "source": {
+      "name": "Dashboard v13",
+      "url": "https://codexrui.com/components/dashboard-v13"
+    }
+  },
+  {
+    "id": "dashboard-v12",
+    "name": "Pocket Bank",
+    "category": "Consumer banking",
+    "style": "Glass dark violet, card + engagement chart",
+    "bestFor": "Mobile-style banking dashboards: card, engagement, payment history, goals.",
+    "source": {
+      "name": "Dashboard v12",
+      "url": "https://codexrui.com/components/dashboard-v12"
+    }
+  },
+  {
+    "id": "dashboard-v11",
+    "name": "Curve",
+    "category": "Personal finance",
+    "style": "Clean light teal, smooth statistics curve",
+    "bestFor": "Savings-focused finance apps: statistics curve, savings, goals, transactions.",
+    "source": {
+      "name": "Dashboard v11",
+      "url": "https://codexrui.com/components/dashboard-v11"
+    }
+  },
+  {
+    "id": "dashboard-v10",
+    "name": "Gateway",
+    "category": "Admin with sign-in",
+    "style": "Glass light, opens on a sign-in screen",
+    "bestFor": "Any admin that needs a matching login screen out of the box; client portals.",
+    "source": {
+      "name": "Dashboard v10",
+      "url": "https://codexrui.com/components/dashboard-v10"
+    }
+  },
+  {
+    "id": "dashboard-v8",
+    "name": "Pulse Health",
+    "category": "Health & wellness",
+    "style": "Soft warm, rose accent, habit grid",
+    "bestFor": "Health trackers: activity, steps, sleep, habits; wellness and care apps.",
+    "source": {
+      "name": "Dashboard v8",
+      "url": "https://codexrui.com/components/dashboard-v8"
+    }
+  },
+  {
+    "id": "dashboard-v7",
+    "name": "Stride",
+    "category": "Fitness",
+    "style": "Neon dark, lime accent, diet plan",
+    "bestFor": "Fitness and training apps: calories, steps, runs, diet plans.",
+    "source": {
+      "name": "Dashboard v7",
+      "url": "https://codexrui.com/components/dashboard-v7"
+    }
+  },
+  {
+    "id": "dashboard-v5",
+    "name": "Smart Spend",
+    "category": "Personal finance",
+    "style": "Clean light orange, spending wheel, tips",
+    "bestFor": "Budgeting apps: transactions, spending wheel, transfers, budgets, tips.",
+    "source": {
+      "name": "Dashboard v5",
+      "url": "https://codexrui.com/components/dashboard-v5"
+    }
+  },
+  {
+    "id": "dashboard-v3",
+    "name": "Homebase",
+    "category": "Personal workspace",
+    "style": "Clean light with pink accent",
+    "bestFor": "Simple personal dashboards: projects, details, calendar, inbox.",
+    "source": {
+      "name": "Dashboard v3",
+      "url": "https://codexrui.com/components/dashboard-v3"
+    }
+  },
+  {
+    "id": "dashboard-v2",
+    "name": "Insight",
+    "category": "Finance analytics",
+    "style": "Midnight dark, animated stat chips",
+    "bestFor": "Fintech analytics: income, active users, transactions; investor-style overviews.",
+    "source": {
+      "name": "Dashboard v2",
+      "url": "https://codexrui.com/components/dashboard-v2"
+    }
+  },
+  {
+    "id": "dashboard-v1",
+    "name": "First Light",
+    "category": "Personal finance",
+    "style": "Clean light indigo, money flow + goals",
+    "bestFor": "Starter personal-finance dashboards: balance, income, expenses, money flow, saving goals.",
+    "source": {
+      "name": "Dashboard v1",
+      "url": "https://codexrui.com/components/dashboard-v1"
+    }
+  }
+]

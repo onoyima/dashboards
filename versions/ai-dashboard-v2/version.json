@@ -1,0 +1,12 @@
+{
+  "id": "ai-dashboard-v2",
+  "order": 37,
+  "name": "Piggy",
+  "category": "Personal fintech with AI",
+  "style": "Clay pastel green, savings goals, assistant",
+  "bestFor": "Consumer money apps: balances, income vs expenses, savings goals, friendly AI tips.",
+  "source": {
+    "name": "AI Dashboard v2",
+    "url": "https://codexrui.com/components/ai-dashboard-v2"
+  }
+}

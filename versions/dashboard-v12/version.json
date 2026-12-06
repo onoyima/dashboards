@@ -1,0 +1,12 @@
+{
+  "id": "dashboard-v12",
+  "order": 45,
+  "name": "Pocket Bank",
+  "category": "Consumer banking",
+  "style": "Glass dark violet, card + engagement chart",
+  "bestFor": "Mobile-style banking dashboards: card, engagement, payment history, goals.",
+  "source": {
+    "name": "Dashboard v12",
+    "url": "https://codexrui.com/components/dashboard-v12"
+  }
+}

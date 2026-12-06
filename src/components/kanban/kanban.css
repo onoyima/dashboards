@@ -1,0 +1,16 @@
+/* Component: kanban. */
+.dk-kanban { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(230px, 1fr); gap: 14px; overflow-x: auto; padding-bottom: 6px; }
+.dk-kcol { background: var(--chip); border-radius: calc(var(--radius) * .8); padding: 10px; display: flex; flex-direction: column; gap: 8px; min-height: 200px; }
+.dk-kcol-h { display: flex; align-items: center; gap: 8px; padding: 4px 4px 6px; font-size: 13px; }
+.dk-kcol-h i { width: 8px; height: 8px; border-radius: 50%; }
+.dk-kc { background: var(--panel-solid); border-radius: 99px; padding: 0 8px; font-size: 11.5px; color: var(--muted); }
+.dk-ksum { margin-left: auto; font-size: 12px; color: var(--muted); font-weight: 600; }
+.dk-kcards { display: flex; flex-direction: column; gap: 8px; flex: 1; min-height: 40px; border-radius: 10px; transition: background .15s; }
+.dk-kcards.over { background: var(--accent-soft); }
+.dk-kcard { background: var(--panel-solid); border: 1px solid var(--panel-border); border-radius: calc(var(--radius) * .65); padding: 12px; cursor: grab; display: flex; flex-direction: column; gap: 4px; box-shadow: 0 1px 2px rgba(0, 0, 0, .05); }
+.dk-kcard:active { cursor: grabbing; } .dk-kcard.dragging { opacity: .45; }
+.dk-kcard > span { color: var(--muted); font-size: 12.5px; }
+.dk-ktags { display: flex; gap: 4px; flex-wrap: wrap; margin-bottom: 2px; }
+.dk-kcard-f { display: flex; align-items: center; justify-content: space-between; margin-top: 6px; }
+.dk-kmeta { display: inline-flex; align-items: center; gap: 6px; color: var(--muted); font-size: 12px; }
+.dk-kadd { border: 1px dashed var(--line); background: none; border-radius: 10px; padding: 7px; color: var(--muted); display: flex; align-items: center; justify-content: center; gap: 6px; font-size: 12.5px; }

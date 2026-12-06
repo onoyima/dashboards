@@ -1,0 +1,12 @@
+{
+  "id": "dashboard-v63",
+  "order": 16,
+  "name": "Merlot",
+  "category": "Agency / project operations",
+  "style": "Burgundy glass, floating dock, rolling counters, timer pill",
+  "bestFor": "Studios and agencies tracking projects, clients, invoices and billable time in one place.",
+  "source": {
+    "name": "Dashboard v63",
+    "url": "https://codexrui.com/components/dashboard-v63"
+  }
+}

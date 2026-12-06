@@ -1,0 +1,12 @@
+{
+  "id": "dashboard-v20",
+  "order": 30,
+  "name": "Puffy CRM",
+  "category": "CRM",
+  "style": "Claymorphism: pastel, puffy shadows, illustrated hero",
+  "bestFor": "Friendly CRMs for small businesses, education or consumer-facing teams.",
+  "source": {
+    "name": "Dashboard v20",
+    "url": "https://codexrui.com/components/dashboard-v20"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "dashboard-v11",
+  "order": 46,
+  "name": "Curve",
+  "category": "Personal finance",
+  "style": "Clean light teal, smooth statistics curve",
+  "bestFor": "Savings-focused finance apps: statistics curve, savings, goals, transactions.",
+  "source": {
+    "name": "Dashboard v11",
+    "url": "https://codexrui.com/components/dashboard-v11"
+  }
+}

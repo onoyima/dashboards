@@ -1,0 +1,10 @@
+/* Theme preset: clay. Set "theme": {"preset": "clay"} in content.json. */
+/* clay: claymorphism, pastel and puffy */
+.dk-root[data-preset="clay"] { --bg: #f1ecff; --bg-image: linear-gradient(160deg, #f4efff, #fdf0f4); --panel: #fbf9ff; --panel-solid: #fbf9ff; --panel-border: transparent; --radius: 28px; --nav-bg: #fbf9ff;
+  --panel-shadow: 10px 12px 28px rgba(132,108,200,.18), inset -6px -6px 14px rgba(150,120,220,.12), inset 6px 6px 14px rgba(255,255,255,.95); --chip: #efe9fc; --track: #e7e0f7;
+  --font: ui-rounded, "SF Pro Rounded", "Nunito", "Varela Round", system-ui, sans-serif; }
+.dk-root[data-preset="clay"] .dk-btn, .dk-root[data-preset="clay"] .dk-qa span, .dk-root[data-preset="clay"] .dk-ichip { box-shadow: 4px 6px 12px rgba(132,108,200,.22), inset -3px -3px 6px rgba(0,0,0,.08), inset 3px 3px 6px rgba(255,255,255,.4); }
+.dk-root[data-preset="clay"] .dk-btn { border-radius: 99px; }
+.dk-root[data-preset="clay"] .dk-nav { border: 0; margin: 14px; height: calc(100vh - 28px); top: 14px; border-radius: 28px; box-shadow: var(--panel-shadow); }
+.dk-root[data-preset="clay"][data-mode="dark"] { --bg: #1d1830; --bg-image: linear-gradient(160deg, #1f1934, #2a1a2c); --panel: #2a2442; --panel-solid: #2a2442; --nav-bg: #2a2442; --chip: #352e52; --track: #3d3560;
+  --panel-shadow: 8px 10px 24px rgba(0,0,0,.35), inset -5px -5px 12px rgba(0,0,0,.25), inset 5px 5px 12px rgba(255,255,255,.05); }

@@ -1,0 +1,427 @@
+{
+  "$schema": "../../docs/content.schema.json",
+  "version": "dashboard-v3",
+  "locale": "en-US",
+  "currency": "USD",
+  "notifications": [
+    {
+      "title": "New deal assigned to you",
+      "time": "2 min ago",
+      "from": "Priya Raman"
+    },
+    {
+      "title": "Invoice INV-2043 is overdue",
+      "time": "1 h ago",
+      "from": "Billing"
+    },
+    {
+      "title": "Noah Fischer mentioned you",
+      "time": "3 h ago",
+      "from": "Noah Fischer"
+    }
+  ],
+  "brand": {
+    "name": "Homebase"
+  },
+  "user": {
+    "name": "Elsa Byrne",
+    "role": "Designer"
+  },
+  "theme": {
+    "preset": "clean",
+    "accent": "#d6336c",
+    "accent2": "#f783ac"
+  },
+  "layout": {
+    "nav": "sidebar"
+  },
+  "pages": [
+    {
+      "id": "home",
+      "title": "Home",
+      "icon": "home",
+      "widgets": [
+        {
+          "type": "progress",
+          "span": 4,
+          "title": "Projects",
+          "items": [
+            {
+              "label": "Brand book",
+              "value": 80,
+              "meta": "Atlas Dental"
+            },
+            {
+              "label": "App icons",
+              "value": 45,
+              "meta": "Bluefin Studio"
+            },
+            {
+              "label": "Pitch deck",
+              "value": 20,
+              "meta": "Cobalt Energy"
+            }
+          ]
+        },
+        {
+          "type": "profile",
+          "span": 4,
+          "name": "Elsa Byrne",
+          "role": "Designer",
+          "about": "Based in Dublin. Available from January.",
+          "stats": [
+            {
+              "label": "Projects",
+              "value": 31
+            },
+            {
+              "label": "Clients",
+              "value": 12
+            },
+            {
+              "label": "Awards",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "type": "calendar",
+          "span": 4,
+          "title": "Calendar",
+          "today": "2026-12-07",
+          "events": [
+            {
+              "date": "2026-12-03",
+              "title": "Team sync",
+              "time": "10:00"
+            },
+            {
+              "date": "2026-12-07",
+              "title": "Client demo",
+              "time": "14:30"
+            },
+            {
+              "date": "2026-12-09",
+              "title": "Design review",
+              "time": "11:00"
+            },
+            {
+              "date": "2026-12-12",
+              "title": "Quarterly review",
+              "time": "09:00"
+            },
+            {
+              "date": "2026-12-15",
+              "title": "Launch day",
+              "time": "All day"
+            },
+            {
+              "date": "2026-12-18",
+              "title": "Board meeting",
+              "time": "16:00"
+            },
+            {
+              "date": "2026-12-22",
+              "title": "Holiday party",
+              "time": "18:00"
+            },
+            {
+              "date": "2026-12-28",
+              "title": "Year-end close",
+              "time": "12:00"
+            }
+          ],
+          "upcoming": 2
+        },
+        {
+          "type": "list",
+          "span": 12,
+          "title": "Inbox",
+          "items": [
+            {
+              "title": "Noah Fischer",
+              "subtitle": "Can we move our call to Thursday?",
+              "meta": "9:41",
+              "unread": true
+            },
+            {
+              "title": "Amara Diallo",
+              "subtitle": "Signed contract attached",
+              "meta": "9:12",
+              "unread": true
+            },
+            {
+              "title": "Ivan Petrov",
+              "subtitle": "Quick question about the invoice",
+              "meta": "Yesterday",
+              "unread": false
+            },
+            {
+              "title": "Sofia Marin",
+              "subtitle": "Thanks for the walkthrough today!",
+              "meta": "Yesterday",
+              "unread": false
+            },
+            {
+              "title": "Ethan Clarke",
+              "subtitle": "Updated the forecast sheet",
+              "meta": "Mon",
+              "unread": false
+            }
+          ],
+          "variant": "inbox"
+        }
+      ]
+    },
+    {
+      "id": "calendar",
+      "title": "Calendar",
+      "icon": "calendar",
+      "widgets": [
+        {
+          "type": "calendar",
+          "span": 5,
+          "title": "December",
+          "today": "2026-12-07",
+          "events": [
+            {
+              "date": "2026-12-03",
+              "title": "Team sync",
+              "time": "10:00"
+            },
+            {
+              "date": "2026-12-07",
+              "title": "Client demo",
+              "time": "14:30"
+            },
+            {
+              "date": "2026-12-09",
+              "title": "Design review",
+              "time": "11:00"
+            },
+            {
+              "date": "2026-12-12",
+              "title": "Quarterly review",
+              "time": "09:00"
+            },
+            {
+              "date": "2026-12-15",
+              "title": "Launch day",
+              "time": "All day"
+            },
+            {
+              "date": "2026-12-18",
+              "title": "Board meeting",
+              "time": "16:00"
+            },
+            {
+              "date": "2026-12-22",
+              "title": "Holiday party",
+              "time": "18:00"
+            },
+            {
+              "date": "2026-12-28",
+              "title": "Year-end close",
+              "time": "12:00"
+            }
+          ],
+          "upcoming": 4
+        },
+        {
+          "type": "agenda",
+          "span": 7,
+          "title": "Today",
+          "items": [
+            {
+              "time": "09:00",
+              "title": "Stand-up",
+              "subtitle": "Daily sync · 15 min"
+            },
+            {
+              "time": "10:30",
+              "title": "Discovery call",
+              "subtitle": "Kestrel Foods",
+              "people": [
+                "Leo Brandt",
+                "Tomás Ruiz"
+              ]
+            },
+            {
+              "time": "13:00",
+              "title": "Lunch & learn",
+              "subtitle": "Pricing strategy"
+            },
+            {
+              "time": "15:00",
+              "title": "Contract review",
+              "subtitle": "Northpeak Media",
+              "people": [
+                "Tomás Ruiz",
+                "Noah Fischer"
+              ]
+            },
+            {
+              "time": "17:30",
+              "title": "Wrap-up notes",
+              "subtitle": "Personal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inbox",
+      "title": "Inbox",
+      "icon": "inbox",
+      "widgets": [
+        {
+          "type": "list",
+          "span": 5,
+          "title": "Messages",
+          "items": [
+            {
+              "title": "Noah Fischer",
+              "subtitle": "Can we move our call to Thursday?",
+              "meta": "9:41",
+              "unread": true
+            },
+            {
+              "title": "Amara Diallo",
+              "subtitle": "Signed contract attached",
+              "meta": "9:12",
+              "unread": true
+            },
+            {
+              "title": "Ivan Petrov",
+              "subtitle": "Quick question about the invoice",
+              "meta": "Yesterday",
+              "unread": false
+            },
+            {
+              "title": "Sofia Marin",
+              "subtitle": "Thanks for the walkthrough today!",
+              "meta": "Yesterday",
+              "unread": false
+            },
+            {
+              "title": "Ethan Clarke",
+              "subtitle": "Updated the forecast sheet",
+              "meta": "Mon",
+              "unread": false
+            },
+            {
+              "title": "Zara Haddad",
+              "subtitle": "Are the new mockups ready?",
+              "meta": "Sun",
+              "unread": false
+            },
+            {
+              "title": "Kenji Mori",
+              "subtitle": "Can we move our call to Thursday?",
+              "meta": "9:41",
+              "unread": false
+            },
+            {
+              "title": "Lucia Romano",
+              "subtitle": "Signed contract attached",
+              "meta": "9:12",
+              "unread": false
+            }
+          ],
+          "variant": "inbox"
+        },
+        {
+          "type": "chat",
+          "span": 7,
+          "title": "Noah Fischer",
+          "subtitle": "Online",
+          "messages": [
+            {
+              "text": "Hi! Can we move our call to Thursday?"
+            },
+            {
+              "text": "Sure, does 2pm work for you?",
+              "me": true
+            },
+            {
+              "text": "Perfect. I’ll send the agenda."
+            }
+          ],
+          "suggestions": [
+            "Sounds good",
+            "Send agenda",
+            "Reschedule"
+          ]
+        }
+      ],
+      "badge": "2"
+    },
+    {
+      "id": "settings",
+      "title": "Settings",
+      "icon": "settings",
+      "widgets": [
+        {
+          "type": "settings",
+          "span": 7,
+          "title": "Workspace",
+          "fields": [
+            {
+              "label": "Workspace name",
+              "type": "text",
+              "value": "My workspace"
+            },
+            {
+              "label": "Currency",
+              "type": "select",
+              "options": [
+                "USD",
+                "EUR",
+                "GBP",
+                "NGN"
+              ],
+              "value": "USD"
+            },
+            {
+              "label": "Email digests",
+              "help": "Weekly summary every Monday",
+              "type": "toggle",
+              "value": true
+            },
+            {
+              "label": "Two-factor sign-in",
+              "type": "toggle",
+              "value": true
+            },
+            {
+              "label": "Compact tables",
+              "type": "toggle",
+              "value": false
+            }
+          ],
+          "save": "Save changes"
+        },
+        {
+          "type": "profile",
+          "span": 5,
+          "name": "Maya Okafor",
+          "role": "Owner",
+          "stats": [
+            {
+              "label": "Projects",
+              "value": 12
+            },
+            {
+              "label": "Clients",
+              "value": 48
+            },
+            {
+              "label": "Years",
+              "value": 4
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

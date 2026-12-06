@@ -1,0 +1,12 @@
+{
+  "id": "dashboard-v5",
+  "order": 50,
+  "name": "Smart Spend",
+  "category": "Personal finance",
+  "style": "Clean light orange, spending wheel, tips",
+  "bestFor": "Budgeting apps: transactions, spending wheel, transfers, budgets, tips.",
+  "source": {
+    "name": "Dashboard v5",
+    "url": "https://codexrui.com/components/dashboard-v5"
+  }
+}

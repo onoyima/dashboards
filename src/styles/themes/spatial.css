@@ -1,0 +1,13 @@
+/* Theme preset: spatial. Set "theme": {"preset": "spatial"} in content.json. */
+/* spatial: visionOS-like, big radius, glass over deep scene */
+.dk-root[data-preset="spatial"] { --bg: #1a2030; --bg-image: radial-gradient(ellipse at 30% 0%, #6b7fa8 0, transparent 60%), radial-gradient(ellipse at 90% 100%, #8a6b5a 0, transparent 55%), linear-gradient(180deg, #3a4660, #1c2233);
+  --panel: rgba(120,130,150,.28); --panel-solid: #3a4256; --panel-border: rgba(255,255,255,.16); --panel-blur: blur(40px) saturate(170%); --panel-shadow: 0 20px 50px rgba(0,0,0,.25), inset 0 1px 0 rgba(255,255,255,.18); --nav-bg: rgba(120,130,150,.3);
+  --text: #fff; --muted: rgba(255,255,255,.68); --line: rgba(255,255,255,.12); --track: rgba(255,255,255,.16); --chip: rgba(255,255,255,.12); --radius: 30px; --accent-ink: #fff; color-scheme: dark;
+  --nav-active-bg: rgba(255,255,255,.22); --nav-active-text: #fff;
+  --good: #5ee39a; --good-bg: rgba(94,227,154,.16); --bad: #ff8b8b; --bad-bg: rgba(255,139,139,.16); --warn: #ffd36e; --warn-bg: rgba(255,211,110,.16);
+  --s1: #6aabf1; --s2: #f0894f; --s3: #2fc7a5; --s4: #e0a72a; --s5: #ef7aa9; --s6: #3dbb52; --s7: #a99bf2; --s8: #f07b7c; }
+.dk-root[data-preset="spatial"][data-mode="light"] { --bg: #cfd8e6; --bg-image: radial-gradient(ellipse at 30% 0%, #f1f5ff 0, transparent 60%), radial-gradient(ellipse at 90% 100%, #f3dccf 0, transparent 55%), linear-gradient(180deg, #dbe3f0, #c3ccdb);
+  --panel: rgba(255,255,255,.5); --panel-solid: #f6f8fc; --panel-border: rgba(255,255,255,.7); --nav-bg: rgba(255,255,255,.5); --text: #141824; --muted: #4f5568; --line: rgba(0,0,0,.08); --track: rgba(0,0,0,.08); --chip: rgba(255,255,255,.55); --nav-active-bg: #fff; --nav-active-text: #141824; color-scheme: light;
+  --good: #0a8a3a; --good-bg: rgba(10,138,58,.1); --bad: #d43a3a; --bad-bg: rgba(212,58,58,.1); --warn: #b26b00; --warn-bg: rgba(242,166,0,.14);
+  --s1: #257de0; --s2: #f47230; --s3: #00b894; --s4: #f2a600; --s5: #ee7fac; --s6: #008a17; --s7: #6a4ce2; --s8: #ec4647; }
+.dk-root[data-preset="spatial"] .dk-card { border-radius: var(--radius); }

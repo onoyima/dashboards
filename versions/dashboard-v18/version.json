@@ -1,0 +1,12 @@
+{
+  "id": "dashboard-v18",
+  "order": 39,
+  "name": "Huddle",
+  "category": "Team workspace",
+  "style": "Midnight dark, teal accent, team stats",
+  "bestFor": "Dark-mode team hubs: members, hours, statistics, videos, notifications.",
+  "source": {
+    "name": "Dashboard v18",
+    "url": "https://codexrui.com/components/dashboard-v18"
+  }
+}

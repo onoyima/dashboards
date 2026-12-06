@@ -1,0 +1,34 @@
+/* Toasts, popovers, command palette, sign-in screen, palette switcher. */
+/* ---------------------------------------------------------------- overlays */
+.dk-toast { visibility: hidden; position: fixed; left: 50%; bottom: 24px; transform: translate(-50%, 140%); background: #15171e; color: #fff; padding: 10px 14px 10px 18px; border-radius: 12px; display: flex; gap: 14px; align-items: center; font-size: 13px; z-index: 900; transition: transform .25s; box-shadow: 0 10px 30px rgba(0, 0, 0, .25); }
+.dk-toast.on { transform: translate(-50%, 0); visibility: visible; }
+.dk-toast button { background: rgba(255, 255, 255, .14); border: 0; color: #fff; border-radius: 8px; padding: 5px 10px; display: inline-flex; gap: 6px; align-items: center; }
+.dk-root[data-nav="bottom"] .dk-toast.on { transform: translate(-50%, -84px); }
+.dk-pop { position: absolute; top: 48px; right: 0; width: 300px; background: var(--panel-solid); border: 1px solid var(--panel-border); border-radius: 14px; padding: 14px; box-shadow: 0 16px 40px rgba(0, 0, 0, .18); display: none; z-index: 50; }
+.dk-pop.on { display: block; } .dk-pop > b { display: block; margin-bottom: 8px; }
+.dk-pop-i { display: flex; gap: 10px; padding: 8px 0; border-top: 1px solid var(--line); } .dk-pop-i b { display: block; font-size: 13px; } .dk-pop-i span { font-size: 12px; color: var(--muted); }
+.dk-cmd { position: fixed; inset: 0; background: rgba(10, 12, 18, .45); backdrop-filter: blur(4px); display: none; z-index: 950; padding-top: 12vh; }
+.dk-cmd.on { display: block; }
+.dk-cmd-b { width: min(560px, 92vw); margin: 0 auto; background: var(--panel-solid); border-radius: 16px; border: 1px solid var(--panel-border); box-shadow: 0 30px 80px rgba(0, 0, 0, .35); overflow: hidden; }
+.dk-cmd label { display: flex; align-items: center; gap: 10px; padding: 14px 16px; border-bottom: 1px solid var(--line); color: var(--muted); }
+.dk-cmd input { flex: 1; border: 0; background: none; font: inherit; font-size: 15px; color: var(--text); outline: none; }
+.dk-cmd ul { list-style: none; margin: 0; padding: 6px; max-height: 360px; overflow-y: auto; }
+.dk-cmd li { display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-radius: 10px; cursor: pointer; color: var(--muted); }
+.dk-cmd li span { color: var(--text); } .dk-cmd li small { margin-left: auto; font-size: 12px; }
+.dk-cmd li.on { background: var(--accent-soft); } .dk-cmd li.on span { color: var(--accent); }
+.dk-signin { position: fixed; inset: 0; z-index: 980; display: grid; place-items: center; background: var(--bg); background-image: var(--bg-image); background-size: cover; transition: opacity .45s, transform .45s; }
+.dk-signin.out { opacity: 0; transform: scale(1.04); pointer-events: none; }
+.dk-signin-c { width: min(380px, 90vw); background: var(--panel); backdrop-filter: var(--panel-blur); -webkit-backdrop-filter: var(--panel-blur); border: 1px solid var(--panel-border); border-radius: calc(var(--radius) * 1.4); padding: 32px; display: flex; flex-direction: column; gap: 12px; text-align: center; box-shadow: 0 30px 80px rgba(0, 0, 0, .2); }
+.dk-signin-c p { margin: 0 0 6px; color: var(--muted); }
+.dk-signin-c label { text-align: left; font-size: 12.5px; color: var(--muted); display: flex; flex-direction: column; gap: 6px; }
+.dk-signin-c input { height: 42px; border-radius: 12px; border: 1px solid var(--line); background: var(--chip); padding: 0 12px; font: inherit; color: var(--text); }
+.dk-signin-c .dk-btn { height: 44px; margin-top: 6px; }
+.dk-signin-c small { color: var(--muted); }
+.dk-boot-err { max-width: 520px; margin: 15vh auto; font-family: system-ui; padding: 24px; border: 1px solid #ddd; border-radius: 12px; }
+
+/* palette switcher */
+.dk-palettes { display: flex; gap: 6px; padding: 6px; background: var(--panel); border: 1px solid var(--panel-border); border-radius: 99px; }
+.dk-sw { width: 22px; height: 22px; border-radius: 50%; border: 2px solid transparent; padding: 0; }
+.dk-sw.on { border-color: var(--text); }
+.dk-wipe { position: fixed; width: 20px; height: 20px; margin: -10px 0 0 -10px; border-radius: 50%; z-index: 999; pointer-events: none; animation: dk-wipe .9s ease-in-out forwards; }
+@keyframes dk-wipe { 0% { transform: scale(0); opacity: .9; } 45% { transform: scale(220); opacity: .85; } 100% { transform: scale(220); opacity: 0; } }

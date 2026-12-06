@@ -1,0 +1,421 @@
+{
+  "$schema": "../../docs/content.schema.json",
+  "version": "dashboard-v8",
+  "locale": "en-US",
+  "currency": "USD",
+  "notifications": [
+    {
+      "title": "New deal assigned to you",
+      "time": "2 min ago",
+      "from": "Priya Raman"
+    },
+    {
+      "title": "Invoice INV-2043 is overdue",
+      "time": "1 h ago",
+      "from": "Billing"
+    },
+    {
+      "title": "Noah Fischer mentioned you",
+      "time": "3 h ago",
+      "from": "Noah Fischer"
+    }
+  ],
+  "brand": {
+    "name": "Pulse"
+  },
+  "user": {
+    "name": "Lea Martin",
+    "role": "Member"
+  },
+  "theme": {
+    "preset": "soft",
+    "accent": "#e64980",
+    "accent2": "#f783ac"
+  },
+  "layout": {
+    "nav": "sidebar"
+  },
+  "pages": [
+    {
+      "id": "today",
+      "title": "Today",
+      "icon": "heart",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Steps",
+          "value": 8432,
+          "icon": "activity",
+          "delta": 12,
+          "trend": [
+            6200,
+            7100,
+            5400,
+            9100,
+            8800,
+            10200,
+            8432
+          ],
+          "trendStyle": "bars"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Sleep",
+          "value": 7.4,
+          "unit": "h",
+          "icon": "moon",
+          "delta": 5
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Heart rate",
+          "value": 64,
+          "unit": "bpm",
+          "icon": "heart",
+          "delta": -2,
+          "invert": true
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Active minutes",
+          "value": 48,
+          "icon": "flame",
+          "delta": 9
+        },
+        {
+          "type": "bar",
+          "span": 6,
+          "title": "Activity this week",
+          "labels": [
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri",
+            "Sat",
+            "Sun"
+          ],
+          "series": [
+            {
+              "name": "Active minutes",
+              "data": [
+                32,
+                45,
+                28,
+                60,
+                52,
+                75,
+                48
+              ]
+            }
+          ],
+          "highlight": 6
+        },
+        {
+          "type": "line",
+          "span": 6,
+          "title": "Sleep",
+          "labels": [
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri",
+            "Sat",
+            "Sun"
+          ],
+          "series": [
+            {
+              "name": "Hours",
+              "data": [
+                6.8,
+                7.2,
+                6.1,
+                7.9,
+                7.4,
+                8.6,
+                7.4
+              ]
+            }
+          ],
+          "area": true
+        },
+        {
+          "type": "heatmap",
+          "span": 6,
+          "title": "Habit grid",
+          "rows": [
+            "Meditate",
+            "Stretch",
+            "Water",
+            "No sugar",
+            "Read"
+          ],
+          "cols": [
+            "M",
+            "T",
+            "W",
+            "T",
+            "F",
+            "S",
+            "S"
+          ],
+          "values": [
+            [
+              1,
+              1,
+              1,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              1,
+              0,
+              1,
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              1,
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              0,
+              1,
+              1,
+              1,
+              1
+            ]
+          ],
+          "legend": [
+            "Missed",
+            "Done"
+          ]
+        },
+        {
+          "type": "list",
+          "span": 6,
+          "title": "Activities",
+          "items": [
+            {
+              "title": "Morning run · 5.2 km",
+              "subtitle": "Today 7:10",
+              "value": 412,
+              "meta": "kcal",
+              "icon": "activity"
+            },
+            {
+              "title": "Yoga · 30 min",
+              "subtitle": "Yesterday",
+              "value": 120,
+              "meta": "kcal",
+              "icon": "heart"
+            },
+            {
+              "title": "Cycling · 14 km",
+              "subtitle": "Thu",
+              "value": 380,
+              "meta": "kcal",
+              "icon": "zap"
+            },
+            {
+              "title": "Swim · 1 km",
+              "subtitle": "Tue",
+              "value": 290,
+              "meta": "kcal",
+              "icon": "globe"
+            }
+          ]
+        }
+      ],
+      "greeting": "Hi {name}"
+    },
+    {
+      "id": "calendar",
+      "title": "Calendar",
+      "icon": "calendar",
+      "widgets": [
+        {
+          "type": "calendar",
+          "span": 5,
+          "title": "December",
+          "today": "2026-12-07",
+          "events": [
+            {
+              "date": "2026-12-03",
+              "title": "Team sync",
+              "time": "10:00"
+            },
+            {
+              "date": "2026-12-07",
+              "title": "Client demo",
+              "time": "14:30"
+            },
+            {
+              "date": "2026-12-09",
+              "title": "Design review",
+              "time": "11:00"
+            },
+            {
+              "date": "2026-12-12",
+              "title": "Quarterly review",
+              "time": "09:00"
+            },
+            {
+              "date": "2026-12-15",
+              "title": "Launch day",
+              "time": "All day"
+            },
+            {
+              "date": "2026-12-18",
+              "title": "Board meeting",
+              "time": "16:00"
+            },
+            {
+              "date": "2026-12-22",
+              "title": "Holiday party",
+              "time": "18:00"
+            },
+            {
+              "date": "2026-12-28",
+              "title": "Year-end close",
+              "time": "12:00"
+            }
+          ],
+          "upcoming": 4
+        },
+        {
+          "type": "agenda",
+          "span": 7,
+          "title": "Today",
+          "items": [
+            {
+              "time": "09:00",
+              "title": "Stand-up",
+              "subtitle": "Daily sync · 15 min"
+            },
+            {
+              "time": "10:30",
+              "title": "Discovery call",
+              "subtitle": "Kestrel Foods",
+              "people": [
+                "Leo Brandt",
+                "Tomás Ruiz"
+              ]
+            },
+            {
+              "time": "13:00",
+              "title": "Lunch & learn",
+              "subtitle": "Pricing strategy"
+            },
+            {
+              "time": "15:00",
+              "title": "Contract review",
+              "subtitle": "Northpeak Media",
+              "people": [
+                "Tomás Ruiz",
+                "Noah Fischer"
+              ]
+            },
+            {
+              "time": "17:30",
+              "title": "Wrap-up notes",
+              "subtitle": "Personal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "settings",
+      "title": "Settings",
+      "icon": "settings",
+      "widgets": [
+        {
+          "type": "settings",
+          "span": 7,
+          "title": "Workspace",
+          "fields": [
+            {
+              "label": "Workspace name",
+              "type": "text",
+              "value": "My workspace"
+            },
+            {
+              "label": "Currency",
+              "type": "select",
+              "options": [
+                "USD",
+                "EUR",
+                "GBP",
+                "NGN"
+              ],
+              "value": "USD"
+            },
+            {
+              "label": "Email digests",
+              "help": "Weekly summary every Monday",
+              "type": "toggle",
+              "value": true
+            },
+            {
+              "label": "Two-factor sign-in",
+              "type": "toggle",
+              "value": true
+            },
+            {
+              "label": "Compact tables",
+              "type": "toggle",
+              "value": false
+            }
+          ],
+          "save": "Save changes"
+        },
+        {
+          "type": "profile",
+          "span": 5,
+          "name": "Maya Okafor",
+          "role": "Owner",
+          "stats": [
+            {
+              "label": "Projects",
+              "value": 12
+            },
+            {
+              "label": "Clients",
+              "value": 48
+            },
+            {
+              "label": "Years",
+              "value": 4
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

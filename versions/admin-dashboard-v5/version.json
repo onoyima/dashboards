@@ -1,0 +1,12 @@
+{
+  "id": "admin-dashboard-v5",
+  "order": 33,
+  "name": "Studio Desk",
+  "category": "Agency admin",
+  "style": "Clean with violet accent, team spotlight + performance gauge",
+  "bestFor": "Agency and studio admins: team spotlight, performance, reports, analytics.",
+  "source": {
+    "name": "Admin Dashboard v5",
+    "url": "https://codexrui.com/components/admin-dashboard-v5"
+  }
+}

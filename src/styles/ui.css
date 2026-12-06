@@ -1,0 +1,59 @@
+/* Grid, cards and shared primitives: buttons, segmented controls, chips, icon chips, avatars, deltas, badges. */
+/* ---------------------------------------------------------------- grid + cards */
+.dk-page { display: none; animation: dk-in .35s ease both; }
+.dk-page.on { display: block; }
+@keyframes dk-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+.dk-grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: var(--gap); grid-auto-flow: dense; }
+.dk-card { grid-column: span var(--span, 4); background: var(--panel); border: 1px solid var(--panel-border); border-radius: var(--radius); box-shadow: var(--panel-shadow); padding: 18px; min-width: 0; backdrop-filter: var(--panel-blur); -webkit-backdrop-filter: var(--panel-blur); display: flex; flex-direction: column; }
+.dk-card-h { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; margin-bottom: 14px; }
+.dk-card-h h3 { font-size: 15px; font-weight: 650; }
+.dk-card-h p { margin: 2px 0 0; color: var(--muted); font-size: 12.5px; }
+.dk-card-x { display: flex; gap: 6px; align-items: center; }
+.dk-card-b { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.dk-ghost { background: none; border: 0; padding: 4px; border-radius: 8px; color: var(--muted); }
+.dk-ghost:hover { background: var(--chip); }
+.dk-link { background: none; border: 0; color: var(--accent); font-weight: 600; font-size: 12.5px; padding: 4px; }
+.dk-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 38px; padding: 0 16px; border-radius: calc(var(--radius) * .7); background: var(--accent); color: var(--accent-ink) !important; border: 0; font-weight: 600; transition: filter .15s, transform .1s; }
+.dk-btn:hover { filter: brightness(1.07); } .dk-btn:active { transform: scale(.98); }
+.dk-btn-sec { background: var(--panel); color: var(--text) !important; border: 1px solid var(--panel-border); }
+.dk-btn-inv { background: rgba(255, 255, 255, .95); color: #111 !important; }
+.dk-btn-ghost-inv { background: rgba(255, 255, 255, .16); color: #fff !important; }
+.dk-seg { display: inline-flex; padding: 3px; border-radius: 99px; background: var(--chip); }
+.dk-seg button { border: 0; background: none; padding: 6px 12px; border-radius: 99px; font-size: 12.5px; color: var(--muted); font-weight: 500; }
+.dk-seg.sm button { padding: 3px 9px; font-size: 11.5px; }
+.dk-seg button.on { background: var(--panel-solid); color: var(--text); box-shadow: 0 1px 3px rgba(0, 0, 0, .1); }
+.dk-chip { display: inline-block; padding: 3px 10px; border-radius: 99px; background: var(--chip); font-size: 12px; }
+.dk-ichip { width: 38px; height: 38px; border-radius: calc(var(--radius) * .65); background: var(--accent-soft); color: var(--accent); display: grid; place-items: center; flex: none; }
+.dk-ichip.sm { width: 32px; height: 32px; }
+.dk-eyebrow { font-size: 11px; text-transform: uppercase; letter-spacing: .1em; opacity: .75; font-weight: 600; }
+.dk-empty { color: var(--muted); text-align: center; padding: 18px; }
+.dk-center { align-items: center; display: flex; justify-content: center; }
+
+/* avatars */
+.dk-avatar { width: var(--sz); height: var(--sz); border-radius: 50%; display: inline-grid !important; place-items: center; font-size: calc(var(--sz) * .38) !important; font-weight: 650; color: #fff !important; flex: none; line-height: 1; }
+.dk-avatar.t0 { background: #5b6ee1; } .dk-avatar.t1 { background: #e0784a; } .dk-avatar.t2 { background: #19a68a; } .dk-avatar.t3 { background: #c99100; }
+.dk-avatar.t4 { background: #d45a8c; } .dk-avatar.t5 { background: #2f8f43; } .dk-avatar.t6 { background: #7a5ce0; } .dk-avatar.t7 { background: #d24b4b; }
+.dk-stack { display: flex; margin-top: 6px; } .dk-stack .dk-avatar { border: 2px solid var(--panel-solid); margin-right: -6px; }
+
+/* deltas + badges */
+.dk-delta { display: inline-flex; align-items: center; gap: 2px; font-size: 12px; font-weight: 600; padding: 2px 7px 2px 4px; border-radius: 99px; }
+.dk-delta.good { color: var(--good); background: var(--good-bg); } .dk-delta.bad { color: var(--bad); background: var(--bad-bg); }
+.dk-delta-l { font-size: 12px; color: var(--muted); margin-left: 6px; }
+.dk-badge { display: inline-block; font-size: 11.5px; font-weight: 600; padding: 2px 9px; border-radius: 99px; background: var(--chip); white-space: nowrap; }
+.dk-badge.good { color: var(--good); background: var(--good-bg); } .dk-badge.bad { color: var(--bad); background: var(--bad-bg); } .dk-badge.warn { color: var(--warn); background: var(--warn-bg); }
+.dk-badge.n0, .dk-badge.n6 { color: var(--s1); background: color-mix(in srgb, var(--s1) 13%, transparent); }
+.dk-badge.n1, .dk-badge.n7 { color: var(--s7); background: color-mix(in srgb, var(--s7) 13%, transparent); }
+.dk-badge.n2, .dk-badge.n5 { color: var(--s3); background: color-mix(in srgb, var(--s3) 14%, transparent); }
+.dk-badge.n3, .dk-badge.n4 { color: var(--s2); background: color-mix(in srgb, var(--s2) 13%, transparent); }
+
+/* card modifiers + icon chip tones */
+.dk-accent { background: var(--hero-bg); color: var(--hero-ink); border-color: transparent; --spark: #fff; }
+.dk-accent .dk-kpi-l, .dk-accent .dk-delta-l, .dk-accent .dk-card-h p, .dk-accent .dk-ghost { color: inherit; opacity: .82; }
+.dk-accent .dk-ichip { background: rgba(255, 255, 255, .2); color: inherit; }
+.dk-accent .dk-delta { background: rgba(255, 255, 255, .2); color: inherit; }
+.dk-accent .dk-bar-t, .dk-accent .dk-track { background: rgba(255,255,255,.22); stroke: rgba(255,255,255,.22); }
+.dk-accent .dk-bar-t i { background: #fff !important; }
+.dk-ichip.t0 { color: var(--s1); background: color-mix(in srgb, var(--s1) 12%, transparent); } .dk-ichip.t1 { color: var(--s2); background: color-mix(in srgb, var(--s2) 12%, transparent); }
+.dk-ichip.t2 { color: var(--s3); background: color-mix(in srgb, var(--s3) 12%, transparent); } .dk-ichip.t3 { color: var(--s4); background: color-mix(in srgb, var(--s4) 14%, transparent); }
+.dk-ichip.t4 { color: var(--s5); background: color-mix(in srgb, var(--s5) 12%, transparent); } .dk-ichip.t5 { color: var(--s6); background: color-mix(in srgb, var(--s6) 12%, transparent); }
+.dk-ichip.t6 { color: var(--s7); background: color-mix(in srgb, var(--s7) 12%, transparent); } .dk-ichip.t7 { color: var(--s8); background: color-mix(in srgb, var(--s8) 12%, transparent); }

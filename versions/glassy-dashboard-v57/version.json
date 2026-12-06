@@ -1,0 +1,12 @@
+{
+  "id": "glassy-dashboard-v57",
+  "order": 2,
+  "name": "Vista",
+  "category": "Personal workspace",
+  "style": "Spatial (visionOS-like) glass, big radii, bottom dock",
+  "bestFor": "Personal hubs and “my account” areas: profile, projects, calendar, inbox in one calm screen.",
+  "source": {
+    "name": "Glassy Dashboard v57",
+    "url": "https://codexrui.com/components/glassy-dashboard-v57"
+  }
+}

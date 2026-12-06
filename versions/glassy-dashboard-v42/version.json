@@ -1,0 +1,12 @@
+{
+  "id": "glassy-dashboard-v42",
+  "order": 3,
+  "name": "Lounge CRM",
+  "category": "CRM",
+  "style": "Frosted glass over warm interior gradient, KPI cards with graphs",
+  "bestFor": "Mid-size CRMs that need a premium look: real estate, hospitality sales, interior/design firms.",
+  "source": {
+    "name": "Glassy Dashboard v42",
+    "url": "https://codexrui.com/components/glassy-dashboard-v42"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "admin-dashboard-v25",
+  "order": 19,
+  "name": "Orbit",
+  "category": "CRM",
+  "style": "Spatial glass, bottom navigation, quota dial",
+  "bestFor": "Touch-friendly or tablet-first CRMs and sales apps; demos that need a futuristic feel.",
+  "source": {
+    "name": "Admin Dashboard v25",
+    "url": "https://codexrui.com/components/admin-dashboard-v25"
+  }
+}

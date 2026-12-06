@@ -1,0 +1,8 @@
+/* Component: chat. */
+.dk-chatw { display: flex; flex-direction: column; gap: 10px; height: 100%; }
+.dk-msgs { display: flex; flex-direction: column; gap: 8px; max-height: 260px; overflow-y: auto; flex: 1; }
+.dk-msg { align-self: flex-start; background: var(--chip); padding: 9px 12px; border-radius: 14px 14px 14px 4px; max-width: 85%; font-size: 13px; }
+.dk-msg.me { align-self: flex-end; background: var(--accent); color: var(--accent-ink); border-radius: 14px 14px 4px 14px; }
+.dk-sugg { display: flex; gap: 6px; flex-wrap: wrap; }
+.dk-chat-f { display: flex; gap: 8px; } .dk-chat-f input { flex: 1; height: 38px; border-radius: 99px; border: 1px solid var(--line); background: var(--chip); padding: 0 14px; font: inherit; color: var(--text); outline: none; }
+.dk-chat-f .dk-btn { width: 38px; padding: 0; border-radius: 50%; }

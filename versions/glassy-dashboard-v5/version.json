@@ -1,0 +1,12 @@
+{
+  "id": "glassy-dashboard-v5",
+  "order": 10,
+  "name": "Pane",
+  "category": "Personal workspace",
+  "style": "Classic light glass, sidebar, profile + projects + calendar + inbox",
+  "bestFor": "Simple personal admin pages, freelancer portals, team member home screens.",
+  "source": {
+    "name": "Glassy Dashboard v5",
+    "url": "https://codexrui.com/components/glassy-dashboard-v5"
+  }
+}

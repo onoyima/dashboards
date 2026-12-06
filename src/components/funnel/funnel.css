@@ -1,0 +1,6 @@
+/* Component: funnel. */
+.dk-funnel { display: grid; gap: 10px; }
+.dk-fun-row { display: grid; grid-template-columns: 100px 1fr 70px 40px; align-items: center; gap: 10px; font-size: 13px; }
+.dk-fun-l { color: var(--muted); } .dk-fun-row em { font-style: normal; color: var(--muted); font-size: 12px; text-align: right; }
+.dk-fun-bar { height: 26px; display: flex; justify-content: center; } .dk-fun-bar i { background: var(--accent); border-radius: 6px; height: 100%; display: block; }
+.dk-fun-row b { text-align: right; }

@@ -1,0 +1,12 @@
+{
+  "id": "dashboard-v28",
+  "order": 26,
+  "name": "Lender",
+  "category": "Lending / fintech CRM",
+  "style": "Clean with deep navy sidebar, portfolio donut, deal flow",
+  "bestFor": "Lending, investment and brokerage back-offices: loan books, portfolios, deal flow.",
+  "source": {
+    "name": "Dashboard v28",
+    "url": "https://codexrui.com/components/dashboard-v28"
+  }
+}

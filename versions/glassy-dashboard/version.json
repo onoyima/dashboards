@@ -1,0 +1,12 @@
+{
+  "id": "glassy-dashboard",
+  "order": 14,
+  "name": "Neon Study",
+  "category": "Student / education",
+  "style": "Dark neon glass, schedule + assignments",
+  "bestFor": "Student portals and course platforms: schedules, assignments, upgrade prompts.",
+  "source": {
+    "name": "Glassy Dashboard",
+    "url": "https://codexrui.com/components/glassy-dashboard"
+  }
+}

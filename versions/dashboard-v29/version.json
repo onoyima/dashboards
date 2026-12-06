@@ -1,0 +1,12 @@
+{
+  "id": "dashboard-v29",
+  "order": 25,
+  "name": "Quota",
+  "category": "Sales team",
+  "style": "Soft warm light, quarter target hero, leaderboard",
+  "bestFor": "Sales team homepages: rep dashboards, SDR tools, daily selling cockpits.",
+  "source": {
+    "name": "Dashboard v29",
+    "url": "https://codexrui.com/components/dashboard-v29"
+  }
+}

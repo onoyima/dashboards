@@ -1,0 +1,30 @@
+/* Density options and breakpoints. Loaded after components so it can override them. */
+/* ---------------------------------------------------------------- density */
+.dk-root[data-density="compact"] { --gap: 12px; font-size: 13px; }
+.dk-root[data-density="compact"] .dk-card { padding: 14px; }
+.dk-root[data-density="roomy"] { --gap: 22px; }
+.dk-root[data-density="roomy"] .dk-card { padding: 24px; }
+
+/* ---------------------------------------------------------------- responsive */
+@media (max-width: 1180px) {
+  .dk-card { grid-column: span max(6, var(--span)); }
+  .dk-card[style*="--span:12"] { grid-column: span 12; }
+}
+@media (max-width: 860px) {
+  .dk-app, .dk-root[data-nav] .dk-app { grid-template-columns: minmax(0, 1fr); }
+  .dk-main { padding: 16px 14px 110px; }
+  .dk-card { grid-column: span 12 !important; }
+  .dk-root .dk-nav { position: fixed !important; left: 50% !important; right: auto; bottom: 12px !important; top: auto !important; transform: translateX(-50%); height: auto !important; width: auto !important; margin: 0 !important; flex-direction: row !important; padding: 6px !important; border-radius: 99px !important; border: 1px solid var(--panel-border); box-shadow: 0 10px 40px rgba(0, 0, 0, .2); z-index: 40; max-width: calc(100vw - 20px); background: var(--panel-solid) !important; }
+  .dk-root .dk-nav .dk-brand, .dk-root .dk-nav .dk-nav-end, .dk-root .dk-nav .dk-nav-g { display: none !important; }
+  .dk-root .dk-nav-list { flex-direction: row !important; overflow-x: auto; flex-wrap: nowrap !important; }
+  .dk-root .dk-nav-i { width: 46px !important; height: 46px !important; padding: 0 !important; justify-content: center; flex: none; }
+  .dk-root .dk-nav-i > span { display: none !important; } .dk-root .dk-nav-i .dk-ico { display: block !important; }
+  .dk-root[data-nav="topbar"] .dk-head { margin: -16px -14px 16px; padding: 12px 14px; }
+  .dk-search { min-width: 0; } .dk-search span, .dk-head-user div { display: none; }
+  .dk-hero-art { display: none; }
+  .dk-fun-row { grid-template-columns: 80px 1fr 60px; } .dk-fun-row em { display: none; }
+  .dk-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .dk-pill { right: 12px; bottom: 84px; }
+  .dk-toast.on, .dk-root[data-nav="bottom"] .dk-toast.on { transform: translate(-50%, -72px); max-width: 92vw; }
+}
+@media (prefers-reduced-motion: reduce) { .dk-root * { animation: none !important; transition: none !important; } }

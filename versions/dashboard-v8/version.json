@@ -1,0 +1,12 @@
+{
+  "id": "dashboard-v8",
+  "order": 48,
+  "name": "Pulse Health",
+  "category": "Health & wellness",
+  "style": "Soft warm, rose accent, habit grid",
+  "bestFor": "Health trackers: activity, steps, sleep, habits; wellness and care apps.",
+  "source": {
+    "name": "Dashboard v8",
+    "url": "https://codexrui.com/components/dashboard-v8"
+  }
+}

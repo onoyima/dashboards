@@ -1,0 +1,12 @@
+{
+  "id": "glassy-crm-dashboard",
+  "order": 7,
+  "name": "Obsidian Sales",
+  "category": "Sales analytics",
+  "style": "Dark glass, monthly bars, category donut",
+  "bestFor": "Compact dark sales overviews: revenue, orders, customers, category split.",
+  "source": {
+    "name": "Glassy CRM Dashboard",
+    "url": "https://codexrui.com/components/glassy-crm-dashboard"
+  }
+}

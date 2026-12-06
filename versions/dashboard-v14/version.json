@@ -1,0 +1,12 @@
+{
+  "id": "dashboard-v14",
+  "order": 43,
+  "name": "Vault",
+  "category": "Business banking",
+  "style": "Clean light navy, limits and activity table",
+  "bestFor": "Business banking and spend management: balances, transfers, spending limits, activity.",
+  "source": {
+    "name": "Dashboard v14",
+    "url": "https://codexrui.com/components/dashboard-v14"
+  }
+}

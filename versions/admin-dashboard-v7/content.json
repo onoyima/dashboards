@@ -1,0 +1,960 @@
+{
+  "$schema": "../../docs/content.schema.json",
+  "version": "admin-dashboard-v7",
+  "locale": "en-US",
+  "currency": "USD",
+  "notifications": [
+    {
+      "title": "New deal assigned to you",
+      "time": "2 min ago",
+      "from": "Priya Raman"
+    },
+    {
+      "title": "Invoice INV-2043 is overdue",
+      "time": "1 h ago",
+      "from": "Billing"
+    },
+    {
+      "title": "Noah Fischer mentioned you",
+      "time": "3 h ago",
+      "from": "Noah Fischer"
+    }
+  ],
+  "brand": {
+    "name": "Shopfront"
+  },
+  "user": {
+    "name": "Rosa Vidal",
+    "role": "Store admin"
+  },
+  "theme": {
+    "preset": "clean",
+    "accent": "#1c7ed6",
+    "accent2": "#4dabf7"
+  },
+  "layout": {
+    "nav": "sidebar"
+  },
+  "features": {
+    "commandPalette": true
+  },
+  "pages": [
+    {
+      "id": "dashboard",
+      "title": "Dashboard",
+      "icon": "home",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Revenue",
+          "value": 128400,
+          "format": "currency",
+          "icon": "wallet",
+          "delta": 7.8,
+          "trend": [
+            27,
+            31,
+            30,
+            27,
+            31,
+            36,
+            39,
+            39,
+            46,
+            40
+          ]
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Orders",
+          "value": 2140,
+          "icon": "cart",
+          "delta": 5.2,
+          "trend": [
+            28,
+            38,
+            37,
+            32,
+            29,
+            27,
+            38,
+            44,
+            41,
+            47
+          ]
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Products sold",
+          "value": 5320,
+          "icon": "box",
+          "delta": 3.6,
+          "trend": [
+            29,
+            35,
+            33,
+            29,
+            28,
+            34,
+            36,
+            40,
+            44,
+            44
+          ]
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Returns",
+          "value": 1.8,
+          "format": "percent",
+          "icon": "undo",
+          "delta": -0.2,
+          "invert": true
+        },
+        {
+          "type": "line",
+          "span": 8,
+          "title": "Revenue",
+          "labels": [
+            "Jan",
+            "Feb",
+            "Mar",
+            "Apr",
+            "May",
+            "Jun",
+            "Jul",
+            "Aug",
+            "Sep",
+            "Oct",
+            "Nov",
+            "Dec"
+          ],
+          "series": [
+            {
+              "name": "Revenue",
+              "data": [
+                99000,
+                118000,
+                105000,
+                93000,
+                99000,
+                110000,
+                112000,
+                131000,
+                136000,
+                125000,
+                124000,
+                118000
+              ]
+            }
+          ],
+          "format": "currency"
+        },
+        {
+          "type": "gauge",
+          "span": 4,
+          "title": "Monthly target",
+          "value": 86,
+          "format": "percent",
+          "caption": "$128k of $150k",
+          "items": [
+            {
+              "label": "Today",
+              "value": 4820,
+              "format": "currency"
+            },
+            {
+              "label": "Left",
+              "value": 21600,
+              "format": "currency"
+            }
+          ]
+        },
+        {
+          "type": "bar",
+          "span": 5,
+          "title": "Product stats",
+          "labels": [
+            "Apparel",
+            "Kitchen",
+            "Bags",
+            "Home",
+            "Footwear",
+            "Other"
+          ],
+          "series": [
+            {
+              "name": "Units",
+              "data": [
+                1820,
+                1410,
+                960,
+                770,
+                540,
+                210
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "span": 7,
+          "title": "Recent orders",
+          "columns": [
+            {
+              "key": "id",
+              "label": "Order",
+              "type": "mono"
+            },
+            {
+              "key": "customer",
+              "label": "Customer",
+              "type": "person"
+            },
+            {
+              "key": "product",
+              "label": "Product"
+            },
+            {
+              "key": "date",
+              "label": "Date"
+            },
+            {
+              "key": "status",
+              "label": "Status",
+              "type": "badge"
+            },
+            {
+              "key": "total",
+              "label": "Total",
+              "type": "money"
+            }
+          ],
+          "rows": [
+            {
+              "id": "#10482",
+              "customer": "Hana Sato",
+              "product": "Linen overshirt",
+              "date": "Dec 07",
+              "total": 128,
+              "status": "Processing"
+            },
+            {
+              "id": "#10489",
+              "customer": "Noah Fischer",
+              "product": "Ceramic pour-over",
+              "date": "Dec 07",
+              "total": 46,
+              "status": "Delivered"
+            },
+            {
+              "id": "#10496",
+              "customer": "Amara Diallo",
+              "product": "Trail runner 2",
+              "date": "Dec 06",
+              "total": 189,
+              "status": "Pending"
+            },
+            {
+              "id": "#10503",
+              "customer": "Ivan Petrov",
+              "product": "Wool beanie",
+              "date": "Dec 06",
+              "total": 32,
+              "status": "Delivered"
+            },
+            {
+              "id": "#10510",
+              "customer": "Sofia Marin",
+              "product": "Desk lamp mini",
+              "date": "Dec 05",
+              "total": 74,
+              "status": "Refunded"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "orders",
+      "title": "Orders",
+      "icon": "cart",
+      "widgets": [
+        {
+          "type": "stats",
+          "span": 12,
+          "items": [
+            {
+              "label": "New",
+              "value": 48,
+              "icon": "plus"
+            },
+            {
+              "label": "Processing",
+              "value": 23,
+              "icon": "clock"
+            },
+            {
+              "label": "Shipped",
+              "value": 112,
+              "icon": "truck"
+            },
+            {
+              "label": "Refunds",
+              "value": 3,
+              "icon": "undo"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "span": 12,
+          "title": "All orders",
+          "columns": [
+            {
+              "key": "id",
+              "label": "Order",
+              "type": "mono"
+            },
+            {
+              "key": "customer",
+              "label": "Customer",
+              "type": "person"
+            },
+            {
+              "key": "product",
+              "label": "Product"
+            },
+            {
+              "key": "date",
+              "label": "Date"
+            },
+            {
+              "key": "status",
+              "label": "Status",
+              "type": "badge"
+            },
+            {
+              "key": "total",
+              "label": "Total",
+              "type": "money"
+            }
+          ],
+          "rows": [
+            {
+              "id": "#10482",
+              "customer": "Hana Sato",
+              "product": "Linen overshirt",
+              "date": "Dec 07",
+              "total": 128,
+              "status": "Processing"
+            },
+            {
+              "id": "#10489",
+              "customer": "Noah Fischer",
+              "product": "Ceramic pour-over",
+              "date": "Dec 07",
+              "total": 46,
+              "status": "Delivered"
+            },
+            {
+              "id": "#10496",
+              "customer": "Amara Diallo",
+              "product": "Trail runner 2",
+              "date": "Dec 06",
+              "total": 189,
+              "status": "Pending"
+            },
+            {
+              "id": "#10503",
+              "customer": "Ivan Petrov",
+              "product": "Wool beanie",
+              "date": "Dec 06",
+              "total": 32,
+              "status": "Delivered"
+            },
+            {
+              "id": "#10510",
+              "customer": "Sofia Marin",
+              "product": "Desk lamp mini",
+              "date": "Dec 05",
+              "total": 74,
+              "status": "Refunded"
+            },
+            {
+              "id": "#10517",
+              "customer": "Ethan Clarke",
+              "product": "Canvas tote",
+              "date": "Dec 05",
+              "total": 28,
+              "status": "Delivered"
+            },
+            {
+              "id": "#10524",
+              "customer": "Zara Haddad",
+              "product": "Bamboo cutlery set",
+              "date": "Dec 04",
+              "total": 22,
+              "status": "Processing"
+            },
+            {
+              "id": "#10531",
+              "customer": "Kenji Mori",
+              "product": "Weekender bag",
+              "date": "Dec 04",
+              "total": 240,
+              "status": "Cancelled"
+            },
+            {
+              "id": "#10538",
+              "customer": "Lucia Romano",
+              "product": "Glass water bottle",
+              "date": "Dec 07",
+              "total": 128,
+              "status": "Processing"
+            },
+            {
+              "id": "#10545",
+              "customer": "Omar Haidari",
+              "product": "Merino socks (3)",
+              "date": "Dec 07",
+              "total": 46,
+              "status": "Delivered"
+            }
+          ],
+          "searchable": true
+        }
+      ],
+      "subtitle": "Track fulfilment",
+      "badge": "12"
+    },
+    {
+      "id": "products",
+      "title": "Products",
+      "icon": "box",
+      "widgets": [
+        {
+          "type": "table",
+          "span": 12,
+          "title": "Catalog",
+          "columns": [
+            {
+              "key": "name",
+              "label": "Product",
+              "type": "strong"
+            },
+            {
+              "key": "sku",
+              "label": "SKU",
+              "type": "mono"
+            },
+            {
+              "key": "category",
+              "label": "Category"
+            },
+            {
+              "key": "stock",
+              "label": "Stock",
+              "type": "number"
+            },
+            {
+              "key": "status",
+              "label": "Status",
+              "type": "badge"
+            },
+            {
+              "key": "price",
+              "label": "Price",
+              "type": "money"
+            }
+          ],
+          "rows": [
+            {
+              "name": "Linen overshirt",
+              "sku": "SKU-3100",
+              "category": "Apparel",
+              "stock": 124,
+              "price": 68,
+              "status": "In stock"
+            },
+            {
+              "name": "Ceramic pour-over",
+              "sku": "SKU-3113",
+              "category": "Kitchen",
+              "stock": 18,
+              "price": 42,
+              "status": "Low stock"
+            },
+            {
+              "name": "Trail runner 2",
+              "sku": "SKU-3126",
+              "category": "Footwear",
+              "stock": 0,
+              "price": 129,
+              "status": "Out of stock"
+            },
+            {
+              "name": "Wool beanie",
+              "sku": "SKU-3139",
+              "category": "Apparel",
+              "stock": 342,
+              "price": 24,
+              "status": "In stock"
+            },
+            {
+              "name": "Desk lamp mini",
+              "sku": "SKU-3152",
+              "category": "Home",
+              "stock": 57,
+              "price": 59,
+              "status": "In stock"
+            },
+            {
+              "name": "Canvas tote",
+              "sku": "SKU-3165",
+              "category": "Bags",
+              "stock": 9,
+              "price": 19,
+              "status": "Low stock"
+            },
+            {
+              "name": "Bamboo cutlery set",
+              "sku": "SKU-3178",
+              "category": "Kitchen",
+              "stock": 210,
+              "price": 16,
+              "status": "In stock"
+            },
+            {
+              "name": "Weekender bag",
+              "sku": "SKU-3191",
+              "category": "Bags",
+              "stock": 33,
+              "price": 148,
+              "status": "In stock"
+            },
+            {
+              "name": "Glass water bottle",
+              "sku": "SKU-3204",
+              "category": "Apparel",
+              "stock": 124,
+              "price": 68,
+              "status": "In stock"
+            },
+            {
+              "name": "Merino socks (3)",
+              "sku": "SKU-3217",
+              "category": "Kitchen",
+              "stock": 18,
+              "price": 42,
+              "status": "Low stock"
+            }
+          ],
+          "searchable": true
+        }
+      ],
+      "subtitle": "10 products",
+      "actions": [
+        {
+          "label": "Add product"
+        }
+      ]
+    },
+    {
+      "id": "contacts",
+      "title": "Customers",
+      "icon": "users",
+      "widgets": [
+        {
+          "type": "table",
+          "span": 12,
+          "title": "Customers",
+          "columns": [
+            {
+              "key": "name",
+              "label": "Name",
+              "type": "person"
+            },
+            {
+              "key": "company",
+              "label": "Company"
+            },
+            {
+              "key": "email",
+              "label": "Email"
+            },
+            {
+              "key": "status",
+              "label": "Status",
+              "type": "badge"
+            },
+            {
+              "key": "last",
+              "label": "Last touch"
+            },
+            {
+              "key": "value",
+              "label": "Lifetime value",
+              "type": "money"
+            }
+          ],
+          "rows": [
+            {
+              "name": "Maya Okafor",
+              "company": "Brightline Labs",
+              "email": "maya.okafor@example.com",
+              "status": "Active",
+              "value": 24000,
+              "last": "2h ago"
+            },
+            {
+              "name": "Leo Brandt",
+              "company": "Kestrel Foods",
+              "email": "leo.brandt@example.com",
+              "status": "Lead",
+              "value": 8000,
+              "last": "Yesterday"
+            },
+            {
+              "name": "Priya Raman",
+              "company": "Halden Group",
+              "email": "priya.raman@example.com",
+              "status": "Active",
+              "value": 52000,
+              "last": "3d ago"
+            },
+            {
+              "name": "Tomás Ruiz",
+              "company": "Northpeak Media",
+              "email": "tom.s.ruiz@example.com",
+              "status": "Away",
+              "value": 3100,
+              "last": "Today"
+            },
+            {
+              "name": "Hana Sato",
+              "company": "Verde Logistics",
+              "email": "hana.sato@example.com",
+              "status": "Lead",
+              "value": 12800,
+              "last": "1w ago"
+            },
+            {
+              "name": "Noah Fischer",
+              "company": "Quillstone",
+              "email": "noah.fischer@example.com",
+              "status": "Active",
+              "value": 41000,
+              "last": "Today"
+            },
+            {
+              "name": "Amara Diallo",
+              "company": "Atlas Dental",
+              "email": "amara.diallo@example.com",
+              "status": "Churned",
+              "value": 0,
+              "last": "2mo ago"
+            },
+            {
+              "name": "Ivan Petrov",
+              "company": "Bluefin Studio",
+              "email": "ivan.petrov@example.com",
+              "status": "Active",
+              "value": 18500,
+              "last": "4d ago"
+            },
+            {
+              "name": "Sofia Marin",
+              "company": "Cobalt Energy",
+              "email": "sofia.marin@example.com",
+              "status": "Active",
+              "value": 24000,
+              "last": "2h ago"
+            },
+            {
+              "name": "Ethan Clarke",
+              "company": "Marigold Retail",
+              "email": "ethan.clarke@example.com",
+              "status": "Lead",
+              "value": 8000,
+              "last": "Yesterday"
+            }
+          ],
+          "searchable": true
+        }
+      ],
+      "subtitle": "10 people · 8 companies",
+      "actions": [
+        {
+          "label": "Add contact"
+        },
+        {
+          "label": "Import CSV",
+          "icon": "download"
+        }
+      ]
+    },
+    {
+      "id": "reports",
+      "title": "Reports",
+      "icon": "chart",
+      "widgets": [
+        {
+          "type": "bar",
+          "span": 8,
+          "title": "Revenue by quarter",
+          "labels": [
+            "Q1",
+            "Q2",
+            "Q3",
+            "Q4"
+          ],
+          "series": [
+            {
+              "name": "2025",
+              "data": [
+                182000,
+                204000,
+                221000,
+                248000
+              ]
+            },
+            {
+              "name": "2026",
+              "data": [
+                210000,
+                236000,
+                262000,
+                301000
+              ]
+            }
+          ],
+          "format": "currency"
+        },
+        {
+          "type": "donut",
+          "span": 4,
+          "title": "Revenue by region",
+          "items": [
+            {
+              "label": "North America",
+              "value": 48
+            },
+            {
+              "label": "Europe",
+              "value": 31
+            },
+            {
+              "label": "Asia Pacific",
+              "value": 15
+            },
+            {
+              "label": "Other",
+              "value": 6
+            }
+          ],
+          "format": "percent",
+          "center": {
+            "label": "Share",
+            "value": 100
+          }
+        },
+        {
+          "type": "heatmap",
+          "span": 12,
+          "title": "Activity by hour",
+          "rows": [
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri",
+            "Sat",
+            "Sun"
+          ],
+          "cols": [
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18"
+          ],
+          "values": [
+            [
+              18,
+              19,
+              27,
+              28,
+              25,
+              21,
+              23,
+              16,
+              13,
+              9,
+              11
+            ],
+            [
+              18,
+              24,
+              26,
+              32,
+              30,
+              23,
+              16,
+              17,
+              12,
+              12,
+              7
+            ],
+            [
+              18,
+              20,
+              23,
+              30,
+              29,
+              20,
+              18,
+              15,
+              10,
+              7,
+              12
+            ],
+            [
+              15,
+              24,
+              27,
+              29,
+              23,
+              25,
+              19,
+              11,
+              12,
+              9,
+              7
+            ],
+            [
+              16,
+              23,
+              24,
+              24,
+              24,
+              26,
+              21,
+              11,
+              13,
+              6,
+              9
+            ],
+            [
+              8,
+              9,
+              7,
+              12,
+              9,
+              10,
+              5,
+              10,
+              6,
+              8,
+              2
+            ],
+            [
+              6,
+              11,
+              12,
+              15,
+              10,
+              10,
+              7,
+              7,
+              5,
+              2,
+              4
+            ]
+          ],
+          "legend": [
+            "Fewer",
+            "More"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "settings",
+      "title": "Settings",
+      "icon": "settings",
+      "widgets": [
+        {
+          "type": "settings",
+          "span": 7,
+          "title": "Workspace",
+          "fields": [
+            {
+              "label": "Workspace name",
+              "type": "text",
+              "value": "My workspace"
+            },
+            {
+              "label": "Currency",
+              "type": "select",
+              "options": [
+                "USD",
+                "EUR",
+                "GBP",
+                "NGN"
+              ],
+              "value": "USD"
+            },
+            {
+              "label": "Email digests",
+              "help": "Weekly summary every Monday",
+              "type": "toggle",
+              "value": true
+            },
+            {
+              "label": "Two-factor sign-in",
+              "type": "toggle",
+              "value": true
+            },
+            {
+              "label": "Compact tables",
+              "type": "toggle",
+              "value": false
+            }
+          ],
+          "save": "Save changes"
+        },
+        {
+          "type": "profile",
+          "span": 5,
+          "name": "Maya Okafor",
+          "role": "Owner",
+          "stats": [
+            {
+              "label": "Projects",
+              "value": 12
+            },
+            {
+              "label": "Clients",
+              "value": 48
+            },
+            {
+              "label": "Years",
+              "value": 4
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+# Dashboard Kit
+
+53 ready-made frontend dashboard **versions**, built from 26 reusable components and 11 themes. Every version is driven by a CMS-style `content.json`, so you pick a version per project and tell your coding agent to use it.
+
+The layouts are original recreations inspired by the dashboard catalogue at codexrui.com/components (one version per dashboard listed there as of December 2026). All code, names, copy and sample data are original and brand-neutral; no assets were copied.
+
+## Quick start
+
+```bash
+npm run dev        # builds, then serves the kit at http://localhost:3000
+npm run build      # after editing src/ or any content.json
+```
+
+Open `index.html` (the gallery) to browse every version live, switch desktop/tablet/phone, and copy the agent prompt. Each `versions/<id>/standalone.html` also opens straight from disk.
+
+## Telling an agent which version to use
+
+> Use dashboard version `dashboard-v64` from the dashboard kit for this project.
+
+The agent follows [`AGENTS.md`](AGENTS.md): copy `dist/` and `versions/dashboard-v64/content.json`, keep the look, and replace the sample data with the project's real content using [`docs/SCHEMA.md`](docs/SCHEMA.md).
+
+## Folder structure
+
+```
+dashboard-kit/
+├── index.html                    gallery of every version (generated)
+├── AGENTS.md                     step-by-step instructions for coding agents
+├── package.json                  npm run build / dev / seed
+│
+├── src/                          SOURCE: edit here
+│   ├── core/                     registry.js · utils.js · tooltip.js · charts.js
+│   ├── icons/                    icons.js
+│   ├── shell/                    app-shell.js · theme.js · command-palette.js · boot.js
+│   ├── components/               one folder per reusable widget
+│   │   ├── kpi/                  kpi.js · kpi.css · README.md
+│   │   ├── kanban/               kanban.js · kanban.css · README.md
+│   │   └── …                     26 in total (see docs/COMPONENTS.md)
+│   └── styles/
+│       ├── tokens.css            all design tokens (CSS variables)
+│       ├── base.css · layout.css · ui.css · charts.css · overlays.css · responsive.css
+│       └── themes/               clean · midnight · glass (+ glass-dark) · spatial · clay · skeuo · sketch · soft · mono · neon
+│
+├── dist/                         BUILT: dashboard-kit.js + dashboard-kit.css (what apps load)
+│
+├── versions/                     one folder per dashboard version
+│   ├── index.json                machine-readable list of all versions
+│   └── <id>/
+│       ├── content.json          ← the CMS input: brand, theme, nav, pages, widgets, data
+│       ├── version.json          name, category, best-for, source reference
+│       ├── README.md             what's inside: theme, pages, components used
+│       ├── index.html            served entry (loads ../../dist)
+│       └── standalone.html       single offline file
+│
+├── docs/                         SCHEMA.md · content.schema.json · COMPONENTS.md · THEMES.md
+└── scripts/                      build.mjs · component-meta.mjs · seed/ (starter content) · templates/
+```
+
+### Where to change what
+
+| I want to… | Edit |
+|---|---|
+| Change a dashboard's text, data, pages or colours | `versions/<id>/content.json` |
+| Change how a widget looks or behaves everywhere | `src/components/<name>/` |
+| Change a theme | `src/styles/themes/<name>.css` |
+| Change the navigation or header shell | `src/shell/app-shell.js`, `src/styles/layout.css` |
+| Add a new widget | a new folder in `src/components/` (see `docs/COMPONENTS.md`) |
+| Add a new version | a new folder in `versions/` with `content.json` and `version.json` |
+
+Then run `npm run build`.
+
+## Connecting a CMS
+
+Serve the same JSON shape from Sanity, Strapi, Contentful, Supabase or your own API, then either point `<div data-dashboard="https://…">` at it or call `DashboardKit.mount(element, json)`.
+
+## Version index
+
+Each version id matches the dashboard name on the inspiration site, so "Glassy Dashboard v58" there is `glassy-dashboard-v58` here.
+
+### CRM & sales (15)
+
+| Version | Name | Look | Best for |
+|---|---|---|---|
+| [`glassy-dashboard-v58`](versions/glassy-dashboard-v58/) | Aurora CRM | Light frosted glass, floating dock, live dialer, ⌘K, undo | Full-featured CRMs where reps live in the app all day: pipeline, deal rooms, calling, tasks. |
+| [`glassy-dashboard-v42`](versions/glassy-dashboard-v42/) | Lounge CRM | Frosted glass over warm interior gradient, KPI cards with graphs | Mid-size CRMs that need a premium look: real estate, hospitality sales, interior/design firms. |
+| [`glassy-dashboard-v31`](versions/glassy-dashboard-v31/) | Tide CRM | Liquid glass, teal accent, call desk + quotes | Inside-sales and call-centre CRMs: dialer-first workflows, leads queues, quoting. |
+| [`glassy-dashboard-v8`](versions/glassy-dashboard-v8/) | Arc Spatial | Spatial glass with curved panels, campaigns focus | Marketing + sales hubs: deals, campaigns, top contacts and messages; immersive demos. |
+| [`glassy-dashboard-v4`](versions/glassy-dashboard-v4/) | Velocity | Dark glass, funnel + deal velocity | Revenue operations views: deal velocity, funnel conversion, tasks and calendar. |
+| [`dashboard-v64`](versions/dashboard-v64/) | Prism | Clean light, colour-coded stat tiles, 4 switchable palettes | Products that mix money movement and a sales pipeline: agencies, B2B SaaS back-offices, small-business finance + CRM in one app. |
+| [`skeuomorphism-crm-dashboard`](versions/skeuomorphism-crm-dashboard/) | Ledgerhouse | Skeuomorphic: leather sidebar, aluminium toolbar, paper cards, analog gauge, cork board | CRMs with personality: boutique firms, law/accounting offices, anything that should feel tactile and classic. |
+| [`admin-dashboard-v25`](versions/admin-dashboard-v25/) | Orbit | Spatial glass, bottom navigation, quota dial | Touch-friendly or tablet-first CRMs and sales apps; demos that need a futuristic feel. |
+| [`dashboard-v40`](versions/dashboard-v40/) | Closer | Clean light, green accent, won vs lost focus | Classic B2B sales CRMs with 10+ modules: deals, contacts, companies, quotes, activities. |
+| [`dashboard-v29`](versions/dashboard-v29/) | Quota | Soft warm light, quarter target hero, leaderboard | Sales team homepages: rep dashboards, SDR tools, daily selling cockpits. |
+| [`dashboard-v26`](versions/dashboard-v26/) | Daybook | Light with lavender accent, plans-first layout | Personal CRMs and day planners for freelancers, consultants and account managers. |
+| [`dashboard-v20`](versions/dashboard-v20/) | Puffy CRM | Claymorphism: pastel, puffy shadows, illustrated hero | Friendly CRMs for small businesses, education or consumer-facing teams. |
+| [`admin-dashboard-v2`](versions/admin-dashboard-v2/) | Commission | Mono dark with lime accent, animated stats, team tiles | Commission and incentive tracking: affiliate programs, agency payouts, broker teams. |
+| [`crm-dashboard-v2`](versions/crm-dashboard-v2/) | Contactly | Clean light, staggered entrance, module tabs on top | Straightforward CRMs: deals, contacts, companies, tasks, reports. |
+| [`dashboard-v16`](versions/dashboard-v16/) | Globe CRM | Clean light, region breakdown, targets | International sales CRMs: customers by country, deal stats, targets, recent deals. |
+
+### Finance & banking (11)
+
+| Version | Name | Look | Best for |
+|---|---|---|---|
+| [`glassy-dashboard-v2`](versions/glassy-dashboard-v2/) | Mint Wallet | Dark glass, card-first, ⌘K palette | Banking and wallet apps: balances, transfers, spending, recent activity. |
+| [`dashboard-v28`](versions/dashboard-v28/) | Lender | Clean with deep navy sidebar, portfolio donut, deal flow | Lending, investment and brokerage back-offices: loan books, portfolios, deal flow. |
+| [`dashboard-v21`](versions/dashboard-v21/) | Ledger Lite | Mono editorial black & white, dot-style expenses | Minimal finance trackers: expenses, balances, income sources, monthly report. |
+| [`ai-admin-dashboard`](versions/ai-admin-dashboard/) | Copilot Finance | Midnight dark, assistant panel, insight cards | Finance apps with an AI helper: balance, earnings, transfers and generated insights. |
+| [`ai-dashboard-v2`](versions/ai-dashboard-v2/) | Piggy | Clay pastel green, savings goals, assistant | Consumer money apps: balances, income vs expenses, savings goals, friendly AI tips. |
+| [`dashboard-v14`](versions/dashboard-v14/) | Vault | Clean light navy, limits and activity table | Business banking and spend management: balances, transfers, spending limits, activity. |
+| [`dashboard-v12`](versions/dashboard-v12/) | Pocket Bank | Glass dark violet, card + engagement chart | Mobile-style banking dashboards: card, engagement, payment history, goals. |
+| [`dashboard-v11`](versions/dashboard-v11/) | Curve | Clean light teal, smooth statistics curve | Savings-focused finance apps: statistics curve, savings, goals, transactions. |
+| [`dashboard-v5`](versions/dashboard-v5/) | Smart Spend | Clean light orange, spending wheel, tips | Budgeting apps: transactions, spending wheel, transfers, budgets, tips. |
+| [`dashboard-v2`](versions/dashboard-v2/) | Insight | Midnight dark, animated stat chips | Fintech analytics: income, active users, transactions; investor-style overviews. |
+| [`dashboard-v1`](versions/dashboard-v1/) | First Light | Clean light indigo, money flow + goals | Starter personal-finance dashboards: balance, income, expenses, money flow, saving goals. |
+
+### E-commerce (4)
+
+| Version | Name | Look | Best for |
+|---|---|---|---|
+| [`glassy-dashboard-v7`](versions/glassy-dashboard-v7/) | Crystal Store | Light glass with mint accent, category donut | Simple store dashboards: sales, orders, customers and category breakdown. |
+| [`admin-dashboard-v20`](versions/admin-dashboard-v20/) | Doodle Shop | Hand-drawn sketch: wobbly borders, marker font, rough charts | Friendly, playful store admins; creative brands, indie shops, kids/education commerce. |
+| [`admin-dashboard-v15`](versions/admin-dashboard-v15/) | Console | Midnight dark console, channel breakdowns, approvals | Multi-channel commerce ops: marketplaces, DTC brands with retail + online, fulfilment teams. |
+| [`admin-dashboard-v7`](versions/admin-dashboard-v7/) | Shopfront | Clean light, blue accent, target gauge | Standard online store admins: revenue, target tracking, product stats, recent orders. |
+
+### Analytics (4)
+
+| Version | Name | Look | Best for |
+|---|---|---|---|
+| [`glassy-dashboard-v24`](versions/glassy-dashboard-v24/) | Lens | Dock sidebar, rolling counters, glass panels over a deep blurred scene | Showcase analytics for any product: landing-page demos, investor dashboards, status overviews. |
+| [`glassy-crm-dashboard`](versions/glassy-crm-dashboard/) | Obsidian Sales | Dark glass, monthly bars, category donut | Compact dark sales overviews: revenue, orders, customers, category split. |
+| [`glassy-analytics-dashboard`](versions/glassy-analytics-dashboard/) | Arcade Analytics | Neon dark, banner tiles, release gallery | Content and channel analytics: game studios, streamers, creators, media catalogs. |
+| [`dashboard-v55`](versions/dashboard-v55/) | Atlas | Light, chart-dense, top tab navigation | Reporting-heavy apps with many charts: exec dashboards, analytics portals, KPI reviews. |
+
+### Teams, agencies & operations (14)
+
+| Version | Name | Look | Best for |
+|---|---|---|---|
+| [`glassy-dashboard-v57`](versions/glassy-dashboard-v57/) | Vista | Spatial (visionOS-like) glass, big radii, bottom dock | Personal hubs and “my account” areas: profile, projects, calendar, inbox in one calm screen. |
+| [`glassy-dashboard-v30`](versions/glassy-dashboard-v30/) | Halo Admin | Glass, sidebar with groups, 12 screens | Business admins that blend store and sales: orders, products, deals, inbox, invoices. |
+| [`glassy-dashboard-v5`](versions/glassy-dashboard-v5/) | Pane | Classic light glass, sidebar, profile + projects + calendar + inbox | Simple personal admin pages, freelancer portals, team member home screens. |
+| [`dashboard-v63`](versions/dashboard-v63/) | Merlot | Burgundy glass, floating dock, rolling counters, timer pill | Studios and agencies tracking projects, clients, invoices and billable time in one place. |
+| [`dashboard-v62`](versions/dashboard-v62/) | Workbench | Clean light with amber accent, comparison KPIs | Service businesses: repair shops, maintenance teams, equipment rental, anything with jobs plus sales. |
+| [`dashboard-v60`](versions/dashboard-v60/) | Nimbus | Glass panels, icon dock, rolling counters, ⌘K | Big multi-module apps (16+ screens) such as ERPs, internal tools or all-in-one SaaS. |
+| [`dashboard-v22`](versions/dashboard-v22/) | Crew | Clean light, coral accent, team-first | Team and HR spaces: members, hours, stats, training videos, notifications. |
+| [`3d-dashboard`](versions/3d-dashboard/) | Isometric Office | CSS isometric office scene + dashboard panels | Gamified or showcase dashboards: virtual offices, team presence, demo-day wow factor. |
+| [`admin-dashboard-v5`](versions/admin-dashboard-v5/) | Studio Desk | Clean with violet accent, team spotlight + performance gauge | Agency and studio admins: team spotlight, performance, reports, analytics. |
+| [`ai-dashboard-v5`](versions/ai-dashboard-v5/) | Buddy Projects | Soft warm, mascot assistant, time tracker | Project and productivity apps: reminders, collaboration, progress and time tracking with an AI buddy. |
+| [`dashboard-v18`](versions/dashboard-v18/) | Huddle | Midnight dark, teal accent, team stats | Dark-mode team hubs: members, hours, statistics, videos, notifications. |
+| [`dashboard-v13`](versions/dashboard-v13/) | Campus Control | Clean light green, approvals queue | Course and school administration: approvals, admin desk, learner progress. |
+| [`dashboard-v10`](versions/dashboard-v10/) | Gateway | Glass light, opens on a sign-in screen | Any admin that needs a matching login screen out of the box; client portals. |
+| [`dashboard-v3`](versions/dashboard-v3/) | Homebase | Clean light with pink accent | Simple personal dashboards: projects, details, calendar, inbox. |
+
+### Health, learning & lifestyle (5)
+
+| Version | Name | Look | Best for |
+|---|---|---|---|
+| [`glassy-dashboard`](versions/glassy-dashboard/) | Neon Study | Dark neon glass, schedule + assignments | Student portals and course platforms: schedules, assignments, upgrade prompts. |
+| [`dashboard-v17`](versions/dashboard-v17/) | Sunrise | Soft warm, greeting hero, day planning | Personal productivity apps: greeting, focus timer, daily plan, habits. |
+| [`dashboard-v15`](versions/dashboard-v15/) | Lingo | Clay pastel, playful, streaks and friends | Learning apps: courses, homework, performance chart, friends leaderboard, streaks. |
+| [`dashboard-v8`](versions/dashboard-v8/) | Pulse Health | Soft warm, rose accent, habit grid | Health trackers: activity, steps, sleep, habits; wellness and care apps. |
+| [`dashboard-v7`](versions/dashboard-v7/) | Stride | Neon dark, lime accent, diet plan | Fitness and training apps: calories, steps, runs, diet plans. |
+
+## Porting to a framework
+
+The runtime is plain JavaScript with no dependencies, so any stack can load `dist/` as-is. For a React/Vue/Svelte port, keep `content.json` and the CSS variables in `src/styles/tokens.css` as the contract and re-implement each `src/components/<name>/` as a component with the same props.

@@ -1,0 +1,12 @@
+{
+  "id": "glassy-analytics-dashboard",
+  "order": 13,
+  "name": "Arcade Analytics",
+  "category": "Creator / gaming analytics",
+  "style": "Neon dark, banner tiles, release gallery",
+  "bestFor": "Content and channel analytics: game studios, streamers, creators, media catalogs.",
+  "source": {
+    "name": "Glassy Analytics Dashboard",
+    "url": "https://codexrui.com/components/glassy-analytics-dashboard"
+  }
+}

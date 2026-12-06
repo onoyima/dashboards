@@ -1,0 +1,9 @@
+/* Component: timer. */
+.dk-timer { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.dk-timer b { display: block; font-size: 30px; font-variant-numeric: tabular-nums; letter-spacing: .02em; margin: 2px 0; }
+.dk-timer span { color: var(--muted); font-size: 12.5px; }
+.dk-timer-b { width: 52px; height: 52px; border-radius: 50%; padding: 0; }
+.dk-pill { position: fixed; right: 22px; bottom: 22px; z-index: 30; background: var(--panel-solid); border: 1px solid var(--panel-border); border-radius: 99px; padding: 8px 8px 8px 20px; box-shadow: 0 12px 40px rgba(0, 0, 0, .2); }
+.dk-pill .dk-timer b { font-size: 18px; } .dk-pill .dk-timer-b { width: 40px; height: 40px; }
+.dk-pill .dk-timer > div { display: flex; align-items: center; gap: 10px; }
+.dk-root[data-nav="bottom"] .dk-pill { bottom: 96px; }

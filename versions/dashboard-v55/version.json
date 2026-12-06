@@ -1,0 +1,12 @@
+{
+  "id": "dashboard-v55",
+  "order": 21,
+  "name": "Atlas",
+  "category": "Executive analytics",
+  "style": "Light, chart-dense, top tab navigation",
+  "bestFor": "Reporting-heavy apps with many charts: exec dashboards, analytics portals, KPI reviews.",
+  "source": {
+    "name": "Dashboard v55",
+    "url": "https://codexrui.com/components/dashboard-v55"
+  }
+}

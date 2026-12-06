@@ -1,0 +1,11 @@
+/* Theme preset: neon. Set "theme": {"preset": "neon"} in content.json. */
+/* neon: dark with glowing accent edges */
+.dk-root[data-preset="neon"] { --bg: #05060b; --bg-image: radial-gradient(at 50% -10%, color-mix(in srgb, var(--accent) 22%, transparent) 0, transparent 55%); --panel: rgba(18,20,32,.85); --panel-solid: #12141f; --panel-border: color-mix(in srgb, var(--accent) 28%, transparent);
+  --panel-shadow: 0 0 0 1px rgba(255,255,255,.02), 0 0 24px color-mix(in srgb, var(--accent) 12%, transparent); --text: #f1f3ff; --muted: #8d93ad; --line: rgba(255,255,255,.07); --track: rgba(255,255,255,.08); --chip: rgba(255,255,255,.05); --nav-bg: #0a0b13; color-scheme: dark;
+  --good: #47f59a; --good-bg: rgba(71,245,154,.12); --bad: #ff5c7a; --bad-bg: rgba(255,92,122,.13); --warn: #ffd35c; --warn-bg: rgba(255,211,92,.13);
+  --s1: #338ced; --s2: #e76624; --s3: #00a888; --s4: #d28e05; --s5: #e24d8b; --s6: #0aac23; --s7: #9887ef; --s8: #eb6263; }
+.dk-root[data-preset="neon"] .dk-line { filter: drop-shadow(0 0 6px var(--accent)); }
+.dk-root[data-preset="neon"] .dk-nav-i.on { box-shadow: inset 3px 0 0 var(--accent); }
+.dk-root[data-preset="neon"][data-mode="light"] { --bg: #f2f3fa; --bg-image: none; --panel: #fff; --panel-solid: #fff; --text: #141627; --muted: #5f6480; --line: rgba(0,0,0,.08); --track: rgba(0,0,0,.07); --chip: rgba(0,0,0,.04); --nav-bg: #fff; color-scheme: light;
+  --good: #0a8a3a; --good-bg: rgba(10,138,58,.1); --bad: #d43a3a; --bad-bg: rgba(212,58,58,.1); --warn: #b26b00; --warn-bg: rgba(242,166,0,.14);
+  --s1: #257de0; --s2: #f47230; --s3: #00b894; --s4: #f2a600; --s5: #ee7fac; --s6: #008a17; --s7: #6a4ce2; --s8: #ec4647; }

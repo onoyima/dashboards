@@ -1,0 +1,12 @@
+{
+  "id": "dashboard-v21",
+  "order": 29,
+  "name": "Ledger Lite",
+  "category": "Personal finance",
+  "style": "Mono editorial black & white, dot-style expenses",
+  "bestFor": "Minimal finance trackers: expenses, balances, income sources, monthly report.",
+  "source": {
+    "name": "Dashboard v21",
+    "url": "https://codexrui.com/components/dashboard-v21"
+  }
+}
