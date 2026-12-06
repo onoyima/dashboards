@@ -1,7 +1,7 @@
 /* Skin "folio" (skeuomorphism-crm-dashboard): tactile desk. Linen page, stitched brown leather sidebar with raised cream
    active pills and brass rivets, brushed-metal top bar, cream paper cards, serif display type, handwriting on notes,
    a cork board pipeline with push pins and a yellow legal pad for tasks. */
-.dk-root[data-skin="folio"] {
+.dk-root.dk-root[data-skin="folio"] {
   --bg: #e9e1d3; --bg-image: repeating-linear-gradient(0deg, rgba(120, 95, 60, .035) 0 1px, transparent 1px 3px), repeating-linear-gradient(90deg, rgba(120, 95, 60, .035) 0 1px, transparent 1px 3px), linear-gradient(#ece5d8, #e4dccd);
   --panel: #f8f2e7; --panel-solid: #f8f2e7; --panel-border: rgba(140, 112, 84, .18); --tile: #efe7d8; --chip: #efe6d6;
   --panel-shadow: inset 0 1px 0 #fff, 0 1px 0 rgba(140, 112, 84, .25), 0 14px 28px -16px rgba(90, 62, 30, .35);
@@ -10,7 +10,7 @@
   --font: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; --font-display: "Playfair Display", "DM Serif Display", Georgia, "Times New Roman", serif;
   --nav-bg: #4a2f20; --nav-text: #efe0c6; --nav-brand: #f6e7cc;
 }
-.dk-root[data-skin="folio"][data-mode="dark"] {
+.dk-root.dk-root[data-skin="folio"][data-mode="dark"] {
   --bg: #1b1612; --bg-image: linear-gradient(#1d1814, #15110e); --panel: #2a231d; --panel-solid: #2a231d; --tile: #332a22; --chip: #3a3027;
   --panel-shadow: inset 0 1px 0 rgba(255, 240, 210, .06), 0 14px 28px -16px rgba(0, 0, 0, .6); --text: #f3e8d6; --muted: #b5a48e; --line: rgba(255, 230, 190, .1); --track: #3a3027; --ink: #f3e8d6; --accent: #5fae7f;
 }

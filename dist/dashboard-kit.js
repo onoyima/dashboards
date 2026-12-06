@@ -460,6 +460,30 @@ window.DashboardKit = window.DashboardKit || {
   };
 })(window.DashboardKit);
 
+/* ---- src/components/cards/cards.js ---- */
+/* Component: cards. Registered as widget type "cards".
+   A grid of small record cards (notes, projects, saved items): tag chip, title, body, meta line, an optional progress bar,
+   a pin star and action buttons (each shows a toast; "Delete" removes the card with undo).
+   Fields: items [{ tag, title, text, meta, progress, pinned, status, actions: [labels] }], cols, filters [labels] */
+(function (DK) {
+  'use strict';
+  const { I, esc } = DK.util;
+  DK.widgets.cards = (w, ctx) => {
+    const id = ctx.reg((el) => el.addEventListener('click', (e) => {
+      const f = e.target.closest('[data-cf]'); if (f) { el.querySelectorAll('[data-cf]').forEach((x) => x.classList.toggle('on', x === f)); const k = f.dataset.cf; el.querySelectorAll('.dk-cd').forEach((c) => { c.hidden = k !== 'All' && c.dataset.s !== k && c.dataset.t !== k; }); return; }
+      const p = e.target.closest('.dk-cd-pin'); if (p) { p.classList.toggle('on'); ctx.toast(p.classList.contains('on') ? 'Pinned' : 'Unpinned'); return; }
+      const a = e.target.closest('[data-ca]'); if (!a) return; const card = a.closest('.dk-cd');
+      if (/delete|remove/i.test(a.dataset.ca)) { card.hidden = true; ctx.toast('Deleted “' + card.querySelector('b').textContent + '”', () => { card.hidden = false; }); return; }
+      const pr = card.querySelector('.dk-cd-p em'); if (pr && /\+\d+%/.test(a.dataset.ca)) { const v = Math.min(100, parseFloat(pr.style.width) + parseInt(a.dataset.ca.match(/\d+/)[0], 10)); pr.style.width = v + '%'; card.querySelector('.dk-cd-p span').textContent = v + '%'; }
+      ctx.toast(a.dataset.ca + ' · ' + card.querySelector('b').textContent);
+    }));
+    return { html: '<div data-draw="' + id + '">' + (w.filters ? '<div class="dk-seg sm dk-cd-f">' + w.filters.map((f, i) => '<button data-cf="' + esc(f) + '" class="' + (i ? '' : 'on') + '">' + esc(f) + '</button>').join('') + '</div>' : '') +
+      '<div class="dk-cds" style="--cols:' + (w.cols || 3) + '">' + (w.items || []).map((c) => '<article class="dk-cd" data-s="' + esc(c.status || '') + '" data-t="' + esc(c.tag || '') + '"><header>' + (c.tag ? '<span class="dk-chip">' + esc(c.tag) + '</span>' : '') + (c.status ? '<span class="dk-badge">' + esc(c.status) + '</span>' : '') + '<button class="dk-cd-pin' + (c.pinned ? ' on' : '') + '" aria-label="Pin">' + I('pin', 15) + '</button></header>' +
+        '<b>' + esc(c.title) + '</b>' + (c.text ? '<p>' + esc(c.text) + '</p>' : '') + (c.progress != null ? '<div class="dk-cd-p"><i><em style="width:' + c.progress + '%"></em></i><span>' + c.progress + '%</span></div>' : '') +
+        '<footer><small>' + esc(c.meta || '') + '</small>' + (c.actions || []).map((a) => '<button class="dk-link" data-ca="' + esc(a) + '">' + esc(a) + '</button>').join('') + '</footer></article>').join('') + '</div></div>' };
+  };
+})(window.DashboardKit);
+
 /* ---- src/components/cardstack/cardstack.js ---- */
 /* Component: cardstack. Registered as widget type "cardstack".
    Payment cards in a horizontal, snap-scrolling row with an "Add new" action. */
@@ -992,6 +1016,33 @@ window.DashboardKit = window.DashboardKit || {
   };
 })(window.DashboardKit);
 
+/* ---- src/components/player/player.js ---- */
+/* Component: player. Registered as widget type "player".
+   A recording player: code-drawn video frame with a big play key, a scrubber with chapter marks, speed, copy link and
+   "make a follow-up task", plus a Key moments list that jumps the scrubber. Nothing is actually streamed.
+   Fields: title, meta, length (seconds), chapters [{ t (seconds), label }], tone */
+(function (DK) {
+  'use strict';
+  const { I, esc } = DK.util;
+  const mmss = (s) => Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0');
+  DK.widgets.player = (w, ctx) => {
+    const L = w.length || 1800, ch = w.chapters || [];
+    const id = ctx.reg((el) => {
+      let t = 0, timer = null, speed = 1; const fill = el.querySelector('.dk-pl-s em'), cur = el.querySelector('.dk-pl-cur'), play = el.querySelector('.dk-pl-play');
+      const set = (v) => { t = Math.max(0, Math.min(L, v)); fill.style.width = (t / L * 100) + '%'; cur.textContent = mmss(t); el.querySelectorAll('.dk-pl-ch li').forEach((li, i) => li.classList.toggle('on', t >= ch[i].t && (i === ch.length - 1 || t < ch[i + 1].t))); };
+      const toggle = () => { if (timer) { clearInterval(timer); timer = null; play.innerHTML = I('play', 26); } else { timer = setInterval(() => { set(t + speed * 4); if (t >= L) toggle(); }, 250); play.innerHTML = I('pause', 26); } };
+      play.addEventListener('click', toggle);
+      el.querySelector('.dk-pl-s').addEventListener('click', (e) => { const r = e.currentTarget.getBoundingClientRect(); set((e.clientX - r.left) / r.width * L); });
+      el.addEventListener('click', (e) => { const c = e.target.closest('[data-t]'); if (c) set(+c.dataset.t); const b = e.target.closest('[data-pl]'); if (!b) return;
+        if (b.dataset.pl === 'speed') { speed = speed >= 2 ? 1 : speed + .5; b.textContent = speed + '×'; } else ctx.toast(b.dataset.pl === 'link' ? 'Link copied at ' + mmss(t) : 'Follow-up task created at ' + mmss(t)); });
+      set(0);
+    });
+    return { html: '<div class="dk-pl" data-draw="' + id + '"><div class="dk-pl-v"><div class="dk-pl-faces"><span>' + DK.util.avatar(w.host || 'Host', 64) + '</span><span>' + DK.util.avatar(w.guest || 'Guest', 64) + '</span></div><button class="dk-pl-play" aria-label="Play">' + I('play', 26) + '</button><small class="dk-pl-live">' + I('video', 13) + ' ' + esc(w.meta || '') + '</small></div>' +
+      '<div class="dk-pl-bar"><span class="dk-pl-cur">0:00</span><div class="dk-pl-s"><em></em>' + ch.map((c) => '<i style="left:' + (c.t / L * 100) + '%" title="' + esc(c.label) + '"></i>').join('') + '</div><span>' + mmss(L) + '</span><button class="dk-btn dk-btn-sec sm" data-pl="speed">1×</button><button class="dk-ghost" data-pl="link" aria-label="Copy link">' + I('send', 16) + '</button><button class="dk-btn sm" data-pl="task">' + I('plus', 14) + ' Follow-up task</button></div>' +
+      (ch.length ? '<div class="dk-pl-chh">Key moments</div><ol class="dk-pl-ch">' + ch.map((c) => '<li data-t="' + c.t + '"><span>' + mmss(c.t) + '</span>' + esc(c.label) + '</li>').join('') + '</ol>' : '') + '</div>' };
+  };
+})(window.DashboardKit);
+
 /* ---- src/components/profile/profile.js ---- */
 /* Component: profile. Registered as widget type "profile". */
 (function (DK) {
@@ -1109,6 +1160,22 @@ window.DashboardKit = window.DashboardKit || {
     return { html: '<div class="dk-slots" data-draw="' + id + '" style="--n:' + days.length + '"><div class="dk-sl-strip"><button type="button" class="dk-sl-nav" aria-label="Previous">' + I('up', 14) + '</button>' + days.map((d, i) => '<button type="button" class="dk-sl-day' + (i === (w.selected || 0) ? ' on' : '') + '">' + esc(d) + '</button>').join('') + '<button type="button" class="dk-sl-nav nx" aria-label="Next">' + I('up', 14) + '</button></div>' +
       '<div class="dk-sl-grid">' + hours.map((h, hi) => '<span class="dk-sl-h">' + esc(h) + '</span>' + days.map((_, di) => { const b = map[di + ':' + hi]; return '<button type="button" class="dk-sl' + (b ? ' ' + b.k : '') + '"' + (b ? ' data-t="' + esc(b.t) + '" title="' + esc(b.t) + '"' : ' aria-label="Free slot"') + ' data-d="' + di + '" data-h="' + hi + '"></button>'; }).join('')).join('') + '</div></div>' };
   };
+})(window.DashboardKit);
+
+/* ---- src/components/spotlight/spotlight.js ---- */
+/* Component: spotlight. Registered as widget type "spotlight".
+   One record in focus (top deal, next call, featured project): eyebrow, title, chip, meta facts, a likelihood meter
+   and a stage checklist with the current step marked, plus actions. Pair with the shared field dark: true.
+   Fields: eyebrow, title, subtitle, chip, facts [{ label, value }], meter { label, value }, steps [{ label, done }], actions [labels] */
+(function (DK) {
+  'use strict';
+  const { I, esc } = DK.util;
+  DK.widgets.spotlight = (w) => ({ html: '<div class="dk-spot">' + (w.eyebrow ? '<small class="dk-spot-e">' + I(w.icon || 'flame', 14) + esc(w.eyebrow) + '</small>' : '') +
+    '<div class="dk-spot-t"><b>' + esc(w.headline || '') + '</b>' + (w.chip ? '<span class="dk-chip">' + esc(w.chip) + '</span>' : '') + '</div>' + (w.text ? '<p>' + esc(w.text) + '</p>' : '') +
+    (w.facts ? '<dl>' + w.facts.map((f) => '<div><dt>' + esc(f.label) + '</dt><dd>' + esc(f.value) + '</dd></div>').join('') + '</dl>' : '') +
+    (w.meter ? '<div class="dk-spot-m"><span>' + esc(w.meter.label) + '</span><b>' + w.meter.value + '%</b><i><em style="width:' + w.meter.value + '%"></em></i></div>' : '') +
+    (w.steps ? '<ol>' + w.steps.map((s) => '<li class="' + (s.done ? 'done' : s.now ? 'now' : '') + '">' + I(s.done ? 'check' : 'clock', 13) + esc(s.label) + '</li>').join('') + '</ol>' : '') +
+    (w.actions ? '<div class="dk-spot-a">' + w.actions.map((a, i) => '<button class="dk-btn' + (i ? ' dk-btn-sec' : '') + '" data-toast="' + esc(a) + '">' + esc(a) + '</button>').join('') + '</div>' : '') + '</div>' });
 })(window.DashboardKit);
 
 /* ---- src/components/stackcols/stackcols.js ---- */
@@ -1245,6 +1312,23 @@ window.DashboardKit = window.DashboardKit || {
       '<small class="dk-tcount"></small>' +
       (exportable ? '<button type="button" class="dk-btn dk-btn-sec sm dk-texport">' + I('download', 15) + ' Export CSV</button>' : '') + '</div>' : '';
     return { html: tools + '<div class="dk-table-w" data-draw="' + id + '"><table class="dk-table' + (details ? ' dk-rows-click' : '') + '"><thead><tr>' + w.columns.map((c) => '<th class="' + (right(c) ? 'r' : '') + '" tabindex="0">' + esc(c.label) + '</th>').join('') + '</tr></thead><tbody></tbody></table></div>' };
+  };
+})(window.DashboardKit);
+
+/* ---- src/components/targetbar/targetbar.js ---- */
+/* Component: targetbar. Registered as widget type "targetbar".
+   A goal card: headline (with *em*), big value, a "% of target" chip, a progress bar with a flag at the target and a
+   hatched remainder, then avatars with an online count and a call to action.
+   Fields: headline, value, target, format, label, chip, avatars [names], online, cta */
+(function (DK) {
+  'use strict';
+  const { esc, fmt, count, avatar } = DK.util;
+  DK.widgets.targetbar = (w) => {
+    const max = Math.max(w.value, w.target) * 1.12, vp = (w.value / max) * 100, tp = (w.target / max) * 100;
+    return { html: '<div class="dk-tb">' + (w.headline ? '<h3 class="dk-tb-h">' + esc(w.headline).replace(/\*([^*]+)\*/g, '<em>$1</em>') + '</h3>' : '') +
+      '<div class="dk-tb-v"><b>' + count(w.value, w.format) + '</b>' + (w.chip ? '<span class="dk-chip">' + esc(w.chip) + '</span>' : '') + '</div>' + (w.label ? '<p class="dk-tb-l">' + esc(w.label) + '</p>' : '') +
+      '<div class="dk-tb-bar"><i style="width:' + vp + '%"></i><span class="dk-tb-flag" style="left:' + tp + '%"><small>Target ' + fmt(w.target, w.format) + '</small></span></div>' +
+      '<footer>' + (w.avatars ? '<div class="dk-tb-av">' + w.avatars.slice(0, 5).map((n) => avatar(n, 30)).join('') + '</div>' : '') + (w.online != null ? '<span class="dk-tb-on"><i></i>' + esc(w.online) + ' online</span>' : '') + (w.cta ? '<button class="dk-btn" data-toast="' + esc(w.cta) + '">' + esc(w.cta) + '</button>' : '') + '</footer></div>' };
   };
 })(window.DashboardKit);
 
@@ -1790,7 +1874,7 @@ window.DashboardKit = window.DashboardKit || {
         if (!fn) return '<section class="dk-card" style="grid-column:span ' + (w.span || 4) + '"><p class="dk-empty">Unknown widget type: ' + esc(w.type) + '</p></section>';
         const r = fn(w, ctx);
         const head = w.title && !r.bare ? '<header class="dk-card-h"><div><h3>' + esc(w.title) + '</h3>' + (w.subtitle ? '<p>' + esc(w.subtitle) + '</p>' : '') + '</div><div class="dk-card-x">' + (w.tabs ? '<div class="dk-seg sm">' + w.tabs.map((t, i) => '<button class="' + (i ? '' : 'on') + '">' + esc(t) + '</button>').join('') + '</div>' : '') + (w.action ? '<button class="dk-link" data-toast="' + esc(w.action) + '">' + esc(w.action) + '</button>' : '<button class="dk-ghost" aria-label="More">' + I('more', 16) + '</button>') + '</div></header>' : '';
-        const cls = 'dk-card dk-w-' + w.type + (w.accent ? ' dk-accent' : '') + (w.variant ? ' v-' + esc(w.variant) : '') + (w.tilt ? ' dk-tilt ' + (w.tilt < 0 ? 'l' : 'r') : '') + (w.plain ? ' dk-plain' : '');
+        const cls = 'dk-card dk-w-' + w.type + (w.accent ? ' dk-accent' : '') + (w.variant ? ' v-' + esc(w.variant) : '') + (w.tilt ? ' dk-tilt ' + (w.tilt < 0 ? 'l' : 'r') : '') + (w.plain ? ' dk-plain' : '') + (w.dark ? ' dk-dark' : '');
         const rs = (w.rowSpan ? ';grid-row:span ' + w.rowSpan : '') + (w.color ? ';--accent:' + esc(w.color) + ';--hero-bg:linear-gradient(135deg,' + esc(w.color) + ',color-mix(in srgb,' + esc(w.color) + ' 70%,#000))' : '');
         return '<section class="' + cls + '" style="--span:' + (w.span || 4) + rs + '">' + head + '<div class="dk-card-b">' + r.html + '</div></section>';
       }).join('') + '</div>';

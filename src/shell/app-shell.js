@@ -89,7 +89,7 @@
         if (!fn) return '<section class="dk-card" style="grid-column:span ' + (w.span || 4) + '"><p class="dk-empty">Unknown widget type: ' + esc(w.type) + '</p></section>';
         const r = fn(w, ctx);
         const head = w.title && !r.bare ? '<header class="dk-card-h"><div><h3>' + esc(w.title) + '</h3>' + (w.subtitle ? '<p>' + esc(w.subtitle) + '</p>' : '') + '</div><div class="dk-card-x">' + (w.tabs ? '<div class="dk-seg sm">' + w.tabs.map((t, i) => '<button class="' + (i ? '' : 'on') + '">' + esc(t) + '</button>').join('') + '</div>' : '') + (w.action ? '<button class="dk-link" data-toast="' + esc(w.action) + '">' + esc(w.action) + '</button>' : '<button class="dk-ghost" aria-label="More">' + I('more', 16) + '</button>') + '</div></header>' : '';
-        const cls = 'dk-card dk-w-' + w.type + (w.accent ? ' dk-accent' : '') + (w.variant ? ' v-' + esc(w.variant) : '') + (w.tilt ? ' dk-tilt ' + (w.tilt < 0 ? 'l' : 'r') : '') + (w.plain ? ' dk-plain' : '');
+        const cls = 'dk-card dk-w-' + w.type + (w.accent ? ' dk-accent' : '') + (w.variant ? ' v-' + esc(w.variant) : '') + (w.tilt ? ' dk-tilt ' + (w.tilt < 0 ? 'l' : 'r') : '') + (w.plain ? ' dk-plain' : '') + (w.dark ? ' dk-dark' : '');
         const rs = (w.rowSpan ? ';grid-row:span ' + w.rowSpan : '') + (w.color ? ';--accent:' + esc(w.color) + ';--hero-bg:linear-gradient(135deg,' + esc(w.color) + ',color-mix(in srgb,' + esc(w.color) + ' 70%,#000))' : '');
         return '<section class="' + cls + '" style="--span:' + (w.span || 4) + rs + '">' + head + '<div class="dk-card-b">' + r.html + '</div></section>';
       }).join('') + '</div>';

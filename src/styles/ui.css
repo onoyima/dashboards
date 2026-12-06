@@ -57,3 +57,5 @@
 .dk-ichip.t2 { color: var(--s3); background: color-mix(in srgb, var(--s3) 12%, transparent); } .dk-ichip.t3 { color: var(--s4); background: color-mix(in srgb, var(--s4) 14%, transparent); }
 .dk-ichip.t4 { color: var(--s5); background: color-mix(in srgb, var(--s5) 12%, transparent); } .dk-ichip.t5 { color: var(--s6); background: color-mix(in srgb, var(--s6) 12%, transparent); }
 .dk-ichip.t6 { color: var(--s7); background: color-mix(in srgb, var(--s7) 12%, transparent); } .dk-ichip.t7 { color: var(--s8); background: color-mix(in srgb, var(--s8) 12%, transparent); }
+/* shared card field dark: true → a dark "spotlight" card in any theme (skins set --dark-card) */
+.dk-dark { background: var(--dark-card, #1c1a22); border-color: transparent; --text: #f6f3f5; --muted: rgba(246, 243, 245, .62); --chip: rgba(255, 255, 255, .09); --tile: rgba(255, 255, 255, .06); --line: rgba(255, 255, 255, .1); --track: rgba(255, 255, 255, .12); color: var(--text); }

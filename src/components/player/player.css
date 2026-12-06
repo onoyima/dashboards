@@ -1,0 +1,11 @@
+/* Component: player. */
+.dk-pl-v { position: relative; aspect-ratio: 16 / 8; border-radius: 20px; overflow: hidden; background: radial-gradient(60% 80% at 30% 30%, color-mix(in srgb, var(--accent-2, var(--accent)) 60%, #000), transparent), linear-gradient(135deg, color-mix(in srgb, var(--accent) 80%, #000), #14101a); display: grid; place-items: center; }
+.dk-pl-faces { position: absolute; inset: 0; display: grid; grid-template-columns: 1fr 1fr; } .dk-pl-faces span { display: grid; place-items: center; } .dk-pl-faces span + span { border-left: 1px solid rgba(255, 255, 255, .12); }
+.dk-pl-faces .dk-av { transform: scale(1.4); box-shadow: 0 0 0 6px rgba(255, 255, 255, .12); }
+.dk-pl-play { position: relative; width: 66px; height: 66px; border-radius: 50%; border: 0; background: rgba(255, 255, 255, .92); color: #111; display: grid; place-items: center; cursor: pointer; box-shadow: 0 10px 30px rgba(0, 0, 0, .4); }
+.dk-pl-live { position: absolute; left: 14px; bottom: 12px; color: #fff; font-size: 12px; display: flex; gap: 6px; align-items: center; background: rgba(0, 0, 0, .35); padding: 4px 10px; border-radius: 99px; }
+.dk-pl-bar { display: flex; align-items: center; gap: 10px; margin: 12px 0; font-size: 12px; color: var(--muted); }
+.dk-pl-s { position: relative; flex: 1; height: 6px; border-radius: 99px; background: var(--track); cursor: pointer; } .dk-pl-s em { position: absolute; inset: 0 auto 0 0; border-radius: 99px; background: var(--accent); } .dk-pl-s i { position: absolute; top: -3px; width: 3px; height: 12px; border-radius: 2px; background: var(--text); opacity: .5; }
+.dk-pl-chh { font-weight: 700; font-size: 13px; margin-bottom: 6px; }
+.dk-pl-ch { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 8px; }
+.dk-pl-ch li { background: var(--chip); border-radius: 12px; padding: 8px 10px; font-size: 13px; cursor: pointer; display: flex; gap: 8px; border: 1px solid transparent; } .dk-pl-ch li span { color: var(--muted); font-variant-numeric: tabular-nums; } .dk-pl-ch li.on { border-color: var(--accent); }

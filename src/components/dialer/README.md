@@ -8,20 +8,20 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
 
 **Files:** `dialer.css`, `dialer.js`
 
-**Used in 2 versions:** [glassy-dashboard-v31](../../../versions/glassy-dashboard-v31/), [glassy-dashboard-v58](../../../versions/glassy-dashboard-v58/)
+**Used in 3 versions:** [dashboard-v60](../../../versions/dashboard-v60/), [glassy-dashboard-v31](../../../versions/glassy-dashboard-v31/), [glassy-dashboard-v58](../../../versions/glassy-dashboard-v58/)
 
-## Example (from `glassy-dashboard-v31`)
+## Example (from `dashboard-v60`)
 
 ```json
 {
   "type": "dialer",
   "span": 4,
-  "rowSpan": 2,
+  "dark": true,
   "title": "Dialer",
   "contact": {
-    "name": "Ethan Clarke",
-    "company": "Marigold Retail",
-    "phone": "+44 20 7946 0811"
+    "name": "Ana Ruiz",
+    "company": "Zenith Retail",
+    "phone": "+1 415 555 0182"
   }
 }
 ```

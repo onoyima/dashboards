@@ -1,8 +1,8 @@
-# Nimbus · `dashboard-v60`
+# Claret · `dashboard-v60`
 
-**All-in-one business suite.** Glass panels, icon dock, rolling counters, ⌘K.
+**Sales CRM.** Rosy frosted glass over a blurred burgundy room: thin wine rail, claret gradient hero with an orbiting-avatar quota ring, hatched capsule columns, dark spotlight cards, dialer, recordings player.
 
-**Best for:** Big multi-module apps (16+ screens) such as ERPs, internal tools or all-in-one SaaS.
+**Best for:** Sales CRMs and agency workspaces with many modules (14 pages): pipeline, leads, calls, meetings, projects, notes, files and recordings.
 
 Inspired by: [Dashboard v60](https://codexrui.com/components/dashboard-v60) (layout reference only; code, names and data are original).
 
@@ -17,8 +17,8 @@ Inspired by: [Dashboard v60](https://codexrui.com/components/dashboard-v60) (lay
 
 | | |
 |---|---|
-| Theme | preset `glass`, accent `#2563eb` |
-| Navigation | `dock` |
-| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo`, `countUp` |
-| Pages (16) | Dashboard, Orders, Products, Customers, Pipeline, Invoices, Team, Calendar, Inbox, Tasks, Reports, Files, Support, Quotes, Automations, Settings |
-| Components | [agenda](../../src/components/agenda/), [bar](../../src/components/bar/), [calendar](../../src/components/calendar/), [chat](../../src/components/chat/), [checklist](../../src/components/checklist/), [donut](../../src/components/donut/), [gallery](../../src/components/gallery/), [heatmap](../../src/components/heatmap/), [kanban](../../src/components/kanban/), [kpi](../../src/components/kpi/), [line](../../src/components/line/), [list](../../src/components/list/), [profile](../../src/components/profile/), [progress](../../src/components/progress/), [settings](../../src/components/settings/), [stats](../../src/components/stats/), [table](../../src/components/table/) |
+| Theme | preset `glass`, accent `#8d1c3d`, mode `light` |
+| Navigation | `rail` |
+| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo`, `searchPlaceholder`, `countUp`, `intro`, `palettes` |
+| Pages (15) | Dashboard, Pipeline, Leads, Clients, Quotes, Tasks, Messages, Calls, Meetings, Projects, Notes, Files, Recordings, Saved, Settings |
+| Components | [bar](../../src/components/bar/), [cards](../../src/components/cards/), [chat](../../src/components/chat/), [checklist](../../src/components/checklist/), [daystrip](../../src/components/daystrip/), [dialer](../../src/components/dialer/), [gallery](../../src/components/gallery/), [gauge](../../src/components/gauge/), [hero](../../src/components/hero/), [kanban](../../src/components/kanban/), [kpi](../../src/components/kpi/), [kpigrid](../../src/components/kpigrid/), [line](../../src/components/line/), [list](../../src/components/list/), [note](../../src/components/note/), [player](../../src/components/player/), [profile](../../src/components/profile/), [progress](../../src/components/progress/), [rings](../../src/components/rings/), [segbar](../../src/components/segbar/), [settings](../../src/components/settings/), [spotlight](../../src/components/spotlight/), [table](../../src/components/table/), [targetbar](../../src/components/targetbar/), [weekgrid](../../src/components/weekgrid/) |

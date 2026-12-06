@@ -8,32 +8,33 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
 
 **Files:** `daystrip.css`, `daystrip.js`
 
-**Used in 1 versions:** [dashboard-v63](../../../versions/dashboard-v63/)
+**Used in 2 versions:** [dashboard-v60](../../../versions/dashboard-v60/), [dashboard-v63](../../../versions/dashboard-v63/)
 
-## Example (from `dashboard-v63`)
+## Example (from `dashboard-v60`)
 
 ```json
 {
   "type": "daystrip",
   "span": 4,
+  "title": "Today",
   "today": "2026-12-06",
-  "note": "3 events",
+  "note": "3 meetings",
   "items": [
     {
-      "time": "14:00",
-      "title": "Design sync with Lumen",
-      "place": "Zoom",
+      "time": "10:00",
+      "title": "Zenith Retail · final terms",
+      "place": "Google Meet",
       "next": true
     },
     {
-      "time": "15:30",
-      "title": "Client call · Globex",
-      "place": "Zoom"
+      "time": "13:30",
+      "title": "Pipeline review",
+      "place": "Room 2"
     },
     {
-      "time": "17:15",
-      "title": "Weekly team retro",
-      "place": "Lounge"
+      "time": "16:00",
+      "title": "Bloom & Co demo",
+      "place": "Zoom"
     }
   ]
 }

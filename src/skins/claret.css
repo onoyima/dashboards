@@ -1,0 +1,49 @@
+/* Skin "claret" (dashboard-v60): rosy frosted glass over a blurred burgundy room. A big frosted window (r34), a thin
+   dark-wine glass icon rail with a pink-glow active key, Outfit type, white glass cards (r30) with an inset highlight,
+   claret gradient hero/highlight cards with a gloss, dark wine spotlight cards and hatched capsule columns. */
+.dk-root.dk-root[data-skin="claret"] {
+  --bg: #5a1f2e; --bg-image: radial-gradient(45% 55% at 15% 15%, rgba(255, 190, 170, .55), transparent 70%), radial-gradient(40% 50% at 85% 20%, rgba(200, 80, 110, .5), transparent 70%), radial-gradient(55% 60% at 60% 95%, rgba(120, 20, 50, .7), transparent 70%), linear-gradient(150deg, #7a2a3c, #3d1220);
+  --panel: rgba(255, 255, 255, .47); --panel-solid: #fbf3f4; --panel-border: rgba(255, 255, 255, .7); --tile: rgba(255, 255, 255, .5); --chip: rgba(141, 28, 61, .07);
+  --panel-blur: blur(20px) saturate(150%); --panel-shadow: inset 0 1px 0 rgba(255, 255, 255, .9), 0 18px 40px -24px rgba(70, 10, 30, .45);
+  --text: #2a1419; --muted: #7c5a62; --line: rgba(90, 20, 40, .1); --track: rgba(141, 28, 61, .1); --ink: #2a1419; --radius: 30px; --gap: 16px;
+  --accent: #8d1c3d; --accent-2: #c04765; --s1: #8d1c3d; --s2: #c04765; --s3: #d0607a; --s4: #5c2a6e; --s5: #c26a2e; --s6: #4a6a8a;
+  --hero-bg: radial-gradient(70% 90% at 85% 0%, rgba(255, 255, 255, .28), transparent 60%), linear-gradient(160deg, #c04765, #8d1c3d); --hero-ink: #fff; --dark-card: linear-gradient(160deg, #3a1a22, #2a1419);
+  --nav-bg: linear-gradient(rgba(62, 20, 34, .68), rgba(40, 12, 22, .74)); --font: Outfit, "Plus Jakarta Sans", Inter, ui-sans-serif, system-ui, sans-serif;
+}
+.dk-root.dk-root[data-skin="claret"][data-mode="dark"] {
+  --bg: #24080f; --bg-image: radial-gradient(45% 55% at 15% 15%, rgba(190, 80, 100, .35), transparent 70%), radial-gradient(40% 50% at 85% 20%, rgba(140, 30, 60, .45), transparent 70%), linear-gradient(150deg, #3a1019, #14050a);
+  --hero-bg: radial-gradient(70% 90% at 85% 0%, rgba(255, 255, 255, .2), transparent 60%), linear-gradient(160deg, #b03c5a, #6e1530); --hero-ink: #fff; --accent-2: #c04765;
+  --panel: rgba(40, 14, 24, .55); --panel-solid: #2a1219; --panel-border: rgba(255, 255, 255, .1); --tile: rgba(255, 255, 255, .06); --chip: rgba(255, 255, 255, .08);
+  --panel-shadow: inset 0 1px 0 rgba(255, 255, 255, .1), 0 18px 40px -24px rgba(0, 0, 0, .7); --text: #fbeef1; --muted: rgba(251, 238, 241, .62); --line: rgba(255, 255, 255, .1); --track: rgba(255, 255, 255, .1); --ink: #fbeef1; --accent: #e0607f; --dark-card: linear-gradient(160deg, #1d0c12, #120609);
+}
+.dk-root.dk-root[data-skin="claret"] { background: var(--bg-image) fixed, var(--bg); }
+.dk-root[data-skin="claret"] .dk-app { grid-template-columns: 54px minmax(0, 1fr); gap: 0; margin: 22px; border-radius: 34px; background: rgba(255, 245, 247, .28); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .5), 0 40px 90px -30px rgba(40, 0, 15, .6); backdrop-filter: blur(34px) saturate(150%); -webkit-backdrop-filter: blur(34px) saturate(150%); padding: 14px; min-height: calc(100vh - 44px); }
+.dk-root[data-skin="claret"][data-mode="dark"] .dk-app { background: rgba(20, 6, 12, .45); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .1), 0 40px 90px -30px #000; }
+.dk-root[data-skin="claret"] .dk-main { padding: 12px 18px 30px 24px; }
+/* thin wine rail */
+.dk-root[data-skin="claret"] .dk-nav { position: sticky; top: 14px; height: calc(100vh - 72px); width: 54px; padding: 12px 0; gap: 4px; align-items: center; border-radius: 34px; background: var(--nav-bg); border: 1px solid rgba(255, 255, 255, .12); overflow: visible; }
+.dk-root[data-skin="claret"] .dk-nav > .dk-brand { padding: 0 0 10px; justify-content: center; }
+.dk-root[data-skin="claret"] .dk-nav > .dk-brand b, .dk-root[data-skin="claret"] .dk-nav-i > span, .dk-root[data-skin="claret"] .dk-nav-g, .dk-root[data-skin="claret"] .dk-nav-user, .dk-root[data-skin="claret"] .dk-promo, .dk-root[data-skin="claret"] .dk-collapse { display: none; }
+.dk-root[data-skin="claret"] .dk-brand-img { width: 38px; height: 38px; border-radius: 12px; background: #fff; display: grid; place-items: center; overflow: hidden; } .dk-root[data-skin="claret"] .dk-brand-img .dk-logo-i { width: 32px; height: auto; }
+.dk-root[data-skin="claret"] .dk-nav-list { gap: 3px; align-items: center; overflow-y: auto; scrollbar-width: none; } .dk-root[data-skin="claret"] .dk-nav-end { align-items: center; gap: 3px; }
+.dk-root[data-skin="claret"] .dk-nav-i { width: 38px; height: 38px; padding: 0; border-radius: 50%; justify-content: center; color: rgba(255, 225, 232, .7); flex: none; }
+.dk-root[data-skin="claret"] .dk-nav-i:hover { background: rgba(255, 255, 255, .1); color: #fff; }
+.dk-root[data-skin="claret"] .dk-nav-i.on { background: radial-gradient(circle at 35% 30%, #e0708c, #c04765); color: #fff; box-shadow: 0 0 18px rgba(232, 110, 140, .8), inset 0 1px 0 rgba(255, 255, 255, .4); }
+.dk-root[data-skin="claret"] .dk-nav-i em { position: absolute; top: -1px; right: -2px; min-width: 15px; height: 15px; line-height: 15px; padding: 0 4px; font-size: 9px; background: #fff; color: #8d1c3d; border-radius: 99px; }
+/* header */
+.dk-root[data-skin="claret"] .dk-head { flex-wrap: nowrap; } .dk-root[data-skin="claret"] .dk-head-t { flex: 1; min-width: 0; }
+.dk-root[data-skin="claret"] .dk-head-t h1 { font-size: 30px; font-weight: 700; letter-spacing: -.02em; } .dk-root[data-skin="claret"] .dk-head-t h1 em { color: var(--accent-2); }
+.dk-root[data-skin="claret"] .dk-head-a { flex-wrap: nowrap; gap: 8px; }
+.dk-root[data-skin="claret"] .dk-search { width: 290px; height: 44px; border-radius: 99px; background: rgba(255, 255, 255, .55); border: 1px solid rgba(255, 255, 255, .8); }
+.dk-root[data-skin="claret"][data-mode="dark"] .dk-search { background: rgba(255, 255, 255, .07); border-color: rgba(255, 255, 255, .12); }
+.dk-root[data-skin="claret"] .dk-icon-btn { width: 44px; height: 44px; border-radius: 50%; background: rgba(255, 255, 255, .55); border: 1px solid rgba(255, 255, 255, .8); }
+.dk-root[data-skin="claret"][data-mode="dark"] .dk-icon-btn { background: rgba(255, 255, 255, .07); border-color: rgba(255, 255, 255, .12); }
+.dk-root[data-skin="claret"] .dk-head-user div { display: none; }
+.dk-root[data-skin="claret"] .dk-card { border-radius: 30px; }
+.dk-root[data-skin="claret"] .dk-btn { border-radius: 99px; background: var(--accent); }
+.dk-root[data-skin="claret"] .dk-btn-sec { background: rgba(255, 255, 255, .6); color: var(--text); border: 1px solid rgba(255, 255, 255, .8); }
+.dk-root[data-skin="claret"][data-mode="dark"] .dk-btn-sec { background: rgba(255, 255, 255, .08); border-color: rgba(255, 255, 255, .12); }
+.dk-root[data-skin="claret"] .dk-accent .dk-btn, .dk-root[data-skin="claret"] .dk-w-hero .dk-btn-inv { background: #fff; --accent-ink: #8d1c3d; color: #8d1c3d !important; }
+.dk-root[data-skin="claret"] .dk-accent p { color: inherit; opacity: .85; }
+.dk-root[data-skin="claret"] .dk-dark .dk-btn { background: #fff; --accent-ink: #2a1419; } .dk-root[data-skin="claret"] .dk-dark .dk-btn-sec { background: rgba(255, 255, 255, .1); --accent-ink: #fff; border-color: rgba(255, 255, 255, .15); }
+.dk-root[data-skin="claret"] .dk-dark .dk-chip { background: rgba(255, 255, 255, .12); color: #fff; }

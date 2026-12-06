@@ -1,14 +1,14 @@
 /* Skin "haven" (dashboard-v62): property management. Greige page, a rounded off-white frame, starburst-style logo on top of
    a narrow white pill rail (active page = black circle), big "Hello, name!" header with a white search pill + black round button,
    round message/bell buttons, soft off-white cards (r 28), deep green accent with hatched highlight bars, slightly tilted cards. */
-.dk-root[data-skin="haven"] {
+.dk-root.dk-root[data-skin="haven"] {
   --bg: #e4e3df; --frame: #edece8; --panel: #fbfaf7; --panel-solid: #fbfaf7; --panel-border: transparent; --tile: #f1f0ec; --chip: #efeeea;
   --text: #1a1a1a; --muted: #77766f; --line: rgba(0, 0, 0, .07); --track: #ebeae6; --ink: #161616; --radius: 26px; --gap: 18px;
   --panel-shadow: none; --nav-bg: transparent;
   --accent: #3e6b50; --accent-2: #9cc8a2; --s1: #3e6b50; --s2: #9cc8a2; --s3: #c8d8e0; --s4: #b9b3dc; --s5: #e8dcb4; --s6: #dcb2a8;
   --font: "Plus Jakarta Sans", Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
 }
-.dk-root[data-skin="haven"][data-mode="dark"] {
+.dk-root.dk-root[data-skin="haven"][data-mode="dark"] {
   --bg: #0d0d0d; --frame: #151515; --panel: #1f1f1e; --panel-solid: #1f1f1e; --tile: #282826; --chip: #2a2a28; --text: #f2f1ec; --muted: #9b9a93;
   --line: rgba(255, 255, 255, .08); --track: #2c2c2a; --ink: #f2f1ec; --accent: #8fc79c; --s1: #8fc79c; --s2: #3e6b50;
 }

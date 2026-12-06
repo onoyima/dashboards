@@ -8,46 +8,41 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
 
 **Files:** `kpigrid.css`, `kpigrid.js`
 
-**Used in 1 versions:** [dashboard-v64](../../../versions/dashboard-v64/)
+**Used in 2 versions:** [dashboard-v60](../../../versions/dashboard-v60/), [dashboard-v64](../../../versions/dashboard-v64/)
 
-## Example (from `dashboard-v64`)
+## Example (from `dashboard-v60`)
 
 ```json
 {
   "type": "kpigrid",
-  "span": 4,
+  "span": 6,
+  "title": "This quarter",
+  "cols": 3,
   "items": [
     {
-      "label": "Total Earnings",
-      "value": 950,
-      "format": "currency",
-      "delta": 7,
-      "icon": "card",
+      "label": "Won",
+      "value": 391000,
+      "format": "compactCurrency",
+      "icon": "trophy",
+      "delta": 12,
+      "deltaLabel": "19 deals",
       "highlight": true
     },
     {
-      "label": "Total Spending",
-      "value": 700,
-      "format": "currency",
-      "delta": -5,
-      "icon": "bag",
-      "tone": 1
+      "label": "Open pipeline",
+      "value": 262000,
+      "format": "compactCurrency",
+      "icon": "briefcase",
+      "delta": 6,
+      "deltaLabel": "27 open deals"
     },
     {
-      "label": "Total Income",
-      "value": 1050,
-      "format": "currency",
-      "delta": 8,
-      "icon": "wallet",
-      "tone": 2
-    },
-    {
-      "label": "Total Revenue",
-      "value": 850,
-      "format": "currency",
-      "delta": 4,
-      "icon": "coins",
-      "tone": 3
+      "label": "Win rate",
+      "value": 49,
+      "format": "percent",
+      "icon": "target",
+      "delta": 3,
+      "deltaLabel": "won vs closed"
     }
   ]
 }

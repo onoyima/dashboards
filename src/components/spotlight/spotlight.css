@@ -1,0 +1,10 @@
+/* Component: spotlight. */
+.dk-spot { display: flex; flex-direction: column; gap: 12px; height: 100%; }
+.dk-spot-e { display: flex; align-items: center; gap: 6px; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+.dk-spot-t { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; } .dk-spot-t b { font-size: 22px; letter-spacing: -.01em; }
+.dk-spot p { margin: -6px 0 0; color: var(--muted); font-size: 13px; }
+.dk-spot dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(80px, 1fr)); gap: 8px; margin: 0; } .dk-spot dl div { background: var(--chip); border-radius: 12px; padding: 8px 10px; } .dk-spot dt { font-size: 11px; color: var(--muted); } .dk-spot dd { margin: 0; font-weight: 700; }
+.dk-spot-m { display: grid; grid-template-columns: 1fr auto; gap: 6px; font-size: 12.5px; } .dk-spot-m span { color: var(--muted); } .dk-spot-m i { grid-column: 1 / -1; height: 8px; border-radius: 99px; background: var(--track); overflow: hidden; } .dk-spot-m em { display: block; height: 100%; border-radius: 99px; background: var(--accent-2, var(--accent)); }
+.dk-spot ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; } .dk-spot li { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--muted); }
+.dk-spot li .dk-ico { padding: 3px; border-radius: 50%; background: var(--chip); box-sizing: content-box; } .dk-spot li.done { color: var(--text); } .dk-spot li.done .dk-ico { background: var(--accent-2, var(--accent)); color: #fff; } .dk-spot li.now { color: var(--text); font-weight: 600; }
+.dk-spot-a { display: flex; gap: 8px; margin-top: auto; }

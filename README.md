@@ -1,6 +1,6 @@
 # Dashboard Kit
 
-53 ready-made frontend dashboard **versions**, built from 43 reusable components and 11 themes. Every version is driven by a CMS-style `content.json`, so you pick a version per project and tell your coding agent to use it.
+53 ready-made frontend dashboard **versions**, built from 47 reusable components and 11 themes. Every version is driven by a CMS-style `content.json`, so you pick a version per project and tell your coding agent to use it.
 
 The layouts are original recreations inspired by the dashboard catalogue at codexrui.com/components (one version per dashboard listed there as of December 2026). All code, copy and sample data are original; no assets were copied. Every version is branded **TechDSolution** (logo files in `assets/brand/`) with **Clinton Boniface** as the signed-in demo user.
 
@@ -47,7 +47,7 @@ dashboard-kit/
 │   ├── components/               one folder per reusable widget
 │   │   ├── kpi/                  kpi.js · kpi.css · README.md
 │   │   ├── kanban/               kanban.js · kanban.css · README.md
-│   │   └── …                     43 in total (see docs/COMPONENTS.md)
+│   │   └── …                     47 in total (see docs/COMPONENTS.md)
 │   └── styles/
 │       ├── tokens.css            all design tokens (CSS variables)
 │       ├── base.css · layout.css · ui.css · charts.css · overlays.css · responsive.css
@@ -89,7 +89,7 @@ Serve the same JSON shape from Sanity, Strapi, Contentful, Supabase or your own 
 
 Each version id matches the dashboard name on the inspiration site, so "Glassy Dashboard v58" there is `glassy-dashboard-v58` here.
 
-### CRM & sales (15)
+### CRM & sales (16)
 
 | Version | Name | Look | Best for |
 |---|---|---|---|
@@ -101,6 +101,7 @@ Each version id matches the dashboard name on the inspiration site, so "Glassy D
 | [`dashboard-v64`](versions/dashboard-v64/) | Spectra | Framed light-grey app, white pill header with tabs, round tool rail, 4-colour palettes with liquid reveal | Products that mix money movement and a sales pipeline: agencies, B2B SaaS back-offices, small-business finance + CRM in one app. |
 | [`skeuomorphism-crm-dashboard`](versions/skeuomorphism-crm-dashboard/) | Ledgerhouse | Skeuomorphic desk: stitched leather sidebar, brushed-metal toolbar, cream paper cards, sticky notes, analogue quota dial, cork-board pipeline, legal-pad tasks | CRMs with personality: boutique firms, law/accounting offices, anything that should feel tactile and classic. |
 | [`admin-dashboard-v25`](versions/admin-dashboard-v25/) | Nova | Dark smoked-glass device over a warm blurred backdrop: pill rail of round keys, voice search, switch tiles, a deal "now playing" tile, live radar and a floating bottom dock | Touch-first or tablet CRMs and sales cockpits that should feel like a premium device; demos that need a futuristic feel. |
+| [`dashboard-v60`](versions/dashboard-v60/) | Claret | Rosy frosted glass over a blurred burgundy room: thin wine rail, claret gradient hero with an orbiting-avatar quota ring, hatched capsule columns, dark spotlight cards, dialer, recordings player | Sales CRMs and agency workspaces with many modules (14 pages): pipeline, leads, calls, meetings, projects, notes, files and recordings. |
 | [`dashboard-v40`](versions/dashboard-v40/) | Closer | Clean light, green accent, won vs lost focus | Classic B2B sales CRMs with 10+ modules: deals, contacts, companies, quotes, activities. |
 | [`dashboard-v29`](versions/dashboard-v29/) | Quota | Soft warm light, quarter target hero, leaderboard | Sales team homepages: rep dashboards, SDR tools, daily selling cockpits. |
 | [`dashboard-v26`](versions/dashboard-v26/) | Daybook | Light with lavender accent, plans-first layout | Personal CRMs and day planners for freelancers, consultants and account managers. |
@@ -143,7 +144,7 @@ Each version id matches the dashboard name on the inspiration site, so "Glassy D
 | [`glassy-analytics-dashboard`](versions/glassy-analytics-dashboard/) | Arcade Analytics | Neon dark, banner tiles, release gallery | Content and channel analytics: game studios, streamers, creators, media catalogs. |
 | [`dashboard-v55`](versions/dashboard-v55/) | Atlas | Light, chart-dense, top tab navigation | Reporting-heavy apps with many charts: exec dashboards, analytics portals, KPI reviews. |
 
-### Teams, agencies & operations (13)
+### Teams, agencies & operations (12)
 
 | Version | Name | Look | Best for |
 |---|---|---|---|
@@ -151,7 +152,6 @@ Each version id matches the dashboard name on the inspiration site, so "Glassy D
 | [`glassy-dashboard-v30`](versions/glassy-dashboard-v30/) | Halo Admin | Glass, sidebar with groups, 12 screens | Business admins that blend store and sales: orders, products, deals, inbox, invoices. |
 | [`glassy-dashboard-v5`](versions/glassy-dashboard-v5/) | Pane | Classic light glass, sidebar, profile + projects + calendar + inbox | Simple personal admin pages, freelancer portals, team member home screens. |
 | [`dashboard-v63`](versions/dashboard-v63/) | Studio | Warm amber liquid glass, grouped caramel sidebar, hero with progress ring, odometer numbers, timer | Studios and agencies: projects, clients, invoices, time tracking and team in one workspace. |
-| [`dashboard-v60`](versions/dashboard-v60/) | Nimbus | Glass panels, icon dock, rolling counters, ⌘K | Big multi-module apps (16+ screens) such as ERPs, internal tools or all-in-one SaaS. |
 | [`dashboard-v22`](versions/dashboard-v22/) | Crew | Clean light, coral accent, team-first | Team and HR spaces: members, hours, stats, training videos, notifications. |
 | [`3d-dashboard`](versions/3d-dashboard/) | Isometric Office | CSS isometric office scene + dashboard panels | Gamified or showcase dashboards: virtual offices, team presence, demo-day wow factor. |
 | [`admin-dashboard-v5`](versions/admin-dashboard-v5/) | Studio Desk | Clean with violet accent, team spotlight + performance gauge | Agency and studio admins: team spotlight, performance, reports, analytics. |
