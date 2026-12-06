@@ -232,10 +232,10 @@
   },
   {
     "id": "admin-dashboard-v20",
-    "name": "Doodle Shop",
-    "category": "E-commerce admin",
-    "style": "Hand-drawn sketch: wobbly borders, marker font, rough charts",
-    "bestFor": "Friendly, playful store admins; creative brands, indie shops, kids/education commerce.",
+    "name": "Ember Admin",
+    "category": "E-commerce",
+    "style": "Frosted pale-blue glass on a deep cobalt wallpaper: glass sidebar card with group labels and counts, one long glass top bar, quick-action tiles, revenue bars with an average line, dark navy live feed",
+    "bestFor": "Store admins and DTC brands: orders, products, customers, subscriptions, coupons, reviews, goals, support and a roadmap.",
     "source": {
       "name": "Admin Dashboard v20",
       "url": "https://codexrui.com/components/admin-dashboard-v20"

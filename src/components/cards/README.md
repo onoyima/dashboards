@@ -8,27 +8,40 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
 
 **Files:** `cards.css`, `cards.js`
 
-**Used in 2 versions:** [dashboard-v55](../../../versions/dashboard-v55/), [dashboard-v60](../../../versions/dashboard-v60/)
+**Used in 3 versions:** [admin-dashboard-v20](../../../versions/admin-dashboard-v20/), [dashboard-v55](../../../versions/dashboard-v55/), [dashboard-v60](../../../versions/dashboard-v60/)
 
-## Example (from `dashboard-v55`)
+## Example (from `admin-dashboard-v20`)
 
 ```json
 {
   "type": "cards",
-  "span": 4,
-  "title": "Meeting notes",
-  "action": "+",
-  "cols": 1,
+  "span": 8,
+  "title": "Plans",
+  "cols": 3,
   "items": [
     {
-      "title": "Brainstorming for product development",
-      "tag": "Mazla project",
-      "meta": "2h ago"
+      "title": "Brew Box",
+      "text": "$24 / month · 1 kg coffee every month",
+      "tag": "96 subscribers",
+      "actions": [
+        "Edit"
+      ]
     },
     {
-      "title": "Quote review with Orbit Bank",
-      "tag": "Mobile banking app",
-      "meta": "Yesterday"
+      "title": "Home Ritual",
+      "text": "$48 / month · coffee, candle and a ceramic",
+      "tag": "51 subscribers",
+      "actions": [
+        "Edit"
+      ]
+    },
+    {
+      "title": "Studio Collector",
+      "text": "$89 / month · limited ceramics",
+      "tag": "15 subscribers",
+      "actions": [
+        "Edit"
+      ]
     }
   ]
 }

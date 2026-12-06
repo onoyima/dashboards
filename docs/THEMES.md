@@ -6,11 +6,11 @@ Set `"theme": { "preset": "<name>", "accent": "#hex" }` in `content.json`. Each 
 |---|---|
 | `clay` | `dashboard-v20`, `ai-dashboard-v2`, `dashboard-v15` |
 | `clean` | `dashboard-v64`, `dashboard-v55`, `dashboard-v40`, `dashboard-v28`, `dashboard-v26`, `dashboard-v22`, `admin-dashboard-v7`, `admin-dashboard-v5`, `crm-dashboard-v2`, `dashboard-v16`, `dashboard-v14`, `dashboard-v13`, `dashboard-v11`, `dashboard-v5`, `dashboard-v3`, `dashboard-v1` |
-| `glass` (+ `glass-dark`) | `glassy-dashboard-v58`, `glassy-dashboard-v42`, `glassy-dashboard-v31`, `glassy-dashboard-v30`, `glassy-dashboard-v7`, `glassy-dashboard-v5`, `dashboard-v63`, `admin-dashboard-v25`, `dashboard-v60`, `dashboard-v10`, `glassy-dashboard-v24`, `glassy-crm-dashboard`, `glassy-dashboard-v4`, `glassy-dashboard-v2`, `dashboard-v12` |
+| `glass` (+ `glass-dark`) | `glassy-dashboard-v58`, `glassy-dashboard-v42`, `glassy-dashboard-v31`, `glassy-dashboard-v30`, `glassy-dashboard-v7`, `glassy-dashboard-v5`, `dashboard-v63`, `admin-dashboard-v25`, `dashboard-v60`, `admin-dashboard-v20`, `dashboard-v10`, `glassy-dashboard-v24`, `glassy-crm-dashboard`, `glassy-dashboard-v4`, `glassy-dashboard-v2`, `dashboard-v12` |
 | `midnight` | `admin-dashboard-v15`, `ai-admin-dashboard`, `dashboard-v18`, `dashboard-v2` |
 | `mono` | `dashboard-v21`, `admin-dashboard-v2` |
 | `neon` | `glassy-analytics-dashboard`, `glassy-dashboard`, `dashboard-v7` |
-| `sketch` | `admin-dashboard-v20` |
+| `sketch` |  |
 | `skeuo` |  |
 | `soft` | `dashboard-v62`, `skeuomorphism-crm-dashboard`, `dashboard-v29`, `3d-dashboard`, `ai-dashboard-v5`, `dashboard-v17`, `dashboard-v8` |
 | `spatial` | `glassy-dashboard-v57`, `glassy-dashboard-v8` |

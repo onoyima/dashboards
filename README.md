@@ -1,6 +1,6 @@
 # Dashboard Kit
 
-53 ready-made frontend dashboard **versions**, built from 47 reusable components and 11 themes. Every version is driven by a CMS-style `content.json`, so you pick a version per project and tell your coding agent to use it.
+53 ready-made frontend dashboard **versions**, built from 49 reusable components and 11 themes. Every version is driven by a CMS-style `content.json`, so you pick a version per project and tell your coding agent to use it.
 
 The layouts are original recreations inspired by the dashboard catalogue at codexrui.com/components (one version per dashboard listed there as of December 2026). All code, copy and sample data are original; no assets were copied. Every version is branded **TechDSolution** (logo files in `assets/brand/`) with **Clinton Boniface** as the signed-in demo user.
 
@@ -47,7 +47,7 @@ dashboard-kit/
 │   ├── components/               one folder per reusable widget
 │   │   ├── kpi/                  kpi.js · kpi.css · README.md
 │   │   ├── kanban/               kanban.js · kanban.css · README.md
-│   │   └── …                     47 in total (see docs/COMPONENTS.md)
+│   │   └── …                     49 in total (see docs/COMPONENTS.md)
 │   └── styles/
 │       ├── tokens.css            all design tokens (CSS variables)
 │       ├── base.css · layout.css · ui.css · charts.css · overlays.css · responsive.css
@@ -132,7 +132,7 @@ Each version id matches the dashboard name on the inspiration site, so "Glassy D
 | Version | Name | Look | Best for |
 |---|---|---|---|
 | [`glassy-dashboard-v7`](versions/glassy-dashboard-v7/) | Crystal Store | Light glass with mint accent, category donut | Simple store dashboards: sales, orders, customers and category breakdown. |
-| [`admin-dashboard-v20`](versions/admin-dashboard-v20/) | Doodle Shop | Hand-drawn sketch: wobbly borders, marker font, rough charts | Friendly, playful store admins; creative brands, indie shops, kids/education commerce. |
+| [`admin-dashboard-v20`](versions/admin-dashboard-v20/) | Ember Admin | Frosted pale-blue glass on a deep cobalt wallpaper: glass sidebar card with group labels and counts, one long glass top bar, quick-action tiles, revenue bars with an average line, dark navy live feed | Store admins and DTC brands: orders, products, customers, subscriptions, coupons, reviews, goals, support and a roadmap. |
 | [`admin-dashboard-v15`](versions/admin-dashboard-v15/) | Console | Midnight dark console, channel breakdowns, approvals | Multi-channel commerce ops: marketplaces, DTC brands with retail + online, fulfilment teams. |
 | [`admin-dashboard-v7`](versions/admin-dashboard-v7/) | Shopfront | Clean light, blue accent, target gauge | Standard online store admins: revenue, target tracking, product stats, recent orders. |
 

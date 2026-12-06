@@ -1,0 +1,11 @@
+/* Component: products. */
+.dk-prod-c { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 14px; } .dk-prod-c .dk-chip { border: 0; cursor: pointer; font: inherit; font-size: 12.5px; padding: 6px 12px; } .dk-prod-c .dk-chip.on { background: var(--accent); color: #fff; }
+.dk-prods { display: grid; grid-template-columns: repeat(var(--cols, 4), minmax(0, 1fr)); gap: 12px; }
+.dk-prod { background: var(--tile, var(--chip)); border: 1px solid var(--line); border-radius: 18px; padding: 10px; display: flex; flex-direction: column; gap: 10px; }
+.dk-prod-a { position: relative; border-radius: 14px; overflow: hidden; aspect-ratio: 1.3; } .dk-prod-a svg, .dk-prod-big svg { width: 100%; height: 100%; display: block; } .dk-prod-big { border-radius: 16px; overflow: hidden; aspect-ratio: 1.4; margin-bottom: 10px; }
+.dk-prod-a .dk-badge { position: absolute; top: 8px; left: 8px; }
+.dk-prod-t { display: flex; justify-content: space-between; gap: 8px; font-size: 13.5px; } .dk-prod-t span { font-weight: 700; }
+.dk-prod-s { display: flex; align-items: center; gap: 8px; font-size: 11.5px; color: var(--muted); } .dk-prod-s i { flex: 1; height: 5px; border-radius: 99px; background: var(--track); overflow: hidden; } .dk-prod-s em { display: block; height: 100%; background: var(--accent); }
+.dk-prod.low .dk-prod-s em { background: #e5484d; } .dk-prod.low .dk-prod-n { color: #e5484d; }
+.dk-prod footer { display: flex; align-items: center; justify-content: space-between; }
+@media (max-width: 900px) { .dk-prods { grid-template-columns: repeat(2, minmax(0, 1fr)); } }

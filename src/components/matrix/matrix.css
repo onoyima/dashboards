@@ -1,0 +1,4 @@
+/* Component: matrix. */
+.dk-mx { overflow-x: auto; } .dk-mx table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.dk-mx th { text-align: left; font-weight: 600; color: var(--muted); font-size: 12px; padding: 8px 10px; } .dk-mx tbody th { color: var(--text); font-size: 13px; }
+.dk-mx td { text-align: center; padding: 8px 10px; border-top: 1px solid var(--line); } .dk-mx tbody th { border-top: 1px solid var(--line); }

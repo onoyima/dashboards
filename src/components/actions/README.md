@@ -15,24 +15,40 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
 ```json
 {
   "type": "actions",
-  "span": 4,
+  "span": 5,
   "title": "Quick actions",
+  "variant": "tiles",
+  "cols": 2,
   "items": [
     {
-      "label": "Add product",
-      "icon": "plus"
-    },
-    {
-      "label": "Discount",
-      "icon": "tag"
-    },
-    {
-      "label": "Ship",
+      "label": "Ship orders",
+      "subtitle": "13 waiting",
       "icon": "truck"
     },
     {
-      "label": "Refund",
-      "icon": "undo"
+      "label": "Add a product",
+      "subtitle": "Catalogue 23/40",
+      "icon": "plus"
+    },
+    {
+      "label": "Create a coupon",
+      "subtitle": "4 running",
+      "icon": "tag"
+    },
+    {
+      "label": "Check reviews",
+      "subtitle": "7 waiting",
+      "icon": "star"
+    },
+    {
+      "label": "Answer tickets",
+      "subtitle": "6 open",
+      "icon": "message"
+    },
+    {
+      "label": "Plan the week",
+      "subtitle": "3 events",
+      "icon": "calendar"
     }
   ]
 }

@@ -5,40 +5,40 @@
   "currency": "USD",
   "notifications": [
     {
-      "title": "New deal assigned to you",
-      "time": "2 min ago",
-      "from": "Priya Raman"
+      "title": "New order #1048 · $118.40",
+      "time": "3 min ago",
+      "from": "Leah Kim"
     },
     {
-      "title": "Invoice INV-2043 is overdue",
+      "title": "House blend is low on stock (8 left)",
       "time": "1 h ago",
-      "from": "Billing"
+      "from": "Inventory"
     },
     {
-      "title": "Noah Fischer mentioned you",
-      "time": "3 h ago",
-      "from": "Noah Fischer"
+      "title": "7 reviews are waiting",
+      "time": "2 h ago",
+      "from": "Reviews"
     }
   ],
-  "brand": {
-    "name": "TechDSolution",
-    "logo": "../../assets/brand/techdsolution-logo.png",
-    "logoDark": "../../assets/brand/techdsolution-logo-dark.png",
-    "logoMark": "../../assets/brand/techdsolution-mark.png",
-    "logoMarkDark": "../../assets/brand/techdsolution-mark-dark.png",
-    "favicon": "../../assets/brand/techdsolution-icon.png"
-  },
   "user": {
     "name": "Clinton Boniface",
-    "role": "Shop owner"
+    "role": "Store owner"
   },
   "theme": {
-    "preset": "sketch",
-    "accent": "#e8590c",
-    "accent2": "#f59f00"
+    "preset": "glass",
+    "skin": "ember",
+    "mode": "light",
+    "accent": "#2f5cf5",
+    "accent2": "#6d8dff",
+    "radius": 26
   },
   "layout": {
-    "nav": "sidebar"
+    "nav": "sidebar",
+    "promo": {
+      "title": "Catalogue · 23 of 40",
+      "text": "17 product slots left on your plan",
+      "cta": "Add a product"
+    }
   },
   "features": {
     "commandPalette": true,
@@ -53,781 +53,89 @@
     "entrance": true,
     "live": true,
     "sound": true,
-    "undo": true
+    "undo": true,
+    "searchPlaceholder": "Search products, orders, customers…",
+    "countUp": true,
+    "dateRange": [
+      "7 days",
+      "30 days",
+      "90 days"
+    ],
+    "dateRangeDefault": 1,
+    "palettes": [
+      {
+        "name": "Cobalt",
+        "accent": "#2f5cf5",
+        "accent2": "#6d8dff"
+      },
+      {
+        "name": "Ember",
+        "accent": "#e8590c",
+        "accent2": "#ffa94d"
+      },
+      {
+        "name": "Blush",
+        "accent": "#d6457a",
+        "accent2": "#b197fc"
+      },
+      {
+        "name": "Citrus",
+        "accent": "#5c940d",
+        "accent2": "#c0eb75"
+      }
+    ]
   },
   "pages": [
     {
-      "id": "home",
-      "title": "Home",
+      "id": "overview",
+      "title": "Overview",
       "icon": "home",
       "widgets": [
         {
-          "type": "kpi",
-          "span": 3,
-          "label": "Revenue today",
-          "value": 3482,
-          "format": "currency",
-          "icon": "wallet",
-          "delta": 18
-        },
-        {
-          "type": "kpi",
-          "span": 3,
-          "label": "Orders",
-          "value": 64,
-          "icon": "cart",
-          "delta": 7
-        },
-        {
-          "type": "kpi",
-          "span": 3,
-          "label": "Visitors",
-          "value": 2910,
-          "icon": "users",
-          "delta": -3
-        },
-        {
-          "type": "kpi",
-          "span": 3,
-          "label": "Conversion",
-          "value": 2.2,
-          "format": "percent",
-          "icon": "target",
-          "delta": 0.4
-        },
-        {
-          "type": "line",
-          "span": 8,
-          "title": "Sales this week",
-          "labels": [
-            "Mon",
-            "Tue",
-            "Wed",
-            "Thu",
-            "Fri",
-            "Sat",
-            "Sun"
-          ],
-          "series": [
-            {
-              "name": "Sales",
-              "data": [
-                2100,
-                2800,
-                2400,
-                3300,
-                3900,
-                4600,
-                3482
-              ]
-            }
-          ],
-          "format": "currency"
-        },
-        {
           "type": "actions",
-          "span": 4,
+          "span": 5,
           "title": "Quick actions",
+          "variant": "tiles",
+          "cols": 2,
           "items": [
             {
-              "label": "Add product",
+              "label": "Ship orders",
+              "subtitle": "13 waiting",
+              "icon": "truck"
+            },
+            {
+              "label": "Add a product",
+              "subtitle": "Catalogue 23/40",
               "icon": "plus"
             },
             {
-              "label": "Discount",
+              "label": "Create a coupon",
+              "subtitle": "4 running",
               "icon": "tag"
             },
             {
-              "label": "Ship",
-              "icon": "truck"
+              "label": "Check reviews",
+              "subtitle": "7 waiting",
+              "icon": "star"
             },
             {
-              "label": "Refund",
-              "icon": "undo"
+              "label": "Answer tickets",
+              "subtitle": "6 open",
+              "icon": "message"
+            },
+            {
+              "label": "Plan the week",
+              "subtitle": "3 events",
+              "icon": "calendar"
             }
           ]
-        },
-        {
-          "type": "list",
-          "span": 6,
-          "title": "Live orders",
-          "items": [
-            {
-              "title": "Hana Sato · Linen overshirt",
-              "subtitle": "#10482",
-              "value": 128,
-              "badge": "Processing"
-            },
-            {
-              "title": "Noah Fischer · Ceramic pour-over",
-              "subtitle": "#10489",
-              "value": 46,
-              "badge": "Delivered"
-            },
-            {
-              "title": "Amara Diallo · Trail runner 2",
-              "subtitle": "#10496",
-              "value": 189,
-              "badge": "Pending"
-            },
-            {
-              "title": "Ivan Petrov · Wool beanie",
-              "subtitle": "#10503",
-              "value": 32,
-              "badge": "Delivered"
-            },
-            {
-              "title": "Sofia Marin · Desk lamp mini",
-              "subtitle": "#10510",
-              "value": 74,
-              "badge": "Refunded"
-            }
-          ],
-          "format": "currency",
-          "live": [
-            {
-              "title": "Order #10540 · Wool beanie",
-              "subtitle": "Amara Diallo · Paid",
-              "value": 64,
-              "format": "currency",
-              "icon": "cart"
-            },
-            {
-              "title": "Order #10543 · Desk lamp mini",
-              "subtitle": "Ivan Petrov · Paid",
-              "value": 129,
-              "format": "currency",
-              "icon": "cart"
-            },
-            {
-              "title": "Order #10546 · Canvas tote",
-              "subtitle": "Sofia Marin · Pending",
-              "value": 42,
-              "format": "currency",
-              "icon": "cart"
-            },
-            {
-              "title": "Order #10549 · Bamboo cutlery set",
-              "subtitle": "Ethan Clarke · Paid",
-              "value": 188,
-              "format": "currency",
-              "icon": "cart"
-            },
-            {
-              "title": "Order #10552 · Weekender bag",
-              "subtitle": "Zara Haddad · Paid",
-              "value": 28,
-              "format": "currency",
-              "icon": "cart"
-            },
-            {
-              "title": "Order #10555 · Glass water bottle",
-              "subtitle": "Kenji Mori · Paid",
-              "value": 74,
-              "format": "currency",
-              "icon": "cart"
-            },
-            {
-              "title": "Order #10558 · Merino socks (3)",
-              "subtitle": "Lucia Romano · Pending",
-              "value": 240,
-              "format": "currency",
-              "icon": "cart"
-            },
-            {
-              "title": "Order #10561 · Linen overshirt",
-              "subtitle": "Omar Haidari · Paid",
-              "value": 16,
-              "format": "currency",
-              "icon": "cart"
-            }
-          ],
-          "liveInterval": 4500
         },
         {
           "type": "bar",
-          "span": 6,
-          "title": "Top categories",
+          "span": 7,
+          "title": "Revenue · last 30 days",
           "labels": [
-            "Apparel",
-            "Kitchen",
-            "Bags",
-            "Home",
-            "Footwear"
-          ],
-          "series": [
-            {
-              "name": "Units",
-              "data": [
-                182,
-                141,
-                96,
-                77,
-                54
-              ]
-            }
-          ]
-        }
-      ],
-      "greeting": "Hey {name}!"
-    },
-    {
-      "id": "orders",
-      "title": "Orders",
-      "icon": "cart",
-      "widgets": [
-        {
-          "type": "stats",
-          "span": 12,
-          "items": [
-            {
-              "label": "New",
-              "value": 48,
-              "icon": "plus"
-            },
-            {
-              "label": "Processing",
-              "value": 23,
-              "icon": "clock"
-            },
-            {
-              "label": "Shipped",
-              "value": 112,
-              "icon": "truck"
-            },
-            {
-              "label": "Refunds",
-              "value": 3,
-              "icon": "undo"
-            }
-          ]
-        },
-        {
-          "type": "table",
-          "span": 12,
-          "title": "All orders",
-          "columns": [
-            {
-              "key": "id",
-              "label": "Order",
-              "type": "mono"
-            },
-            {
-              "key": "customer",
-              "label": "Customer",
-              "type": "person"
-            },
-            {
-              "key": "product",
-              "label": "Product"
-            },
-            {
-              "key": "date",
-              "label": "Date"
-            },
-            {
-              "key": "status",
-              "label": "Status",
-              "type": "badge"
-            },
-            {
-              "key": "total",
-              "label": "Total",
-              "type": "money"
-            }
-          ],
-          "rows": [
-            {
-              "id": "#10482",
-              "customer": "Hana Sato",
-              "product": "Linen overshirt",
-              "date": "Dec 07",
-              "total": 128,
-              "status": "Processing"
-            },
-            {
-              "id": "#10489",
-              "customer": "Noah Fischer",
-              "product": "Ceramic pour-over",
-              "date": "Dec 07",
-              "total": 46,
-              "status": "Delivered"
-            },
-            {
-              "id": "#10496",
-              "customer": "Amara Diallo",
-              "product": "Trail runner 2",
-              "date": "Dec 06",
-              "total": 189,
-              "status": "Pending"
-            },
-            {
-              "id": "#10503",
-              "customer": "Ivan Petrov",
-              "product": "Wool beanie",
-              "date": "Dec 06",
-              "total": 32,
-              "status": "Delivered"
-            },
-            {
-              "id": "#10510",
-              "customer": "Sofia Marin",
-              "product": "Desk lamp mini",
-              "date": "Dec 05",
-              "total": 74,
-              "status": "Refunded"
-            },
-            {
-              "id": "#10517",
-              "customer": "Ethan Clarke",
-              "product": "Canvas tote",
-              "date": "Dec 05",
-              "total": 28,
-              "status": "Delivered"
-            },
-            {
-              "id": "#10524",
-              "customer": "Zara Haddad",
-              "product": "Bamboo cutlery set",
-              "date": "Dec 04",
-              "total": 22,
-              "status": "Processing"
-            },
-            {
-              "id": "#10531",
-              "customer": "Kenji Mori",
-              "product": "Weekender bag",
-              "date": "Dec 04",
-              "total": 240,
-              "status": "Cancelled"
-            },
-            {
-              "id": "#10538",
-              "customer": "Lucia Romano",
-              "product": "Glass water bottle",
-              "date": "Dec 07",
-              "total": 128,
-              "status": "Processing"
-            },
-            {
-              "id": "#10545",
-              "customer": "Omar Haidari",
-              "product": "Merino socks (3)",
-              "date": "Dec 07",
-              "total": 46,
-              "status": "Delivered"
-            }
-          ],
-          "searchable": true
-        }
-      ],
-      "subtitle": "Track fulfilment",
-      "badge": "12"
-    },
-    {
-      "id": "products",
-      "title": "Products",
-      "icon": "box",
-      "widgets": [
-        {
-          "type": "table",
-          "span": 12,
-          "title": "Catalog",
-          "columns": [
-            {
-              "key": "name",
-              "label": "Product",
-              "type": "strong"
-            },
-            {
-              "key": "sku",
-              "label": "SKU",
-              "type": "mono"
-            },
-            {
-              "key": "category",
-              "label": "Category"
-            },
-            {
-              "key": "stock",
-              "label": "Stock",
-              "type": "number"
-            },
-            {
-              "key": "status",
-              "label": "Status",
-              "type": "badge"
-            },
-            {
-              "key": "price",
-              "label": "Price",
-              "type": "money"
-            }
-          ],
-          "rows": [
-            {
-              "name": "Linen overshirt",
-              "sku": "SKU-3100",
-              "category": "Apparel",
-              "stock": 124,
-              "price": 68,
-              "status": "In stock"
-            },
-            {
-              "name": "Ceramic pour-over",
-              "sku": "SKU-3113",
-              "category": "Kitchen",
-              "stock": 18,
-              "price": 42,
-              "status": "Low stock"
-            },
-            {
-              "name": "Trail runner 2",
-              "sku": "SKU-3126",
-              "category": "Footwear",
-              "stock": 0,
-              "price": 129,
-              "status": "Out of stock"
-            },
-            {
-              "name": "Wool beanie",
-              "sku": "SKU-3139",
-              "category": "Apparel",
-              "stock": 342,
-              "price": 24,
-              "status": "In stock"
-            },
-            {
-              "name": "Desk lamp mini",
-              "sku": "SKU-3152",
-              "category": "Home",
-              "stock": 57,
-              "price": 59,
-              "status": "In stock"
-            },
-            {
-              "name": "Canvas tote",
-              "sku": "SKU-3165",
-              "category": "Bags",
-              "stock": 9,
-              "price": 19,
-              "status": "Low stock"
-            },
-            {
-              "name": "Bamboo cutlery set",
-              "sku": "SKU-3178",
-              "category": "Kitchen",
-              "stock": 210,
-              "price": 16,
-              "status": "In stock"
-            },
-            {
-              "name": "Weekender bag",
-              "sku": "SKU-3191",
-              "category": "Bags",
-              "stock": 33,
-              "price": 148,
-              "status": "In stock"
-            },
-            {
-              "name": "Glass water bottle",
-              "sku": "SKU-3204",
-              "category": "Apparel",
-              "stock": 124,
-              "price": 68,
-              "status": "In stock"
-            },
-            {
-              "name": "Merino socks (3)",
-              "sku": "SKU-3217",
-              "category": "Kitchen",
-              "stock": 18,
-              "price": 42,
-              "status": "Low stock"
-            }
-          ],
-          "searchable": true
-        }
-      ],
-      "subtitle": "10 products",
-      "actions": [
-        {
-          "label": "Add product"
-        }
-      ]
-    },
-    {
-      "id": "contacts",
-      "title": "Customers",
-      "icon": "users",
-      "widgets": [
-        {
-          "type": "table",
-          "span": 12,
-          "title": "Customers",
-          "columns": [
-            {
-              "key": "name",
-              "label": "Name",
-              "type": "person"
-            },
-            {
-              "key": "company",
-              "label": "Company"
-            },
-            {
-              "key": "email",
-              "label": "Email"
-            },
-            {
-              "key": "status",
-              "label": "Status",
-              "type": "badge"
-            },
-            {
-              "key": "last",
-              "label": "Last touch"
-            },
-            {
-              "key": "value",
-              "label": "Lifetime value",
-              "type": "money"
-            }
-          ],
-          "rows": [
-            {
-              "name": "Maya Okafor",
-              "company": "Brightline Labs",
-              "email": "maya.okafor@example.com",
-              "status": "Active",
-              "value": 24000,
-              "last": "2h ago"
-            },
-            {
-              "name": "Leo Brandt",
-              "company": "Kestrel Foods",
-              "email": "leo.brandt@example.com",
-              "status": "Lead",
-              "value": 8000,
-              "last": "Yesterday"
-            },
-            {
-              "name": "Priya Raman",
-              "company": "Halden Group",
-              "email": "priya.raman@example.com",
-              "status": "Active",
-              "value": 52000,
-              "last": "3d ago"
-            },
-            {
-              "name": "Tomás Ruiz",
-              "company": "Northpeak Media",
-              "email": "tom.s.ruiz@example.com",
-              "status": "Away",
-              "value": 3100,
-              "last": "Today"
-            },
-            {
-              "name": "Hana Sato",
-              "company": "Verde Logistics",
-              "email": "hana.sato@example.com",
-              "status": "Lead",
-              "value": 12800,
-              "last": "1w ago"
-            },
-            {
-              "name": "Noah Fischer",
-              "company": "Quillstone",
-              "email": "noah.fischer@example.com",
-              "status": "Active",
-              "value": 41000,
-              "last": "Today"
-            },
-            {
-              "name": "Amara Diallo",
-              "company": "Atlas Dental",
-              "email": "amara.diallo@example.com",
-              "status": "Churned",
-              "value": 0,
-              "last": "2mo ago"
-            },
-            {
-              "name": "Ivan Petrov",
-              "company": "Bluefin Studio",
-              "email": "ivan.petrov@example.com",
-              "status": "Active",
-              "value": 18500,
-              "last": "4d ago"
-            },
-            {
-              "name": "Sofia Marin",
-              "company": "Cobalt Energy",
-              "email": "sofia.marin@example.com",
-              "status": "Active",
-              "value": 24000,
-              "last": "2h ago"
-            },
-            {
-              "name": "Ethan Clarke",
-              "company": "Marigold Retail",
-              "email": "ethan.clarke@example.com",
-              "status": "Lead",
-              "value": 8000,
-              "last": "Yesterday"
-            }
-          ],
-          "searchable": true
-        }
-      ],
-      "subtitle": "10 people · 8 companies",
-      "actions": [
-        {
-          "label": "Add contact"
-        },
-        {
-          "label": "Import CSV",
-          "icon": "download"
-        }
-      ]
-    },
-    {
-      "id": "discounts",
-      "title": "Discounts",
-      "icon": "tag",
-      "widgets": [
-        {
-          "type": "table",
-          "span": 12,
-          "title": "Codes",
-          "columns": [
-            {
-              "key": "code",
-              "label": "Code",
-              "type": "mono"
-            },
-            {
-              "key": "off",
-              "label": "Discount"
-            },
-            {
-              "key": "uses",
-              "label": "Uses",
-              "type": "number"
-            },
-            {
-              "key": "status",
-              "label": "Status",
-              "type": "badge"
-            }
-          ],
-          "rows": [
-            {
-              "code": "WINTER20",
-              "off": "20%",
-              "uses": 412,
-              "status": "Active"
-            },
-            {
-              "code": "FREESHIP",
-              "off": "Free shipping",
-              "uses": 1290,
-              "status": "Active"
-            },
-            {
-              "code": "VIP10",
-              "off": "10%",
-              "uses": 88,
-              "status": "Scheduled"
-            },
-            {
-              "code": "FLASH50",
-              "off": "50%",
-              "uses": 300,
-              "status": "Closed won"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "reports",
-      "title": "Reports",
-      "icon": "chart",
-      "widgets": [
-        {
-          "type": "bar",
-          "span": 8,
-          "title": "Revenue by quarter",
-          "labels": [
-            "Q1",
-            "Q2",
-            "Q3",
-            "Q4"
-          ],
-          "series": [
-            {
-              "name": "2025",
-              "data": [
-                182000,
-                204000,
-                221000,
-                248000
-              ]
-            },
-            {
-              "name": "2026",
-              "data": [
-                210000,
-                236000,
-                262000,
-                301000
-              ]
-            }
-          ],
-          "format": "currency"
-        },
-        {
-          "type": "donut",
-          "span": 4,
-          "title": "Revenue by region",
-          "items": [
-            {
-              "label": "North America",
-              "value": 48
-            },
-            {
-              "label": "Europe",
-              "value": 31
-            },
-            {
-              "label": "Asia Pacific",
-              "value": 15
-            },
-            {
-              "label": "Other",
-              "value": 6
-            }
-          ],
-          "format": "percent",
-          "center": {
-            "label": "Share",
-            "value": 100
-          }
-        },
-        {
-          "type": "heatmap",
-          "span": 12,
-          "title": "Activity by hour",
-          "rows": [
-            "Mon",
-            "Tue",
-            "Wed",
-            "Thu",
-            "Fri",
-            "Sat",
-            "Sun"
-          ],
-          "cols": [
+            "7",
             "8",
             "9",
             "10",
@@ -838,681 +146,347 @@
             "15",
             "16",
             "17",
-            "18"
-          ],
-          "values": [
-            [
-              22,
-              22,
-              26,
-              31,
-              28,
-              23,
-              16,
-              12,
-              14,
-              5,
-              12
-            ],
-            [
-              18,
-              19,
-              30,
-              31,
-              25,
-              25,
-              21,
-              13,
-              13,
-              9,
-              6
-            ],
-            [
-              18,
-              25,
-              26,
-              24,
-              26,
-              25,
-              18,
-              17,
-              12,
-              9,
-              9
-            ],
-            [
-              20,
-              25,
-              30,
-              28,
-              28,
-              21,
-              22,
-              12,
-              11,
-              8,
-              12
-            ],
-            [
-              15,
-              19,
-              24,
-              25,
-              25,
-              26,
-              19,
-              11,
-              13,
-              8,
-              7
-            ],
-            [
-              5,
-              11,
-              13,
-              10,
-              14,
-              10,
-              12,
-              3,
-              8,
-              7,
-              4
-            ],
-            [
-              5,
-              11,
-              9,
-              10,
-              12,
-              13,
-              8,
-              8,
-              5,
-              3,
-              6
-            ]
-          ],
-          "legend": [
-            "Fewer",
-            "More"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "inbox",
-      "title": "Inbox",
-      "icon": "inbox",
-      "widgets": [
-        {
-          "type": "list",
-          "span": 5,
-          "title": "Messages",
-          "items": [
-            {
-              "title": "Noah Fischer",
-              "subtitle": "Can we move our call to Thursday?",
-              "meta": "9:41",
-              "unread": true
-            },
-            {
-              "title": "Amara Diallo",
-              "subtitle": "Signed contract attached",
-              "meta": "9:12",
-              "unread": true
-            },
-            {
-              "title": "Ivan Petrov",
-              "subtitle": "Quick question about the invoice",
-              "meta": "Yesterday",
-              "unread": false
-            },
-            {
-              "title": "Sofia Marin",
-              "subtitle": "Thanks for the walkthrough today!",
-              "meta": "Yesterday",
-              "unread": false
-            },
-            {
-              "title": "Ethan Clarke",
-              "subtitle": "Updated the forecast sheet",
-              "meta": "Mon",
-              "unread": false
-            },
-            {
-              "title": "Zara Haddad",
-              "subtitle": "Are the new mockups ready?",
-              "meta": "Sun",
-              "unread": false
-            },
-            {
-              "title": "Kenji Mori",
-              "subtitle": "Can we move our call to Thursday?",
-              "meta": "9:41",
-              "unread": false
-            },
-            {
-              "title": "Lucia Romano",
-              "subtitle": "Signed contract attached",
-              "meta": "9:12",
-              "unread": false
-            }
-          ],
-          "variant": "inbox"
-        },
-        {
-          "type": "chat",
-          "span": 7,
-          "title": "Noah Fischer",
-          "subtitle": "Online",
-          "messages": [
-            {
-              "text": "Hi! Can we move our call to Thursday?"
-            },
-            {
-              "text": "Sure, does 2pm work for you?",
-              "me": true
-            },
-            {
-              "text": "Perfect. I’ll send the agenda."
-            }
-          ],
-          "suggestions": [
-            "Sounds good",
-            "Send agenda",
-            "Reschedule"
-          ]
-        }
-      ],
-      "badge": "2"
-    },
-    {
-      "id": "calendar",
-      "title": "Calendar",
-      "icon": "calendar",
-      "widgets": [
-        {
-          "type": "calendar",
-          "span": 5,
-          "title": "December",
-          "today": "2026-12-07",
-          "events": [
-            {
-              "date": "2026-12-03",
-              "title": "Team sync",
-              "time": "10:00"
-            },
-            {
-              "date": "2026-12-07",
-              "title": "Client demo",
-              "time": "14:30"
-            },
-            {
-              "date": "2026-12-09",
-              "title": "Design review",
-              "time": "11:00"
-            },
-            {
-              "date": "2026-12-12",
-              "title": "Quarterly review",
-              "time": "09:00"
-            },
-            {
-              "date": "2026-12-15",
-              "title": "Launch day",
-              "time": "All day"
-            },
-            {
-              "date": "2026-12-18",
-              "title": "Board meeting",
-              "time": "16:00"
-            },
-            {
-              "date": "2026-12-22",
-              "title": "Holiday party",
-              "time": "18:00"
-            },
-            {
-              "date": "2026-12-28",
-              "title": "Year-end close",
-              "time": "12:00"
-            }
-          ],
-          "upcoming": 4
-        },
-        {
-          "type": "agenda",
-          "span": 7,
-          "title": "Today",
-          "items": [
-            {
-              "time": "09:00",
-              "title": "Stand-up",
-              "subtitle": "Daily sync · 15 min"
-            },
-            {
-              "time": "10:30",
-              "title": "Discovery call",
-              "subtitle": "Kestrel Foods",
-              "people": [
-                "Leo Brandt",
-                "Tomás Ruiz"
-              ]
-            },
-            {
-              "time": "13:00",
-              "title": "Lunch & learn",
-              "subtitle": "Pricing strategy"
-            },
-            {
-              "time": "15:00",
-              "title": "Contract review",
-              "subtitle": "Northpeak Media",
-              "people": [
-                "Tomás Ruiz",
-                "Noah Fischer"
-              ]
-            },
-            {
-              "time": "17:30",
-              "title": "Wrap-up notes",
-              "subtitle": "Personal"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "team",
-      "title": "Team",
-      "icon": "users",
-      "widgets": [
-        {
-          "type": "list",
-          "span": 6,
-          "title": "Members",
-          "items": [
-            {
-              "title": "Maya Okafor",
-              "subtitle": "Product designer",
-              "badge": "Online"
-            },
-            {
-              "title": "Leo Brandt",
-              "subtitle": "Frontend engineer",
-              "badge": "Away"
-            },
-            {
-              "title": "Priya Raman",
-              "subtitle": "Account executive",
-              "badge": "Online"
-            },
-            {
-              "title": "Tomás Ruiz",
-              "subtitle": "Data analyst",
-              "badge": "Online"
-            },
-            {
-              "title": "Hana Sato",
-              "subtitle": "Support lead",
-              "badge": "Away"
-            },
-            {
-              "title": "Noah Fischer",
-              "subtitle": "Project manager",
-              "badge": "Online"
-            },
-            {
-              "title": "Amara Diallo",
-              "subtitle": "Backend engineer",
-              "badge": "Online"
-            },
-            {
-              "title": "Ivan Petrov",
-              "subtitle": "Marketing lead",
-              "badge": "Away"
-            }
-          ]
-        },
-        {
-          "type": "progress",
-          "span": 6,
-          "title": "Capacity this week",
-          "items": [
-            {
-              "label": "Maya Okafor",
-              "value": 32,
-              "max": 40,
-              "format": "number",
-              "meta": "hours booked"
-            },
-            {
-              "label": "Leo Brandt",
-              "value": 38,
-              "max": 40,
-              "format": "number",
-              "meta": "hours booked"
-            },
-            {
-              "label": "Priya Raman",
-              "value": 24,
-              "max": 40,
-              "format": "number",
-              "meta": "hours booked"
-            },
-            {
-              "label": "Tomás Ruiz",
-              "value": 40,
-              "max": 40,
-              "format": "number",
-              "meta": "hours booked"
-            },
-            {
-              "label": "Hana Sato",
-              "value": 29,
-              "max": 40,
-              "format": "number",
-              "meta": "hours booked"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "invoices",
-      "title": "Invoices",
-      "icon": "invoice",
-      "widgets": [
-        {
-          "type": "kpi",
-          "span": 4,
-          "label": "Outstanding",
-          "value": 30425,
-          "format": "currency",
-          "icon": "clock"
-        },
-        {
-          "type": "kpi",
-          "span": 4,
-          "label": "Paid this month",
-          "value": 42890,
-          "format": "currency",
-          "icon": "check",
-          "delta": 12
-        },
-        {
-          "type": "kpi",
-          "span": 4,
-          "label": "Overdue",
-          "value": 12750,
-          "format": "currency",
-          "icon": "bell",
-          "delta": 4,
-          "invert": true
-        },
-        {
-          "type": "table",
-          "span": 12,
-          "title": "Recent invoices",
-          "columns": [
-            {
-              "key": "id",
-              "label": "Invoice",
-              "type": "mono"
-            },
-            {
-              "key": "client",
-              "label": "Client"
-            },
-            {
-              "key": "issued",
-              "label": "Issued"
-            },
-            {
-              "key": "due",
-              "label": "Due"
-            },
-            {
-              "key": "status",
-              "label": "Status",
-              "type": "badge"
-            },
-            {
-              "key": "amount",
-              "label": "Amount",
-              "type": "money"
-            }
-          ],
-          "rows": [
-            {
-              "id": "INV-2041",
-              "client": "Kestrel Foods",
-              "issued": "Nov 02",
-              "due": "Dec 02",
-              "amount": 4200,
-              "status": "Paid"
-            },
-            {
-              "id": "INV-2042",
-              "client": "Halden Group",
-              "issued": "Nov 09",
-              "due": "Dec 09",
-              "amount": 1890,
-              "status": "Paid"
-            },
-            {
-              "id": "INV-2043",
-              "client": "Northpeak Media",
-              "issued": "Nov 15",
-              "due": "Dec 15",
-              "amount": 12750,
-              "status": "Overdue"
-            },
-            {
-              "id": "INV-2044",
-              "client": "Verde Logistics",
-              "issued": "Nov 21",
-              "due": "Dec 21",
-              "amount": 640,
-              "status": "Pending"
-            },
-            {
-              "id": "INV-2045",
-              "client": "Quillstone",
-              "issued": "Nov 28",
-              "due": "Dec 28",
-              "amount": 8300,
-              "status": "Paid"
-            },
-            {
-              "id": "INV-2046",
-              "client": "Atlas Dental",
-              "issued": "Dec 01",
-              "due": "Dec 31",
-              "amount": 2275,
-              "status": "Draft"
-            },
-            {
-              "id": "INV-2047",
-              "client": "Bluefin Studio",
-              "issued": "Dec 04",
-              "due": "Jan 03",
-              "amount": 15400,
-              "status": "Pending"
-            }
-          ],
-          "searchable": true
-        }
-      ],
-      "subtitle": "Billing and payments",
-      "actions": [
-        {
-          "label": "New invoice"
-        },
-        {
-          "label": "Export CSV",
-          "icon": "download",
-          "toast": "invoices.csv exported"
-        }
-      ]
-    },
-    {
-      "id": "reviews",
-      "title": "Reviews",
-      "icon": "heart",
-      "widgets": [
-        {
-          "type": "kpi",
-          "span": 4,
-          "label": "Average rating",
-          "value": 4.6,
-          "icon": "heart",
-          "delta": 2.1
-        },
-        {
-          "type": "kpi",
-          "span": 4,
-          "label": "New reviews",
-          "value": 128,
-          "icon": "message",
-          "delta": 14
-        },
-        {
-          "type": "kpi",
-          "span": 4,
-          "label": "Replied",
-          "value": 86,
-          "format": "percent",
-          "icon": "check",
-          "delta": 6
-        },
-        {
-          "type": "bar",
-          "span": 5,
-          "title": "Ratings",
-          "labels": [
-            "1★",
-            "2★",
-            "3★",
-            "4★",
-            "5★"
+            "18",
+            "19",
+            "20",
+            "21",
+            "22",
+            "23",
+            "24",
+            "25",
+            "26",
+            "27",
+            "28",
+            "29",
+            "30",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
           ],
           "series": [
             {
-              "name": "Reviews",
+              "name": "This period",
               "data": [
-                6,
-                9,
-                31,
-                210,
-                486
+                512,
+                488,
+                604,
+                540,
+                455,
+                620,
+                702,
+                498,
+                530,
+                575,
+                610,
+                642,
+                520,
+                488,
+                996,
+                690,
+                560,
+                505,
+                470,
+                612,
+                588,
+                540,
+                520,
+                498,
+                566,
+                602,
+                545,
+                512,
+                480,
+                242
               ]
             }
+          ],
+          "subtitle": "$16,349 · +1.9% vs the period before",
+          "tabs": [
+            "Revenue",
+            "Orders"
+          ],
+          "format": "currency",
+          "radius": 6,
+          "highlight": 14,
+          "pin": {
+            "text": "Best · $996",
+            "sub": "Dec 21"
+          },
+          "target": {
+            "value": 555,
+            "label": "avg $555"
+          },
+          "height": 220
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Average order",
+          "value": 76.76,
+          "icon": "cart",
+          "format": "currency",
+          "delta": -6.2,
+          "trend": [
+            12,
+            18,
+            14,
+            10,
+            8,
+            11,
+            12,
+            13,
+            12,
+            11
+          ]
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Conversion",
+          "value": 2.42,
+          "icon": "target",
+          "format": "percent",
+          "delta": 0.3,
+          "trend": [
+            13,
+            15,
+            17,
+            10,
+            14,
+            13,
+            14,
+            18,
+            17,
+            13
+          ]
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Visitors",
+          "value": 8811,
+          "icon": "users",
+          "delta": 4.8,
+          "trend": [
+            13,
+            19,
+            17,
+            14,
+            15,
+            15,
+            16,
+            20,
+            22,
+            21
+          ]
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Refunded",
+          "value": 388,
+          "icon": "undo",
+          "format": "currency",
+          "delta": -12,
+          "invert": true,
+          "trend": [
+            14,
+            16,
+            14,
+            14,
+            12,
+            10,
+            10,
+            16,
+            13,
+            12
           ]
         },
         {
           "type": "list",
-          "span": 7,
-          "title": "Latest reviews",
+          "span": 4,
+          "title": "Live",
           "items": [
             {
-              "title": "Linen overshirt",
-              "subtitle": "“Fits perfectly, great fabric.”",
-              "badge": "5★",
-              "meta": "Priya Raman"
+              "title": "New order #1048",
+              "subtitle": "Leah Kim · $118.40",
+              "meta": "now",
+              "icon": "cart"
             },
             {
-              "title": "Ceramic pour-over",
-              "subtitle": "“Makes the best coffee.”",
-              "badge": "5★",
-              "meta": "Tomás Ruiz"
+              "title": "Payment captured #1046",
+              "subtitle": "Aisha Bello · $92.00",
+              "meta": "4m",
+              "icon": "card"
             },
             {
-              "title": "Trail runner 2",
-              "subtitle": "“Comfy from day one.”",
-              "badge": "4★",
-              "meta": "Hana Sato"
+              "title": "Review 5★ · Speckled mug",
+              "subtitle": "“Perfect weight”",
+              "meta": "9m",
+              "icon": "star"
             },
             {
-              "title": "Wool beanie",
-              "subtitle": "“A little thin but warm.”",
-              "badge": "3★",
-              "meta": "Noah Fischer"
+              "title": "New subscriber · Brew Box",
+              "subtitle": "Ruth Adams",
+              "meta": "12m",
+              "icon": "heart"
             },
             {
-              "title": "Desk lamp mini",
-              "subtitle": "“Bright and compact.”",
-              "badge": "5★",
-              "meta": "Amara Diallo"
-            }
-          ]
-        }
-      ],
-      "subtitle": "What customers say"
-    },
-    {
-      "id": "shipping",
-      "title": "Shipping",
-      "icon": "truck",
-      "widgets": [
-        {
-          "type": "stats",
-          "span": 12,
-          "items": [
-            {
-              "label": "To pack",
-              "value": 23,
-              "icon": "box"
-            },
-            {
-              "label": "In transit",
-              "value": 112,
+              "title": "Order shipped #1039",
+              "subtitle": "Tracking added",
+              "meta": "20m",
               "icon": "truck"
+            }
+          ],
+          "rowSpan": 2,
+          "subtitle": "Today so far · $242",
+          "variant": "feed",
+          "live": [
+            {
+              "title": "New order #1049",
+              "subtitle": "Ben Ortiz · $64.00",
+              "meta": "now",
+              "icon": "cart"
             },
             {
-              "label": "Delivered today",
-              "value": 64,
-              "icon": "check"
+              "title": "Coupon WELCOME10 used",
+              "subtitle": "Order #1049",
+              "meta": "now",
+              "icon": "tag"
+            }
+          ],
+          "dark": true
+        },
+        {
+          "type": "kpigrid",
+          "span": 8,
+          "cols": 3,
+          "items": [
+            {
+              "label": "Waiting to ship",
+              "value": 13,
+              "icon": "truck",
+              "deltaLabel": "oldest 2 days ago"
             },
             {
-              "label": "Delayed",
-              "value": 4,
-              "icon": "bell"
+              "label": "New customers · 30d",
+              "value": 93,
+              "icon": "users",
+              "delta": 13.4
+            },
+            {
+              "label": "Subscription MRR",
+              "value": 7063,
+              "icon": "refresh",
+              "format": "currency",
+              "delta": 3.2,
+              "highlight": true
             }
           ]
         },
         {
-          "type": "progress",
-          "span": 5,
-          "title": "Carrier on-time rate",
+          "type": "products",
+          "span": 8,
+          "title": "Top products",
+          "cols": 4,
           "items": [
             {
-              "label": "Swift Post",
-              "value": 97
+              "name": "Speckled stoneware mug",
+              "price": 28,
+              "stock": 46,
+              "category": "Ceramics",
+              "kind": "mug",
+              "color": "#6f8fbf",
+              "status": "Bestseller",
+              "sold": 312
             },
             {
-              "label": "Northline",
-              "value": 92
+              "name": "House blend · 1 kg",
+              "price": 34,
+              "stock": 8,
+              "category": "Coffee",
+              "kind": "bag",
+              "color": "#8a5a3c",
+              "status": "Low stock",
+              "sold": 540
             },
             {
-              "label": "Parcel Pro",
-              "value": 88
+              "name": "Fig & cedar candle",
+              "price": 32,
+              "stock": 22,
+              "category": "Candles",
+              "kind": "candle",
+              "color": "#e9d7b8",
+              "status": "",
+              "sold": 188
             },
             {
-              "label": "Local courier",
-              "value": 99
+              "name": "Waffle linen throw",
+              "price": 96,
+              "stock": 14,
+              "category": "Textiles",
+              "kind": "throw",
+              "color": "#c98d6c",
+              "status": "",
+              "sold": 74
             }
           ],
-          "format": "percent"
+          "action": "All products"
+        }
+      ],
+      "greeting": "Good afternoon, *{name}*",
+      "subtitle": "Sunday, December 6 · ● Store open — 13 orders to ship, 6 tickets and 4 products need you",
+      "group": "Store"
+    },
+    {
+      "id": "orders",
+      "title": "Orders",
+      "icon": "cart",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "To ship",
+          "value": 12,
+          "icon": "truck"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Awaiting payment",
+          "value": 3,
+          "icon": "clock",
+          "deltaLabel": "$220 on hold"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Revenue today",
+          "value": 242,
+          "icon": "wallet",
+          "format": "currency",
+          "delta": 8
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Refunds · 30 days",
+          "value": 388,
+          "icon": "undo",
+          "format": "currency",
+          "invert": true,
+          "delta": -12
         },
         {
           "type": "table",
-          "span": 7,
-          "title": "Shipments",
+          "span": 12,
+          "title": "Orders",
           "columns": [
             {
-              "key": "id",
+              "key": "order",
               "label": "Order",
               "type": "mono"
             },
@@ -1522,12 +496,18 @@
               "type": "person"
             },
             {
-              "key": "carrier",
-              "label": "Carrier"
+              "key": "items",
+              "label": "Items"
             },
             {
-              "key": "eta",
-              "label": "ETA"
+              "key": "channel",
+              "label": "Channel",
+              "type": "chip"
+            },
+            {
+              "key": "total",
+              "label": "Total",
+              "type": "money"
             },
             {
               "key": "status",
@@ -1537,174 +517,1645 @@
           ],
           "rows": [
             {
-              "id": "#10482",
-              "customer": "Hana Sato",
-              "carrier": "Swift Post",
-              "eta": "Today",
-              "status": "In transit"
+              "order": "#1048",
+              "customer": "Leah Kim",
+              "items": "3 items",
+              "total": 118.4,
+              "status": "To ship",
+              "channel": "Web"
             },
             {
-              "id": "#10489",
-              "customer": "Noah Fischer",
-              "carrier": "Northline",
-              "eta": "Tomorrow",
-              "status": "Packed"
+              "order": "#1047",
+              "customer": "Marco Silva",
+              "items": "1 item",
+              "total": 34,
+              "status": "Awaiting payment",
+              "channel": "Instagram"
             },
             {
-              "id": "#10496",
-              "customer": "Amara Diallo",
-              "carrier": "Parcel Pro",
-              "eta": "Dec 09",
-              "status": "In transit"
+              "order": "#1046",
+              "customer": "Aisha Bello",
+              "items": "2 items",
+              "total": 92,
+              "status": "Shipped",
+              "channel": "Web"
             },
             {
-              "id": "#10503",
+              "order": "#1045",
+              "customer": "Tom Becker",
+              "items": "4 items",
+              "total": 211.5,
+              "status": "To ship",
+              "channel": "Web"
+            },
+            {
+              "order": "#1044",
+              "customer": "Yuki Mori",
+              "items": "1 item",
+              "total": 28,
+              "status": "Delivered",
+              "channel": "Etsy"
+            },
+            {
+              "order": "#1043",
+              "customer": "Sara Novak",
+              "items": "2 items",
+              "total": 66,
+              "status": "Refunded",
+              "channel": "Web"
+            },
+            {
+              "order": "#1042",
               "customer": "Ivan Petrov",
-              "carrier": "Local courier",
-              "eta": "Today",
-              "status": "Delivered"
+              "items": "5 items",
+              "total": 248,
+              "status": "To ship",
+              "channel": "Wholesale"
             },
             {
-              "id": "#10510",
-              "customer": "Sofia Marin",
-              "carrier": "Swift Post",
-              "eta": "Dec 10",
-              "status": "Packed"
-            },
-            {
-              "id": "#10517",
-              "customer": "Ethan Clarke",
-              "carrier": "Northline",
-              "eta": "Delayed",
-              "status": "Delayed"
+              "order": "#1041",
+              "customer": "Grace Owen",
+              "items": "1 item",
+              "total": 96,
+              "status": "Delivered",
+              "channel": "Web"
             }
           ],
-          "badges": {
-            "Delayed": "bad",
-            "Delivered": "good"
-          }
+          "tabs": [
+            "All 981",
+            "Awaiting payment",
+            "To ship",
+            "Shipped",
+            "Delivered",
+            "Refunded",
+            "Cancelled"
+          ],
+          "searchable": true
         }
       ],
-      "subtitle": "Fulfilment and carriers"
+      "subtitle": "Store / Orders",
+      "badge": 12,
+      "group": "Store",
+      "actions": [
+        {
+          "label": "Ship orders",
+          "toast": "12 orders marked as shipped"
+        },
+        {
+          "label": "Export CSV"
+        }
+      ]
     },
     {
-      "id": "marketing",
-      "title": "Marketing",
-      "icon": "sparkle",
+      "id": "products",
+      "title": "Products",
+      "icon": "box",
       "widgets": [
         {
           "type": "kpi",
           "span": 3,
-          "label": "Store visits",
-          "value": 48210,
-          "icon": "globe",
-          "delta": 11
+          "label": "Units sold",
+          "value": 1769,
+          "icon": "box",
+          "delta": 6
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Product revenue",
+          "value": 61240,
+          "icon": "wallet",
+          "format": "compactCurrency",
+          "delta": 4
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Stock value at cost",
+          "value": 18420,
+          "icon": "coins",
+          "format": "compactCurrency"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Catalogue",
+          "value": "23 / 40",
+          "icon": "grid"
+        },
+        {
+          "type": "products",
+          "span": 12,
+          "cols": 4,
+          "categories": [
+            "Ceramics",
+            "Coffee",
+            "Candles",
+            "Textiles",
+            "Kitchen"
+          ],
+          "items": [
+            {
+              "name": "Speckled stoneware mug",
+              "price": 28,
+              "stock": 46,
+              "category": "Ceramics",
+              "kind": "mug",
+              "color": "#6f8fbf",
+              "status": "Bestseller",
+              "sold": 312
+            },
+            {
+              "name": "House blend · 1 kg",
+              "price": 34,
+              "stock": 8,
+              "category": "Coffee",
+              "kind": "bag",
+              "color": "#8a5a3c",
+              "status": "Low stock",
+              "sold": 540
+            },
+            {
+              "name": "Fig & cedar candle",
+              "price": 32,
+              "stock": 22,
+              "category": "Candles",
+              "kind": "candle",
+              "color": "#e9d7b8",
+              "status": "",
+              "sold": 188
+            },
+            {
+              "name": "Waffle linen throw",
+              "price": 96,
+              "stock": 14,
+              "category": "Textiles",
+              "kind": "throw",
+              "color": "#c98d6c",
+              "status": "",
+              "sold": 74
+            },
+            {
+              "name": "Cast iron skillet",
+              "price": 64,
+              "stock": 31,
+              "category": "Kitchen",
+              "kind": "pan",
+              "color": "#3c3f46",
+              "status": "",
+              "sold": 121
+            },
+            {
+              "name": "Cold brew concentrate",
+              "price": 18,
+              "stock": 5,
+              "category": "Coffee",
+              "kind": "bottle",
+              "color": "#4b3428",
+              "status": "Low stock",
+              "sold": 402
+            },
+            {
+              "name": "Ceramic planter",
+              "price": 42,
+              "stock": 27,
+              "category": "Ceramics",
+              "kind": "plant",
+              "color": "#e7e2da",
+              "status": "New",
+              "sold": 36
+            },
+            {
+              "name": "Gift box · Ritual",
+              "price": 79,
+              "stock": 19,
+              "category": "Kitchen",
+              "kind": "box",
+              "color": "#2f5cf5",
+              "status": "",
+              "sold": 96
+            }
+          ]
+        }
+      ],
+      "subtitle": "Store / Products",
+      "badge": 4,
+      "group": "Store",
+      "actions": [
+        {
+          "label": "Add product"
+        },
+        {
+          "label": "Restock all",
+          "toast": "Restock order drafted for 4 products"
+        },
+        {
+          "label": "Export CSV"
+        }
+      ]
+    },
+    {
+      "id": "customers",
+      "title": "Customers",
+      "icon": "users",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Customers",
+          "value": 2184,
+          "icon": "users",
+          "delta": 4.3
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Returning",
+          "value": 38,
+          "icon": "refresh",
+          "format": "percent",
+          "delta": 2
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Lifetime value",
+          "value": 142,
+          "icon": "wallet",
+          "format": "currency",
+          "delta": 5
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "At risk",
+          "value": 64,
+          "icon": "clock",
+          "invert": true,
+          "delta": -3
+        },
+        {
+          "type": "table",
+          "span": 12,
+          "title": "Customers",
+          "columns": [
+            {
+              "key": "name",
+              "label": "Customer",
+              "type": "person"
+            },
+            {
+              "key": "seg",
+              "label": "Segment",
+              "type": "badge"
+            },
+            {
+              "key": "country",
+              "label": "Country"
+            },
+            {
+              "key": "orders",
+              "label": "Orders",
+              "type": "number"
+            },
+            {
+              "key": "spent",
+              "label": "Spent",
+              "type": "money"
+            },
+            {
+              "key": "last",
+              "label": "Last order"
+            }
+          ],
+          "rows": [
+            {
+              "name": "Leah Kim",
+              "seg": "VIP",
+              "country": "United States",
+              "orders": 14,
+              "spent": 1284,
+              "last": "Today"
+            },
+            {
+              "name": "Marco Silva",
+              "seg": "Returning",
+              "country": "Portugal",
+              "orders": 5,
+              "spent": 312,
+              "last": "Today"
+            },
+            {
+              "name": "Aisha Bello",
+              "seg": "Subscriber",
+              "country": "Nigeria",
+              "orders": 9,
+              "spent": 640,
+              "last": "Yesterday"
+            },
+            {
+              "name": "Tom Becker",
+              "seg": "VIP",
+              "country": "Germany",
+              "orders": 11,
+              "spent": 1022,
+              "last": "Yesterday"
+            },
+            {
+              "name": "Yuki Mori",
+              "seg": "New",
+              "country": "Japan",
+              "orders": 1,
+              "spent": 28,
+              "last": "Dec 4"
+            },
+            {
+              "name": "Sara Novak",
+              "seg": "At risk",
+              "country": "Czechia",
+              "orders": 3,
+              "spent": 148,
+              "last": "Sep 12"
+            },
+            {
+              "name": "Grace Owen",
+              "seg": "One-time",
+              "country": "United Kingdom",
+              "orders": 1,
+              "spent": 96,
+              "last": "Dec 1"
+            }
+          ],
+          "tabs": [
+            "Everyone",
+            "VIP",
+            "Returning",
+            "New",
+            "At risk",
+            "One-time",
+            "Subscribers"
+          ],
+          "searchable": true
+        }
+      ],
+      "subtitle": "Store / Customers",
+      "group": "Store",
+      "actions": [
+        {
+          "label": "Add customer"
+        },
+        {
+          "label": "Export CSV"
+        }
+      ]
+    },
+    {
+      "id": "analytics",
+      "title": "Analytics",
+      "icon": "chart",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Revenue",
+          "value": 16349,
+          "icon": "wallet",
+          "format": "currency",
+          "delta": 1.9
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Paid orders",
+          "value": 213,
+          "icon": "cart",
+          "delta": 4.1
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Average order",
+          "value": 76.76,
+          "icon": "coins",
+          "format": "currency",
+          "delta": -6.2
         },
         {
           "type": "kpi",
           "span": 3,
           "label": "Conversion",
-          "value": 3.4,
-          "format": "percent",
+          "value": 2.42,
           "icon": "target",
-          "delta": 0.4
-        },
-        {
-          "type": "kpi",
-          "span": 3,
-          "label": "Email revenue",
-          "value": 12840,
-          "format": "currency",
-          "icon": "mail",
-          "delta": 7.5
-        },
-        {
-          "type": "kpi",
-          "span": 3,
-          "label": "Active codes",
-          "value": 6,
-          "icon": "tag"
+          "format": "percent",
+          "delta": 0.3
         },
         {
           "type": "line",
           "span": 8,
-          "title": "Traffic by source",
+          "title": "Revenue per day",
           "labels": [
-            "Jul",
-            "Aug",
-            "Sep",
-            "Oct",
-            "Nov",
-            "Dec"
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22",
+            "23",
+            "24",
+            "25",
+            "26",
+            "27",
+            "28",
+            "29",
+            "30",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
           ],
           "series": [
             {
-              "name": "Organic",
+              "name": "This period",
               "data": [
-                12000,
-                14000,
-                15000,
-                17000,
-                19000,
-                22000
+                512,
+                488,
+                604,
+                540,
+                455,
+                620,
+                702,
+                498,
+                530,
+                575,
+                610,
+                642,
+                520,
+                488,
+                996,
+                690,
+                560,
+                505,
+                470,
+                612,
+                588,
+                540,
+                520,
+                498,
+                566,
+                602,
+                545,
+                512,
+                480,
+                242
               ]
             },
             {
-              "name": "Social",
+              "name": "Period before",
               "data": [
-                6000,
-                7000,
-                9000,
-                8000,
-                11000,
-                13000
-              ]
+                435,
+                439,
+                574,
+                540,
+                478,
+                527,
+                632,
+                473,
+                530,
+                604,
+                519,
+                578,
+                494,
+                488,
+                1046,
+                587,
+                504,
+                480,
+                470,
+                643,
+                500,
+                486,
+                494,
+                498,
+                594,
+                512,
+                491,
+                486,
+                480,
+                254
+              ],
+              "dashed": true
+            }
+          ],
+          "format": "currency",
+          "smooth": true,
+          "area": true,
+          "tabs": [
+            "Overview",
+            "Traffic",
+            "Products",
+            "Customers"
+          ]
+        },
+        {
+          "type": "funnel",
+          "span": 4,
+          "title": "Store funnel",
+          "stages": [
+            {
+              "label": "Visitors",
+              "value": 8811
             },
             {
-              "name": "Email",
-              "data": [
-                3000,
-                4000,
-                4000,
-                5000,
-                6000,
-                7000
-              ]
+              "label": "Product views",
+              "value": 4120
+            },
+            {
+              "label": "Added to cart",
+              "value": 812
+            },
+            {
+              "label": "Checkout",
+              "value": 346
+            },
+            {
+              "label": "Paid",
+              "value": 213
             }
           ]
         },
         {
           "type": "list",
-          "span": 4,
-          "title": "Campaigns",
+          "span": 6,
+          "title": "What stands out",
           "items": [
             {
-              "title": "Winter sale",
-              "subtitle": "Email · 12k sent",
-              "badge": "Active"
+              "title": "Dec 21 was the best day",
+              "subtitle": "$996 · gift boxes sold out",
+              "icon": "star"
             },
             {
-              "title": "New arrivals",
-              "subtitle": "Social · 3 posts",
-              "badge": "Active"
+              "title": "Instagram converts 2× web",
+              "subtitle": "4.8% vs 2.4%",
+              "icon": "activity"
             },
             {
-              "title": "Gift guide",
-              "subtitle": "Email · scheduled",
-              "badge": "Scheduled"
+              "title": "Refunds down 12%",
+              "subtitle": "Better packing since Nov",
+              "icon": "check"
+            }
+          ]
+        },
+        {
+          "type": "gauge",
+          "span": 6,
+          "title": "December forecast",
+          "value": 71,
+          "max": 100,
+          "format": "percent",
+          "caption": "$16.3k of $23k goal · on pace for $21.8k",
+          "stroke": 16,
+          "gradient": [
+            "#a5b9ff",
+            "#2f5cf5"
+          ]
+        }
+      ],
+      "subtitle": "Grow / Analytics",
+      "group": "Grow",
+      "actions": [
+        {
+          "label": "Export CSV"
+        }
+      ]
+    },
+    {
+      "id": "subscriptions",
+      "title": "Subscriptions",
+      "icon": "refresh",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "MRR",
+          "value": 7063,
+          "icon": "wallet",
+          "format": "currency",
+          "delta": 3.2
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Active",
+          "value": 162,
+          "icon": "users",
+          "delta": 6
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Churn",
+          "value": 1.6,
+          "icon": "undo",
+          "format": "percent",
+          "invert": true,
+          "delta": -0.4
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Revenue per subscriber",
+          "value": 43.6,
+          "icon": "coins",
+          "format": "currency"
+        },
+        {
+          "type": "cards",
+          "span": 8,
+          "title": "Plans",
+          "cols": 3,
+          "items": [
+            {
+              "title": "Brew Box",
+              "text": "$24 / month · 1 kg coffee every month",
+              "tag": "96 subscribers",
+              "actions": [
+                "Edit"
+              ]
             },
             {
-              "title": "Loyalty points x2",
-              "subtitle": "Store banner",
-              "badge": "Draft"
+              "title": "Home Ritual",
+              "text": "$48 / month · coffee, candle and a ceramic",
+              "tag": "51 subscribers",
+              "actions": [
+                "Edit"
+              ]
+            },
+            {
+              "title": "Studio Collector",
+              "text": "$89 / month · limited ceramics",
+              "tag": "15 subscribers",
+              "actions": [
+                "Edit"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "donut",
+          "span": 4,
+          "title": "MRR by plan",
+          "items": [
+            {
+              "label": "Brew Box",
+              "value": 2304
+            },
+            {
+              "label": "Home Ritual",
+              "value": 2448
+            },
+            {
+              "label": "Studio Collector",
+              "value": 1335
+            }
+          ],
+          "format": "currency"
+        },
+        {
+          "type": "table",
+          "span": 8,
+          "title": "All subscriptions",
+          "columns": [
+            {
+              "key": "name",
+              "label": "Subscriber",
+              "type": "person"
+            },
+            {
+              "key": "plan",
+              "label": "Plan",
+              "type": "chip"
+            },
+            {
+              "key": "since",
+              "label": "Since"
+            },
+            {
+              "key": "status",
+              "label": "Status",
+              "type": "badge"
+            },
+            {
+              "key": "mrr",
+              "label": "MRR",
+              "type": "money"
+            }
+          ],
+          "rows": [
+            {
+              "name": "Ruth Adams",
+              "plan": "Brew Box",
+              "since": "Dec 2026",
+              "status": "Active",
+              "mrr": 24
+            },
+            {
+              "name": "Leah Kim",
+              "plan": "Home Ritual",
+              "since": "Mar 2026",
+              "status": "Active",
+              "mrr": 48
+            },
+            {
+              "name": "Omar Haddad",
+              "plan": "Studio Collector",
+              "since": "Jan 2026",
+              "status": "Paused",
+              "mrr": 89
+            },
+            {
+              "name": "Nina Berg",
+              "plan": "Brew Box",
+              "since": "Jul 2025",
+              "status": "Cancelled",
+              "mrr": 0
+            }
+          ],
+          "tabs": [
+            "All",
+            "Active",
+            "Paused",
+            "Cancelled"
+          ]
+        },
+        {
+          "type": "progress",
+          "span": 4,
+          "title": "Why people cancel",
+          "items": [
+            {
+              "label": "Too much coffee",
+              "value": 38,
+              "format": "percent"
+            },
+            {
+              "label": "Price",
+              "value": 26,
+              "format": "percent"
+            },
+            {
+              "label": "Moving",
+              "value": 14,
+              "format": "percent"
+            },
+            {
+              "label": "Other",
+              "value": 22,
+              "format": "percent"
             }
           ]
         }
       ],
-      "subtitle": "Campaigns and traffic",
+      "subtitle": "Grow / Subscriptions",
+      "group": "Grow",
       "actions": [
         {
-          "label": "New campaign"
+          "label": "New plan"
+        }
+      ]
+    },
+    {
+      "id": "coupons",
+      "title": "Coupons",
+      "icon": "tag",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Live codes",
+          "value": 4,
+          "icon": "tag"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Orders with a code",
+          "value": 61,
+          "icon": "cart",
+          "delta": 9
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Revenue via coupons",
+          "value": 4820,
+          "icon": "wallet",
+          "format": "currency",
+          "delta": 12
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Discount given",
+          "value": 512,
+          "icon": "coins",
+          "format": "currency"
+        },
+        {
+          "type": "cards",
+          "span": 12,
+          "cols": 3,
+          "filters": [
+            "All",
+            "Active",
+            "Scheduled",
+            "Paused",
+            "Ended"
+          ],
+          "items": [
+            {
+              "tag": "WELCOME10",
+              "status": "Active",
+              "title": "10% off a first order",
+              "meta": "31 uses · no end date",
+              "actions": [
+                "Copy",
+                "Pause"
+              ]
+            },
+            {
+              "tag": "BREWBOX20",
+              "status": "Active",
+              "title": "20% off the first Brew Box",
+              "meta": "12 uses · ends Dec 31",
+              "actions": [
+                "Copy",
+                "Pause"
+              ]
+            },
+            {
+              "tag": "GIFTWRAP",
+              "status": "Active",
+              "title": "Free gift wrap",
+              "meta": "14 uses · ends Dec 24",
+              "actions": [
+                "Copy",
+                "Pause"
+              ]
+            },
+            {
+              "tag": "FREESHIP50",
+              "status": "Active",
+              "title": "Free shipping over $50",
+              "meta": "4 uses · ends Jan 5",
+              "actions": [
+                "Copy",
+                "Pause"
+              ]
+            },
+            {
+              "tag": "NEWYEAR15",
+              "status": "Scheduled",
+              "title": "15% off everything",
+              "meta": "starts Dec 31",
+              "actions": [
+                "Copy",
+                "Resume"
+              ]
+            },
+            {
+              "tag": "AUTUMN",
+              "status": "Ended",
+              "title": "12% off ceramics",
+              "meta": "88 uses · ended Nov 30",
+              "actions": [
+                "Copy",
+                "Resume"
+              ]
+            }
+          ]
+        }
+      ],
+      "subtitle": "Grow / Coupons",
+      "group": "Grow",
+      "actions": [
+        {
+          "label": "New coupon"
+        }
+      ]
+    },
+    {
+      "id": "reviews",
+      "title": "Reviews",
+      "icon": "star",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Average rating",
+          "value": 4.42,
+          "icon": "star",
+          "delta": 0.08
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Waiting",
+          "value": 7,
+          "icon": "clock"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Replied",
+          "value": 24,
+          "icon": "message",
+          "format": "percent"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Hidden",
+          "value": 2,
+          "icon": "lock"
+        },
+        {
+          "type": "progress",
+          "span": 4,
+          "title": "Rating spread",
+          "items": [
+            {
+              "label": "5 ★",
+              "value": 64,
+              "format": "percent"
+            },
+            {
+              "label": "4 ★",
+              "value": 22,
+              "format": "percent"
+            },
+            {
+              "label": "3 ★",
+              "value": 8,
+              "format": "percent"
+            },
+            {
+              "label": "2 ★",
+              "value": 4,
+              "format": "percent"
+            },
+            {
+              "label": "1 ★",
+              "value": 2,
+              "format": "percent"
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "span": 8,
+          "title": "Reviews",
+          "cols": 2,
+          "filters": [
+            "All",
+            "Waiting",
+            "Published",
+            "Hidden"
+          ],
+          "items": [
+            {
+              "title": "“Perfect weight, lovely glaze”",
+              "text": "Leah K. · Speckled mug · ★★★★★",
+              "status": "Waiting",
+              "actions": [
+                "Publish",
+                "Hide",
+                "Reply"
+              ]
+            },
+            {
+              "title": "“Smells like a cabin”",
+              "text": "Tom B. · Fig & cedar candle · ★★★★★",
+              "status": "Waiting",
+              "actions": [
+                "Publish",
+                "Hide",
+                "Reply"
+              ]
+            },
+            {
+              "title": "“Arrived chipped, replaced fast”",
+              "text": "Sara N. · Planter · ★★★",
+              "status": "Published",
+              "actions": [
+                "Reply"
+              ]
+            },
+            {
+              "title": "“Best house blend I’ve had”",
+              "text": "Marco S. · House blend · ★★★★★",
+              "status": "Waiting",
+              "actions": [
+                "Publish",
+                "Hide",
+                "Reply"
+              ]
+            }
+          ]
+        }
+      ],
+      "subtitle": "Grow / Reviews",
+      "badge": 7,
+      "group": "Grow",
+      "actions": [
+        {
+          "label": "Publish all waiting (7)",
+          "toast": "Published 7 reviews"
+        }
+      ]
+    },
+    {
+      "id": "goals",
+      "title": "Goals",
+      "icon": "target",
+      "widgets": [
+        {
+          "type": "rings",
+          "span": 12,
+          "title": "This month",
+          "items": [
+            {
+              "label": "Revenue $23k",
+              "value": 71
+            },
+            {
+              "label": "New subscribers 40",
+              "value": 58
+            },
+            {
+              "label": "Avg rating 4.5",
+              "value": 98
+            },
+            {
+              "label": "Reply in 1 h",
+              "value": 46
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "span": 12,
+          "cols": 4,
+          "filters": [
+            "All",
+            "On track",
+            "At risk",
+            "Behind",
+            "Done"
+          ],
+          "items": [
+            {
+              "title": "December revenue",
+              "status": "On track",
+              "progress": 71,
+              "meta": "Now $16.3k · target $23k · 25 days left",
+              "actions": [
+                "Edit"
+              ]
+            },
+            {
+              "title": "New subscribers",
+              "status": "At risk",
+              "progress": 58,
+              "meta": "Now 23 · target 40 · needs 0.7/day",
+              "actions": [
+                "Edit"
+              ]
+            },
+            {
+              "title": "Average rating",
+              "status": "On track",
+              "progress": 98,
+              "meta": "Now 4.42 · target 4.5",
+              "actions": [
+                "Edit"
+              ]
+            },
+            {
+              "title": "First reply under 1 h",
+              "status": "Behind",
+              "progress": 46,
+              "meta": "Now 47 min avg · 6 open tickets",
+              "actions": [
+                "Edit"
+              ]
+            }
+          ]
+        }
+      ],
+      "subtitle": "Grow / Goals",
+      "group": "Grow",
+      "actions": [
+        {
+          "label": "New goal"
+        }
+      ]
+    },
+    {
+      "id": "support",
+      "title": "Support",
+      "icon": "message",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Open",
+          "value": 6,
+          "icon": "inbox"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Urgent & high",
+          "value": 4,
+          "icon": "flame",
+          "invert": true
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Waiting on customer",
+          "value": 3,
+          "icon": "clock"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "First reply",
+          "value": "47 min",
+          "icon": "zap"
+        },
+        {
+          "type": "list",
+          "span": 4,
+          "title": "Tickets",
+          "items": [
+            {
+              "title": "Where is my order #1031?",
+              "subtitle": "Grace Owen · Urgent",
+              "meta": "12m",
+              "unread": true
+            },
+            {
+              "title": "Mug arrived chipped",
+              "subtitle": "Sara Novak · High",
+              "meta": "1h",
+              "unread": true
+            },
+            {
+              "title": "Change subscription date",
+              "subtitle": "Aisha Bello · Normal",
+              "meta": "2h",
+              "unread": false
+            },
+            {
+              "title": "Wholesale pricing?",
+              "subtitle": "Ivan Petrov · High",
+              "meta": "3h",
+              "unread": false
+            },
+            {
+              "title": "Gift note missing",
+              "subtitle": "Tom Becker · Normal",
+              "meta": "Yesterday",
+              "unread": false
+            }
+          ],
+          "variant": "inbox",
+          "tabs": [
+            "Open",
+            "Waiting",
+            "Solved",
+            "All"
+          ]
+        },
+        {
+          "type": "chat",
+          "span": 8,
+          "title": "Where is my order #1031?",
+          "subtitle": "Grace Owen · order #1031 · Urgent",
+          "messages": [
+            {
+              "text": "Hi! My order was due on Friday and tracking hasn’t moved since Tuesday."
+            },
+            {
+              "text": "So sorry, Grace — I’m checking with the courier now.",
+              "me": true
+            },
+            {
+              "text": "Thanks, it’s a birthday gift for Saturday."
+            }
+          ],
+          "suggestions": [
+            "I’ll send a replacement today",
+            "Here’s your new tracking link",
+            "Refund issued"
+          ],
+          "placeholder": "Write a reply…"
+        }
+      ],
+      "subtitle": "Team / Support",
+      "badge": 6,
+      "group": "Team",
+      "actions": [
+        {
+          "label": "Solve all waiting",
+          "toast": "3 tickets solved"
+        }
+      ]
+    },
+    {
+      "id": "team",
+      "title": "Team & roles",
+      "icon": "shield",
+      "widgets": [
+        {
+          "type": "table",
+          "span": 7,
+          "title": "Members",
+          "columns": [
+            {
+              "key": "name",
+              "label": "Member",
+              "type": "person"
+            },
+            {
+              "key": "role",
+              "label": "Role",
+              "type": "badge"
+            },
+            {
+              "key": "status",
+              "label": "Status",
+              "type": "chip"
+            },
+            {
+              "key": "last",
+              "label": "Last active"
+            }
+          ],
+          "rows": [
+            {
+              "name": "Clinton Boniface",
+              "role": "Owner",
+              "status": "Active",
+              "last": "Now"
+            },
+            {
+              "name": "Priya Shah",
+              "role": "Admin",
+              "status": "Active",
+              "last": "10 min ago"
+            },
+            {
+              "name": "Diego Lopez",
+              "role": "Fulfilment",
+              "status": "Active",
+              "last": "1 h ago"
+            },
+            {
+              "name": "Emma Ross",
+              "role": "Support",
+              "status": "Invited",
+              "last": "—"
+            }
+          ]
+        },
+        {
+          "type": "gauge",
+          "span": 5,
+          "title": "Seats",
+          "value": 4,
+          "max": 6,
+          "caption": "4 of 6 seats used",
+          "stroke": 16,
+          "gradient": [
+            "#a5b9ff",
+            "#2f5cf5"
+          ]
+        },
+        {
+          "type": "matrix",
+          "span": 12,
+          "title": "Permissions",
+          "rows": [
+            "Owner",
+            "Admin",
+            "Fulfilment",
+            "Support"
+          ],
+          "cols": [
+            "View orders",
+            "Refund",
+            "Edit products",
+            "Manage coupons",
+            "Billing"
+          ],
+          "values": [
+            [
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "span": 12,
+          "title": "Audit log",
+          "items": [
+            {
+              "title": "Priya changed WELCOME10 to 10%",
+              "subtitle": "Today 11:02",
+              "icon": "shield"
+            },
+            {
+              "title": "Diego shipped 6 orders",
+              "subtitle": "Today 09:40",
+              "icon": "shield"
+            },
+            {
+              "title": "Clinton Boniface invited Emma Ross",
+              "subtitle": "Yesterday",
+              "icon": "shield"
+            }
+          ],
+          "variant": "feed"
+        }
+      ],
+      "subtitle": "Team / Team & roles",
+      "group": "Team",
+      "actions": [
+        {
+          "label": "Invite teammate"
+        }
+      ]
+    },
+    {
+      "id": "roadmap",
+      "title": "Roadmap",
+      "icon": "map",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "In production",
+          "value": 3,
+          "icon": "tool"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Shipping this month",
+          "value": 2,
+          "icon": "truck"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Most wanted",
+          "value": "Oat mug",
+          "icon": "heart"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Launched",
+          "value": 9,
+          "icon": "check"
+        },
+        {
+          "type": "kanban",
+          "span": 12,
+          "title": "Product roadmap",
+          "subtitle": "Drag ideas forward · vote from a card",
+          "columns": [
+            {
+              "title": "Idea",
+              "cards": [
+                {
+                  "title": "Oat milk mug",
+                  "subtitle": "128 votes"
+                },
+                {
+                  "title": "Travel tumbler",
+                  "subtitle": "74 votes"
+                }
+              ]
+            },
+            {
+              "title": "Design",
+              "cards": [
+                {
+                  "title": "Winter candle",
+                  "subtitle": "61 votes"
+                }
+              ]
+            },
+            {
+              "title": "Sourcing",
+              "cards": [
+                {
+                  "title": "Linen napkins",
+                  "subtitle": "43 votes"
+                },
+                {
+                  "title": "Decaf blend",
+                  "subtitle": "39 votes"
+                }
+              ]
+            },
+            {
+              "title": "Production",
+              "cards": [
+                {
+                  "title": "Gift box · Ritual",
+                  "subtitle": "Ships Dec 12"
+                },
+                {
+                  "title": "Espresso cups",
+                  "subtitle": "Ships Dec 20"
+                }
+              ]
+            },
+            {
+              "title": "Launched",
+              "cards": [
+                {
+                  "title": "Planter",
+                  "subtitle": "Nov 20"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "subtitle": "Team / Roadmap",
+      "badge": 2,
+      "group": "Team",
+      "actions": [
+        {
+          "label": "New idea"
+        }
+      ]
+    },
+    {
+      "id": "calendar",
+      "title": "Calendar",
+      "icon": "calendar",
+      "widgets": [
+        {
+          "type": "monthgrid",
+          "span": 9,
+          "month": "2026-12",
+          "today": "2026-12-06",
+          "kinds": {
+            "Campaign": "#2f5cf5",
+            "Launch": "#e8590c",
+            "Email": "#14b8a6",
+            "Shipment": "#7048e8",
+            "Deadline": "#e5484d"
+          },
+          "events": [
+            {
+              "date": "2026-12-06",
+              "time": "9a",
+              "title": "Ship 13 orders",
+              "kind": "Shipment"
+            },
+            {
+              "date": "2026-12-08",
+              "time": "10a",
+              "title": "Holiday email",
+              "kind": "Email"
+            },
+            {
+              "date": "2026-12-10",
+              "time": "9a",
+              "title": "Gift guide live",
+              "kind": "Campaign"
+            },
+            {
+              "date": "2026-12-12",
+              "time": "12p",
+              "title": "Gift box launch",
+              "kind": "Launch"
+            },
+            {
+              "date": "2026-12-15",
+              "time": "5p",
+              "title": "Last wholesale order",
+              "kind": "Deadline"
+            },
+            {
+              "date": "2026-12-18",
+              "time": "9a",
+              "title": "Free gift wrap",
+              "kind": "Campaign"
+            },
+            {
+              "date": "2026-12-20",
+              "time": "10a",
+              "title": "Espresso cups launch",
+              "kind": "Launch"
+            },
+            {
+              "date": "2026-12-21",
+              "time": "5p",
+              "title": "Last shipping day",
+              "kind": "Deadline"
+            },
+            {
+              "date": "2026-12-24",
+              "time": "9a",
+              "title": "Store closes early",
+              "kind": "Deadline"
+            },
+            {
+              "date": "2026-12-31",
+              "time": "12a",
+              "title": "NEWYEAR15 starts",
+              "kind": "Campaign"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "span": 3,
+          "title": "Next 14 days",
+          "items": [
+            {
+              "title": "Holiday email",
+              "subtitle": "Tue 8 · 10:00",
+              "icon": "calendar"
+            },
+            {
+              "title": "Gift guide live",
+              "subtitle": "Thu 10",
+              "icon": "calendar"
+            },
+            {
+              "title": "Gift box launch",
+              "subtitle": "Sat 12 · 12:00",
+              "icon": "calendar"
+            },
+            {
+              "title": "Last wholesale order",
+              "subtitle": "Tue 15 · 17:00",
+              "icon": "calendar"
+            }
+          ]
+        }
+      ],
+      "subtitle": "Team / Calendar · 18 events",
+      "group": "Team",
+      "actions": [
+        {
+          "label": "Add event"
         }
       ]
     },
@@ -1715,65 +2166,85 @@
       "widgets": [
         {
           "type": "settings",
-          "span": 7,
-          "title": "Workspace",
+          "span": 6,
+          "title": "Store",
           "fields": [
             {
-              "label": "Workspace name",
+              "label": "Store name",
               "type": "text",
-              "value": "My workspace"
+              "value": "TechDSolution Goods"
+            },
+            {
+              "label": "Owner",
+              "type": "text",
+              "value": "Clinton Boniface"
             },
             {
               "label": "Currency",
               "type": "select",
+              "value": "USD $",
               "options": [
-                "USD",
-                "EUR",
-                "GBP",
-                "NGN"
-              ],
-              "value": "USD"
+                "USD $",
+                "EUR €",
+                "GBP £"
+              ]
             },
             {
-              "label": "Email digests",
-              "help": "Weekly summary every Monday",
-              "type": "toggle",
-              "value": true
-            },
-            {
-              "label": "Two-factor sign-in",
-              "type": "toggle",
-              "value": true
-            },
-            {
-              "label": "Compact tables",
-              "type": "toggle",
-              "value": false
+              "label": "Time zone",
+              "type": "select",
+              "value": "Pacific (UTC−8)",
+              "options": [
+                "Pacific (UTC−8)",
+                "Eastern (UTC−5)",
+                "London (UTC)"
+              ]
             }
           ],
           "save": "Save changes"
         },
         {
-          "type": "profile",
-          "span": 5,
-          "name": "Maya Okafor",
-          "role": "Owner",
-          "stats": [
+          "type": "settings",
+          "span": 6,
+          "title": "Notifications & security",
+          "fields": [
             {
-              "label": "Projects",
-              "value": 12
+              "label": "Order emails",
+              "type": "select",
+              "value": "Daily",
+              "options": [
+                "Off",
+                "Daily",
+                "Weekly"
+              ]
             },
             {
-              "label": "Clients",
-              "value": 48
+              "label": "Low-stock alerts",
+              "type": "toggle",
+              "value": true
             },
             {
-              "label": "Years",
-              "value": 4
+              "label": "Two-step sign-in",
+              "type": "toggle",
+              "value": true
+            },
+            {
+              "label": "Compact density",
+              "type": "toggle",
+              "value": false
             }
-          ]
+          ],
+          "save": "Save"
         }
-      ]
+      ],
+      "subtitle": "Store, checkout, notifications, appearance, security and data"
     }
-  ]
+  ],
+  "brand": {
+    "name": "TechDSolution",
+    "logo": "../../assets/brand/techdsolution-logo.png",
+    "logoDark": "../../assets/brand/techdsolution-logo-dark.png",
+    "logoMark": "../../assets/brand/techdsolution-mark.png",
+    "logoMarkDark": "../../assets/brand/techdsolution-mark-dark.png",
+    "favicon": "../../assets/brand/techdsolution-icon.png"
+  }
 }
