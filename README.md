@@ -89,7 +89,7 @@ Serve the same JSON shape from Sanity, Strapi, Contentful, Supabase or your own 
 
 Each version id matches the dashboard name on the inspiration site, so "Glassy Dashboard v58" there is `glassy-dashboard-v58` here.
 
-### CRM & sales (16)
+### CRM & sales (17)
 
 | Version | Name | Look | Best for |
 |---|---|---|---|
@@ -102,6 +102,7 @@ Each version id matches the dashboard name on the inspiration site, so "Glassy D
 | [`skeuomorphism-crm-dashboard`](versions/skeuomorphism-crm-dashboard/) | Ledgerhouse | Skeuomorphic desk: stitched leather sidebar, brushed-metal toolbar, cream paper cards, sticky notes, analogue quota dial, cork-board pipeline, legal-pad tasks | CRMs with personality: boutique firms, law/accounting offices, anything that should feel tactile and classic. |
 | [`admin-dashboard-v25`](versions/admin-dashboard-v25/) | Nova | Dark smoked-glass device over a warm blurred backdrop: pill rail of round keys, voice search, switch tiles, a deal "now playing" tile, live radar and a floating bottom dock | Touch-first or tablet CRMs and sales cockpits that should feel like a premium device; demos that need a futuristic feel. |
 | [`dashboard-v60`](versions/dashboard-v60/) | Claret | Rosy frosted glass over a blurred burgundy room: thin wine rail, claret gradient hero with an orbiting-avatar quota ring, hatched capsule columns, dark spotlight cards, dialer, recordings player | Sales CRMs and agency workspaces with many modules (14 pages): pipeline, leads, calls, meetings, projects, notes, files and recordings. |
+| [`dashboard-v55`](versions/dashboard-v55/) | Fusion | Light frame with a white pill tab bar (no sidebar), Poppins, vivid orange accent, hatched bars with an orange highlight, dotted meeting-slot grid and dark floating meeting cards | Agency and studio CRMs: project deals, quotes, meeting scheduling and client accounts in one top-navigation app. |
 | [`dashboard-v40`](versions/dashboard-v40/) | Closer | Clean light, green accent, won vs lost focus | Classic B2B sales CRMs with 10+ modules: deals, contacts, companies, quotes, activities. |
 | [`dashboard-v29`](versions/dashboard-v29/) | Quota | Soft warm light, quarter target hero, leaderboard | Sales team homepages: rep dashboards, SDR tools, daily selling cockpits. |
 | [`dashboard-v26`](versions/dashboard-v26/) | Daybook | Light with lavender accent, plans-first layout | Personal CRMs and day planners for freelancers, consultants and account managers. |
@@ -135,14 +136,13 @@ Each version id matches the dashboard name on the inspiration site, so "Glassy D
 | [`admin-dashboard-v15`](versions/admin-dashboard-v15/) | Console | Midnight dark console, channel breakdowns, approvals | Multi-channel commerce ops: marketplaces, DTC brands with retail + online, fulfilment teams. |
 | [`admin-dashboard-v7`](versions/admin-dashboard-v7/) | Shopfront | Clean light, blue accent, target gauge | Standard online store admins: revenue, target tracking, product stats, recent orders. |
 
-### Analytics (4)
+### Analytics (3)
 
 | Version | Name | Look | Best for |
 |---|---|---|---|
 | [`glassy-dashboard-v24`](versions/glassy-dashboard-v24/) | Lens | Dock sidebar, rolling counters, glass panels over a deep blurred scene | Showcase analytics for any product: landing-page demos, investor dashboards, status overviews. |
 | [`glassy-crm-dashboard`](versions/glassy-crm-dashboard/) | Obsidian Sales | Dark glass, monthly bars, category donut | Compact dark sales overviews: revenue, orders, customers, category split. |
 | [`glassy-analytics-dashboard`](versions/glassy-analytics-dashboard/) | Arcade Analytics | Neon dark, banner tiles, release gallery | Content and channel analytics: game studios, streamers, creators, media catalogs. |
-| [`dashboard-v55`](versions/dashboard-v55/) | Atlas | Light, chart-dense, top tab navigation | Reporting-heavy apps with many charts: exec dashboards, analytics portals, KPI reviews. |
 
 ### Teams, agencies & operations (12)
 

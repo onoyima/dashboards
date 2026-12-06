@@ -221,10 +221,10 @@
   },
   {
     "id": "dashboard-v55",
-    "name": "Atlas",
-    "category": "Executive analytics",
-    "style": "Light, chart-dense, top tab navigation",
-    "bestFor": "Reporting-heavy apps with many charts: exec dashboards, analytics portals, KPI reviews.",
+    "name": "Fusion",
+    "category": "CRM",
+    "style": "Light frame with a white pill tab bar (no sidebar), Poppins, vivid orange accent, hatched bars with an orange highlight, dotted meeting-slot grid and dark floating meeting cards",
+    "bestFor": "Agency and studio CRMs: project deals, quotes, meeting scheduling and client accounts in one top-navigation app.",
     "source": {
       "name": "Dashboard v55",
       "url": "https://codexrui.com/components/dashboard-v55"
