@@ -994,6 +994,31 @@ window.DashboardKit = window.DashboardKit || {
     (f.type === 'toggle' ? '<input type="checkbox" class="dk-switch"' + (f.value ? ' checked' : '') + '>' : f.type === 'select' ? '<select>' + (f.options || []).map((o) => '<option' + (o === f.value ? ' selected' : '') + '>' + esc(o) + '</option>').join('') + '</select>' : '<input type="text" value="' + esc(f.value || '') + '">') + '</label>').join('') + (w.save ? '<button class="dk-btn" data-toast="Saved">' + esc(w.save) + '</button>' : '') + '</div>' });
 })(window.DashboardKit);
 
+/* ---- src/components/slots/slots.js ---- */
+/* Component: slots. Registered as widget type "slots".
+   Week × hour grid of round slots: dashed empty circles, soft booked circles, solid "today" circles with a dot.
+   Day strip with a selected day pill and arrows. Click a free slot to book it (sheet form).
+   Fields: days: [label], selected (index), hours: [label], booked: [[dayIdx, hourIdx, 'soft'|'solid', title]] */
+(function (DK) {
+  'use strict';
+  const { I, esc } = DK.util;
+  DK.widgets.slots = (w, ctx) => {
+    const days = w.days || [], hours = w.hours || [], map = {};
+    (w.booked || []).forEach(([d, h, k, t]) => { map[d + ':' + h] = { k: k || 'soft', t: t || 'Booked' }; });
+    const id = ctx.reg((el) => {
+      el.addEventListener('click', (e) => {
+        const day = e.target.closest('.dk-sl-day'); if (day) { el.querySelectorAll('.dk-sl-day').forEach((x) => x.classList.toggle('on', x === day)); return; }
+        const s = e.target.closest('.dk-sl'); if (!s) return;
+        if (s.dataset.t) { ctx.toast(s.dataset.t); return; }
+        if (!DK.sheet) return;
+        DK.sheet({ title: 'Book this slot', subtitle: days[+s.dataset.d] + ' · ' + hours[+s.dataset.h], body: DK.util.fields([{ name: 'title', label: 'Meeting', value: 'Client call', required: true }, { name: 'with', label: 'With' }]), footer: '<button type="button" class="dk-btn dk-btn-ghost" data-close>Cancel</button><button class="dk-btn">Book</button>', onSubmit: (v) => { s.classList.add('soft'); s.dataset.t = v.title; ctx.toast('Booked “' + v.title + '”'); } });
+      });
+    });
+    return { html: '<div class="dk-slots" data-draw="' + id + '" style="--n:' + days.length + '"><div class="dk-sl-strip"><button type="button" class="dk-sl-nav" aria-label="Previous">' + I('up', 14) + '</button>' + days.map((d, i) => '<button type="button" class="dk-sl-day' + (i === (w.selected || 0) ? ' on' : '') + '">' + esc(d) + '</button>').join('') + '<button type="button" class="dk-sl-nav nx" aria-label="Next">' + I('up', 14) + '</button></div>' +
+      '<div class="dk-sl-grid">' + hours.map((h, hi) => '<span class="dk-sl-h">' + esc(h) + '</span>' + days.map((_, di) => { const b = map[di + ':' + hi]; return '<button type="button" class="dk-sl' + (b ? ' ' + b.k : '') + '"' + (b ? ' data-t="' + esc(b.t) + '" title="' + esc(b.t) + '"' : ' aria-label="Free slot"') + ' data-d="' + di + '" data-h="' + hi + '"></button>'; }).join('')).join('') + '</div></div>' };
+  };
+})(window.DashboardKit);
+
 /* ---- src/components/stackcols/stackcols.js ---- */
 /* Component: stackcols. Registered as widget type "stackcols".
    Rounded stacked columns, one colour per column; each series is drawn solid, hatched or muted (e.g. won / open / lost). */
@@ -1025,6 +1050,34 @@ window.DashboardKit = window.DashboardKit || {
 
   W.stats = (w) => ({ html: '<div class="dk-stats">' + w.items.map((s) => '<div class="dk-stat">' + (s.icon ? '<span class="dk-ichip sm">' + I(s.icon, 16) + '</span>' : '') + '<span class="dk-stat-l">' + esc(s.label) + '</span><b>' + count(s.value, s.format) + '</b>' + delta(s.delta, s.invert) + '</div>').join('') + '</div>' });
 
+})(window.DashboardKit);
+
+/* ---- src/components/sticky/sticky.js ---- */
+/* Component: sticky. Registered as widget type "sticky".
+   A row of taped paper sticky notes with a handwritten title. Fields: items: [{ eyebrow, title, text, tone: yellow|blue|pink|green|lilac }], cols */
+(function (DK) {
+  'use strict';
+  const { esc } = DK.util;
+  const TONES = ['yellow', 'blue', 'pink', 'green', 'lilac'];
+  DK.widgets.sticky = (w) => ({ bare: true, html: '<div class="dk-stickies" style="--cols:' + (w.cols || (w.items || []).length || 4) + '">' + (w.items || []).map((it, i) =>
+    '<article class="dk-sticky ' + esc(it.tone || TONES[i % TONES.length]) + '" style="--rot:' + ([-1.2, 0.8, -0.6, 1.1][i % 4]) + 'deg" tabindex="0"' + (it.toast ? ' data-toast="' + esc(it.toast) + '"' : '') + '><i class="dk-tape"></i>' + (it.eyebrow ? '<small>' + esc(it.eyebrow) + '</small>' : '') + '<b>' + esc(it.title) + '</b>' + (it.text ? '<p>' + esc(it.text) + '</p>' : '') + '</article>').join('') + '</div>' });
+})(window.DashboardKit);
+
+/* ---- src/components/switchtile/switchtile.js ---- */
+/* Component: switchtile. Registered as widget type "switchtile".
+   A control tile with an on/off switch, icon, big value and caption; the tile lights up (tone) when on.
+   Fields: label, subtitle, on, icon, value, format, caption, tone (accent|green|blue|pink|dark), art: envelope|dial|none */
+(function (DK) {
+  'use strict';
+  const { I, esc, fmt } = DK.util;
+  const art = { envelope: '<svg viewBox="0 0 120 80" class="dk-st-art"><rect x="14" y="18" width="92" height="56" rx="8" fill="rgba(255,255,255,.92)"/><path d="M14 26 L60 54 L106 26" fill="none" stroke="rgba(0,0,0,.12)" stroke-width="3"/><rect x="30" y="6" width="60" height="22" rx="4" fill="rgba(255,255,255,.6)"/></svg>',
+    dial: '<svg viewBox="0 0 120 80" class="dk-st-art"><circle cx="60" cy="42" r="30" fill="#d9d9de"/><circle cx="60" cy="42" r="22" fill="#9a9aa3"/><circle cx="60" cy="42" r="16" fill="#c4c4cb"/><path d="M60 42 L46 30" stroke="#3a3a40" stroke-width="3" stroke-linecap="round"/></svg>' };
+  DK.widgets.switchtile = (w, ctx) => {
+    const id = ctx.reg((el) => { const sw = el.querySelector('input'); const card = el.closest('.dk-card'); const sync = () => { card.classList.toggle('dk-on', sw.checked); el.querySelector('.dk-st-s').textContent = sw.checked ? (w.onLabel || 'On') : (w.offLabel || 'Off'); }; sync(); sw.addEventListener('change', () => { sync(); ctx.toast((w.label || 'Switch') + (sw.checked ? ' turned on' : ' turned off')); }); });
+    return { bare: true, html: '<div class="dk-st" data-draw="' + id + '" data-tone="' + esc(w.tone || 'accent') + '"><div class="dk-st-h"><span class="dk-st-s"></span><input type="checkbox" class="dk-switch"' + (w.on ? ' checked' : '') + ' aria-label="' + esc(w.label) + '"></div>' +
+      (w.art && art[w.art] ? art[w.art] : w.icon ? '<span class="dk-st-i">' + I(w.icon, 20) + '</span>' : '') +
+      (w.value != null ? '<b class="dk-st-v">' + fmt(w.value, w.format) + '</b>' : '') + '<div class="dk-st-l"><b>' + esc(w.label || '') + '</b>' + (w.subtitle ? '<span>' + esc(w.subtitle) + '</span>' : '') + '</div>' + (w.caption ? '<small>' + esc(w.caption) + '</small>' : '') + '</div>' };
+  };
 })(window.DashboardKit);
 
 /* ---- src/components/table/table.js ---- */
@@ -1560,8 +1613,8 @@ window.DashboardKit = window.DashboardKit || {
       : '<span class="dk-logo">' + esc(brand.mark || initials(brand.name)) + '</span>';
     if (brand.favicon) { let fav = document.querySelector('link[rel="icon"]'); if (!fav) { fav = document.createElement('link'); fav.rel = 'icon'; document.head.appendChild(fav); } fav.href = brand.favicon; }
     const tabIds = layout.tabs || [];
-    const tabsHtml = tabIds.length ? '<nav class="dk-tabs" aria-label="Sections">' + tabIds.map((id) => pages.find((p) => p.id === id)).filter(Boolean).map((p) => '<a href="#' + esc(p.id) + '" class="dk-tab" data-page="' + esc(p.id) + '">' + esc(p.navLabel || p.title) + '</a>').join('') + '</nav>' : '';
-    const navItems = pages.map((p) => '<a href="#' + esc(p.id) + '" class="dk-nav-i' + (tabIds.includes(p.id) && !(layout.railAlso || []).includes(p.id) ? ' dk-in-tabs' : '') + '" data-page="' + esc(p.id) + '" title="' + esc(p.title) + '">' + I(p.icon || 'grid', 19) + '<span>' + esc(p.navLabel || p.title) + '</span>' + (p.badge ? '<em>' + esc(p.badge) + '</em>' : '') + '</a>');
+    const tabsHtml = tabIds.length ? '<nav class="dk-tabs" aria-label="Sections">' + tabIds.map((id) => pages.find((p) => p.id === id)).filter(Boolean).map((p) => '<a href="#' + esc(p.id) + '" class="dk-tab" data-page="' + esc(p.id) + '">' + esc((p.navLabel || p.title).replace(/\*/g, '')) + '</a>').join('') + '</nav>' : '';
+    const navItems = pages.map((p) => '<a href="#' + esc(p.id) + '" class="dk-nav-i' + (tabIds.includes(p.id) && !(layout.railAlso || []).includes(p.id) ? ' dk-in-tabs' : '') + '" data-page="' + esc(p.id) + '" title="' + esc(p.title.replace(/\*/g, '')) + '">' + I(p.icon || 'grid', 19) + '<span>' + esc((p.navLabel || p.title).replace(/\*/g, '')) + '</span>' + (p.badge ? '<em>' + esc(p.badge) + '</em>' : '') + '</a>');
     let navHtml = '', lastGroup;
     pages.forEach((p, i) => { if (layout.nav === 'sidebar' && p.group && p.group !== lastGroup) { navHtml += '<div class="dk-nav-g">' + esc(p.group) + '</div>'; lastGroup = p.group; } navHtml += navItems[i]; });
     const foot = (layout.navFooter || []).map((f) => '<a href="#" class="dk-nav-i dk-nav-foot" data-toast="' + esc(f.label) + '" title="' + esc(f.label) + '">' + I(f.icon || 'settings', 19) + '<span>' + esc(f.label) + '</span></a>').join('');
@@ -1637,7 +1690,7 @@ window.DashboardKit = window.DashboardKit || {
       shell.querySelectorAll('.dk-nav-i[data-page], .dk-tab[data-page]').forEach((a) => a.classList.toggle('on', a.dataset.page === p.id || (a.dataset.page === (layout.home || '') && p.id === pages[0].id)));
       const tabsEl = shell.querySelector('.dk-tabs'); if (tabsEl) { const on = tabsEl.querySelector('.on'); tabsEl.style.setProperty('--tx', on ? on.offsetLeft + 'px' : '0px'); tabsEl.style.setProperty('--tw', on ? on.offsetWidth + 'px' : '0px'); tabsEl.classList.toggle('has-on', !!on); }
       const greet = p.greeting && user.name ? p.greeting.replace('{name}', user.name.split(' ')[0]) : p.title;
-      shell.querySelector('.dk-head-t h1').textContent = greet;
+      shell.querySelector('.dk-head-t h1').innerHTML = esc(greet).replace(/\*([^*]+)\*/g, '<em>$1</em>');
       shell.querySelector('.dk-head-t p').textContent = p.subtitle || '';
       shell.querySelector('.dk-page-actions').innerHTML = (p.actions || []).map((a, i) => {
         const kind = a.form || (features.forms !== false && /^(new|add|create|invite|log|book|schedule)\b/i.test(a.label)) ? 'form' : /export|download/i.test(a.label) ? 'export' : '';

@@ -80,3 +80,4 @@
 .dk-palpop button:hover, .dk-palpop button[aria-checked="true"] { background: var(--chip); }
 .dk-palpop button small { display: block; color: var(--muted); font-size: 11px; } .dk-palpop button > svg { margin-left: auto; }
 .dk-dots { display: flex; } .dk-dots i { width: 16px; height: 16px; border-radius: 50%; border: 2px solid var(--panel-solid); margin-left: -6px; } .dk-dots i:first-child { margin-left: 0; }
+.dk-head-t h1 em { font-style: italic; font-weight: inherit; color: var(--accent); }

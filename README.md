@@ -1,6 +1,6 @@
 # Dashboard Kit
 
-53 ready-made frontend dashboard **versions**, built from 35 reusable components and 11 themes. Every version is driven by a CMS-style `content.json`, so you pick a version per project and tell your coding agent to use it.
+53 ready-made frontend dashboard **versions**, built from 38 reusable components and 11 themes. Every version is driven by a CMS-style `content.json`, so you pick a version per project and tell your coding agent to use it.
 
 The layouts are original recreations inspired by the dashboard catalogue at codexrui.com/components (one version per dashboard listed there as of December 2026). All code, copy and sample data are original; no assets were copied. Every version is branded **TechDSolution** (logo files in `assets/brand/`) with **Clinton Boniface** as the signed-in demo user.
 
@@ -47,7 +47,7 @@ dashboard-kit/
 │   ├── components/               one folder per reusable widget
 │   │   ├── kpi/                  kpi.js · kpi.css · README.md
 │   │   ├── kanban/               kanban.js · kanban.css · README.md
-│   │   └── …                     35 in total (see docs/COMPONENTS.md)
+│   │   └── …                     38 in total (see docs/COMPONENTS.md)
 │   └── styles/
 │       ├── tokens.css            all design tokens (CSS variables)
 │       ├── base.css · layout.css · ui.css · charts.css · overlays.css · responsive.css
@@ -99,7 +99,7 @@ Each version id matches the dashboard name on the inspiration site, so "Glassy D
 | [`glassy-dashboard-v8`](versions/glassy-dashboard-v8/) | Arc Spatial | Spatial glass with curved panels, campaigns focus | Marketing + sales hubs: deals, campaigns, top contacts and messages; immersive demos. |
 | [`glassy-dashboard-v4`](versions/glassy-dashboard-v4/) | Velocity | Dark glass, funnel + deal velocity | Revenue operations views: deal velocity, funnel conversion, tasks and calendar. |
 | [`dashboard-v64`](versions/dashboard-v64/) | Spectra | Framed light-grey app, white pill header with tabs, round tool rail, 4-colour palettes with liquid reveal | Products that mix money movement and a sales pipeline: agencies, B2B SaaS back-offices, small-business finance + CRM in one app. |
-| [`skeuomorphism-crm-dashboard`](versions/skeuomorphism-crm-dashboard/) | Ledgerhouse | Skeuomorphic: leather sidebar, aluminium toolbar, paper cards, analog gauge, cork board | CRMs with personality: boutique firms, law/accounting offices, anything that should feel tactile and classic. |
+| [`skeuomorphism-crm-dashboard`](versions/skeuomorphism-crm-dashboard/) | Ledgerhouse | Skeuomorphic desk: stitched leather sidebar, brushed-metal toolbar, cream paper cards, sticky notes, analogue quota dial, cork-board pipeline, legal-pad tasks | CRMs with personality: boutique firms, law/accounting offices, anything that should feel tactile and classic. |
 | [`admin-dashboard-v25`](versions/admin-dashboard-v25/) | Orbit | Spatial glass, bottom navigation, quota dial | Touch-friendly or tablet-first CRMs and sales apps; demos that need a futuristic feel. |
 | [`dashboard-v40`](versions/dashboard-v40/) | Closer | Clean light, green accent, won vs lost focus | Classic B2B sales CRMs with 10+ modules: deals, contacts, companies, quotes, activities. |
 | [`dashboard-v29`](versions/dashboard-v29/) | Quota | Soft warm light, quarter target hero, leaderboard | Sales team homepages: rep dashboards, SDR tools, daily selling cockpits. |

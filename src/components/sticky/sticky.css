@@ -1,0 +1,10 @@
+.dk-w-sticky { background: none !important; border: 0 !important; box-shadow: none !important; padding: 0 !important; backdrop-filter: none !important; }
+.dk-stickies { display: grid; grid-template-columns: repeat(var(--cols), minmax(0, 1fr)); gap: 22px; padding: 10px 4px 6px; }
+@media (max-width: 900px) { .dk-stickies { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.dk-sticky { position: relative; padding: 26px 18px 18px; min-height: 120px; rotate: var(--rot); color: #3a2f22; box-shadow: 0 12px 18px -10px rgba(60, 40, 10, .35), inset 0 -20px 30px -24px rgba(0, 0, 0, .18); transition: rotate .3s, translate .3s; cursor: default; }
+.dk-sticky:hover { rotate: 0deg; translate: 0 -3px; }
+.dk-sticky.yellow { background: linear-gradient(#fbeea0, #f6e58b); } .dk-sticky.blue { background: linear-gradient(#dfeaf2, #cfdfeb); } .dk-sticky.pink { background: linear-gradient(#f8d9d2, #f2c7bf); } .dk-sticky.green { background: linear-gradient(#e5efc8, #d6e6b2); } .dk-sticky.lilac { background: linear-gradient(#e7def5, #d9cdee); }
+.dk-tape { position: absolute; top: -9px; left: 50%; width: 76px; height: 20px; translate: -50% 0; background: rgba(255, 255, 255, .55); box-shadow: 0 1px 2px rgba(0, 0, 0, .08); }
+.dk-sticky small { display: block; font-size: 10.5px; letter-spacing: .12em; text-transform: uppercase; font-weight: 600; opacity: .7; margin-bottom: 4px; }
+.dk-sticky b { display: block; font-family: "Caveat", "Segoe Print", "Bradley Hand", "Comic Sans MS", cursive; font-size: 25px; font-weight: 600; line-height: 1.1; }
+.dk-sticky p { margin: 6px 0 0; font-family: "Caveat", "Segoe Print", "Bradley Hand", cursive; font-size: 17px; line-height: 1.2; opacity: .85; }

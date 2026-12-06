@@ -1,0 +1,14 @@
+.dk-st { display: flex; flex-direction: column; gap: 10px; height: 100%; min-height: 150px; }
+.dk-st-h { display: flex; align-items: center; justify-content: space-between; font-size: 13px; font-weight: 600; }
+.dk-st-i { width: 42px; height: 42px; border-radius: 50%; display: grid; place-items: center; background: var(--chip); }
+.dk-st-art { width: 120px; height: 80px; align-self: center; margin: auto 0; }
+.dk-st-v { font-size: 30px; font-weight: 700; letter-spacing: -.02em; }
+.dk-st-l b { display: block; font-size: 15px; } .dk-st-l span, .dk-st small { color: var(--muted); font-size: 12px; }
+.dk-st-l { margin-top: auto; }
+.dk-card.dk-w-switchtile { transition: background .35s, color .35s; }
+.dk-card.dk-w-switchtile.dk-on:has([data-tone="accent"]) { background: var(--accent); color: #fff; }
+.dk-card.dk-w-switchtile.dk-on:has([data-tone="green"]) { background: linear-gradient(160deg, #45c072, #2a9a55); color: #fff; }
+.dk-card.dk-w-switchtile.dk-on:has([data-tone="pink"]) { background: linear-gradient(160deg, #e06a8f, #b23d63); color: #fff; }
+.dk-card.dk-w-switchtile.dk-on .dk-st-l span, .dk-card.dk-w-switchtile.dk-on small { color: rgba(255, 255, 255, .8); }
+.dk-card.dk-w-switchtile.dk-on .dk-st-i { background: rgba(255, 255, 255, .2); }
+.dk-card.dk-w-switchtile.dk-on .dk-switch:checked { background: rgba(255, 255, 255, .45); }

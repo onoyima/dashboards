@@ -34,8 +34,8 @@
       : '<span class="dk-logo">' + esc(brand.mark || initials(brand.name)) + '</span>';
     if (brand.favicon) { let fav = document.querySelector('link[rel="icon"]'); if (!fav) { fav = document.createElement('link'); fav.rel = 'icon'; document.head.appendChild(fav); } fav.href = brand.favicon; }
     const tabIds = layout.tabs || [];
-    const tabsHtml = tabIds.length ? '<nav class="dk-tabs" aria-label="Sections">' + tabIds.map((id) => pages.find((p) => p.id === id)).filter(Boolean).map((p) => '<a href="#' + esc(p.id) + '" class="dk-tab" data-page="' + esc(p.id) + '">' + esc(p.navLabel || p.title) + '</a>').join('') + '</nav>' : '';
-    const navItems = pages.map((p) => '<a href="#' + esc(p.id) + '" class="dk-nav-i' + (tabIds.includes(p.id) && !(layout.railAlso || []).includes(p.id) ? ' dk-in-tabs' : '') + '" data-page="' + esc(p.id) + '" title="' + esc(p.title) + '">' + I(p.icon || 'grid', 19) + '<span>' + esc(p.navLabel || p.title) + '</span>' + (p.badge ? '<em>' + esc(p.badge) + '</em>' : '') + '</a>');
+    const tabsHtml = tabIds.length ? '<nav class="dk-tabs" aria-label="Sections">' + tabIds.map((id) => pages.find((p) => p.id === id)).filter(Boolean).map((p) => '<a href="#' + esc(p.id) + '" class="dk-tab" data-page="' + esc(p.id) + '">' + esc((p.navLabel || p.title).replace(/\*/g, '')) + '</a>').join('') + '</nav>' : '';
+    const navItems = pages.map((p) => '<a href="#' + esc(p.id) + '" class="dk-nav-i' + (tabIds.includes(p.id) && !(layout.railAlso || []).includes(p.id) ? ' dk-in-tabs' : '') + '" data-page="' + esc(p.id) + '" title="' + esc(p.title.replace(/\*/g, '')) + '">' + I(p.icon || 'grid', 19) + '<span>' + esc((p.navLabel || p.title).replace(/\*/g, '')) + '</span>' + (p.badge ? '<em>' + esc(p.badge) + '</em>' : '') + '</a>');
     let navHtml = '', lastGroup;
     pages.forEach((p, i) => { if (layout.nav === 'sidebar' && p.group && p.group !== lastGroup) { navHtml += '<div class="dk-nav-g">' + esc(p.group) + '</div>'; lastGroup = p.group; } navHtml += navItems[i]; });
     const foot = (layout.navFooter || []).map((f) => '<a href="#" class="dk-nav-i dk-nav-foot" data-toast="' + esc(f.label) + '" title="' + esc(f.label) + '">' + I(f.icon || 'settings', 19) + '<span>' + esc(f.label) + '</span></a>').join('');
@@ -111,7 +111,7 @@
       shell.querySelectorAll('.dk-nav-i[data-page], .dk-tab[data-page]').forEach((a) => a.classList.toggle('on', a.dataset.page === p.id || (a.dataset.page === (layout.home || '') && p.id === pages[0].id)));
       const tabsEl = shell.querySelector('.dk-tabs'); if (tabsEl) { const on = tabsEl.querySelector('.on'); tabsEl.style.setProperty('--tx', on ? on.offsetLeft + 'px' : '0px'); tabsEl.style.setProperty('--tw', on ? on.offsetWidth + 'px' : '0px'); tabsEl.classList.toggle('has-on', !!on); }
       const greet = p.greeting && user.name ? p.greeting.replace('{name}', user.name.split(' ')[0]) : p.title;
-      shell.querySelector('.dk-head-t h1').textContent = greet;
+      shell.querySelector('.dk-head-t h1').innerHTML = esc(greet).replace(/\*([^*]+)\*/g, '<em>$1</em>');
       shell.querySelector('.dk-head-t p').textContent = p.subtitle || '';
       shell.querySelector('.dk-page-actions').innerHTML = (p.actions || []).map((a, i) => {
         const kind = a.form || (features.forms !== false && /^(new|add|create|invite|log|book|schedule)\b/i.test(a.label)) ? 'form' : /export|download/i.test(a.label) ? 'export' : '';

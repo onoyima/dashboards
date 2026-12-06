@@ -146,6 +146,7 @@ html, body { margin: 0; height: 100%; }
 .dk-palpop button:hover, .dk-palpop button[aria-checked="true"] { background: var(--chip); }
 .dk-palpop button small { display: block; color: var(--muted); font-size: 11px; } .dk-palpop button > svg { margin-left: auto; }
 .dk-dots { display: flex; } .dk-dots i { width: 16px; height: 16px; border-radius: 50%; border: 2px solid var(--panel-solid); margin-left: -6px; } .dk-dots i:first-child { margin-left: 0; }
+.dk-head-t h1 em { font-style: italic; font-weight: inherit; color: var(--accent); }
 
 /* ---- src/styles/ui.css ---- */
 /* Grid, cards and shared primitives: buttons, segmented controls, chips, icon chips, avatars, deltas, badges. */
@@ -596,6 +597,19 @@ html, body { margin: 0; height: 100%; }
 .dk-switch::after { content: ""; position: absolute; top: 3px; left: 3px; width: 18px; height: 18px; border-radius: 50%; background: #fff; box-shadow: 0 1px 3px rgba(0,0,0,.25); transition: transform .2s; }
 .dk-switch:checked { background: var(--accent); } .dk-switch:checked::after { transform: translateX(16px); }
 
+/* ---- src/components/slots/slots.css ---- */
+.dk-sl-strip { display: grid; grid-template-columns: 34px repeat(var(--n), minmax(0, 1fr)) 34px; gap: 6px; align-items: center; margin-bottom: 14px; }
+.dk-sl-nav { width: 34px; height: 34px; border-radius: 50%; border: 0; background: var(--tile); color: var(--text); display: grid; place-items: center; cursor: pointer; rotate: -90deg; } .dk-sl-nav.nx { rotate: 90deg; }
+.dk-sl-day { border: 0; background: none; color: var(--muted); font: inherit; font-size: 13px; padding: 8px 4px; border-radius: 999px; cursor: pointer; white-space: nowrap; }
+.dk-sl-day.on { background: var(--ink); color: var(--panel-solid); font-weight: 600; }
+.dk-sl-grid { display: grid; grid-template-columns: 52px repeat(var(--n), minmax(0, 1fr)); gap: 10px 6px; align-items: center; }
+.dk-sl-h { font-size: 12px; color: var(--muted); }
+.dk-sl { width: min(48px, 100%); aspect-ratio: 1; justify-self: center; border-radius: 50%; border: 1.5px dashed color-mix(in srgb, var(--muted) 45%, transparent); background: transparent; cursor: pointer; position: relative; transition: transform .2s; }
+.dk-sl:hover { transform: scale(1.06); }
+.dk-sl.soft { border: 0; background: color-mix(in srgb, var(--accent) 28%, transparent); }
+.dk-sl.solid { border: 0; background: var(--accent); box-shadow: 0 6px 14px color-mix(in srgb, var(--accent) 40%, transparent); }
+.dk-sl.solid::after { content: ""; position: absolute; inset: 0; margin: auto; width: 9px; height: 9px; border-radius: 50%; background: #fff; }
+
 /* ---- src/components/stackcols/stackcols.css ---- */
 .dk-scol-lg { margin: -6px 0 14px; } .dk-scol-lg i { width: 9px; height: 9px; border-radius: 2px; background: var(--text); }
 .dk-scol-lg i.st-hatch { background: repeating-linear-gradient(-45deg, var(--text) 0 2px, transparent 2px 4px); } .dk-scol-lg i.st-muted { background: var(--track); }
@@ -613,6 +627,34 @@ html, body { margin: 0; height: 100%; }
 .dk-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 12px; }
 .dk-stat { display: flex; flex-direction: column; gap: 4px; padding: 12px; border-radius: calc(var(--radius) * .7); background: var(--chip); align-items: flex-start; }
 .dk-stat-l { color: var(--muted); font-size: 12.5px; } .dk-stat b { font-size: 20px; }
+
+/* ---- src/components/sticky/sticky.css ---- */
+.dk-w-sticky { background: none !important; border: 0 !important; box-shadow: none !important; padding: 0 !important; backdrop-filter: none !important; }
+.dk-stickies { display: grid; grid-template-columns: repeat(var(--cols), minmax(0, 1fr)); gap: 22px; padding: 10px 4px 6px; }
+@media (max-width: 900px) { .dk-stickies { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.dk-sticky { position: relative; padding: 26px 18px 18px; min-height: 120px; rotate: var(--rot); color: #3a2f22; box-shadow: 0 12px 18px -10px rgba(60, 40, 10, .35), inset 0 -20px 30px -24px rgba(0, 0, 0, .18); transition: rotate .3s, translate .3s; cursor: default; }
+.dk-sticky:hover { rotate: 0deg; translate: 0 -3px; }
+.dk-sticky.yellow { background: linear-gradient(#fbeea0, #f6e58b); } .dk-sticky.blue { background: linear-gradient(#dfeaf2, #cfdfeb); } .dk-sticky.pink { background: linear-gradient(#f8d9d2, #f2c7bf); } .dk-sticky.green { background: linear-gradient(#e5efc8, #d6e6b2); } .dk-sticky.lilac { background: linear-gradient(#e7def5, #d9cdee); }
+.dk-tape { position: absolute; top: -9px; left: 50%; width: 76px; height: 20px; translate: -50% 0; background: rgba(255, 255, 255, .55); box-shadow: 0 1px 2px rgba(0, 0, 0, .08); }
+.dk-sticky small { display: block; font-size: 10.5px; letter-spacing: .12em; text-transform: uppercase; font-weight: 600; opacity: .7; margin-bottom: 4px; }
+.dk-sticky b { display: block; font-family: "Caveat", "Segoe Print", "Bradley Hand", "Comic Sans MS", cursive; font-size: 25px; font-weight: 600; line-height: 1.1; }
+.dk-sticky p { margin: 6px 0 0; font-family: "Caveat", "Segoe Print", "Bradley Hand", cursive; font-size: 17px; line-height: 1.2; opacity: .85; }
+
+/* ---- src/components/switchtile/switchtile.css ---- */
+.dk-st { display: flex; flex-direction: column; gap: 10px; height: 100%; min-height: 150px; }
+.dk-st-h { display: flex; align-items: center; justify-content: space-between; font-size: 13px; font-weight: 600; }
+.dk-st-i { width: 42px; height: 42px; border-radius: 50%; display: grid; place-items: center; background: var(--chip); }
+.dk-st-art { width: 120px; height: 80px; align-self: center; margin: auto 0; }
+.dk-st-v { font-size: 30px; font-weight: 700; letter-spacing: -.02em; }
+.dk-st-l b { display: block; font-size: 15px; } .dk-st-l span, .dk-st small { color: var(--muted); font-size: 12px; }
+.dk-st-l { margin-top: auto; }
+.dk-card.dk-w-switchtile { transition: background .35s, color .35s; }
+.dk-card.dk-w-switchtile.dk-on:has([data-tone="accent"]) { background: var(--accent); color: #fff; }
+.dk-card.dk-w-switchtile.dk-on:has([data-tone="green"]) { background: linear-gradient(160deg, #45c072, #2a9a55); color: #fff; }
+.dk-card.dk-w-switchtile.dk-on:has([data-tone="pink"]) { background: linear-gradient(160deg, #e06a8f, #b23d63); color: #fff; }
+.dk-card.dk-w-switchtile.dk-on .dk-st-l span, .dk-card.dk-w-switchtile.dk-on small { color: rgba(255, 255, 255, .8); }
+.dk-card.dk-w-switchtile.dk-on .dk-st-i { background: rgba(255, 255, 255, .2); }
+.dk-card.dk-w-switchtile.dk-on .dk-switch:checked { background: rgba(255, 255, 255, .45); }
 
 /* ---- src/components/table/table.css ---- */
 /* Component: table. */
@@ -1004,6 +1046,85 @@ html, body { margin: 0; height: 100%; }
 .dk-root[data-skin="amber"] .dk-hero-ring-v { color: #fff; }
 .dk-root[data-skin="amber"] .dk-w-actions { background: none; border: 0; box-shadow: none; padding: 0; backdrop-filter: none; }
 .dk-root[data-skin="amber"] .dk-qactions.v-tiles .dk-qa { background: rgba(255, 250, 243, .6); }
+
+/* ---- src/skins/folio.css ---- */
+/* Skin "folio" (skeuomorphism-crm-dashboard): tactile desk. Linen page, stitched brown leather sidebar with raised cream
+   active pills and brass rivets, brushed-metal top bar, cream paper cards, serif display type, handwriting on notes,
+   a cork board pipeline with push pins and a yellow legal pad for tasks. */
+.dk-root[data-skin="folio"] {
+  --bg: #e9e1d3; --bg-image: repeating-linear-gradient(0deg, rgba(120, 95, 60, .035) 0 1px, transparent 1px 3px), repeating-linear-gradient(90deg, rgba(120, 95, 60, .035) 0 1px, transparent 1px 3px), linear-gradient(#ece5d8, #e4dccd);
+  --panel: #f8f2e7; --panel-solid: #f8f2e7; --panel-border: rgba(140, 112, 84, .18); --tile: #efe7d8; --chip: #efe6d6;
+  --panel-shadow: inset 0 1px 0 #fff, 0 1px 0 rgba(140, 112, 84, .25), 0 14px 28px -16px rgba(90, 62, 30, .35);
+  --text: #2a2520; --muted: #7d6f60; --line: rgba(120, 95, 60, .16); --track: #e6dccb; --ink: #2a2520; --radius: 20px; --gap: 20px;
+  --accent: #2f6b4a; --accent-2: #b8913f; --s1: #2f6b4a; --s2: #3b5b94; --s3: #b8913f; --s4: #7a4f8f; --s5: #a6473b; --s6: #6b7680;
+  --font: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; --font-display: "Playfair Display", "DM Serif Display", Georgia, "Times New Roman", serif;
+  --nav-bg: #4a2f20; --nav-text: #efe0c6; --nav-brand: #f6e7cc;
+}
+.dk-root[data-skin="folio"][data-mode="dark"] {
+  --bg: #1b1612; --bg-image: linear-gradient(#1d1814, #15110e); --panel: #2a231d; --panel-solid: #2a231d; --tile: #332a22; --chip: #3a3027;
+  --panel-shadow: inset 0 1px 0 rgba(255, 240, 210, .06), 0 14px 28px -16px rgba(0, 0, 0, .6); --text: #f3e8d6; --muted: #b5a48e; --line: rgba(255, 230, 190, .1); --track: #3a3027; --ink: #f3e8d6; --accent: #5fae7f;
+}
+.dk-root[data-skin="folio"] .dk-app { grid-template-columns: 252px minmax(0, 1fr); gap: 26px; padding: 18px 28px 18px 18px; }
+.dk-root[data-skin="folio"] .dk-nav { border-radius: 26px; height: calc(100vh - 36px); top: 18px; padding: 22px 16px; background: radial-gradient(120% 60% at 30% 0%, #6a4330, transparent 60%), repeating-linear-gradient(45deg, rgba(0, 0, 0, .05) 0 2px, transparent 2px 5px), #4a2f20; box-shadow: inset 0 1px 0 rgba(255, 226, 190, .2), 0 18px 30px -12px rgba(40, 20, 8, .55); position: sticky; }
+.dk-root[data-skin="folio"] .dk-nav::before { content: ""; position: absolute; inset: 8px; border: 1.5px dashed rgba(239, 224, 198, .35); border-radius: 20px; pointer-events: none; }
+.dk-root[data-skin="folio"] .dk-brand b { color: #f6e7cc; font-family: var(--font-display); font-size: 22px; }
+.dk-root[data-skin="folio"] .dk-brand .dk-brand-img { background: radial-gradient(circle at 35% 30%, #f6dc8a, #c39432 60%, #8e6a1e); border-radius: 50%; padding: 8px; box-shadow: 0 2px 6px rgba(0, 0, 0, .4), inset 0 1px 0 rgba(255, 255, 255, .5); }
+.dk-root[data-skin="folio"] .dk-brand .dk-brand-img .dk-logo-i { height: 16px; }
+.dk-root[data-skin="folio"] .dk-nav-g { color: rgba(239, 224, 198, .5); letter-spacing: .14em; font-size: 10.5px; }
+.dk-root[data-skin="folio"] .dk-nav-i { color: #efe0c6; border-radius: 14px; padding: 10px 14px; position: relative; }
+.dk-root[data-skin="folio"] .dk-nav-i:hover { background: rgba(255, 236, 200, .08); }
+.dk-root[data-skin="folio"] .dk-nav-i.on { background: linear-gradient(#fbf3e2, #eadcc0); color: #2a2520; box-shadow: inset 0 1px 0 #fff, 0 3px 8px rgba(0, 0, 0, .35); }
+.dk-root[data-skin="folio"] .dk-nav-i.on::before, .dk-root[data-skin="folio"] .dk-nav-i.on::after { content: ""; position: absolute; top: 50%; width: 5px; height: 5px; margin-top: -2.5px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #f3d98a, #9b7424); }
+.dk-root[data-skin="folio"] .dk-nav-i.on::before { left: 5px; } .dk-root[data-skin="folio"] .dk-nav-i.on::after { right: 5px; }
+.dk-root[data-skin="folio"] .dk-nav-i em { background: #b3392f; color: #fff; box-shadow: inset 0 1px 0 rgba(255, 255, 255, .3); }
+.dk-root[data-skin="folio"] .dk-promo { background: linear-gradient(#fbf3e2, #eadcc0); color: #2a2520; border: 2px solid #c9a54a; border-radius: 14px; }
+.dk-root[data-skin="folio"] .dk-promo b { font-family: var(--font-display); }
+.dk-root[data-skin="folio"] .dk-promo .dk-btn { background: #2f6b4a; color: #fff; }
+.dk-root[data-skin="folio"] .dk-nav-user b { color: #f6e7cc; } .dk-root[data-skin="folio"] .dk-nav-user span { color: rgba(239, 224, 198, .7); }
+/* brushed-metal toolbar */
+.dk-root[data-skin="folio"] .dk-head { align-items: flex-end; }
+.dk-root[data-skin="folio"] .dk-head-a { background: repeating-linear-gradient(90deg, rgba(255, 255, 255, .25) 0 1px, transparent 1px 3px), linear-gradient(#f4f2ee, #d9d6cf); border-radius: 22px; padding: 8px 12px; box-shadow: inset 0 1px 0 #fff, 0 6px 16px -8px rgba(60, 40, 20, .4); border: 1px solid rgba(120, 100, 80, .25); }
+.dk-root[data-skin="folio"] .dk-search { background: linear-gradient(#ebe8e2, #f7f5f1); box-shadow: inset 0 1px 3px rgba(0, 0, 0, .15); border: 0; border-radius: 12px; }
+.dk-root[data-skin="folio"] .dk-icon-btn { border-radius: 50%; background: radial-gradient(circle at 35% 30%, #fff, #d8d5ce); box-shadow: 0 2px 4px rgba(0, 0, 0, .2), inset 0 1px 0 #fff; border: 0; }
+.dk-root[data-skin="folio"] .dk-bell { background: radial-gradient(circle at 35% 30%, #f6dc8a, #c39432 60%, #8e6a1e); color: #3a2a10; }
+.dk-root[data-skin="folio"] .dk-head-t h1 { font-family: var(--font-display); font-size: 38px; font-weight: 600; letter-spacing: -.01em; }
+.dk-root[data-skin="folio"] .dk-head-t h1 em { color: var(--accent); font-style: italic; }
+/* cards */
+.dk-root[data-skin="folio"] .dk-card { background-image: radial-gradient(rgba(140, 112, 84, .06) 1px, transparent 1px); background-size: 4px 4px; }
+.dk-root[data-skin="folio"] .dk-card-h h3 { font-family: var(--font-display); font-size: 20px; font-weight: 600; }
+.dk-root[data-skin="folio"] .dk-kpi-v, .dk-root[data-skin="folio"] .dk-gauge b, .dk-root[data-skin="folio"] .dk-li-r b { font-family: var(--font-display); }
+.dk-root[data-skin="folio"] .dk-kpi-l { text-transform: uppercase; letter-spacing: .12em; font-size: 11.5px; }
+.dk-root[data-skin="folio"] .dk-ichip { background: linear-gradient(#fff, #efe6d6) !important; color: #2a2520 !important; box-shadow: inset 0 1px 0 #fff, 0 1px 2px rgba(0, 0, 0, .15); border-radius: 10px; }
+.dk-root[data-skin="folio"] .dk-btn { background: linear-gradient(#3b7c58, #2a5e41); color: #fff; border: 0; box-shadow: inset 0 1px 0 rgba(255, 255, 255, .25), 0 3px 8px rgba(30, 60, 40, .35); border-radius: 12px; }
+.dk-root[data-skin="folio"] .dk-btn-sec, .dk-root[data-skin="folio"] .dk-btn-ghost { background: linear-gradient(#fff, #efe7d8); color: #2a2520 !important; box-shadow: inset 0 1px 0 #fff, 0 1px 3px rgba(0, 0, 0, .15); }
+.dk-root[data-skin="folio"] .dk-seg { background: #e6dccb; box-shadow: inset 0 1px 3px rgba(0, 0, 0, .12); border: 0; }
+.dk-root[data-skin="folio"] .dk-seg button.on { background: linear-gradient(#fff, #f3ecdf); box-shadow: 0 1px 3px rgba(0, 0, 0, .15); color: var(--text); }
+.dk-root[data-skin="folio"] .dk-chart { background-image: linear-gradient(rgba(47, 107, 74, .06) 1px, transparent 1px), linear-gradient(90deg, rgba(47, 107, 74, .06) 1px, transparent 1px); background-size: 14px 14px; border-radius: 12px; border: 1px solid var(--line); }
+/* cork board pipeline */
+.dk-root[data-skin="folio"] .dk-w-kanban { background: radial-gradient(circle at 20% 30%, rgba(0, 0, 0, .05) 1px, transparent 2px) 0 0 / 7px 7px, radial-gradient(circle at 70% 60%, rgba(255, 255, 255, .12) 1px, transparent 2px) 0 0 / 9px 9px, #c79a68; border: 12px solid #7a4f2e; border-radius: 22px; box-shadow: inset 0 0 18px rgba(60, 30, 10, .45), 0 14px 28px -14px rgba(60, 30, 10, .6); }
+.dk-root[data-skin="folio"] .dk-w-kanban .dk-card-h h3, .dk-root[data-skin="folio"] .dk-w-kanban .dk-card-h p { color: #fff8ec; text-shadow: 0 1px 2px rgba(0, 0, 0, .35); }
+.dk-root[data-skin="folio"] .dk-kanban-col { background: rgba(255, 248, 236, .18); border-radius: 14px; }
+.dk-root[data-skin="folio"] .dk-kcard { position: relative; background: #fbf6ec; border: 0; border-radius: 4px; box-shadow: 0 8px 12px -6px rgba(60, 30, 10, .45); rotate: -.6deg; margin-top: 10px; }
+.dk-root[data-skin="folio"] .dk-kcard:nth-child(even) { rotate: .7deg; }
+.dk-root[data-skin="folio"] .dk-kcard::before { content: ""; position: absolute; top: -9px; left: 50%; width: 16px; height: 16px; margin-left: -8px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #fff, #4a6fa8 45%, #22365c); box-shadow: 0 3px 4px rgba(0, 0, 0, .35); }
+.dk-root[data-skin="folio"] .dk-kcard b { font-family: var(--font); }
+.dk-root[data-skin="folio"] .dk-kcard strong { font-family: var(--font-display); font-size: 20px; }
+/* legal pad checklist */
+.dk-root[data-skin="folio"] .dk-w-checklist { background: repeating-linear-gradient(#f9eda0 0 37px, #b9c7d8 37px 38px), #f9eda0; background-position: 0 66px; border-top: 46px solid #4a2f20; padding-top: 16px; box-shadow: 0 16px 26px -16px rgba(90, 62, 30, .5); }
+.dk-root[data-skin="folio"] .dk-w-checklist::before { content: "LEGAL RULED · NO. 12"; position: absolute; top: -32px; left: 0; right: 0; text-align: center; color: #e9d7b4; font-size: 11px; letter-spacing: .18em; }
+.dk-root[data-skin="folio"] .dk-w-checklist { position: relative; }
+.dk-root[data-skin="folio"] .dk-w-checklist .dk-card-h h3 { font-family: "Caveat", "Segoe Print", cursive; font-size: 28px; color: #a6473b; }
+.dk-root[data-skin="folio"] .dk-w-checklist label, .dk-root[data-skin="folio"] .dk-w-checklist li { font-family: "Caveat", "Segoe Print", "Bradley Hand", cursive; font-size: 19px; color: #2a2520; }
+.dk-root[data-skin="folio"][data-mode="dark"] .dk-w-checklist label, .dk-root[data-skin="folio"][data-mode="dark"] .dk-w-checklist li { color: #2a2520; }
+@media (max-width: 1100px) { .dk-root[data-skin="folio"] .dk-app { padding: 12px; gap: 12px; } }
+.dk-root[data-skin="folio"] .dk-head-a { flex-wrap: nowrap; }
+.dk-root[data-skin="folio"] .dk-head-user { display: none; }
+.dk-root[data-skin="folio"][data-mode="dark"] .dk-head-a { background: repeating-linear-gradient(90deg, rgba(255, 255, 255, .04) 0 1px, transparent 1px 3px), linear-gradient(#4a4540, #2e2a26); border-color: rgba(0, 0, 0, .5); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .12), 0 6px 16px -8px #000; }
+.dk-root[data-skin="folio"][data-mode="dark"] .dk-seg { background: #2a2420; box-shadow: inset 0 1px 3px rgba(0, 0, 0, .5); }
+.dk-root[data-skin="folio"][data-mode="dark"] .dk-seg button { color: #c9bca8; }
+.dk-root[data-skin="folio"][data-mode="dark"] .dk-seg button.on { background: linear-gradient(#5a5048, #463e37); color: #f6efe3; }
+.dk-root[data-skin="folio"][data-mode="dark"] .dk-search, .dk-root[data-skin="folio"][data-mode="dark"] .dk-search input { background: #2a2420; color: #f6efe3; }
+.dk-root[data-skin="folio"][data-mode="dark"] .dk-icon-btn { background: radial-gradient(circle at 35% 30%, #6a5f55, #3a332d); color: #f6efe3; box-shadow: 0 2px 4px rgba(0, 0, 0, .5), inset 0 1px 0 rgba(255, 255, 255, .15); }
 
 /* ---- src/skins/haven.css ---- */
 /* Skin "haven" (dashboard-v62): property management. Greige page, a rounded off-white frame, starburst-style logo on top of
@@ -2170,6 +2291,31 @@ window.DashboardKit = window.DashboardKit || {
     (f.type === 'toggle' ? '<input type="checkbox" class="dk-switch"' + (f.value ? ' checked' : '') + '>' : f.type === 'select' ? '<select>' + (f.options || []).map((o) => '<option' + (o === f.value ? ' selected' : '') + '>' + esc(o) + '</option>').join('') + '</select>' : '<input type="text" value="' + esc(f.value || '') + '">') + '</label>').join('') + (w.save ? '<button class="dk-btn" data-toast="Saved">' + esc(w.save) + '</button>' : '') + '</div>' });
 })(window.DashboardKit);
 
+/* ---- src/components/slots/slots.js ---- */
+/* Component: slots. Registered as widget type "slots".
+   Week × hour grid of round slots: dashed empty circles, soft booked circles, solid "today" circles with a dot.
+   Day strip with a selected day pill and arrows. Click a free slot to book it (sheet form).
+   Fields: days: [label], selected (index), hours: [label], booked: [[dayIdx, hourIdx, 'soft'|'solid', title]] */
+(function (DK) {
+  'use strict';
+  const { I, esc } = DK.util;
+  DK.widgets.slots = (w, ctx) => {
+    const days = w.days || [], hours = w.hours || [], map = {};
+    (w.booked || []).forEach(([d, h, k, t]) => { map[d + ':' + h] = { k: k || 'soft', t: t || 'Booked' }; });
+    const id = ctx.reg((el) => {
+      el.addEventListener('click', (e) => {
+        const day = e.target.closest('.dk-sl-day'); if (day) { el.querySelectorAll('.dk-sl-day').forEach((x) => x.classList.toggle('on', x === day)); return; }
+        const s = e.target.closest('.dk-sl'); if (!s) return;
+        if (s.dataset.t) { ctx.toast(s.dataset.t); return; }
+        if (!DK.sheet) return;
+        DK.sheet({ title: 'Book this slot', subtitle: days[+s.dataset.d] + ' · ' + hours[+s.dataset.h], body: DK.util.fields([{ name: 'title', label: 'Meeting', value: 'Client call', required: true }, { name: 'with', label: 'With' }]), footer: '<button type="button" class="dk-btn dk-btn-ghost" data-close>Cancel</button><button class="dk-btn">Book</button>', onSubmit: (v) => { s.classList.add('soft'); s.dataset.t = v.title; ctx.toast('Booked “' + v.title + '”'); } });
+      });
+    });
+    return { html: '<div class="dk-slots" data-draw="' + id + '" style="--n:' + days.length + '"><div class="dk-sl-strip"><button type="button" class="dk-sl-nav" aria-label="Previous">' + I('up', 14) + '</button>' + days.map((d, i) => '<button type="button" class="dk-sl-day' + (i === (w.selected || 0) ? ' on' : '') + '">' + esc(d) + '</button>').join('') + '<button type="button" class="dk-sl-nav nx" aria-label="Next">' + I('up', 14) + '</button></div>' +
+      '<div class="dk-sl-grid">' + hours.map((h, hi) => '<span class="dk-sl-h">' + esc(h) + '</span>' + days.map((_, di) => { const b = map[di + ':' + hi]; return '<button type="button" class="dk-sl' + (b ? ' ' + b.k : '') + '"' + (b ? ' data-t="' + esc(b.t) + '" title="' + esc(b.t) + '"' : ' aria-label="Free slot"') + ' data-d="' + di + '" data-h="' + hi + '"></button>'; }).join('')).join('') + '</div></div>' };
+  };
+})(window.DashboardKit);
+
 /* ---- src/components/stackcols/stackcols.js ---- */
 /* Component: stackcols. Registered as widget type "stackcols".
    Rounded stacked columns, one colour per column; each series is drawn solid, hatched or muted (e.g. won / open / lost). */
@@ -2201,6 +2347,34 @@ window.DashboardKit = window.DashboardKit || {
 
   W.stats = (w) => ({ html: '<div class="dk-stats">' + w.items.map((s) => '<div class="dk-stat">' + (s.icon ? '<span class="dk-ichip sm">' + I(s.icon, 16) + '</span>' : '') + '<span class="dk-stat-l">' + esc(s.label) + '</span><b>' + count(s.value, s.format) + '</b>' + delta(s.delta, s.invert) + '</div>').join('') + '</div>' });
 
+})(window.DashboardKit);
+
+/* ---- src/components/sticky/sticky.js ---- */
+/* Component: sticky. Registered as widget type "sticky".
+   A row of taped paper sticky notes with a handwritten title. Fields: items: [{ eyebrow, title, text, tone: yellow|blue|pink|green|lilac }], cols */
+(function (DK) {
+  'use strict';
+  const { esc } = DK.util;
+  const TONES = ['yellow', 'blue', 'pink', 'green', 'lilac'];
+  DK.widgets.sticky = (w) => ({ bare: true, html: '<div class="dk-stickies" style="--cols:' + (w.cols || (w.items || []).length || 4) + '">' + (w.items || []).map((it, i) =>
+    '<article class="dk-sticky ' + esc(it.tone || TONES[i % TONES.length]) + '" style="--rot:' + ([-1.2, 0.8, -0.6, 1.1][i % 4]) + 'deg" tabindex="0"' + (it.toast ? ' data-toast="' + esc(it.toast) + '"' : '') + '><i class="dk-tape"></i>' + (it.eyebrow ? '<small>' + esc(it.eyebrow) + '</small>' : '') + '<b>' + esc(it.title) + '</b>' + (it.text ? '<p>' + esc(it.text) + '</p>' : '') + '</article>').join('') + '</div>' });
+})(window.DashboardKit);
+
+/* ---- src/components/switchtile/switchtile.js ---- */
+/* Component: switchtile. Registered as widget type "switchtile".
+   A control tile with an on/off switch, icon, big value and caption; the tile lights up (tone) when on.
+   Fields: label, subtitle, on, icon, value, format, caption, tone (accent|green|blue|pink|dark), art: envelope|dial|none */
+(function (DK) {
+  'use strict';
+  const { I, esc, fmt } = DK.util;
+  const art = { envelope: '<svg viewBox="0 0 120 80" class="dk-st-art"><rect x="14" y="18" width="92" height="56" rx="8" fill="rgba(255,255,255,.92)"/><path d="M14 26 L60 54 L106 26" fill="none" stroke="rgba(0,0,0,.12)" stroke-width="3"/><rect x="30" y="6" width="60" height="22" rx="4" fill="rgba(255,255,255,.6)"/></svg>',
+    dial: '<svg viewBox="0 0 120 80" class="dk-st-art"><circle cx="60" cy="42" r="30" fill="#d9d9de"/><circle cx="60" cy="42" r="22" fill="#9a9aa3"/><circle cx="60" cy="42" r="16" fill="#c4c4cb"/><path d="M60 42 L46 30" stroke="#3a3a40" stroke-width="3" stroke-linecap="round"/></svg>' };
+  DK.widgets.switchtile = (w, ctx) => {
+    const id = ctx.reg((el) => { const sw = el.querySelector('input'); const card = el.closest('.dk-card'); const sync = () => { card.classList.toggle('dk-on', sw.checked); el.querySelector('.dk-st-s').textContent = sw.checked ? (w.onLabel || 'On') : (w.offLabel || 'Off'); }; sync(); sw.addEventListener('change', () => { sync(); ctx.toast((w.label || 'Switch') + (sw.checked ? ' turned on' : ' turned off')); }); });
+    return { bare: true, html: '<div class="dk-st" data-draw="' + id + '" data-tone="' + esc(w.tone || 'accent') + '"><div class="dk-st-h"><span class="dk-st-s"></span><input type="checkbox" class="dk-switch"' + (w.on ? ' checked' : '') + ' aria-label="' + esc(w.label) + '"></div>' +
+      (w.art && art[w.art] ? art[w.art] : w.icon ? '<span class="dk-st-i">' + I(w.icon, 20) + '</span>' : '') +
+      (w.value != null ? '<b class="dk-st-v">' + fmt(w.value, w.format) + '</b>' : '') + '<div class="dk-st-l"><b>' + esc(w.label || '') + '</b>' + (w.subtitle ? '<span>' + esc(w.subtitle) + '</span>' : '') + '</div>' + (w.caption ? '<small>' + esc(w.caption) + '</small>' : '') + '</div>' };
+  };
 })(window.DashboardKit);
 
 /* ---- src/components/table/table.js ---- */
@@ -2736,8 +2910,8 @@ window.DashboardKit = window.DashboardKit || {
       : '<span class="dk-logo">' + esc(brand.mark || initials(brand.name)) + '</span>';
     if (brand.favicon) { let fav = document.querySelector('link[rel="icon"]'); if (!fav) { fav = document.createElement('link'); fav.rel = 'icon'; document.head.appendChild(fav); } fav.href = brand.favicon; }
     const tabIds = layout.tabs || [];
-    const tabsHtml = tabIds.length ? '<nav class="dk-tabs" aria-label="Sections">' + tabIds.map((id) => pages.find((p) => p.id === id)).filter(Boolean).map((p) => '<a href="#' + esc(p.id) + '" class="dk-tab" data-page="' + esc(p.id) + '">' + esc(p.navLabel || p.title) + '</a>').join('') + '</nav>' : '';
-    const navItems = pages.map((p) => '<a href="#' + esc(p.id) + '" class="dk-nav-i' + (tabIds.includes(p.id) && !(layout.railAlso || []).includes(p.id) ? ' dk-in-tabs' : '') + '" data-page="' + esc(p.id) + '" title="' + esc(p.title) + '">' + I(p.icon || 'grid', 19) + '<span>' + esc(p.navLabel || p.title) + '</span>' + (p.badge ? '<em>' + esc(p.badge) + '</em>' : '') + '</a>');
+    const tabsHtml = tabIds.length ? '<nav class="dk-tabs" aria-label="Sections">' + tabIds.map((id) => pages.find((p) => p.id === id)).filter(Boolean).map((p) => '<a href="#' + esc(p.id) + '" class="dk-tab" data-page="' + esc(p.id) + '">' + esc((p.navLabel || p.title).replace(/\*/g, '')) + '</a>').join('') + '</nav>' : '';
+    const navItems = pages.map((p) => '<a href="#' + esc(p.id) + '" class="dk-nav-i' + (tabIds.includes(p.id) && !(layout.railAlso || []).includes(p.id) ? ' dk-in-tabs' : '') + '" data-page="' + esc(p.id) + '" title="' + esc(p.title.replace(/\*/g, '')) + '">' + I(p.icon || 'grid', 19) + '<span>' + esc((p.navLabel || p.title).replace(/\*/g, '')) + '</span>' + (p.badge ? '<em>' + esc(p.badge) + '</em>' : '') + '</a>');
     let navHtml = '', lastGroup;
     pages.forEach((p, i) => { if (layout.nav === 'sidebar' && p.group && p.group !== lastGroup) { navHtml += '<div class="dk-nav-g">' + esc(p.group) + '</div>'; lastGroup = p.group; } navHtml += navItems[i]; });
     const foot = (layout.navFooter || []).map((f) => '<a href="#" class="dk-nav-i dk-nav-foot" data-toast="' + esc(f.label) + '" title="' + esc(f.label) + '">' + I(f.icon || 'settings', 19) + '<span>' + esc(f.label) + '</span></a>').join('');
@@ -2813,7 +2987,7 @@ window.DashboardKit = window.DashboardKit || {
       shell.querySelectorAll('.dk-nav-i[data-page], .dk-tab[data-page]').forEach((a) => a.classList.toggle('on', a.dataset.page === p.id || (a.dataset.page === (layout.home || '') && p.id === pages[0].id)));
       const tabsEl = shell.querySelector('.dk-tabs'); if (tabsEl) { const on = tabsEl.querySelector('.on'); tabsEl.style.setProperty('--tx', on ? on.offsetLeft + 'px' : '0px'); tabsEl.style.setProperty('--tw', on ? on.offsetWidth + 'px' : '0px'); tabsEl.classList.toggle('has-on', !!on); }
       const greet = p.greeting && user.name ? p.greeting.replace('{name}', user.name.split(' ')[0]) : p.title;
-      shell.querySelector('.dk-head-t h1').textContent = greet;
+      shell.querySelector('.dk-head-t h1').innerHTML = esc(greet).replace(/\*([^*]+)\*/g, '<em>$1</em>');
       shell.querySelector('.dk-head-t p').textContent = p.subtitle || '';
       shell.querySelector('.dk-page-actions').innerHTML = (p.actions || []).map((a, i) => {
         const kind = a.form || (features.forms !== false && /^(new|add|create|invite|log|book|schedule)\b/i.test(a.label)) ? 'form' : /export|download/i.test(a.label) ? 'export' : '';

@@ -1,0 +1,11 @@
+.dk-sl-strip { display: grid; grid-template-columns: 34px repeat(var(--n), minmax(0, 1fr)) 34px; gap: 6px; align-items: center; margin-bottom: 14px; }
+.dk-sl-nav { width: 34px; height: 34px; border-radius: 50%; border: 0; background: var(--tile); color: var(--text); display: grid; place-items: center; cursor: pointer; rotate: -90deg; } .dk-sl-nav.nx { rotate: 90deg; }
+.dk-sl-day { border: 0; background: none; color: var(--muted); font: inherit; font-size: 13px; padding: 8px 4px; border-radius: 999px; cursor: pointer; white-space: nowrap; }
+.dk-sl-day.on { background: var(--ink); color: var(--panel-solid); font-weight: 600; }
+.dk-sl-grid { display: grid; grid-template-columns: 52px repeat(var(--n), minmax(0, 1fr)); gap: 10px 6px; align-items: center; }
+.dk-sl-h { font-size: 12px; color: var(--muted); }
+.dk-sl { width: min(48px, 100%); aspect-ratio: 1; justify-self: center; border-radius: 50%; border: 1.5px dashed color-mix(in srgb, var(--muted) 45%, transparent); background: transparent; cursor: pointer; position: relative; transition: transform .2s; }
+.dk-sl:hover { transform: scale(1.06); }
+.dk-sl.soft { border: 0; background: color-mix(in srgb, var(--accent) 28%, transparent); }
+.dk-sl.solid { border: 0; background: var(--accent); box-shadow: 0 6px 14px color-mix(in srgb, var(--accent) 40%, transparent); }
+.dk-sl.solid::after { content: ""; position: absolute; inset: 0; margin: auto; width: 9px; height: 9px; border-radius: 50%; background: #fff; }

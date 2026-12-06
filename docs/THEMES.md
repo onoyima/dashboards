@@ -11,6 +11,6 @@ Set `"theme": { "preset": "<name>", "accent": "#hex" }` in `content.json`. Each 
 | `mono` | `dashboard-v21`, `admin-dashboard-v2` |
 | `neon` | `glassy-analytics-dashboard`, `glassy-dashboard`, `dashboard-v7` |
 | `sketch` | `admin-dashboard-v20` |
-| `skeuo` | `skeuomorphism-crm-dashboard` |
-| `soft` | `dashboard-v62`, `dashboard-v29`, `3d-dashboard`, `ai-dashboard-v5`, `dashboard-v17`, `dashboard-v8` |
+| `skeuo` |  |
+| `soft` | `dashboard-v62`, `skeuomorphism-crm-dashboard`, `dashboard-v29`, `3d-dashboard`, `ai-dashboard-v5`, `dashboard-v17`, `dashboard-v8` |
 | `spatial` | `glassy-dashboard-v57`, `glassy-dashboard-v8`, `admin-dashboard-v25` |

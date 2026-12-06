@@ -8,7 +8,7 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
 
 **Files:** `monthgrid.css`, `monthgrid.js`
 
-**Used in 1 versions:** [dashboard-v62](../../../versions/dashboard-v62/)
+**Used in 2 versions:** [dashboard-v62](../../../versions/dashboard-v62/), [skeuomorphism-crm-dashboard](../../../versions/skeuomorphism-crm-dashboard/)
 
 ## Example (from `dashboard-v62`)
 

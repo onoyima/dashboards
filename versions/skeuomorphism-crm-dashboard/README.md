@@ -1,6 +1,6 @@
 # Ledgerhouse · `skeuomorphism-crm-dashboard`
 
-**CRM.** Skeuomorphic: leather sidebar, aluminium toolbar, paper cards, analog gauge, cork board.
+**CRM.** Skeuomorphic desk: stitched leather sidebar, brushed-metal toolbar, cream paper cards, sticky notes, analogue quota dial, cork-board pipeline, legal-pad tasks.
 
 **Best for:** CRMs with personality: boutique firms, law/accounting offices, anything that should feel tactile and classic.
 
@@ -17,8 +17,8 @@ Inspired by: [Skeuomorphism CRM Dashboard](https://codexrui.com/components/skeuo
 
 | | |
 |---|---|
-| Theme | preset `skeuo`, accent `#2f6f4f` |
+| Theme | preset `soft`, accent `#2f6b4a` |
 | Navigation | `sidebar` |
-| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo` |
-| Pages (10) | Desk, Clients, Pipeline, Calendar, Inbox, Quotes, Reports, Companies, Tasks, Settings |
-| Components | [agenda](../../src/components/agenda/), [bar](../../src/components/bar/), [calendar](../../src/components/calendar/), [chat](../../src/components/chat/), [checklist](../../src/components/checklist/), [donut](../../src/components/donut/), [gauge](../../src/components/gauge/), [heatmap](../../src/components/heatmap/), [kanban](../../src/components/kanban/), [kpi](../../src/components/kpi/), [line](../../src/components/line/), [list](../../src/components/list/), [profile](../../src/components/profile/), [settings](../../src/components/settings/), [table](../../src/components/table/) |
+| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo`, `countUp`, `searchPlaceholder`, `dateRange`, `palettes` |
+| Pages (10) | Dashboard, Sales *pipeline*, Correspondence, Address book, Companies, Tasks, Calendar, Quotes & *proposals*, Reports & instruments, Settings |
+| Components | [agenda](../../src/components/agenda/), [bar](../../src/components/bar/), [chat](../../src/components/chat/), [checklist](../../src/components/checklist/), [donut](../../src/components/donut/), [funnel](../../src/components/funnel/), [gallery](../../src/components/gallery/), [gauge](../../src/components/gauge/), [kanban](../../src/components/kanban/), [kpi](../../src/components/kpi/), [line](../../src/components/line/), [list](../../src/components/list/), [monthgrid](../../src/components/monthgrid/), [profile](../../src/components/profile/), [progress](../../src/components/progress/), [settings](../../src/components/settings/), [sticky](../../src/components/sticky/), [table](../../src/components/table/) |
