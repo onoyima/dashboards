@@ -94,6 +94,13 @@ window.DashboardKit = window.DashboardKit || {
     wrench: 'M14.7 6.3a4 4 0 0 0 5 5L21 13l-8 8-3-3 8-8-1.3-1.3a4 4 0 0 1-5-5L13 2l-1 1a4 4 0 0 0 2.7 3.3zM3 21l6-6',
     droplet: 'M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z',
     fan: 'M12 12m-2 0a2 2 0 1 0 4 0 2 2 0 1 0-4 0M12 10c0-4 1-7 4-7s3 4-4 7M14 12c4 0 7 1 7 4s-4 3-7-4M12 14c0 4-1 7-4 7s-3-4 4-7M10 12c-4 0-7-1-7-4s4-3 7 4',
+    chevronLeft: 'M15 18l-6-6 6-6',
+    chevronRight: 'M9 18l6-6-6-6',
+    refresh: 'M20 11a8 8 0 0 0-14.6-4.5L4 8M4 4v4h4M4 13a8 8 0 0 0 14.6 4.5L20 16M20 20v-4h-4',
+    shuffle: 'M16 4h4v4M4 20L20 4M20 16v4h-4M15 15l5 5M4 4l5 5',
+    mic: 'M12 3a3 3 0 0 1 3 3v6a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3zM5 11a7 7 0 0 0 14 0M12 18v3',
+    bolt: 'M13 2L4 14h7l-1 8 9-12h-7l1-8z',
+    radar: 'M12 12l7-7M21 12a9 9 0 1 1-9-9M17 12a5 5 0 1 1-5-5',
     chat: 'M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12zM8 11h.01M12 11h.01M16 11h.01',
     listing: 'M3 6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zM7 9h5M7 13h3M15 9h2v4h-2z'
   };
@@ -564,6 +571,22 @@ window.DashboardKit = window.DashboardKit || {
   W.donut = (w, ctx) => ({ html: '<div class="dk-chart" data-draw="' + ctx.reg((el) => drawDonut(el, w)) + '"></div>' });
 })(window.DashboardKit);
 
+/* ---- src/components/flows/flows.js ---- */
+/* Component: flows. Registered as widget type "flows".
+   Automation rules as WHEN / THEN cards with run count, last run, a Run button and an on/off switch.
+   Fields: items: [{ name, when, then, runs, last, on, icon }], cols */
+(function (DK) {
+  'use strict';
+  const { I, esc } = DK.util;
+  DK.widgets.flows = (w, ctx) => {
+    const id = ctx.reg((el) => el.addEventListener('click', (e) => { const r = e.target.closest('[data-run]'); if (r) { const c = r.closest('.dk-flow'); const n = c.querySelector('.dk-flow-n'); n.textContent = (+n.textContent + 1); ctx.toast('Ran “' + r.dataset.run + '”'); } }) || el.addEventListener('change', (e) => { const s = e.target.closest('input'); if (s) { s.closest('.dk-flow').classList.toggle('off', !s.checked); ctx.toast(s.dataset.n + (s.checked ? ' resumed' : ' paused')); } }));
+    return { html: '<div class="dk-flows" data-draw="' + id + '" style="--cols:' + (w.cols || 2) + '">' + (w.items || []).map((f) =>
+      '<article class="dk-flow' + (f.on === false ? ' off' : '') + '"><header><span class="dk-flow-i">' + I(f.icon || 'bolt', 18) + '</span><b>' + esc(f.name) + '</b><input type="checkbox" class="dk-switch" data-n="' + esc(f.name) + '"' + (f.on === false ? '' : ' checked') + ' aria-label="' + esc(f.name) + '"></header>' +
+      '<div class="dk-flow-r"><small>WHEN</small><span>' + esc(f.when) + '</span></div><div class="dk-flow-r"><small>THEN</small><span>' + esc(f.then) + '</span></div>' +
+      '<footer><span><b class="dk-flow-n">' + (f.runs || 0) + '</b> runs · last ' + esc(f.last || 'never') + '</span><button class="dk-btn dk-btn-sec sm" data-run="' + esc(f.name) + '">' + I('play', 14) + ' Run</button></footer></article>').join('') + '</div>' };
+  };
+})(window.DashboardKit);
+
 /* ---- src/components/funnel/funnel.js ---- */
 /* Component: funnel. Registered as widget type "funnel". */
 (function (DK) {
@@ -600,15 +623,18 @@ window.DashboardKit = window.DashboardKit || {
     const arc = (a0, a1) => { const p = (a) => [cx + r * Math.cos(Math.PI + a * Math.PI), cy + r * Math.sin(Math.PI + a * Math.PI)]; const s = p(a0), e = p(a1); return 'M' + s[0] + ',' + s[1] + ' A' + r + ',' + r + ' 0 0 1 ' + e[0] + ',' + e[1]; };
     let svg = '<svg class="dk-svg" width="' + W + '" height="' + H + '" role="img" aria-label="' + esc(w.title || 'Gauge') + '">';
     svg += '<path d="' + arc(0, 1) + '" class="dk-track" stroke-width="14" fill="none" stroke-linecap="round"/>';
-    svg += '<path d="' + arc(0, Math.max(0.001, pct)) + '" stroke="var(--accent)" stroke-width="14" fill="none" stroke-linecap="round"/>';
+    const gid = 'dkg' + Math.random().toString(36).slice(2, 8), sw = w.stroke || 14;
+    if (w.gradient) svg += '<defs><linearGradient id="' + gid + '" x1="0" x2="1" y1="0" y2="0">' + w.gradient.map((c, i) => '<stop offset="' + (i / (w.gradient.length - 1)) + '" stop-color="' + esc(c) + '"/>').join('') + '</linearGradient></defs>';
+    svg += '<path d="' + arc(0, Math.max(0.001, pct)) + '" stroke="' + (w.gradient ? 'url(#' + gid + ')' : 'var(--accent)') + '" stroke-width="' + sw + '" fill="none" stroke-linecap="round"/>';
     if (w.ticks) for (let t = 0; t <= 10; t++) { const a = Math.PI + (t / 10) * Math.PI, r1 = r - 14, r2 = r - (t % 5 ? 19 : 24); svg += '<line class="dk-tick" x1="' + (cx + r1 * Math.cos(a)) + '" y1="' + (cy + r1 * Math.sin(a)) + '" x2="' + (cx + r2 * Math.cos(a)) + '" y2="' + (cy + r2 * Math.sin(a)) + '"/>'; }
     if (w.needle) { const a = Math.PI + pct * Math.PI; svg += '<line class="dk-needle" x1="' + cx + '" y1="' + cy + '" x2="' + (cx + (r - 26) * Math.cos(a)) + '" y2="' + (cy + (r - 26) * Math.sin(a)) + '"/><circle cx="' + cx + '" cy="' + cy + '" r="6" class="dk-needle-hub"/>'; }
     svg += '</svg>';
-    el.innerHTML = '<div class="dk-gauge' + (w.needle ? ' needle' : '') + '">' + svg + '<div class="dk-gauge-v"><b>' + fmt(w.value, w.format) + '</b><span>' + esc(w.caption || ('of ' + fmt(w.max || 100, w.format))) + '</span></div></div>';
+    el.innerHTML = '<div class="dk-gauge' + (w.needle ? ' needle' : '') + '">' + svg + '<div class="dk-gauge-v">' + (w.eyebrow ? '<small>' + esc(w.eyebrow) + '</small>' : '') + '<b>' + fmt(w.value, w.format) + '</b><span>' + esc(w.caption || ('of ' + fmt(w.max || 100, w.format))) + '</span></div></div>';
   }
 
 
-  W.gauge = (w, ctx) => ({ html: '<div class="dk-chart dk-center" data-draw="' + ctx.reg((el) => drawGauge(el, w)) + '"></div>' + (w.items ? '<div class="dk-gauge-items">' + w.items.map((i) => '<div><span>' + esc(i.label) + '</span><b>' + fmt(i.value, i.format) + '</b></div>').join('') + '</div>' : '') });
+  // keys: [{ label, icon, on }] square toggle keys under the dial (one active at a time)
+  W.gauge = (w, ctx) => ({ html: (w.chip ? '<span class="dk-gauge-chip">' + esc(w.chip) + '</span>' : '') + '<div class="dk-chart dk-center" data-draw="' + ctx.reg((el) => drawGauge(el, w)) + '"></div>' + (w.items ? '<div class="dk-gauge-items">' + w.items.map((i) => '<div><span>' + esc(i.label) + '</span><b>' + fmt(i.value, i.format) + '</b></div>').join('') + '</div>' : '') + (w.keys ? '<div class="dk-gauge-keys" data-draw="' + ctx.reg((el) => el.addEventListener('click', (e) => { const b = e.target.closest('button'); if (!b) return; el.querySelectorAll('button').forEach((x) => x.classList.toggle('on', x === b)); ctx.toast('Showing ' + b.textContent.trim()); })) + '">' + w.keys.map((k) => '<button class="' + (k.on ? 'on' : '') + '">' + DK.util.I(k.icon || 'grid', 18) + '<span>' + esc(k.label) + '</span></button>').join('') + '</div>' : '') });
 })(window.DashboardKit);
 
 /* ---- src/components/heatmap/heatmap.js ---- */
@@ -929,6 +955,43 @@ window.DashboardKit = window.DashboardKit || {
   W.note = (w) => ({ html: '<div class="dk-note">' + (w.icon ? '<span class="dk-ichip">' + I(w.icon) + '</span>' : '') + '<p>' + esc(w.text) + '</p>' + (w.cta ? '<button class="dk-btn" data-toast="' + esc(w.cta.label) + '">' + esc(w.cta.label) + '</button>' : '') + '</div>' });
 })(window.DashboardKit);
 
+/* ---- src/components/nowplaying/nowplaying.js ---- */
+/* Component: nowplaying. Registered as widget type "nowplaying".
+   A media-player style tile that "plays" one record at a time (e.g. the deal in focus): cover art with a label, title,
+   meta line, n / total counter, prev / main action / next keys and a vertical level slider.
+   Fields: items: [{ cover, title, meta, value, format, stage, tone }], action (main round key label, e.g. "Call"), actionIcon,
+   level (0-100), levelLabel */
+(function (DK) {
+  'use strict';
+  const { I, esc, fmt } = DK.util;
+  const TONES = [['#7c5cff', '#e14bd2'], ['#2d7bff', '#22d3ee'], ['#ff7a45', '#ffbf3c'], ['#14b87a', '#8be05a'], ['#ef4466', '#ff9a8b']];
+  DK.widgets.nowplaying = (w, ctx) => {
+    const items = w.items || [];
+    const id = ctx.reg((el) => {
+      let i = 0;
+      const render = () => { const it = items[i] || {}, t = TONES[(it.tone != null ? it.tone : i) % TONES.length];
+        el.querySelector('.dk-np-cover').style.background = 'linear-gradient(135deg,' + t[0] + ',' + t[1] + ')';
+        el.querySelector('.dk-np-cover b').textContent = it.cover || (it.title || '').slice(0, 2).toUpperCase();
+        el.querySelector('.dk-np-cover small').textContent = it.stage || '';
+        el.querySelector('.dk-np-s').textContent = it.stage ? 'Stage · ' + it.stage : '';
+        el.querySelector('.dk-np-t').textContent = it.title || '';
+        el.querySelector('.dk-np-m').textContent = [it.value != null ? fmt(it.value, it.format || 'currency') : '', it.meta].filter(Boolean).join(' · ');
+        el.querySelector('.dk-np-n').textContent = (i + 1) + ' / ' + items.length; };
+      el.addEventListener('click', (e) => { const b = e.target.closest('[data-np]'); if (!b) return; const k = b.dataset.np;
+        if (k === 'next') i = (i + 1) % items.length; else if (k === 'prev') i = (i - 1 + items.length) % items.length; else if (k === 'shuffle') i = Math.floor(Math.random() * items.length);
+        else if (k === 'main') return ctx.toast((w.action || 'Call') + ' · ' + (items[i] || {}).title);
+        else if (k === 'repeat') { b.classList.toggle('on'); return ctx.toast('Follow-up loop ' + (b.classList.contains('on') ? 'on' : 'off')); }
+        render(); });
+      const lv = el.querySelector('input'); if (lv) lv.addEventListener('input', () => { el.querySelector('.dk-np-lv b').textContent = lv.value + '%'; });
+      render();
+    });
+    const lvl = w.level != null ? w.level : 64;
+    return { html: '<div class="dk-np" data-draw="' + id + '"><div class="dk-np-main"><div class="dk-np-cover"><b></b><small></small></div><div class="dk-np-info"><span class="dk-np-s"></span><b class="dk-np-t"></b><p class="dk-np-m"></p><span class="dk-np-n"></span></div>' +
+      '<div class="dk-np-ctl"><button data-np="repeat" aria-label="Repeat">' + I('refresh', 16) + '</button><button data-np="prev" aria-label="Previous">' + I('chevronLeft', 18) + '</button><button data-np="main" class="dk-np-go" aria-label="' + esc(w.action || 'Call') + '">' + I(w.actionIcon || 'phone', 20) + '</button><button data-np="next" aria-label="Next">' + I('chevronRight', 18) + '</button><button data-np="shuffle" aria-label="Shuffle">' + I('shuffle', 16) + '</button></div></div>' +
+      '<label class="dk-np-lv"><b>' + lvl + '%</b><input type="range" min="0" max="100" value="' + lvl + '" aria-label="' + esc(w.levelLabel || 'Level') + '"><span>' + esc(w.levelLabel || 'Odds') + '</span></label></div>' };
+  };
+})(window.DashboardKit);
+
 /* ---- src/components/profile/profile.js ---- */
 /* Component: profile. Registered as widget type "profile". */
 (function (DK) {
@@ -949,6 +1012,35 @@ window.DashboardKit = window.DashboardKit || {
   W.progress = (w) => ({ html: '<div class="dk-progress">' + w.items.map((it, i) => {
     const p = Math.min(100, (it.value / (it.max || 100)) * 100);
     return '<div class="dk-prog">' + '<div class="dk-prog-h">' + (it.icon ? '<span class="dk-ichip sm">' + I(it.icon, 15) + '</span>' : '') + (w.dots ? '<i class="dk-dot" style="background:' + (it.color || sColor(i, 8)) + '"></i>' : '') + '<span>' + esc(it.label) + (it.count != null ? ' <em class="dk-cnt">' + esc(it.count) + '</em>' : '') + '</span><b>' + (it.max && !w.valueOnly ? fmt(it.value, it.format || w.format) + '<small> / ' + fmt(it.max, it.format || w.format) + '</small>' : w.valueOnly ? fmt(it.value, it.format || w.format) : Math.round(p) + '%') + '</b></div><div class="dk-bar-t' + (w.hatch ? ' hatch' : '') + '"><i style="width:' + p + '%;background:' + (it.color || (w.multicolor ? sColor(i, 8) : 'var(--accent)')) + '"></i></div>' + (it.meta ? '<small class="dk-prog-m">' + esc(it.meta) + '</small>' : '') + '</div>';
+  }).join('') + '</div>' });
+})(window.DashboardKit);
+
+/* ---- src/components/radar/radar.js ---- */
+/* Component: radar. Registered as widget type "radar".
+   A live radar/sonar tile: concentric rings, a rotating sweep and blips (e.g. reps or devices online) with a big count.
+   Fields: label (e.g. "Reps online"), value, live (eyebrow, default "LIVE"), points: [{ x, y, name }] (0-1) */
+(function (DK) {
+  'use strict';
+  const { esc } = DK.util;
+  DK.widgets.radar = (w) => {
+    const pts = w.points || [{ x: .3, y: .35, name: 'A' }, { x: .7, y: .3, name: 'B' }, { x: .58, y: .72, name: 'C' }];
+    return { html: '<div class="dk-radar"><div class="dk-radar-d"><i></i><i></i><i></i><span class="dk-radar-sw"></span>' + pts.map((p, i) => '<em title="' + esc(p.name || '') + '" style="left:' + (p.x * 100) + '%;top:' + (p.y * 100) + '%;--d:' + (i * .7) + 's"></em>').join('') + '</div>' +
+      '<div class="dk-radar-t"><small><i></i>' + esc(w.live || 'LIVE') + '</small><b>' + esc(String(w.value != null ? w.value : pts.length).padStart(2, '0')) + '</b><span>' + esc(w.label || 'Online') + '</span></div></div>' };
+  };
+})(window.DashboardKit);
+
+/* ---- src/components/reps/reps.js ---- */
+/* Component: reps. Registered as widget type "reps".
+   People cards with a glow, avatar, role, presence, a quota ring and three small stats plus a Message button.
+   Fields: items: [{ name, role, status (Online|Away|Offline), pct, quota, stats: [{ label, value }] }], cols */
+(function (DK) {
+  'use strict';
+  const { I, esc, avatar } = DK.util;
+  DK.widgets.reps = (w) => ({ bare: !!w.bare, html: '<div class="dk-reps" style="--cols:' + (w.cols || 3) + '">' + (w.items || []).map((r) => {
+    const c = 2 * Math.PI * 26, off = c * (1 - Math.min(100, r.pct || 0) / 100);
+    return '<article class="dk-rep"><header>' + avatar(r.name, 48) + '<div><b>' + esc(r.name) + '</b><span>' + esc(r.role || '') + '</span></div><em class="' + esc((r.status || 'Online').toLowerCase()) + '">' + esc(r.status || 'Online') + '</em></header>' +
+      '<div class="dk-rep-q"><svg width="64" height="64" viewBox="0 0 64 64"><circle cx="32" cy="32" r="26" class="dk-track" stroke-width="7" fill="none"/><circle cx="32" cy="32" r="26" stroke="var(--accent)" stroke-width="7" fill="none" stroke-linecap="round" stroke-dasharray="' + c + '" stroke-dashoffset="' + off + '" transform="rotate(-90 32 32)"/><text x="32" y="36" text-anchor="middle">' + Math.round(r.pct || 0) + '%</text></svg><div><b>' + esc(r.quota || '') + '</b><span>of quota</span></div></div>' +
+      '<dl>' + (r.stats || []).map((s) => '<div><dt>' + esc(s.label) + '</dt><dd>' + esc(s.value) + '</dd></div>').join('') + '</dl><button class="dk-btn dk-btn-sec" data-toast="Message sent to ' + esc(r.name) + '">' + I('message', 15) + ' Message</button></article>';
   }).join('') + '</div>' });
 })(window.DashboardKit);
 
@@ -1172,6 +1264,36 @@ window.DashboardKit = window.DashboardKit || {
       btn.addEventListener('click', () => { run = !run; tick(); p(); }); p(); tick();
     });
     return { html: '<div class="dk-timer" data-draw="' + id + '"><div><span class="dk-eyebrow">' + esc(w.project || 'Tracking') + '</span><b class="dk-timer-v">00:00:00</b><span>' + esc(w.task || '') + '</span></div><button class="dk-timer-b dk-btn" aria-label="Start or pause"></button></div>' };
+  };
+})(window.DashboardKit);
+
+/* ---- src/components/weekgrid/weekgrid.js ---- */
+/* Component: weekgrid. Registered as widget type "weekgrid".
+   A week planner: day columns × hour rows with coloured event blocks, Previous / This week / Next week, click a block for
+   details, click an empty hour to book. Fields: days ['Mon 7', ...], start (hour, 9), end (17),
+   events: [[dayIndex, startHour, lengthHours, title, kind]], kinds { Kind: colour } */
+(function (DK) {
+  'use strict';
+  const { I, esc } = DK.util;
+  DK.widgets.weekgrid = (w, ctx) => {
+    const days = w.days || ['Mon', 'Tue', 'Wed', 'Thu', 'Fri'], a = w.start || 9, b = w.end || 17, kinds = w.kinds || {};
+    const hrs = []; for (let h = a; h < b; h++) hrs.push(h);
+    const lab = (h) => (h % 12 || 12) + (h < 12 ? ' AM' : ' PM');
+    const id = ctx.reg((el) => {
+      let wk = 0;
+      el.addEventListener('click', (e) => {
+        const n = e.target.closest('[data-wk]'); if (n) { wk = n.dataset.wk === '0' ? 0 : wk + (+n.dataset.wk); el.querySelector('.dk-wg-l').textContent = wk === 0 ? 'This week' : (wk > 0 ? wk + ' week' + (wk > 1 ? 's' : '') + ' ahead' : -wk + ' week' + (wk < -1 ? 's' : '') + ' ago'); el.querySelector('.dk-wg-g').classList.toggle('dim', wk !== 0); return; }
+        const ev = e.target.closest('.dk-wg-e'); if (ev) { const x = (w.events || [])[+ev.dataset.i]; DK.sheet({ title: x[3], body: '<p>' + esc(days[x[0]]) + ' · ' + lab(x[1]) + ' – ' + lab(x[1] + x[2]) + '</p><p>' + esc(x[4] || '') + '</p>', footer: '<button class="dk-btn" data-close>Done</button>' }); return; }
+        const c = e.target.closest('.dk-wg-c'); if (c) ctx.toast('Booked a slot · ' + days[+c.dataset.d] + ' ' + lab(+c.dataset.h));
+      });
+    });
+    const rows = hrs.length;
+    let g = '<div class="dk-wg-g" style="--days:' + days.length + ';--rows:' + rows + '"><span></span>' + days.map((d) => '<b>' + esc(d) + '</b>').join('');
+    hrs.forEach((h, r) => { g += '<small style="grid-row:' + (r + 2) + '">' + lab(h) + '</small>' + days.map((_, d) => '<i class="dk-wg-c" data-d="' + d + '" data-h="' + h + '" style="grid-row:' + (r + 2) + ';grid-column:' + (d + 2) + '"></i>').join(''); });
+    (w.events || []).forEach((e, i) => { const col = kinds[e[4]] || 'var(--accent)'; g += '<button class="dk-wg-e" data-i="' + i + '" style="grid-column:' + (e[0] + 2) + ';grid-row:' + (e[1] - a + 2) + ' / span ' + Math.max(1, Math.round(e[2])) + ';--c:' + col + '"><b>' + esc(e[3]) + '</b><span>' + lab(e[1]) + (e[4] ? ' · ' + esc(e[4]) : '') + '</span></button>'; });
+    g += '</div>';
+    return { html: '<div class="dk-wg" data-draw="' + id + '"><div class="dk-wg-n"><button class="dk-ghost" data-wk="-1" aria-label="Previous week">' + I('chevronLeft', 16) + '</button><button class="dk-btn dk-btn-sec sm dk-wg-l" data-wk="0">This week</button><button class="dk-ghost" data-wk="1" aria-label="Next week">' + I('chevronRight', 16) + '</button>' +
+      Object.keys(kinds).map((k) => '<span class="dk-wg-k" style="--c:' + kinds[k] + '">' + esc(k) + '</span>').join('') + '</div>' + g + '</div>' };
   };
 })(window.DashboardKit);
 
@@ -1616,7 +1738,7 @@ window.DashboardKit = window.DashboardKit || {
     const tabsHtml = tabIds.length ? '<nav class="dk-tabs" aria-label="Sections">' + tabIds.map((id) => pages.find((p) => p.id === id)).filter(Boolean).map((p) => '<a href="#' + esc(p.id) + '" class="dk-tab" data-page="' + esc(p.id) + '">' + esc((p.navLabel || p.title).replace(/\*/g, '')) + '</a>').join('') + '</nav>' : '';
     const navItems = pages.map((p) => '<a href="#' + esc(p.id) + '" class="dk-nav-i' + (tabIds.includes(p.id) && !(layout.railAlso || []).includes(p.id) ? ' dk-in-tabs' : '') + '" data-page="' + esc(p.id) + '" title="' + esc(p.title.replace(/\*/g, '')) + '">' + I(p.icon || 'grid', 19) + '<span>' + esc((p.navLabel || p.title).replace(/\*/g, '')) + '</span>' + (p.badge ? '<em>' + esc(p.badge) + '</em>' : '') + '</a>');
     let navHtml = '', lastGroup;
-    pages.forEach((p, i) => { if (layout.nav === 'sidebar' && p.group && p.group !== lastGroup) { navHtml += '<div class="dk-nav-g">' + esc(p.group) + '</div>'; lastGroup = p.group; } navHtml += navItems[i]; });
+    pages.forEach((p, i) => { if (p.nav === false) return; if (layout.nav === 'sidebar' && p.group && p.group !== lastGroup) { navHtml += '<div class="dk-nav-g">' + esc(p.group) + '</div>'; lastGroup = p.group; } navHtml += navItems[i]; });
     const foot = (layout.navFooter || []).map((f) => '<a href="#" class="dk-nav-i dk-nav-foot" data-toast="' + esc(f.label) + '" title="' + esc(f.label) + '">' + I(f.icon || 'settings', 19) + '<span>' + esc(f.label) + '</span></a>').join('');
     const promo = layout.promo && layout.nav === 'sidebar' ? '<div class="dk-promo"><b>' + esc(layout.promo.title) + '</b><p>' + esc(layout.promo.text) + '</p><button class="dk-btn dk-btn-inv" data-toast="' + esc(layout.promo.cta) + '">' + esc(layout.promo.cta) + '</button></div>' : '';
 
@@ -1633,6 +1755,13 @@ window.DashboardKit = window.DashboardKit || {
       '</div></header><div class="dk-page-actions"></div><div class="dk-pages"></div></main>';
     root.appendChild(shell);
     shell.insertAdjacentHTML('beforeend', '<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="dk-rough"><feTurbulence type="fractalNoise" baseFrequency=".03" numOctaves="2" seed="3"/><feDisplacementMap in="SourceGraphic" scale="3"/></filter></svg>');
+    // layout.dock: [pageIds] adds a floating bottom dock (page keys + a round "new" key and page dots), alongside the main nav
+    if (layout.dock) {
+      const dk = document.createElement('nav'); dk.className = 'dk-dock'; dk.setAttribute('aria-label', 'Dock');
+      dk.innerHTML = '<div class="dk-dock-b">' + layout.dock.map((id) => pages.find((p) => p.id === id)).filter(Boolean).map((p) => '<a href="#' + esc(p.id) + '" class="dk-dock-i" data-page="' + esc(p.id) + '">' + I(p.icon || 'grid', 18) + '<span>' + esc((p.navLabel || p.title).replace(/\*/g, '')) + '</span></a>').join('') + (layout.dockAdd ? '<button class="dk-dock-add" data-dock-add aria-label="' + esc(layout.dockAdd) + '">' + I('plus', 20) + '</button>' : '') + '</div><div class="dk-dock-dots">' + layout.dock.map(() => '<i></i>').join('') + '</div>';
+      shell.appendChild(dk);
+      dk.addEventListener('click', (e) => { if (e.target.closest('[data-dock-add]')) { const b = shell.querySelector('.dk-page-actions [data-act="form"]'); if (b) b.click(); else ctx.toast(layout.dockAdd); return; } const a = e.target.closest('[data-page]'); if (!a) return; e.preventDefault(); if (history.replaceState) history.replaceState(null, '', '#' + a.dataset.page); show(a.dataset.page); });
+    }
     if (layout.nav === 'topbar') shell.querySelector('.dk-head').insertBefore(shell.querySelector('.dk-nav'), shell.querySelector('.dk-head-a'));
 
     // notifications popover
@@ -1687,7 +1816,7 @@ window.DashboardKit = window.DashboardKit || {
       const p = pages.find((x) => x.id === id) || pages[0]; if (!p) return;
       if (!built[p.id]) built[p.id] = buildPage(p);
       Object.values(built).forEach((s) => s.classList.toggle('on', s === built[p.id]));
-      shell.querySelectorAll('.dk-nav-i[data-page], .dk-tab[data-page]').forEach((a) => a.classList.toggle('on', a.dataset.page === p.id || (a.dataset.page === (layout.home || '') && p.id === pages[0].id)));
+      shell.querySelectorAll('.dk-nav-i[data-page], .dk-tab[data-page], .dk-dock-i[data-page]').forEach((a) => a.classList.toggle('on', a.dataset.page === p.id || (a.dataset.page === (layout.home || '') && p.id === pages[0].id)));
       const tabsEl = shell.querySelector('.dk-tabs'); if (tabsEl) { const on = tabsEl.querySelector('.on'); tabsEl.style.setProperty('--tx', on ? on.offsetLeft + 'px' : '0px'); tabsEl.style.setProperty('--tw', on ? on.offsetWidth + 'px' : '0px'); tabsEl.classList.toggle('has-on', !!on); }
       const greet = p.greeting && user.name ? p.greeting.replace('{name}', user.name.split(' ')[0]) : p.title;
       shell.querySelector('.dk-head-t h1').innerHTML = esc(greet).replace(/\*([^*]+)\*/g, '<em>$1</em>');
@@ -1697,6 +1826,7 @@ window.DashboardKit = window.DashboardKit || {
         return '<button class="dk-btn' + (i ? ' dk-btn-sec' : '') + '" ' + (kind ? 'data-act="' + kind + '" data-i="' + i + '"' : 'data-toast="' + esc(a.toast || a.label) + '"') + '>' + I(a.icon || (kind === 'export' ? 'download' : 'plus'), 16) + esc(a.label) + '</button>';
       }).join('');
       current = p;
+      const dots = shell.querySelectorAll('.dk-dock-dots i'); if (dots.length) { const k = (layout.dock || []).indexOf(p.id); dots.forEach((d, j) => d.classList.toggle('on', j === k)); }
       built[p.id].querySelectorAll('.dk-chart[data-draw]').forEach((el) => { const fn = reg[el.dataset.draw]; if (fn && el.clientWidth) fn(el); });
       animateCounts(built[p.id]); enter(built[p.id]);
       shell.querySelector('.dk-main').scrollTop = 0;

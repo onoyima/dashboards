@@ -1,0 +1,12 @@
+/* Component: radar. */
+.dk-radar { display: flex; align-items: center; gap: 18px; height: 100%; }
+.dk-radar-d { position: relative; width: 132px; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(circle, color-mix(in srgb, var(--accent) 22%, transparent), transparent 70%); overflow: hidden; flex: none; }
+.dk-radar-d > i { position: absolute; inset: 0; margin: auto; border-radius: 50%; border: 1px solid color-mix(in srgb, var(--accent) 45%, transparent); }
+.dk-radar-d > i:nth-child(1) { width: 100%; height: 100%; } .dk-radar-d > i:nth-child(2) { width: 66%; height: 66%; } .dk-radar-d > i:nth-child(3) { width: 32%; height: 32%; }
+.dk-radar-sw { position: absolute; inset: 0; border-radius: 50%; background: conic-gradient(from 0deg, color-mix(in srgb, var(--accent) 60%, transparent), transparent 25%); animation: dk-sweep 3.6s linear infinite; }
+.dk-radar-d em { position: absolute; width: 9px; height: 9px; margin: -4.5px; border-radius: 50%; background: #fff; box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 40%, transparent), 0 0 14px var(--accent); animation: dk-blip 2.4s var(--d) ease-in-out infinite; }
+.dk-radar-t small { display: flex; align-items: center; gap: 6px; font-size: 10.5px; letter-spacing: .16em; color: var(--muted); } .dk-radar-t small i { width: 7px; height: 7px; border-radius: 50%; background: #ef4444; animation: dk-blip 1.2s infinite; }
+.dk-radar-t b { display: block; font-size: 44px; line-height: 1.05; font-weight: 700; } .dk-radar-t span { font-size: 13px; color: var(--muted); }
+@keyframes dk-sweep { to { transform: rotate(360deg); } }
+@keyframes dk-blip { 50% { opacity: .35; } }
+.dk-root[data-motion="off"] .dk-radar-sw, .dk-root[data-motion="off"] .dk-radar-d em { animation: none; }

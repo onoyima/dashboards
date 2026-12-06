@@ -199,10 +199,10 @@
   },
   {
     "id": "admin-dashboard-v25",
-    "name": "Orbit",
+    "name": "Nova",
     "category": "CRM",
-    "style": "Spatial glass, bottom navigation, quota dial",
-    "bestFor": "Touch-friendly or tablet-first CRMs and sales apps; demos that need a futuristic feel.",
+    "style": "Dark smoked-glass device over a warm blurred backdrop: pill rail of round keys, voice search, switch tiles, a deal \"now playing\" tile, live radar and a floating bottom dock",
+    "bestFor": "Touch-first or tablet CRMs and sales cockpits that should feel like a premium device; demos that need a futuristic feel.",
     "source": {
       "name": "Admin Dashboard v25",
       "url": "https://codexrui.com/components/admin-dashboard-v25"

@@ -37,7 +37,7 @@
     const tabsHtml = tabIds.length ? '<nav class="dk-tabs" aria-label="Sections">' + tabIds.map((id) => pages.find((p) => p.id === id)).filter(Boolean).map((p) => '<a href="#' + esc(p.id) + '" class="dk-tab" data-page="' + esc(p.id) + '">' + esc((p.navLabel || p.title).replace(/\*/g, '')) + '</a>').join('') + '</nav>' : '';
     const navItems = pages.map((p) => '<a href="#' + esc(p.id) + '" class="dk-nav-i' + (tabIds.includes(p.id) && !(layout.railAlso || []).includes(p.id) ? ' dk-in-tabs' : '') + '" data-page="' + esc(p.id) + '" title="' + esc(p.title.replace(/\*/g, '')) + '">' + I(p.icon || 'grid', 19) + '<span>' + esc((p.navLabel || p.title).replace(/\*/g, '')) + '</span>' + (p.badge ? '<em>' + esc(p.badge) + '</em>' : '') + '</a>');
     let navHtml = '', lastGroup;
-    pages.forEach((p, i) => { if (layout.nav === 'sidebar' && p.group && p.group !== lastGroup) { navHtml += '<div class="dk-nav-g">' + esc(p.group) + '</div>'; lastGroup = p.group; } navHtml += navItems[i]; });
+    pages.forEach((p, i) => { if (p.nav === false) return; if (layout.nav === 'sidebar' && p.group && p.group !== lastGroup) { navHtml += '<div class="dk-nav-g">' + esc(p.group) + '</div>'; lastGroup = p.group; } navHtml += navItems[i]; });
     const foot = (layout.navFooter || []).map((f) => '<a href="#" class="dk-nav-i dk-nav-foot" data-toast="' + esc(f.label) + '" title="' + esc(f.label) + '">' + I(f.icon || 'settings', 19) + '<span>' + esc(f.label) + '</span></a>').join('');
     const promo = layout.promo && layout.nav === 'sidebar' ? '<div class="dk-promo"><b>' + esc(layout.promo.title) + '</b><p>' + esc(layout.promo.text) + '</p><button class="dk-btn dk-btn-inv" data-toast="' + esc(layout.promo.cta) + '">' + esc(layout.promo.cta) + '</button></div>' : '';
 
@@ -54,6 +54,13 @@
       '</div></header><div class="dk-page-actions"></div><div class="dk-pages"></div></main>';
     root.appendChild(shell);
     shell.insertAdjacentHTML('beforeend', '<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="dk-rough"><feTurbulence type="fractalNoise" baseFrequency=".03" numOctaves="2" seed="3"/><feDisplacementMap in="SourceGraphic" scale="3"/></filter></svg>');
+    // layout.dock: [pageIds] adds a floating bottom dock (page keys + a round "new" key and page dots), alongside the main nav
+    if (layout.dock) {
+      const dk = document.createElement('nav'); dk.className = 'dk-dock'; dk.setAttribute('aria-label', 'Dock');
+      dk.innerHTML = '<div class="dk-dock-b">' + layout.dock.map((id) => pages.find((p) => p.id === id)).filter(Boolean).map((p) => '<a href="#' + esc(p.id) + '" class="dk-dock-i" data-page="' + esc(p.id) + '">' + I(p.icon || 'grid', 18) + '<span>' + esc((p.navLabel || p.title).replace(/\*/g, '')) + '</span></a>').join('') + (layout.dockAdd ? '<button class="dk-dock-add" data-dock-add aria-label="' + esc(layout.dockAdd) + '">' + I('plus', 20) + '</button>' : '') + '</div><div class="dk-dock-dots">' + layout.dock.map(() => '<i></i>').join('') + '</div>';
+      shell.appendChild(dk);
+      dk.addEventListener('click', (e) => { if (e.target.closest('[data-dock-add]')) { const b = shell.querySelector('.dk-page-actions [data-act="form"]'); if (b) b.click(); else ctx.toast(layout.dockAdd); return; } const a = e.target.closest('[data-page]'); if (!a) return; e.preventDefault(); if (history.replaceState) history.replaceState(null, '', '#' + a.dataset.page); show(a.dataset.page); });
+    }
     if (layout.nav === 'topbar') shell.querySelector('.dk-head').insertBefore(shell.querySelector('.dk-nav'), shell.querySelector('.dk-head-a'));
 
     // notifications popover
@@ -108,7 +115,7 @@
       const p = pages.find((x) => x.id === id) || pages[0]; if (!p) return;
       if (!built[p.id]) built[p.id] = buildPage(p);
       Object.values(built).forEach((s) => s.classList.toggle('on', s === built[p.id]));
-      shell.querySelectorAll('.dk-nav-i[data-page], .dk-tab[data-page]').forEach((a) => a.classList.toggle('on', a.dataset.page === p.id || (a.dataset.page === (layout.home || '') && p.id === pages[0].id)));
+      shell.querySelectorAll('.dk-nav-i[data-page], .dk-tab[data-page], .dk-dock-i[data-page]').forEach((a) => a.classList.toggle('on', a.dataset.page === p.id || (a.dataset.page === (layout.home || '') && p.id === pages[0].id)));
       const tabsEl = shell.querySelector('.dk-tabs'); if (tabsEl) { const on = tabsEl.querySelector('.on'); tabsEl.style.setProperty('--tx', on ? on.offsetLeft + 'px' : '0px'); tabsEl.style.setProperty('--tw', on ? on.offsetWidth + 'px' : '0px'); tabsEl.classList.toggle('has-on', !!on); }
       const greet = p.greeting && user.name ? p.greeting.replace('{name}', user.name.split(' ')[0]) : p.title;
       shell.querySelector('.dk-head-t h1').innerHTML = esc(greet).replace(/\*([^*]+)\*/g, '<em>$1</em>');
@@ -118,6 +125,7 @@
         return '<button class="dk-btn' + (i ? ' dk-btn-sec' : '') + '" ' + (kind ? 'data-act="' + kind + '" data-i="' + i + '"' : 'data-toast="' + esc(a.toast || a.label) + '"') + '>' + I(a.icon || (kind === 'export' ? 'download' : 'plus'), 16) + esc(a.label) + '</button>';
       }).join('');
       current = p;
+      const dots = shell.querySelectorAll('.dk-dock-dots i'); if (dots.length) { const k = (layout.dock || []).indexOf(p.id); dots.forEach((d, j) => d.classList.toggle('on', j === k)); }
       built[p.id].querySelectorAll('.dk-chart[data-draw]').forEach((el) => { const fn = reg[el.dataset.draw]; if (fn && el.clientWidth) fn(el); });
       animateCounts(built[p.id]); enter(built[p.id]);
       shell.querySelector('.dk-main').scrollTop = 0;

@@ -1,8 +1,8 @@
-# Orbit · `admin-dashboard-v25`
+# Nova · `admin-dashboard-v25`
 
-**CRM.** Spatial glass, bottom navigation, quota dial.
+**CRM.** Dark smoked-glass device over a warm blurred backdrop: pill rail of round keys, voice search, switch tiles, a deal "now playing" tile, live radar and a floating bottom dock.
 
-**Best for:** Touch-friendly or tablet-first CRMs and sales apps; demos that need a futuristic feel.
+**Best for:** Touch-first or tablet CRMs and sales cockpits that should feel like a premium device; demos that need a futuristic feel.
 
 Inspired by: [Admin Dashboard v25](https://codexrui.com/components/admin-dashboard-v25) (layout reference only; code, names and data are original).
 
@@ -17,8 +17,8 @@ Inspired by: [Admin Dashboard v25](https://codexrui.com/components/admin-dashboa
 
 | | |
 |---|---|
-| Theme | preset `spatial`, accent `#5b8cff` |
-| Navigation | `bottom` |
-| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo` |
-| Pages (13) | Home, Pipeline, Contacts, Inbox, Calendar, Tasks, Reports, Team, Invoices, Automations, Insights, Quotes, Settings |
-| Components | [agenda](../../src/components/agenda/), [bar](../../src/components/bar/), [calendar](../../src/components/calendar/), [chat](../../src/components/chat/), [checklist](../../src/components/checklist/), [donut](../../src/components/donut/), [funnel](../../src/components/funnel/), [gauge](../../src/components/gauge/), [heatmap](../../src/components/heatmap/), [kanban](../../src/components/kanban/), [kpi](../../src/components/kpi/), [line](../../src/components/line/), [list](../../src/components/list/), [note](../../src/components/note/), [profile](../../src/components/profile/), [progress](../../src/components/progress/), [settings](../../src/components/settings/), [table](../../src/components/table/) |
+| Theme | preset `glass`, accent `#3b6cf6`, mode `dark` |
+| Navigation | `rail` |
+| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo`, `searchPlaceholder`, `countUp`, `palettes` |
+| Pages (13) | Overview, Reports, Inbox, Automations, Calendar, Messages, Invoices, Team, Settings, Insights, Pipeline, Contacts, Tasks |
+| Components | [bar](../../src/components/bar/), [chat](../../src/components/chat/), [checklist](../../src/components/checklist/), [donut](../../src/components/donut/), [flows](../../src/components/flows/), [gauge](../../src/components/gauge/), [kanban](../../src/components/kanban/), [kpi](../../src/components/kpi/), [line](../../src/components/line/), [list](../../src/components/list/), [nowplaying](../../src/components/nowplaying/), [progress](../../src/components/progress/), [radar](../../src/components/radar/), [reps](../../src/components/reps/), [rings](../../src/components/rings/), [settings](../../src/components/settings/), [switchtile](../../src/components/switchtile/), [table](../../src/components/table/), [weekgrid](../../src/components/weekgrid/) |

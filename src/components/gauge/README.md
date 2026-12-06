@@ -15,20 +15,36 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
 ```json
 {
   "type": "gauge",
-  "span": 4,
+  "span": 5,
+  "rowSpan": 2,
   "title": "Quota",
-  "value": 84,
+  "subtitle": "Q4 · 24 days left",
+  "chip": "Forecast 95%",
+  "value": 72,
   "max": 100,
   "format": "percent",
-  "caption": "$210k of $250k",
-  "items": [
-    {
-      "label": "Days left",
-      "value": 24
-    },
+  "eyebrow": "Attainment",
+  "stroke": 18,
+  "gradient": [
+    "#ef4444",
+    "#f59e0b",
+    "#22c55e",
+    "#3b6cf6"
+  ],
+  "caption": "$864k closed of $1.2M",
+  "keys": [
     {
       "label": "Deals",
-      "value": 11
+      "icon": "briefcase",
+      "on": true
+    },
+    {
+      "label": "Calls",
+      "icon": "phone"
+    },
+    {
+      "label": "Emails",
+      "icon": "mail"
     }
   ]
 }

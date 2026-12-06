@@ -15,45 +15,46 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
 ```json
 {
   "type": "checklist",
-  "span": 7,
-  "title": "My tasks",
+  "span": 8,
+  "title": "Today",
   "subtitle": "2 of 6 done",
+  "tabs": [
+    "Open",
+    "Today",
+    "Done"
+  ],
   "items": [
     {
-      "title": "Send proposal to Northpeak Media",
-      "done": false,
-      "tag": "Sales",
-      "due": "Today"
+      "title": "Approve Bluepeak discount",
+      "due": "10:00",
+      "tag": "Deal"
     },
     {
-      "title": "Prepare Q1 forecast",
-      "done": true,
-      "tag": "Finance",
-      "due": "Done"
+      "title": "Send Acme final pricing",
+      "due": "11:30",
+      "tag": "Deal",
+      "done": true
     },
     {
-      "title": "Follow up with Noah Fischer",
-      "done": false,
-      "tag": "Sales",
-      "due": "Tomorrow"
+      "title": "Prep Monarch demo deck",
+      "due": "13:00",
+      "tag": "Demo"
     },
     {
-      "title": "Review onboarding flow",
-      "done": false,
-      "tag": "Product",
-      "due": "Fri"
+      "title": "Chase INV-2040",
+      "due": "15:00",
+      "tag": "Billing"
     },
     {
-      "title": "Update pricing page copy",
-      "done": true,
-      "tag": "Marketing",
-      "due": "Done"
+      "title": "Review forecast with Dana",
+      "due": "16:00",
+      "tag": "Internal",
+      "done": true
     },
     {
-      "title": "Book venue for offsite",
-      "done": false,
-      "tag": "Ops",
-      "due": "Next wk"
+      "title": "Reply to Vexa notes",
+      "due": "17:00",
+      "tag": "Follow-up"
     }
   ]
 }

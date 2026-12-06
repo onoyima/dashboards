@@ -8,16 +8,16 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
 
 **Files:** `note.css`, `note.js`
 
-**Used in 7 versions:** [admin-dashboard-v25](../../../versions/admin-dashboard-v25/), [ai-admin-dashboard](../../../versions/ai-admin-dashboard/), [dashboard-v21](../../../versions/dashboard-v21/), [dashboard-v40](../../../versions/dashboard-v40/), [dashboard-v5](../../../versions/dashboard-v5/), [dashboard-v62](../../../versions/dashboard-v62/), [dashboard-v63](../../../versions/dashboard-v63/)
+**Used in 6 versions:** [ai-admin-dashboard](../../../versions/ai-admin-dashboard/), [dashboard-v21](../../../versions/dashboard-v21/), [dashboard-v40](../../../versions/dashboard-v40/), [dashboard-v5](../../../versions/dashboard-v5/), [dashboard-v62](../../../versions/dashboard-v62/), [dashboard-v63](../../../versions/dashboard-v63/)
 
-## Example (from `admin-dashboard-v25`)
+## Example (from `ai-admin-dashboard`)
 
 ```json
 {
   "type": "note",
-  "span": 12,
-  "title": "This week’s insight",
-  "text": "Deals with a call in the first 48 hours close 2.3× more often. 9 open deals have had no call yet.",
-  "icon": "sparkle"
+  "span": 4,
+  "icon": "sparkle",
+  "title": "Insight",
+  "text": "Cash runway is 14 months at the current burn. Moving $40k to the reserve account earns ~$1.6k/yr."
 }
 ```

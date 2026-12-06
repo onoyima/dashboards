@@ -1,0 +1,54 @@
+/* Skin "nova" (admin-dashboard-v25): a dark smoked-glass "device" floating over a warm blurred backdrop. Glass window (r30)
+   with an inset light ring, a separate glass pill rail of round keys (active = electric blue), a voice-search pill with a
+   colour orb, iOS-like switches, tiles r26, and a floating bottom dock with a blue round + key. */
+.dk-root[data-skin="nova"] {
+  --bg: #2a1a14; --bg-image: radial-gradient(40% 50% at 18% 20%, rgba(255, 150, 80, .55), transparent 70%), radial-gradient(45% 55% at 85% 15%, rgba(220, 70, 120, .45), transparent 70%), radial-gradient(50% 60% at 70% 90%, rgba(90, 80, 220, .45), transparent 70%), radial-gradient(40% 50% at 10% 90%, rgba(250, 200, 120, .35), transparent 70%), linear-gradient(160deg, #3b2218, #1c1426 60%, #120f1d);
+  --panel: rgba(255, 255, 255, .067); --panel-solid: #1d1a22; --panel-border: rgba(255, 255, 255, .1); --tile: rgba(255, 255, 255, .06); --chip: rgba(255, 255, 255, .09);
+  --panel-blur: blur(22px) saturate(140%); --panel-shadow: inset 0 1px 0 rgba(255, 255, 255, .14), 0 20px 40px -24px rgba(0, 0, 0, .6);
+  --text: #f6f5fb; --muted: rgba(240, 238, 250, .6); --line: rgba(255, 255, 255, .09); --track: rgba(255, 255, 255, .1); --ink: #f6f5fb; --radius: 26px; --gap: 16px;
+  --accent: #3b6cf6; --accent-2: #ec4899; --s1: #3b6cf6; --s2: #22c55e; --s3: #ec4899; --s4: #f59e0b; --s5: #a78bfa; --s6: #22d3ee;
+  --nav-bg: rgba(30, 26, 38, .55); --font: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  color-scheme: dark;
+}
+/* light mode keeps the glass but frosts it pale */
+.dk-root[data-skin="nova"][data-mode="light"] {
+  --bg-image: radial-gradient(40% 50% at 18% 20%, rgba(255, 170, 110, .55), transparent 70%), radial-gradient(45% 55% at 85% 15%, rgba(240, 120, 170, .4), transparent 70%), radial-gradient(50% 60% at 70% 90%, rgba(130, 130, 240, .4), transparent 70%), linear-gradient(160deg, #f5e6da, #ece4f2 60%, #e2e4f6);
+  --panel: rgba(255, 255, 255, .55); --panel-solid: #fbfaff; --panel-border: rgba(255, 255, 255, .8); --tile: rgba(255, 255, 255, .55); --chip: rgba(20, 20, 50, .06);
+  --panel-shadow: inset 0 1px 0 #fff, 0 20px 40px -24px rgba(60, 40, 90, .35); --text: #17151f; --muted: #6a667a; --line: rgba(20, 20, 50, .08); --track: rgba(20, 20, 50, .08); --ink: #17151f; --nav-bg: rgba(255, 255, 255, .6); color-scheme: light;
+}
+.dk-root[data-skin="nova"] { background: var(--bg-image) fixed, var(--bg); }
+.dk-root[data-skin="nova"] .dk-app { grid-template-columns: 58px minmax(0, 1fr); gap: 22px; padding: 26px 30px 26px 24px; }
+/* the glass "window" */
+.dk-root[data-skin="nova"] .dk-main { background: linear-gradient(160deg, rgba(255, 255, 255, .07), rgba(255, 255, 255, .02)), rgba(18, 16, 26, .5); border-radius: 34px; padding: 22px 24px 120px; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .12), 0 40px 80px -30px rgba(0, 0, 0, .7); backdrop-filter: blur(30px) saturate(140%); -webkit-backdrop-filter: blur(30px) saturate(140%); min-height: calc(100vh - 52px); }
+.dk-root[data-skin="nova"][data-mode="light"] .dk-main { background: rgba(255, 255, 255, .42); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .9), 0 40px 80px -30px rgba(60, 40, 90, .35); }
+/* pill rail */
+.dk-root[data-skin="nova"] .dk-nav { position: sticky; top: 26px; height: auto; max-height: calc(100vh - 52px); width: 58px; padding: 10px 0; gap: 6px; align-items: center; border-radius: 999px; background: var(--nav-bg); border: 1px solid var(--panel-border); backdrop-filter: blur(24px); -webkit-backdrop-filter: blur(24px); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .14); align-self: start; overflow: visible; }
+.dk-root[data-skin="nova"] .dk-nav > .dk-brand { padding: 2px 0 8px; justify-content: center; }
+.dk-root[data-skin="nova"] .dk-nav > .dk-brand b, .dk-root[data-skin="nova"] .dk-nav-i > span, .dk-root[data-skin="nova"] .dk-nav-g, .dk-root[data-skin="nova"] .dk-nav-user, .dk-root[data-skin="nova"] .dk-promo, .dk-root[data-skin="nova"] .dk-collapse { display: none; }
+.dk-root[data-skin="nova"] .dk-brand-img { width: 42px; height: 42px; border-radius: 50%; background: #fff; display: grid; place-items: center; overflow: hidden; }
+.dk-root[data-skin="nova"] .dk-brand-img .dk-logo-i { width: 34px; height: auto; }
+.dk-root[data-skin="nova"] .dk-nav-list, .dk-root[data-skin="nova"] .dk-nav-end { align-items: center; gap: 6px; }
+.dk-root[data-skin="nova"] .dk-nav-i { width: 42px; height: 42px; padding: 0; border-radius: 50%; justify-content: center; color: var(--muted); background: rgba(255, 255, 255, .06); position: relative; }
+.dk-root[data-skin="nova"] .dk-nav-i:hover { color: var(--text); background: rgba(255, 255, 255, .12); }
+.dk-root[data-skin="nova"] .dk-nav-i.on { background: var(--accent); color: #fff; box-shadow: 0 8px 20px -6px var(--accent); }
+.dk-root[data-skin="nova"] .dk-nav-i em { position: absolute; top: -2px; right: -3px; min-width: 16px; height: 16px; padding: 0 4px; line-height: 16px; font-size: 9.5px; background: #ef4444; color: #fff; border-radius: 99px; }
+/* header: company tile, voice search pill, round keys, "Hi, name" */
+.dk-root[data-skin="nova"] .dk-head { margin-bottom: 18px; }
+.dk-root[data-skin="nova"] .dk-head-t h1 { font-size: 28px; font-weight: 600; letter-spacing: -.02em; }
+.dk-root[data-skin="nova"] .dk-head-a { gap: 10px; flex-wrap: nowrap; }
+.dk-root[data-skin="nova"] .dk-search { width: 300px; height: 48px; border-radius: 99px; background: rgba(255, 255, 255, .08); border: 1px solid var(--line); padding: 0 8px 0 10px; color: var(--muted); }
+.dk-root[data-skin="nova"] .dk-search > .dk-ico { width: 30px; height: 30px; padding: 7px; box-sizing: border-box; border-radius: 50%; color: #fff; background: conic-gradient(from 200deg, #3b6cf6, #ec4899, #f59e0b, #22c55e, #3b6cf6); box-shadow: 0 0 16px rgba(236, 72, 153, .5); }
+.dk-root[data-skin="nova"] .dk-search kbd { margin-left: auto; }
+.dk-root[data-skin="nova"] .dk-icon-btn { width: 44px; height: 44px; border-radius: 50%; background: rgba(255, 255, 255, .08); border: 1px solid var(--line); color: var(--text); }
+.dk-root[data-skin="nova"] .dk-head-user { background: rgba(255, 255, 255, .08); border: 1px solid var(--line); border-radius: 99px; padding: 4px 14px 4px 4px; }
+.dk-root[data-skin="nova"] .dk-head-user div span { display: none; }
+.dk-root[data-skin="nova"] .dk-seg { background: rgba(255, 255, 255, .07); border: 1px solid var(--line); }
+.dk-root[data-skin="nova"] .dk-seg button.on { background: rgba(255, 255, 255, .16); color: var(--text); }
+/* tiles */
+.dk-root[data-skin="nova"] .dk-card { border-radius: 26px; }
+.dk-root[data-skin="nova"] .dk-btn { border-radius: 99px; }
+.dk-root[data-skin="nova"] .dk-btn-sec { background: rgba(255, 255, 255, .08); color: var(--text); border: 1px solid var(--line); }
+.dk-root[data-skin="nova"] .dk-dock-b { background: rgba(26, 22, 34, .6); backdrop-filter: blur(24px); -webkit-backdrop-filter: blur(24px); }
+.dk-root[data-skin="nova"][data-mode="light"] .dk-dock-b { background: rgba(255, 255, 255, .7); }
+.dk-root[data-skin="nova"] .dk-page-actions { margin-bottom: 14px; }
+.dk-root[data-skin="nova"] .dk-head { flex-wrap: nowrap; } .dk-root[data-skin="nova"] .dk-head-t { flex: 1; min-width: 0; } .dk-root[data-skin="nova"] .dk-head-user b { white-space: nowrap; }

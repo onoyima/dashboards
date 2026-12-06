@@ -8,9 +8,9 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
 
 **Files:** `funnel.css`, `funnel.js`
 
-**Used in 6 versions:** [admin-dashboard-v25](../../../versions/admin-dashboard-v25/), [dashboard-v40](../../../versions/dashboard-v40/), [dashboard-v55](../../../versions/dashboard-v55/), [dashboard-v62](../../../versions/dashboard-v62/), [glassy-dashboard-v4](../../../versions/glassy-dashboard-v4/), [skeuomorphism-crm-dashboard](../../../versions/skeuomorphism-crm-dashboard/)
+**Used in 5 versions:** [dashboard-v40](../../../versions/dashboard-v40/), [dashboard-v55](../../../versions/dashboard-v55/), [dashboard-v62](../../../versions/dashboard-v62/), [glassy-dashboard-v4](../../../versions/glassy-dashboard-v4/), [skeuomorphism-crm-dashboard](../../../versions/skeuomorphism-crm-dashboard/)
 
-## Example (from `admin-dashboard-v25`)
+## Example (from `dashboard-v40`)
 
 ```json
 {

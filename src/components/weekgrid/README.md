@@ -1,0 +1,107 @@
+# `weekgrid`
+
+
+
+**Fields:** 
+
+Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `tabs`, `color`, `accent`.
+
+**Files:** `weekgrid.css`, `weekgrid.js`
+
+**Used in 1 versions:** [admin-dashboard-v25](../../../versions/admin-dashboard-v25/)
+
+## Example (from `admin-dashboard-v25`)
+
+```json
+{
+  "type": "weekgrid",
+  "span": 12,
+  "days": [
+    "Mon 7",
+    "Tue 8",
+    "Wed 9",
+    "Thu 10",
+    "Fri 11"
+  ],
+  "start": 9,
+  "end": 17,
+  "kinds": {
+    "Demo": "#3b6cf6",
+    "Call": "#22c55e",
+    "Internal": "#a78bfa",
+    "Review": "#ec4899"
+  },
+  "events": [
+    [
+      0,
+      9,
+      1,
+      "Pipeline stand-up",
+      "Internal"
+    ],
+    [
+      0,
+      11,
+      1,
+      "Acme Corp — pricing",
+      "Call"
+    ],
+    [
+      1,
+      10,
+      2,
+      "Monarch Hotels demo",
+      "Demo"
+    ],
+    [
+      1,
+      14,
+      1,
+      "Coaching · Theo",
+      "Internal"
+    ],
+    [
+      2,
+      9,
+      1,
+      "Pinewood compliance",
+      "Review"
+    ],
+    [
+      2,
+      13,
+      1,
+      "Bluepeak follow-up",
+      "Call"
+    ],
+    [
+      3,
+      11,
+      2,
+      "Vexa Health pilot demo",
+      "Demo"
+    ],
+    [
+      3,
+      15,
+      1,
+      "Forecast review",
+      "Review"
+    ],
+    [
+      4,
+      10,
+      1,
+      "Orchid renewal call",
+      "Call"
+    ],
+    [
+      4,
+      14,
+      2,
+      "Team retro",
+      "Internal"
+    ]
+  ]
+}
+```

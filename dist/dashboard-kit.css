@@ -139,6 +139,17 @@ html, body { margin: 0; height: 100%; }
 .dk-palpop button small { display: block; color: var(--muted); font-size: 11px; } .dk-palpop button > svg { margin-left: auto; }
 .dk-dots { display: flex; } .dk-dots i { width: 16px; height: 16px; border-radius: 50%; border: 2px solid var(--panel-solid); margin-left: -6px; } .dk-dots i:first-child { margin-left: 0; }
 .dk-head-t h1 em { font-style: italic; font-weight: inherit; color: var(--accent); }
+/* floating bottom dock (layout.dock) */
+.dk-dock { position: fixed; left: 50%; bottom: 16px; transform: translateX(-50%); z-index: 25; display: flex; flex-direction: column; align-items: center; gap: 8px; }
+.dk-dock-b { display: flex; align-items: center; gap: 4px; padding: 6px; border-radius: 99px; background: var(--nav-bg, var(--panel)); border: 1px solid var(--panel-border); box-shadow: 0 16px 40px -12px rgba(0, 0, 0, .45); backdrop-filter: var(--panel-blur); -webkit-backdrop-filter: var(--panel-blur); }
+.dk-dock-i { display: flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 99px; color: var(--muted); text-decoration: none; font-size: 13px; font-weight: 600; }
+.dk-dock-i:hover { color: var(--text); }
+.dk-dock-i.on { color: var(--text); background: var(--chip); }
+.dk-dock-i.on::after { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
+.dk-dock-add { width: 42px; height: 42px; border-radius: 50%; border: 0; background: var(--accent); color: #fff; display: grid; place-items: center; cursor: pointer; margin-left: 4px; box-shadow: 0 8px 20px -6px var(--accent); }
+.dk-dock-dots { display: flex; gap: 6px; } .dk-dock-dots i { width: 6px; height: 6px; border-radius: 50%; background: var(--muted); opacity: .45; } .dk-dock-dots i.on { width: 18px; border-radius: 99px; opacity: 1; background: var(--text); }
+.dk-root:has(.dk-dock) .dk-main { padding-bottom: 120px; }
+@media (max-width: 760px) { .dk-dock-i span { display: none; } }
 
 /* ---- src/styles/ui.css ---- */
 /* Grid, cards and shared primitives: buttons, segmented controls, chips, icon chips, avatars, deltas, badges. */
@@ -358,6 +369,18 @@ html, body { margin: 0; height: 100%; }
 .dk-dlegend li { display: flex; align-items: center; gap: 8px; font-size: 13px; }
 .dk-dlegend b { margin-left: auto; font-weight: 600; } .dk-dlegend em { font-style: normal; color: var(--muted); width: 36px; text-align: right; font-size: 12px; }
 
+/* ---- src/components/flows/flows.css ---- */
+/* Component: flows. */
+.dk-flows { display: grid; grid-template-columns: repeat(var(--cols, 2), minmax(0, 1fr)); gap: 12px; }
+.dk-flow { background: var(--tile, var(--chip)); border: 1px solid var(--line); border-radius: 18px; padding: 14px; display: grid; gap: 10px; transition: opacity .2s; }
+.dk-flow.off { opacity: .55; }
+.dk-flow header { display: flex; align-items: center; gap: 10px; } .dk-flow header b { flex: 1; font-size: 14px; }
+.dk-flow-i { width: 34px; height: 34px; border-radius: 12px; display: grid; place-items: center; background: color-mix(in srgb, var(--accent) 18%, transparent); color: var(--accent); }
+.dk-flow-r { display: flex; gap: 10px; align-items: baseline; font-size: 13px; } .dk-flow-r small { width: 40px; flex: none; font-size: 10px; letter-spacing: .14em; color: var(--muted); }
+.dk-flow footer { display: flex; align-items: center; justify-content: space-between; font-size: 12px; color: var(--muted); }
+.dk-btn.sm { padding: 6px 12px; font-size: 12px; }
+@media (max-width: 760px) { .dk-flows { grid-template-columns: 1fr; } }
+
 /* ---- src/components/funnel/funnel.css ---- */
 /* Component: funnel. */
 .dk-funnel { display: grid; gap: 10px; }
@@ -388,6 +411,12 @@ html, body { margin: 0; height: 100%; }
 .dk-gauge-items div { background: var(--chip); border-radius: 10px; padding: 8px 10px; } .dk-gauge-items span { display: block; font-size: 11.5px; color: var(--muted); }
 .dk-tick { stroke: var(--muted); stroke-width: 1.5; }
 .dk-needle { stroke: var(--text); stroke-width: 3; stroke-linecap: round; } .dk-needle-hub { fill: var(--text); }
+
+.dk-gauge-v small { display: block; font-size: 10.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+.dk-gauge-chip { position: absolute; top: 18px; right: 56px; font-size: 11.5px; padding: 4px 10px; border-radius: 99px; background: var(--chip); color: var(--text); }
+.dk-gauge-keys { display: flex; gap: 10px; margin-top: 14px; }
+.dk-gauge-keys button { flex: 1; height: 84px; border-radius: 18px; border: 1px solid var(--line); background: var(--chip); color: var(--text); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; font: inherit; font-size: 12px; cursor: pointer; }
+.dk-gauge-keys button.on { background: var(--accent); color: #fff; border-color: transparent; box-shadow: 0 8px 22px -8px var(--accent); }
 
 /* ---- src/components/heatmap/heatmap.css ---- */
 /* Component: heatmap. */
@@ -545,6 +574,22 @@ html, body { margin: 0; height: 100%; }
 /* Component: note. */
 .dk-note { display: flex; flex-direction: column; gap: 10px; align-items: flex-start; } .dk-note p { margin: 0; color: var(--muted); }
 
+/* ---- src/components/nowplaying/nowplaying.css ---- */
+/* Component: nowplaying. */
+.dk-np { display: flex; gap: 16px; height: 100%; }
+.dk-np-main { flex: 1; display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+.dk-np-cover { aspect-ratio: 1.6; border-radius: 20px; display: flex; flex-direction: column; justify-content: flex-end; padding: 16px; color: #fff; position: relative; overflow: hidden; box-shadow: 0 18px 40px -18px rgba(0, 0, 0, .6); }
+.dk-np-cover::after { content: ""; position: absolute; inset: 0; background: radial-gradient(60% 80% at 80% 10%, rgba(255, 255, 255, .35), transparent 60%); }
+.dk-np-cover b { font-size: 40px; font-weight: 800; letter-spacing: -.02em; line-height: 1; } .dk-np-cover small { font-size: 10.5px; letter-spacing: .16em; text-transform: uppercase; opacity: .85; }
+.dk-np-info { display: grid; gap: 2px; } .dk-np-s { font-size: 12px; color: var(--muted); } .dk-np-t { font-size: 18px; } .dk-np-m { margin: 0; font-size: 12.5px; color: var(--muted); } .dk-np-n { font-size: 11.5px; color: var(--muted); }
+.dk-np-ctl { display: flex; align-items: center; justify-content: space-between; margin-top: auto; }
+.dk-np-ctl button { width: 38px; height: 38px; border-radius: 50%; border: 0; background: transparent; color: var(--text); display: grid; place-items: center; cursor: pointer; }
+.dk-np-ctl button:hover, .dk-np-ctl button.on { background: var(--chip); }
+.dk-np-ctl .dk-np-go { width: 54px; height: 54px; background: var(--text); color: var(--panel-solid, #111); box-shadow: 0 10px 24px -10px rgba(0, 0, 0, .6); }
+.dk-np-lv { width: 54px; display: flex; flex-direction: column; align-items: center; gap: 8px; background: var(--chip); border-radius: 99px; padding: 12px 0; font-size: 11px; color: var(--muted); }
+.dk-np-lv b { color: var(--text); font-size: 12px; }
+.dk-np-lv input { writing-mode: vertical-lr; direction: rtl; flex: 1; width: 22px; min-height: 120px; accent-color: var(--accent); }
+
 /* ---- src/components/profile/profile.css ---- */
 /* Component: profile. */
 .dk-profile { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px; }
@@ -563,6 +608,32 @@ html, body { margin: 0; height: 100%; }
 .dk-bar-t.hatch { background: repeating-linear-gradient(-45deg, var(--track) 0 2px, transparent 2px 5px); }
 .dk-prog-h .dk-dot { width: 8px; height: 8px; border-radius: 50%; flex: none; }
 .dk-cnt { font-style: normal; font-size: 11px; background: var(--chip); border-radius: 6px; padding: 1px 6px; margin-left: 4px; color: var(--muted); }
+
+/* ---- src/components/radar/radar.css ---- */
+/* Component: radar. */
+.dk-radar { display: flex; align-items: center; gap: 18px; height: 100%; }
+.dk-radar-d { position: relative; width: 132px; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(circle, color-mix(in srgb, var(--accent) 22%, transparent), transparent 70%); overflow: hidden; flex: none; }
+.dk-radar-d > i { position: absolute; inset: 0; margin: auto; border-radius: 50%; border: 1px solid color-mix(in srgb, var(--accent) 45%, transparent); }
+.dk-radar-d > i:nth-child(1) { width: 100%; height: 100%; } .dk-radar-d > i:nth-child(2) { width: 66%; height: 66%; } .dk-radar-d > i:nth-child(3) { width: 32%; height: 32%; }
+.dk-radar-sw { position: absolute; inset: 0; border-radius: 50%; background: conic-gradient(from 0deg, color-mix(in srgb, var(--accent) 60%, transparent), transparent 25%); animation: dk-sweep 3.6s linear infinite; }
+.dk-radar-d em { position: absolute; width: 9px; height: 9px; margin: -4.5px; border-radius: 50%; background: #fff; box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 40%, transparent), 0 0 14px var(--accent); animation: dk-blip 2.4s var(--d) ease-in-out infinite; }
+.dk-radar-t small { display: flex; align-items: center; gap: 6px; font-size: 10.5px; letter-spacing: .16em; color: var(--muted); } .dk-radar-t small i { width: 7px; height: 7px; border-radius: 50%; background: #ef4444; animation: dk-blip 1.2s infinite; }
+.dk-radar-t b { display: block; font-size: 44px; line-height: 1.05; font-weight: 700; } .dk-radar-t span { font-size: 13px; color: var(--muted); }
+@keyframes dk-sweep { to { transform: rotate(360deg); } }
+@keyframes dk-blip { 50% { opacity: .35; } }
+.dk-root[data-motion="off"] .dk-radar-sw, .dk-root[data-motion="off"] .dk-radar-d em { animation: none; }
+
+/* ---- src/components/reps/reps.css ---- */
+/* Component: reps. */
+.dk-reps { display: grid; grid-template-columns: repeat(var(--cols, 3), minmax(0, 1fr)); gap: 14px; }
+.dk-rep { position: relative; overflow: hidden; background: var(--tile, var(--chip)); border: 1px solid var(--line); border-radius: 20px; padding: 16px; display: grid; gap: 14px; }
+.dk-rep::before { content: ""; position: absolute; width: 160px; height: 160px; right: -60px; top: -70px; border-radius: 50%; background: radial-gradient(circle, color-mix(in srgb, var(--accent-2, var(--accent)) 45%, transparent), transparent 70%); pointer-events: none; }
+.dk-rep header { display: flex; align-items: center; gap: 12px; } .dk-rep header div { flex: 1; min-width: 0; } .dk-rep header b { display: block; } .dk-rep header span { font-size: 12px; color: var(--muted); }
+.dk-rep header em { font-style: normal; font-size: 11px; padding: 3px 9px; border-radius: 99px; background: var(--chip); }
+.dk-rep header em.online { background: color-mix(in srgb, #22c55e 22%, transparent); color: #22c55e; } .dk-rep header em.away { background: color-mix(in srgb, #f59e0b 22%, transparent); color: #f59e0b; }
+.dk-rep-q { display: flex; align-items: center; gap: 12px; } .dk-rep-q text { fill: var(--text); font-size: 13px; font-weight: 700; } .dk-rep-q b { display: block; font-size: 18px; } .dk-rep-q span { font-size: 12px; color: var(--muted); }
+.dk-rep dl { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 0; } .dk-rep dt { font-size: 11px; color: var(--muted); } .dk-rep dd { margin: 0; font-weight: 700; }
+@media (max-width: 760px) { .dk-reps { grid-template-columns: 1fr; } }
 
 /* ---- src/components/rings/rings.css ---- */
 .dk-rings { display: flex; justify-content: space-around; gap: 12px; flex-wrap: wrap; padding-top: 6px; }
@@ -679,6 +750,19 @@ html, body { margin: 0; height: 100%; }
 .dk-pill .dk-timer b { font-size: 18px; } .dk-pill .dk-timer-b { width: 40px; height: 40px; }
 .dk-pill .dk-timer > div { display: flex; align-items: center; gap: 10px; }
 .dk-root[data-nav="bottom"] .dk-pill { bottom: 96px; }
+
+/* ---- src/components/weekgrid/weekgrid.css ---- */
+/* Component: weekgrid. */
+.dk-wg-n { display: flex; align-items: center; gap: 8px; margin-bottom: 12px; flex-wrap: wrap; }
+.dk-wg-k { font-size: 12px; color: var(--muted); display: inline-flex; align-items: center; gap: 6px; margin-left: 8px; } .dk-wg-k::before { content: ""; width: 8px; height: 8px; border-radius: 3px; background: var(--c); }
+.dk-wg-g { display: grid; grid-template-columns: 56px repeat(var(--days), minmax(0, 1fr)); grid-template-rows: 28px repeat(var(--rows), 56px); gap: 0; position: relative; transition: opacity .2s; }
+.dk-wg-g.dim { opacity: .5; }
+.dk-wg-g > b { font-size: 12px; color: var(--muted); font-weight: 600; text-align: center; align-self: center; }
+.dk-wg-g > small { font-size: 11px; color: var(--muted); grid-column: 1; padding-top: 2px; }
+.dk-wg-c { border-top: 1px solid var(--line); border-left: 1px solid var(--line); cursor: copy; }
+.dk-wg-c:hover { background: color-mix(in srgb, var(--accent) 8%, transparent); }
+.dk-wg-e { margin: 3px; border: 0; border-radius: 12px; padding: 6px 9px; text-align: left; background: color-mix(in srgb, var(--c) 22%, transparent); border-left: 3px solid var(--c); color: var(--text); font: inherit; cursor: pointer; overflow: hidden; z-index: 1; display: flex; flex-direction: column; gap: 2px; }
+.dk-wg-e b { font-size: 12.5px; } .dk-wg-e span { font-size: 11px; color: var(--muted); }
 
 /* ---- src/styles/overlays.css ---- */
 /* Toasts, popovers, command palette, sign-in screen, palette switcher. */
@@ -1204,6 +1288,62 @@ html, body { margin: 0; height: 100%; }
 .dk-root[data-skin="haven"] .dk-w-kpi .dk-kpi-m { width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line); margin-left: auto; }
 .dk-root[data-skin="haven"] .dk-btn:not(.dk-btn-sec):not(.dk-btn-ghost) { color: var(--panel-solid) !important; }
 .dk-root[data-skin="haven"] .dk-btn-sec, .dk-root[data-skin="haven"] .dk-btn-ghost { color: var(--text) !important; }
+
+/* ---- src/skins/nova.css ---- */
+/* Skin "nova" (admin-dashboard-v25): a dark smoked-glass "device" floating over a warm blurred backdrop. Glass window (r30)
+   with an inset light ring, a separate glass pill rail of round keys (active = electric blue), a voice-search pill with a
+   colour orb, iOS-like switches, tiles r26, and a floating bottom dock with a blue round + key. */
+.dk-root[data-skin="nova"] {
+  --bg: #2a1a14; --bg-image: radial-gradient(40% 50% at 18% 20%, rgba(255, 150, 80, .55), transparent 70%), radial-gradient(45% 55% at 85% 15%, rgba(220, 70, 120, .45), transparent 70%), radial-gradient(50% 60% at 70% 90%, rgba(90, 80, 220, .45), transparent 70%), radial-gradient(40% 50% at 10% 90%, rgba(250, 200, 120, .35), transparent 70%), linear-gradient(160deg, #3b2218, #1c1426 60%, #120f1d);
+  --panel: rgba(255, 255, 255, .067); --panel-solid: #1d1a22; --panel-border: rgba(255, 255, 255, .1); --tile: rgba(255, 255, 255, .06); --chip: rgba(255, 255, 255, .09);
+  --panel-blur: blur(22px) saturate(140%); --panel-shadow: inset 0 1px 0 rgba(255, 255, 255, .14), 0 20px 40px -24px rgba(0, 0, 0, .6);
+  --text: #f6f5fb; --muted: rgba(240, 238, 250, .6); --line: rgba(255, 255, 255, .09); --track: rgba(255, 255, 255, .1); --ink: #f6f5fb; --radius: 26px; --gap: 16px;
+  --accent: #3b6cf6; --accent-2: #ec4899; --s1: #3b6cf6; --s2: #22c55e; --s3: #ec4899; --s4: #f59e0b; --s5: #a78bfa; --s6: #22d3ee;
+  --nav-bg: rgba(30, 26, 38, .55); --font: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  color-scheme: dark;
+}
+/* light mode keeps the glass but frosts it pale */
+.dk-root[data-skin="nova"][data-mode="light"] {
+  --bg-image: radial-gradient(40% 50% at 18% 20%, rgba(255, 170, 110, .55), transparent 70%), radial-gradient(45% 55% at 85% 15%, rgba(240, 120, 170, .4), transparent 70%), radial-gradient(50% 60% at 70% 90%, rgba(130, 130, 240, .4), transparent 70%), linear-gradient(160deg, #f5e6da, #ece4f2 60%, #e2e4f6);
+  --panel: rgba(255, 255, 255, .55); --panel-solid: #fbfaff; --panel-border: rgba(255, 255, 255, .8); --tile: rgba(255, 255, 255, .55); --chip: rgba(20, 20, 50, .06);
+  --panel-shadow: inset 0 1px 0 #fff, 0 20px 40px -24px rgba(60, 40, 90, .35); --text: #17151f; --muted: #6a667a; --line: rgba(20, 20, 50, .08); --track: rgba(20, 20, 50, .08); --ink: #17151f; --nav-bg: rgba(255, 255, 255, .6); color-scheme: light;
+}
+.dk-root[data-skin="nova"] { background: var(--bg-image) fixed, var(--bg); }
+.dk-root[data-skin="nova"] .dk-app { grid-template-columns: 58px minmax(0, 1fr); gap: 22px; padding: 26px 30px 26px 24px; }
+/* the glass "window" */
+.dk-root[data-skin="nova"] .dk-main { background: linear-gradient(160deg, rgba(255, 255, 255, .07), rgba(255, 255, 255, .02)), rgba(18, 16, 26, .5); border-radius: 34px; padding: 22px 24px 120px; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .12), 0 40px 80px -30px rgba(0, 0, 0, .7); backdrop-filter: blur(30px) saturate(140%); -webkit-backdrop-filter: blur(30px) saturate(140%); min-height: calc(100vh - 52px); }
+.dk-root[data-skin="nova"][data-mode="light"] .dk-main { background: rgba(255, 255, 255, .42); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .9), 0 40px 80px -30px rgba(60, 40, 90, .35); }
+/* pill rail */
+.dk-root[data-skin="nova"] .dk-nav { position: sticky; top: 26px; height: auto; max-height: calc(100vh - 52px); width: 58px; padding: 10px 0; gap: 6px; align-items: center; border-radius: 999px; background: var(--nav-bg); border: 1px solid var(--panel-border); backdrop-filter: blur(24px); -webkit-backdrop-filter: blur(24px); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .14); align-self: start; overflow: visible; }
+.dk-root[data-skin="nova"] .dk-nav > .dk-brand { padding: 2px 0 8px; justify-content: center; }
+.dk-root[data-skin="nova"] .dk-nav > .dk-brand b, .dk-root[data-skin="nova"] .dk-nav-i > span, .dk-root[data-skin="nova"] .dk-nav-g, .dk-root[data-skin="nova"] .dk-nav-user, .dk-root[data-skin="nova"] .dk-promo, .dk-root[data-skin="nova"] .dk-collapse { display: none; }
+.dk-root[data-skin="nova"] .dk-brand-img { width: 42px; height: 42px; border-radius: 50%; background: #fff; display: grid; place-items: center; overflow: hidden; }
+.dk-root[data-skin="nova"] .dk-brand-img .dk-logo-i { width: 34px; height: auto; }
+.dk-root[data-skin="nova"] .dk-nav-list, .dk-root[data-skin="nova"] .dk-nav-end { align-items: center; gap: 6px; }
+.dk-root[data-skin="nova"] .dk-nav-i { width: 42px; height: 42px; padding: 0; border-radius: 50%; justify-content: center; color: var(--muted); background: rgba(255, 255, 255, .06); position: relative; }
+.dk-root[data-skin="nova"] .dk-nav-i:hover { color: var(--text); background: rgba(255, 255, 255, .12); }
+.dk-root[data-skin="nova"] .dk-nav-i.on { background: var(--accent); color: #fff; box-shadow: 0 8px 20px -6px var(--accent); }
+.dk-root[data-skin="nova"] .dk-nav-i em { position: absolute; top: -2px; right: -3px; min-width: 16px; height: 16px; padding: 0 4px; line-height: 16px; font-size: 9.5px; background: #ef4444; color: #fff; border-radius: 99px; }
+/* header: company tile, voice search pill, round keys, "Hi, name" */
+.dk-root[data-skin="nova"] .dk-head { margin-bottom: 18px; }
+.dk-root[data-skin="nova"] .dk-head-t h1 { font-size: 28px; font-weight: 600; letter-spacing: -.02em; }
+.dk-root[data-skin="nova"] .dk-head-a { gap: 10px; flex-wrap: nowrap; }
+.dk-root[data-skin="nova"] .dk-search { width: 300px; height: 48px; border-radius: 99px; background: rgba(255, 255, 255, .08); border: 1px solid var(--line); padding: 0 8px 0 10px; color: var(--muted); }
+.dk-root[data-skin="nova"] .dk-search > .dk-ico { width: 30px; height: 30px; padding: 7px; box-sizing: border-box; border-radius: 50%; color: #fff; background: conic-gradient(from 200deg, #3b6cf6, #ec4899, #f59e0b, #22c55e, #3b6cf6); box-shadow: 0 0 16px rgba(236, 72, 153, .5); }
+.dk-root[data-skin="nova"] .dk-search kbd { margin-left: auto; }
+.dk-root[data-skin="nova"] .dk-icon-btn { width: 44px; height: 44px; border-radius: 50%; background: rgba(255, 255, 255, .08); border: 1px solid var(--line); color: var(--text); }
+.dk-root[data-skin="nova"] .dk-head-user { background: rgba(255, 255, 255, .08); border: 1px solid var(--line); border-radius: 99px; padding: 4px 14px 4px 4px; }
+.dk-root[data-skin="nova"] .dk-head-user div span { display: none; }
+.dk-root[data-skin="nova"] .dk-seg { background: rgba(255, 255, 255, .07); border: 1px solid var(--line); }
+.dk-root[data-skin="nova"] .dk-seg button.on { background: rgba(255, 255, 255, .16); color: var(--text); }
+/* tiles */
+.dk-root[data-skin="nova"] .dk-card { border-radius: 26px; }
+.dk-root[data-skin="nova"] .dk-btn { border-radius: 99px; }
+.dk-root[data-skin="nova"] .dk-btn-sec { background: rgba(255, 255, 255, .08); color: var(--text); border: 1px solid var(--line); }
+.dk-root[data-skin="nova"] .dk-dock-b { background: rgba(26, 22, 34, .6); backdrop-filter: blur(24px); -webkit-backdrop-filter: blur(24px); }
+.dk-root[data-skin="nova"][data-mode="light"] .dk-dock-b { background: rgba(255, 255, 255, .7); }
+.dk-root[data-skin="nova"] .dk-page-actions { margin-bottom: 14px; }
+.dk-root[data-skin="nova"] .dk-head { flex-wrap: nowrap; } .dk-root[data-skin="nova"] .dk-head-t { flex: 1; min-width: 0; } .dk-root[data-skin="nova"] .dk-head-user b { white-space: nowrap; }
 
 /* ---- src/skins/spectra.css ---- */
 /* Skin "spectra" (dashboard-v64): framed light-grey app on a grey page, white pill header (brand, tabs, icons, user),

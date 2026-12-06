@@ -1,0 +1,10 @@
+/* Component: reps. */
+.dk-reps { display: grid; grid-template-columns: repeat(var(--cols, 3), minmax(0, 1fr)); gap: 14px; }
+.dk-rep { position: relative; overflow: hidden; background: var(--tile, var(--chip)); border: 1px solid var(--line); border-radius: 20px; padding: 16px; display: grid; gap: 14px; }
+.dk-rep::before { content: ""; position: absolute; width: 160px; height: 160px; right: -60px; top: -70px; border-radius: 50%; background: radial-gradient(circle, color-mix(in srgb, var(--accent-2, var(--accent)) 45%, transparent), transparent 70%); pointer-events: none; }
+.dk-rep header { display: flex; align-items: center; gap: 12px; } .dk-rep header div { flex: 1; min-width: 0; } .dk-rep header b { display: block; } .dk-rep header span { font-size: 12px; color: var(--muted); }
+.dk-rep header em { font-style: normal; font-size: 11px; padding: 3px 9px; border-radius: 99px; background: var(--chip); }
+.dk-rep header em.online { background: color-mix(in srgb, #22c55e 22%, transparent); color: #22c55e; } .dk-rep header em.away { background: color-mix(in srgb, #f59e0b 22%, transparent); color: #f59e0b; }
+.dk-rep-q { display: flex; align-items: center; gap: 12px; } .dk-rep-q text { fill: var(--text); font-size: 13px; font-weight: 700; } .dk-rep-q b { display: block; font-size: 18px; } .dk-rep-q span { font-size: 12px; color: var(--muted); }
+.dk-rep dl { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 0; } .dk-rep dt { font-size: 11px; color: var(--muted); } .dk-rep dd { margin: 0; font-weight: 700; }
+@media (max-width: 760px) { .dk-reps { grid-template-columns: 1fr; } }
