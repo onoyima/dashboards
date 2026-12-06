@@ -1,0 +1,85 @@
+/* Skin "haven" (dashboard-v62): property management. Greige page, a rounded off-white frame, starburst-style logo on top of
+   a narrow white pill rail (active page = black circle), big "Hello, name!" header with a white search pill + black round button,
+   round message/bell buttons, soft off-white cards (r 28), deep green accent with hatched highlight bars, slightly tilted cards. */
+.dk-root[data-skin="haven"] {
+  --bg: #e4e3df; --frame: #edece8; --panel: #fbfaf7; --panel-solid: #fbfaf7; --panel-border: transparent; --tile: #f1f0ec; --chip: #efeeea;
+  --text: #1a1a1a; --muted: #77766f; --line: rgba(0, 0, 0, .07); --track: #ebeae6; --ink: #161616; --radius: 26px; --gap: 18px;
+  --panel-shadow: none; --nav-bg: transparent;
+  --accent: #3e6b50; --accent-2: #9cc8a2; --s1: #3e6b50; --s2: #9cc8a2; --s3: #c8d8e0; --s4: #b9b3dc; --s5: #e8dcb4; --s6: #dcb2a8;
+  --font: "Plus Jakarta Sans", Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+.dk-root[data-skin="haven"][data-mode="dark"] {
+  --bg: #0d0d0d; --frame: #151515; --panel: #1f1f1e; --panel-solid: #1f1f1e; --tile: #282826; --chip: #2a2a28; --text: #f2f1ec; --muted: #9b9a93;
+  --line: rgba(255, 255, 255, .08); --track: #2c2c2a; --ink: #f2f1ec; --accent: #8fc79c; --s1: #8fc79c; --s2: #3e6b50;
+}
+.dk-root[data-skin="haven"] .dk-app { grid-template-columns: 58px minmax(0, 1fr); gap: 34px; margin: 28px 46px; padding: 30px 32px 40px 28px; background: var(--frame); border-radius: 44px; min-height: calc(100vh - 56px); }
+.dk-root[data-skin="haven"] .dk-main { padding: 0; }
+/* rail: logo on top, then a white pill holding the page icons, then the footer pill */
+.dk-root[data-skin="haven"] .dk-nav { position: sticky; top: 28px; height: auto; max-height: calc(100vh - 56px); padding: 0; gap: 14px; align-items: center; background: none; border: 0; backdrop-filter: none; overflow: visible; }
+.dk-root[data-skin="haven"] .dk-nav > .dk-brand { padding: 0 0 18px; justify-content: center; }
+.dk-root[data-skin="haven"] .dk-nav > .dk-brand b { display: none; }
+.dk-root[data-skin="haven"] .dk-nav > .dk-brand .dk-brand-img .dk-logo-i { width: 50px; height: auto; }
+.dk-root[data-skin="haven"] .dk-nav-list, .dk-root[data-skin="haven"] .dk-nav-end { background: var(--panel-solid); border-radius: 999px; padding: 9px; gap: 4px; align-items: center; margin-top: 0; }
+.dk-root[data-skin="haven"] .dk-nav-end { background: none; padding: 0 9px; }
+.dk-root[data-skin="haven"] .dk-nav-i { width: 40px; height: 40px; padding: 0; border-radius: 50%; justify-content: center; color: var(--text); }
+.dk-root[data-skin="haven"] .dk-nav-i:hover { background: var(--tile); }
+.dk-root[data-skin="haven"] .dk-nav-i > span, .dk-root[data-skin="haven"] .dk-nav-g, .dk-root[data-skin="haven"] .dk-nav-user, .dk-root[data-skin="haven"] .dk-promo, .dk-root[data-skin="haven"] .dk-collapse { display: none; }
+.dk-root[data-skin="haven"] .dk-nav-i.on { background: var(--ink); color: var(--panel-solid); }
+.dk-root[data-skin="haven"] .dk-nav-i em { position: absolute; top: 1px; right: 0; padding: 0 4px; min-width: 15px; height: 15px; line-height: 15px; font-size: 9.5px; background: #c8473a; color: #fff; }
+/* header */
+.dk-root[data-skin="haven"] .dk-head { margin-bottom: 26px; align-items: center; }
+.dk-root[data-skin="haven"] .dk-head-t h1 { font-size: 34px; font-weight: 600; letter-spacing: -.03em; }
+.dk-root[data-skin="haven"] .dk-head-t p { font-size: 15px; margin-top: 6px; }
+.dk-root[data-skin="haven"] .dk-head-a { gap: 14px; flex-wrap: nowrap; }
+.dk-root[data-skin="haven"] .dk-search { width: 368px; height: 68px; border-radius: 999px; border: 0; background: var(--panel-solid); padding: 0 8px 0 26px; flex-direction: row-reverse; justify-content: space-between; color: var(--muted); font-size: 16px; }
+.dk-root[data-skin="haven"] .dk-search .dk-ico { width: 54px; height: 54px; padding: 16px; box-sizing: border-box; border-radius: 50%; background: var(--ink); color: var(--panel-solid); }
+.dk-root[data-skin="haven"] .dk-search kbd { display: none; }
+.dk-root[data-skin="haven"] .dk-icon-btn { width: 68px; height: 68px; border-radius: 50%; border: 0; background: var(--panel-solid); }
+.dk-root[data-skin="haven"] .dk-icon-btn .dk-ico { width: 22px; height: 22px; }
+.dk-root[data-skin="haven"] .dk-dot-n { top: 16px; right: 18px; background: #c8473a; }
+.dk-root[data-skin="haven"] .dk-head-user, .dk-root[data-skin="haven"] .dk-sound { display: none; }
+.dk-root[data-skin="haven"] .dk-pop { top: 80px; border-radius: 22px; border: 0; box-shadow: 0 20px 50px rgba(0, 0, 0, .12); }
+.dk-root[data-skin="haven"] .dk-page-actions { margin: -6px 0 18px; }
+.dk-root[data-skin="haven"] .dk-btn { border-radius: 999px; background: var(--ink); color: var(--panel-solid); border: 0; }
+.dk-root[data-skin="haven"] .dk-btn-sec, .dk-root[data-skin="haven"] .dk-btn-ghost { background: var(--panel-solid); color: var(--text); border: 1px solid var(--line); }
+/* cards */
+.dk-root[data-skin="haven"] .dk-card { border: 0; padding: 24px; border-radius: 28px; }
+.dk-root[data-skin="haven"] .dk-card-h h3 { font-size: 20px; font-weight: 600; letter-spacing: -.02em; }
+.dk-root[data-skin="haven"] .dk-card-h .dk-link { color: var(--muted); font-weight: 500; }
+.dk-root[data-skin="haven"] .dk-ghost[aria-label="More"] { width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line); }
+.dk-root[data-skin="haven"] .dk-w-kpi .dk-card-b { gap: 18px; }
+.dk-root[data-skin="haven"] .dk-ichip { width: 54px; height: 54px; border-radius: 50%; background: color-mix(in srgb, var(--accent) 14%, var(--panel-solid)) !important; color: var(--accent) !important; }
+.dk-root[data-skin="haven"] .dk-kpi-v { font-size: 34px; font-weight: 600; letter-spacing: -.03em; }
+.dk-root[data-skin="haven"] .dk-delta { background: color-mix(in srgb, var(--accent) 14%, var(--panel-solid)); color: var(--accent); border-radius: 8px; }
+.dk-root[data-skin="haven"] .dk-seg { background: var(--tile); border: 0; border-radius: 999px; padding: 4px; }
+.dk-root[data-skin="haven"] .dk-seg button { border-radius: 999px; }
+.dk-root[data-skin="haven"] .dk-seg button.on { background: var(--panel-solid); color: var(--text); box-shadow: 0 1px 3px rgba(0, 0, 0, .06); }
+.dk-root[data-skin="haven"] .dk-bar rect, .dk-root[data-skin="haven"] .dk-chart rect { rx: 10px; }
+.dk-root[data-skin="haven"] .dk-table th { background: none; font-weight: 500; color: var(--muted); }
+.dk-root[data-skin="haven"] .dk-kanban-col { background: var(--tile); border-radius: 22px; }
+.dk-root[data-skin="haven"] .dk-kcard { background: var(--panel-solid); border: 0; box-shadow: none; border-radius: 18px; }
+.dk-root[data-skin="haven"] .dk-list li { border-color: var(--line); }
+.dk-root[data-skin="haven"] .dk-li-r b { color: var(--accent); font-size: 18px; }
+.dk-root[data-skin="haven"] .dk-home { background: var(--panel-solid); border-radius: 30px; }
+.dk-root[data-skin="haven"] .dk-home-art { border-radius: 24px; }
+@media (max-width: 1100px) {
+  .dk-root[data-skin="haven"] .dk-app { margin: 0; border-radius: 0; padding: 16px; gap: 16px; }
+  .dk-root[data-skin="haven"] .dk-search { width: 220px; height: 52px; } .dk-root[data-skin="haven"] .dk-search .dk-ico { width: 40px; height: 40px; padding: 11px; }
+  .dk-root[data-skin="haven"] .dk-icon-btn { width: 52px; height: 52px; }
+}
+@media (max-width: 860px) {
+  .dk-root[data-skin="haven"] .dk-head { flex-wrap: wrap; } .dk-root[data-skin="haven"] .dk-search { display: none; }
+  .dk-root[data-skin="haven"] .dk-nav { position: fixed; padding: 6px; flex-direction: row; } .dk-root[data-skin="haven"] .dk-nav > .dk-brand { display: none; }
+}
+.dk-root[data-skin="haven"] .dk-head { flex-wrap: nowrap; }
+.dk-root[data-skin="haven"] .dk-msgs, .dk-root[data-skin="haven"] .dk-bell { position: relative; display: grid; place-items: center; }
+.dk-root[data-skin="haven"] .dk-fs, .dk-root[data-skin="haven"] .dk-cus { width: 44px; height: 44px; background: transparent; color: var(--muted); }
+.dk-root[data-skin="haven"] .dk-rail-tools { order: 5; margin-top: 8px; } .dk-root[data-skin="haven"] .dk-nav-end { order: 4; }
+.dk-root[data-skin="haven"] .dk-rail-grp { background: var(--panel-solid); border-radius: 999px; padding: 5px; }
+.dk-root[data-skin="haven"] .dk-w-kpi .dk-card-b { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; column-gap: 14px; row-gap: 22px; }
+.dk-root[data-skin="haven"] .dk-w-kpi .dk-kpi-top { grid-column: 1 / -1; }
+.dk-root[data-skin="haven"] .dk-w-kpi .dk-kpi-top .dk-kpi-l { font-size: 18px; font-weight: 600; color: var(--text); }
+.dk-root[data-skin="haven"] .dk-w-kpi .dk-kpi-f { flex: 1; }
+.dk-root[data-skin="haven"] .dk-w-kpi .dk-kpi-m { width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line); margin-left: auto; }
+.dk-root[data-skin="haven"] .dk-btn:not(.dk-btn-sec):not(.dk-btn-ghost) { color: var(--panel-solid) !important; }
+.dk-root[data-skin="haven"] .dk-btn-sec, .dk-root[data-skin="haven"] .dk-btn-ghost { color: var(--text) !important; }

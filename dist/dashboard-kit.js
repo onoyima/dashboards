@@ -84,7 +84,18 @@ window.DashboardKit = window.DashboardKit || {
     sliders: 'M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0M16 4v4M10 10v4M18 16v4',
     sidebar: 'M3 5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zM9 3v18M15 9l-3 3 3 3',
     keyboard: 'M2 6h20v12H2zM6 10h0M10 10h0M14 10h0M18 10h0M7 14h10',
-    'volume-x': 'M11 5L6 9H2v6h4l5 4zM22 9l-6 6M16 9l6 6'
+    'volume-x': 'M11 5L6 9H2v6h4l5 4zM22 9l-6 6M16 9l6 6',
+    pin: 'M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21zM12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z',
+    bed: 'M3 18V6M3 14h18v4M21 14v-3a3 3 0 0 0-3-3h-7v6M7 11.5a1.5 1.5 0 1 0 0-.01',
+    bath: 'M4 12h17v2a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM6 12V6a2 2 0 0 1 4 0M7 19l-1 2M18 19l1 2',
+    edit: 'M4 20h4L19 9l-4-4L4 16zM14 6l4 4',
+    building: 'M4 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16M16 9h3a1 1 0 0 1 1 1v11M2 21h20M8 7h4M8 11h4M8 15h4',
+    key: 'M15 7a4 4 0 1 1-3.9 4.9L4 19v2h3v-2h2v-2h2l1.1-1.1A4 4 0 0 1 15 7zM16 10h.01',
+    wrench: 'M14.7 6.3a4 4 0 0 0 5 5L21 13l-8 8-3-3 8-8-1.3-1.3a4 4 0 0 1-5-5L13 2l-1 1a4 4 0 0 0 2.7 3.3zM3 21l6-6',
+    droplet: 'M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z',
+    fan: 'M12 12m-2 0a2 2 0 1 0 4 0 2 2 0 1 0-4 0M12 10c0-4 1-7 4-7s3 4-4 7M14 12c4 0 7 1 7 4s-4 3-7-4M12 14c0 4-1 7-4 7s-3-4 4-7M10 12c-4 0-7-1-7-4s4-3 7 4',
+    chat: 'M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12zM8 11h.01M12 11h.01M16 11h.01',
+    listing: 'M3 6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zM7 9h5M7 13h3M15 9h2v4h-2z'
   };
   function icon(name, size) {
     const d = P[name] || P.grid;
@@ -183,7 +194,7 @@ window.DashboardKit = window.DashboardKit || {
   function sheet(o) {
     if (last) last.close();
     const root = document.querySelector('.dk-root') || document.body;
-    const el = document.createElement('div'); el.className = 'dk-sheet'; el.setAttribute('role', 'dialog'); el.setAttribute('aria-label', o.title || 'Details');
+    const el = document.createElement('div'); el.className = 'dk-sheet' + ((o.modal || (o.onSubmit && root.dataset && root.dataset.forms === 'modal')) ? ' modal' : ''); el.setAttribute('role', 'dialog'); el.setAttribute('aria-label', o.title || 'Details');
     el.innerHTML = '<form class="dk-sheet-b"><header><div><b>' + esc(o.title || '') + '</b>' + (o.subtitle ? '<p>' + esc(o.subtitle) + '</p>' : '') + '</div><button type="button" class="dk-ghost dk-sheet-x" aria-label="Close">' + I('x', 18) + '</button></header><div class="dk-sheet-c">' + (o.body || '') + '</div>' + (o.footer ? '<footer>' + o.footer + '</footer>' : '') + '</form>';
     root.appendChild(el);
     const prev = document.activeElement;
@@ -384,7 +395,7 @@ window.DashboardKit = window.DashboardKit || {
     svg += '<defs>' + series.map((sr, k) => '<pattern id="' + pid + k + '" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="' + sColor(k, m) + '" fill-opacity=".35"/><rect width="3" height="7" fill="' + sColor(k, m) + '"/></pattern>').join('') + '</defs>';
     const tgt = w.target != null ? (typeof w.target === 'object' ? w.target : { value: w.target }) : null;
     const rr = (bx, by, bw2, bh, round) => {
-      const r = Math.min(round ? 4 : 0, bw2 / 2, bh);
+      const r = Math.min(round ? (w.radius || 4) : 0, bw2 / 2, bh);
       return 'M' + bx + ',' + (by + bh) + ' V' + (by + r) + ' Q' + bx + ',' + by + ' ' + (bx + r) + ',' + by + ' H' + (bx + bw2 - r) + ' Q' + (bx + bw2) + ',' + by + ' ' + (bx + bw2) + ',' + (by + r) + ' V' + (by + bh) + ' Z';
     };
     labels.forEach((_, i) => {
@@ -395,7 +406,7 @@ window.DashboardKit = window.DashboardKit || {
         const by = stacked ? base - h : H - pad.b - h;
         const top = !stacked || k === m - 1;
         let fill = (s.hatch || (w.now === i)) ? 'url(#' + pid + k + ')' : (s.color || sColor(k, m)), op = '';
-        if (m === 1 && w.highlight != null) op = i === w.highlight ? '' : ' fill-opacity=".32"';
+        if (m === 1 && w.highlight != null) { if (w.mute) fill = i === w.highlight ? 'url(#' + pid + k + ')' : w.mute; else op = i === w.highlight ? '' : ' fill-opacity=".32"'; }
         if (w.below != null && m === 1 && v < w.below && w.now !== i) op = ' fill-opacity=".45"';
         svg += '<path class="dk-bar" data-i="' + i + '" data-k="' + k + '" d="' + rr(bx, by, bw, h, top) + '" fill="' + fill + '"' + op + '/>';
         if (stacked) base = by - 2;
@@ -403,7 +414,8 @@ window.DashboardKit = window.DashboardKit || {
     });
     if (tgt) { const ty = H - pad.b - yS(tgt.value); svg += '<line x1="' + pad.l + '" x2="' + (W - pad.r) + '" y1="' + ty + '" y2="' + ty + '" stroke="' + (tgt.color || '#ef4444') + '" stroke-dasharray="4 4" stroke-width="1.3"/>'; }
     if (w.now != null && labels[w.now] != null) { const nv = Math.max(...series.map((sr) => sr.data[w.now] || 0)); svg += '<g class="dk-now"><rect x="' + (x(w.now) - 17) + '" y="' + (H - pad.b - yS(nv) - 24) + '" width="34" height="17" rx="8.5" fill="var(--text)"/><text x="' + x(w.now) + '" y="' + (H - pad.b - yS(nv) - 12) + '" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--panel-solid)">' + esc(w.nowLabel || 'Now') + '</text></g>'; }
-    el.innerHTML = svg + '</svg>' + legend(series) + (tgt && tgt.label ? '<div class="dk-legend sm dk-tgt-l"><span><i class="dash"></i>' + esc(tgt.label) + '</span></div>' : '');
+    const pin = w.pin && w.highlight != null ? '<div class="dk-bar-pin" style="left:' + (x(w.highlight) / W * 100) + '%;top:' + ((H - pad.b - yS(series[0].data[w.highlight] || 0)) / H * 100) + '%"><b><i></i>' + esc(w.pin.text || fmt(series[0].data[w.highlight], w.format)) + '</b>' + (w.pin.sub ? '<span>' + esc(w.pin.sub) + '</span>' : '') + '</div>' : '';
+    el.innerHTML = svg + '</svg>' + pin + legend(series) + (tgt && tgt.label ? '<div class="dk-legend sm dk-tgt-l"><span><i class="dash"></i>' + esc(tgt.label) + '</span></div>' : '');
     el.querySelectorAll('.dk-bar').forEach((b) => {
       b.addEventListener('mousemove', (e) => {
         const i = +b.dataset.i, k = +b.dataset.k;
@@ -635,6 +647,60 @@ window.DashboardKit = window.DashboardKit || {
   }
 })(window.DashboardKit);
 
+/* ---- src/components/homes/homes.js ---- */
+/* Component: homes. Registered as widget type "homes".
+   Property cards with flat building illustrations drawn in code (no image files): status chip, star, price, address,
+   area · type, beds / baths / size and the agent. Clicking a card opens a details sheet; the star toggles.
+   Also exposes DK.art(kind, tone, w, h) so other widgets (list thumbnails, tables) can reuse the same artwork.
+   Fields: items: [{ status, price, per, address, area, kind, art, tone, beds, baths, size, agent, starred, id }], cols, format */
+(function (DK) {
+  'use strict';
+  const { I, esc, fmt, avatar } = DK.util;
+  const W = DK.widgets;
+  const SKY = [['#e9e6f5', '#f4f1f8'], ['#dfe9f1', '#eef3f6'], ['#f6e3e3', '#f8eeec'], ['#f4ead6', '#f8f2e6'], ['#e2efe6', '#eef5f0'], ['#e8eef0', '#f3f5f5']];
+  const tree = (x, y, s) => '<g transform="translate(' + x + ' ' + y + ') scale(' + s + ')"><rect x="-1.5" y="0" width="3" height="14" fill="#7a5a3c"/><circle cx="0" cy="-4" r="9" fill="#8fbf95"/><circle cx="-6" cy="1" r="7" fill="#9fcaa3"/><circle cx="6" cy="1" r="6.5" fill="#86b78c"/></g>';
+  const ground = '<path d="M0 108 Q60 98 120 104 T240 102 V130 H0Z" fill="#dfe8dc"/><rect x="0" y="118" width="240" height="12" fill="#d4dfd0"/>';
+  const grid = (x, y, cols, rows, w, h, gx, gy, c) => { let s = ''; for (let r = 0; r < rows; r++) for (let k = 0; k < cols; k++) s += '<rect x="' + (x + k * (w + gx)) + '" y="' + (y + r * (h + gy)) + '" width="' + w + '" height="' + h + '" rx="1" fill="' + c + '"/>'; return s; };
+  const KINDS = {
+    tower: () => '<rect x="78" y="14" width="70" height="104" fill="#d8e0e6"/><rect x="74" y="10" width="78" height="6" rx="2" fill="#4f6b7c"/>' + grid(86, 22, 3, 9, 13, 7, 7, 3, '#a9c0d0') + '<rect x="104" y="104" width="18" height="14" fill="#3f5f70"/><rect x="146" y="58" width="36" height="60" fill="#efe3cf"/>' + grid(152, 64, 2, 5, 9, 6, 6, 4, '#c9d6de') + tree(48, 104, 1.1) + tree(196, 106, .8),
+    house: () => '<rect x="80" y="62" width="82" height="56" fill="#efe4cf"/><path d="M68 66 L121 22 L174 66Z" fill="#545b80"/><rect x="138" y="30" width="9" height="22" fill="#545b80"/><circle cx="121" cy="48" r="6" fill="#a9c0d0"/>' + grid(90, 74, 2, 2, 8, 6, 2, 2, '#a9c0d0') + grid(136, 74, 2, 2, 8, 6, 2, 2, '#a9c0d0') + '<rect x="112" y="86" width="18" height="32" fill="#b07a4f"/>' + tree(48, 104, 1.1) + tree(196, 106, .8),
+    loft: () => '<rect x="62" y="56" width="120" height="62" fill="#d9e3e3"/><path d="M62 56 l12 -18 v18 l12 -18 v18 l12 -18 v18 l12 -18 v18 l12 -18 v18 l12 -18 v18 l12 -18 v18 l12 -18 v18 l12 -18 v18Z" fill="#3f6b51"/>' + [0, 1, 2, 3].map((i) => '<path d="M' + (78 + i * 26) + ' 110 v-26 a7 7 0 0 1 14 0 v26Z" fill="#b8cbd8"/>').join('') + '<rect x="62" y="108" width="120" height="4" fill="#9fb8a6"/>' + tree(42, 104, 1.1),
+    villa: () => '<rect x="56" y="62" width="130" height="5" rx="2" fill="#2b2f33"/><rect x="62" y="67" width="118" height="46" fill="#eef1f3"/><rect x="70" y="73" width="38" height="28" fill="#b8cbd8"/><rect x="112" y="73" width="34" height="28" fill="#b8cbd8"/><path d="M80 78 l8 16 M124 78 l7 14" stroke="#eef6fa" stroke-width="2"/><rect x="150" y="80" width="20" height="33" fill="#b07a4f"/><rect x="74" y="114" width="96" height="4" rx="2" fill="#9fd3e0"/><path d="M190 118 q-2 -30 4 -50" stroke="#7a5a3c" stroke-width="3" fill="none"/><path d="M194 68 q-14 -4 -22 6 M194 68 q12 -6 22 2 M194 68 q-4 -12 -14 -14 M194 68 q8 -10 18 -8" stroke="#5f9a6a" stroke-width="4" fill="none" stroke-linecap="round"/>',
+    townhouse: () => [0, 1, 2].map((i) => '<rect x="' + (66 + i * 38) + '" y="58" width="36" height="60" fill="' + ['#efe4cf', '#e9dfe6', '#e3e9ee'][i] + '"/><path d="M' + (64 + i * 38) + ' 60 L' + (84 + i * 38) + ' 40 L' + (104 + i * 38) + ' 60Z" fill="' + ['#8a6a55', '#6f6b8f', '#5f7f8f'][i] + '"/>' + grid(72 + i * 38, 68, 2, 2, 8, 7, 8, 6, '#a9c0d0') + '<rect x="' + (79 + i * 38) + '" y="100" width="10" height="18" fill="#6b5440"/>').join('') + tree(46, 104, 1) + tree(196, 104, .9),
+    office: () => '<rect x="70" y="24" width="100" height="94" fill="#dfe6ea"/><rect x="70" y="24" width="100" height="8" fill="#3f6b51"/>' + grid(78, 38, 6, 7, 10, 6, 4, 4, '#9fb7c7') + '<rect x="108" y="102" width="24" height="16" fill="#3f5f70"/>' + tree(46, 104, 1) + tree(196, 106, .8)
+  };
+  const ORDER = ['tower', 'house', 'tower', 'loft', 'villa', 'tower', 'townhouse', 'house', 'office'];
+  DK.art = (kind, tone, w, h) => {
+    const k = KINDS[kind] ? kind : ORDER[Math.abs(+tone || 0) % ORDER.length];
+    const sky = SKY[Math.abs(+tone || 0) % SKY.length];
+    const id = 'ha' + Math.random().toString(36).slice(2, 7);
+    return '<svg class="dk-art" viewBox="0 0 240 130" ' + (w ? 'width="' + w + '" height="' + (h || w) + '" ' : '') + 'preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="' + id + '" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="' + sky[0] + '"/><stop offset="1" stop-color="' + sky[1] + '"/></linearGradient></defs><rect width="240" height="130" fill="url(#' + id + ')"/><circle cx="' + (150 + (tone || 0) * 7 % 40) + '" cy="30" r="13" fill="#fff" opacity=".8"/>' + ground + KINDS[k]() + '</svg>';
+  };
+  const chip = (s) => '<span class="dk-home-st ' + (/sale/i.test(s) ? 'sale' : /sold/i.test(s) ? 'sold' : 'rent') + '">' + esc(s) + '</span>';
+  const price = (it, w) => '<b class="dk-home-p">' + fmt(it.price, w.format || 'currency') + (it.per ? '<small>/' + esc(it.per) + '</small>' : '') + '</b>';
+
+  W.homes = (w, ctx) => {
+    const id = ctx && ctx.reg((el) => {
+      el.addEventListener('click', (e) => {
+        const star = e.target.closest('.dk-home-star');
+        const card = e.target.closest('.dk-home');
+        if (!card) return;
+        const it = w.items[+card.dataset.i];
+        if (star) { e.stopPropagation(); star.classList.toggle('on'); ctx.toast && ctx.toast(star.classList.contains('on') ? 'Starred ' + it.address : 'Removed the star'); return; }
+        if (!DK.sheet) return;
+        DK.sheet({ title: it.address, subtitle: (it.area || '') + (it.id ? ' · ' + it.id : ''),
+          body: '<div class="dk-home-sheet">' + chip(it.status) + '<div class="dk-home-big">' + DK.art(it.art || it.kind, it.tone != null ? it.tone : +card.dataset.i) + '</div><div class="dk-home-row"><div><small>' + (it.per ? 'Rent' : 'Asking price') + '</small>' + price(it, w) + '</div><button type="button" class="dk-btn dk-btn-ghost" data-toast="Reprice ' + esc(it.address) + '">' + I('edit', 14) + ' Reprice</button></div>' +
+            '<div class="dk-home-facts"><span>' + I('home', 15) + esc(it.kind || 'Home') + '</span><span>' + I('bed', 15) + (it.beds || '—') + ' bed</span><span>' + I('bath', 15) + (it.baths || '—') + ' bath</span><span>' + I('expand', 15) + fmt(it.size || 0, 'number') + ' ft²</span></div>' +
+            (it.agent ? '<div class="dk-home-agent">' + avatar(it.agent, 36) + '<div><b>' + esc(it.agent) + '</b><span>Listing agent</span></div><button type="button" class="dk-btn" data-toast="Viewing booked for ' + esc(it.address) + '">' + I('calendar', 14) + ' Book viewing</button></div>' : '') + '</div>' });
+      });
+    });
+    return { html: '<div class="dk-homes" style="--cols:' + (w.cols || 3) + '"' + (id ? ' data-draw="' + id + '"' : '') + '>' + (w.items || []).map((it, i) =>
+      '<article class="dk-home" data-i="' + i + '" tabindex="0"><div class="dk-home-art">' + DK.art(it.art || it.kind, it.tone != null ? it.tone : i) + chip(it.status) + '<button type="button" class="dk-home-star' + (it.starred ? ' on' : '') + '" aria-label="Star">' + I('star', 15) + '</button></div>' +
+      '<div class="dk-home-b">' + price(it, w) + '<b class="dk-home-a">' + esc(it.address) + '</b><span class="dk-home-l">' + I('pin', 13) + esc([it.area, it.kind].filter(Boolean).join(' · ')) + '</span>' +
+      '<div class="dk-home-f"><span>' + I('bed', 15) + (it.beds || '—') + '</span><span>' + I('bath', 15) + (it.baths || '—') + '</span><span>' + I('expand', 14) + fmt(it.size || 0, 'number') + ' ft²</span>' + (it.agent ? avatar(it.agent, 28) : '') + '</div></div></article>').join('') + '</div>' };
+  };
+})(window.DashboardKit);
+
 /* ---- src/components/iso/iso.js ---- */
 /* Component: iso. Registered as widget type "iso". */
 (function (DK) {
@@ -660,8 +726,8 @@ window.DashboardKit = window.DashboardKit || {
       col.cards.map((c) => kcard(c, w)).join('') + '</div><button class="dk-kadd">' + I('plus', 14) + ' Add</button></div>').join('') + '</div>' };
   };
   function kcard(c, w) {
-    return '<div class="dk-kcard" draggable="true" data-v="' + (c.value || 0) + '" data-t="' + esc(c.title) + '">' + (c.tags ? '<div class="dk-ktags">' + c.tags.map((t) => badge(t)).join('') + '</div>' : '') + '<b>' + esc(c.title) + '</b>' + (c.subtitle ? '<span>' + esc(c.subtitle) + '</span>' : '') +
-      '<div class="dk-kcard-f">' + (c.value != null ? '<strong>' + fmt(c.value, w.format || 'currency') + '</strong>' : '<span></span>') + '<span class="dk-kmeta">' + (c.due ? I('clock', 13) + esc(c.due) : '') + (c.owner ? avatar(c.owner, 24) : '') + '</span></div></div>';
+    return '<div class="dk-kcard" draggable="true" data-v="' + (c.value || 0) + '" data-t="' + esc(c.title) + '">' + (c.id || c.priority ? '<div class="dk-kcard-h">' + (c.icon ? '<span class="dk-kic">' + I(c.icon, 15) + '</span>' : '') + '<small>' + esc(c.id || '') + '</small>' + (c.priority ? '<em class="dk-kpri ' + esc(String(c.priority).toLowerCase()) + '">' + esc(c.priority) + '</em>' : '') + '</div>' : '') + (c.tags ? '<div class="dk-ktags">' + c.tags.map((t) => badge(t)).join('') + '</div>' : '') + '<b>' + esc(c.title) + '</b>' + (c.subtitle ? '<span>' + esc(c.subtitle) + '</span>' : '') +
+      '<div class="dk-kcard-f">' + (c.value != null ? '<strong>' + fmt(c.value, w.format || 'currency') + '</strong>' : '<span></span>') + '<span class="dk-kmeta">' + (c.due ? I('clock', 13) + esc(c.due) : '') + (c.owner ? avatar(c.owner, 24) : '') + '</span></div>' + (c.person ? '<div class="dk-kcard-p">' + avatar(c.person, 28) + '<b>' + esc(c.person) + '</b><small>' + esc(c.when || '') + '</small>' + (c.button ? '<button type="button" class="dk-kbtn' + (/done/i.test(c.button) ? ' inv' : '') + '" data-toast="' + esc(c.button + ' · ' + c.title) + '">' + esc(c.button) + '</button>' : '') + '</div>' : '') + '</div>';
   }
   function setupKanban(el, w, ctx) {
     const sums = () => el.querySelectorAll('.dk-kcol').forEach((col) => {
@@ -778,7 +844,7 @@ window.DashboardKit = window.DashboardKit || {
   const W = DK.widgets;
 
   const item = (w, it, i) => '<li class="' + (it.unread ? 'unread' : '') + '">' + (w.ranked ? '<span class="dk-rank">' + (i + 1) + '</span>' : '') +
-    (it.icon ? '<span class="dk-ichip sm t' + hashTone(it.icon) + '">' + I(it.icon, 16) + '</span>' : it.avatar !== false ? avatar(it.avatar || it.title, w.variant === 'compact' ? 28 : 36) : '') +
+    (it.art ? '<span class="dk-li-art">' + (DK.art ? DK.art(it.art, it.tone != null ? it.tone : i) : '') + '</span>' : it.icon ? '<span class="dk-ichip sm t' + hashTone(it.icon) + '">' + I(it.icon, 16) + '</span>' : it.avatar !== false ? avatar(it.avatar || it.title, w.variant === 'compact' ? 28 : 36) : '') +
     '<div class="dk-li-m"><b>' + esc(it.title) + (it.tag ? '<em class="dk-li-tag">' + esc(it.tag) + '</em>' : '') + '</b>' + (it.pct != null ? '<span class="dk-li-bar"><i style="width:' + Math.min(100, it.pct) + '%;background:' + (it.color || DK.util.sColor(i, 8)) + '"></i></span>' : '') + (it.subtitle ? '<span>' + esc(it.subtitle) + '</span>' : '') + '</div>' +
     '<div class="dk-li-r">' + (it.value != null ? '<b>' + fmt(it.value, it.format || w.format) + '</b>' : '') + (it.badge ? badge(it.badge, w.badges) : '') + (it.meta ? '<small>' + esc(it.meta) + '</small>' : '') + '</div></li>';
 
@@ -798,6 +864,58 @@ window.DashboardKit = window.DashboardKit || {
       live = ' data-draw="' + id + '" aria-live="polite"';
     }
     return { html: (live ? '<span class="dk-live-dot">Live</span>' : '') + '<ul class="dk-list ' + esc(w.variant || '') + '"' + live + '>' + (w.items || []).map((it, i) => item(w, it, i)).join('') + '</ul>' };
+  };
+})(window.DashboardKit);
+
+/* ---- src/components/monthgrid/monthgrid.js ---- */
+/* Component: monthgrid. Registered as widget type "monthgrid".
+   Big month calendar: each day cell shows up to 3 event chips (time + title, coloured by kind) and "+N more";
+   kind filter tabs, previous / next / Today buttons, today ringed, double-click a day to add an event.
+   Fields: month ("2026-12"), today ("2026-12-06"), events: [{ date, time, title, kind, done }], kinds: { Kind: colour }, filters (bool), note */
+(function (DK) {
+  'use strict';
+  const { I, esc } = DK.util;
+  const W = DK.widgets;
+  const pad = (n) => String(n).padStart(2, '0');
+
+  W.monthgrid = (w, ctx) => {
+    const kinds = w.kinds || {};
+    const id = ctx.reg((el) => {
+      let [Y, M] = (w.month || (w.today || '2026-12-01').slice(0, 7)).split('-').map(Number);
+      let filter = 'All';
+      const evs = (w.events || []).slice();
+      const draw = () => {
+        const first = new Date(Y, M - 1, 1), startDow = (first.getDay() + 6) % 7, days = new Date(Y, M, 0).getDate();
+        const name = first.toLocaleString(DK.util.locale(), { month: 'short', year: 'numeric' });
+        const inMonth = evs.filter((e) => e.date.startsWith(Y + '-' + pad(M)));
+        let cells = '';
+        const total = Math.ceil((startDow + days) / 7) * 7;
+        for (let k = 0; k < total; k++) {
+          const d = new Date(Y, M - 1, 1 - startDow + k);
+          const key = d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate());
+          const list = evs.filter((e) => e.date === key && (filter === 'All' || e.kind === filter));
+          const out = d.getMonth() !== M - 1;
+          cells += '<div class="dk-mg-d' + (out ? ' out' : '') + (key === w.today ? ' today' : '') + (key < (w.today || '') ? ' past' : '') + '" data-date="' + key + '"><span class="dk-mg-n">' + d.getDate() + '</span>' +
+            list.slice(0, 3).map((e) => '<span class="dk-mg-e' + (e.strong ? ' strong' : '') + '" style="--k:' + esc(kinds[e.kind] || 'var(--accent)') + '" title="' + esc((e.time || '') + ' ' + e.title) + '">' + esc((e.time ? e.time + ' ' : '') + e.title) + '</span>').join('') +
+            (list.length > 3 ? '<small>+' + (list.length - 3) + ' more</small>' : '') + '</div>';
+        }
+        el.innerHTML = '<div class="dk-mg-h"><div><b>' + esc(name) + '</b><span>' + inMonth.length + ' events this month</span></div><div class="dk-mg-nav"><button type="button" class="dk-mg-b" data-m="-1" aria-label="Previous month">' + I('up', 16) + '</button><button type="button" class="dk-mg-t">Today</button><button type="button" class="dk-mg-b nx" data-m="1" aria-label="Next month">' + I('up', 16) + '</button></div></div>' +
+          (w.filters !== false ? '<div class="dk-seg dk-mg-f">' + ['All'].concat(Object.keys(kinds)).map((k) => '<button type="button" class="' + (k === filter ? 'on' : '') + '" data-k="' + esc(k) + '">' + esc(k === 'All' ? k : k + 's') + '</button>').join('') + '</div>' : '') +
+          '<div class="dk-mg">' + ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'].map((d) => '<span class="dk-mg-w">' + d + '</span>').join('') + cells + '</div>';
+      };
+      draw();
+      el.addEventListener('click', (e) => {
+        const b = e.target.closest('[data-m]'); if (b) { M += +b.dataset.m; if (M < 1) { M = 12; Y--; } if (M > 12) { M = 1; Y++; } draw(); return; }
+        if (e.target.closest('.dk-mg-t')) { [Y, M] = (w.today || '2026-12-01').split('-').map(Number); draw(); return; }
+        const f = e.target.closest('[data-k]'); if (f) { filter = f.dataset.k; draw(); }
+      });
+      el.addEventListener('dblclick', (e) => {
+        const d = e.target.closest('.dk-mg-d'); if (!d || !DK.sheet) return;
+        DK.sheet({ title: 'New event', subtitle: d.dataset.date, body: DK.util.fields ? DK.util.fields([{ name: 'title', label: 'Title', required: true }, { name: 'time', label: 'Time', value: '10:00 AM' }, { name: 'kind', label: 'Kind', type: 'select', options: Object.keys(kinds) }]) : '', submit: 'Add event',
+          onSubmit: (v) => { evs.push({ date: d.dataset.date, time: v.time, title: v.title, kind: v.kind }); draw(); ctx.toast('Added “' + v.title + '”'); } });
+      });
+    });
+    return { html: '<div class="dk-mgw" data-draw="' + id + '"></div>' };
   };
 })(window.DashboardKit);
 
@@ -1418,7 +1536,7 @@ window.DashboardKit = window.DashboardKit || {
     const layout = Object.assign({ nav: 'sidebar' }, content.layout || {});
     root.classList.add('dk-root'); root.innerHTML = '';
     DK.applyTheme(root, content.theme);
-    root.dataset.nav = layout.nav;
+    root.dataset.nav = layout.nav; if (features.formStyle) root.dataset.forms = features.formStyle;
     if (content.theme && content.theme.skin) root.dataset.skin = content.theme.skin;
     const pages = content.pages || [];
     const reg = {}; let regN = 0;
@@ -1457,7 +1575,7 @@ window.DashboardKit = window.DashboardKit || {
       (features.dateRange ? '<div class="dk-seg" role="tablist">' + features.dateRange.map((d, i) => '<button class="' + (i === (features.dateRangeDefault || 0) ? 'on' : '') + '">' + esc(d) + '</button>').join('') + '</div>' : '') +
       (features.commandPalette || features.search ? '<button class="dk-search">' + I('search', 16) + '<span>' + esc(features.searchPlaceholder || 'Search') + '</span>' + (features.commandPalette ? '<kbd>⌘K</kbd>' : '') + '</button>' : '') +
       (features.sound !== false ? '<button class="dk-icon-btn dk-sound" aria-label="Mute click sounds" aria-pressed="false">' + I('volume', 18) + '</button>' : '') +
-      '<button class="dk-icon-btn dk-bell" aria-label="Notifications">' + I('bell', 18) + ((content.notifications || []).length ? '<i class="dk-dot-n"></i>' : '') + '</button>' +
+      (features.messages ? '<button class="dk-icon-btn dk-msgs" aria-label="Messages">' + I('chat', 18) + (features.messages.some((m) => m.unread) ? '<i class="dk-dot-n"></i>' : '') + '</button>' : '') + '<button class="dk-icon-btn dk-bell" aria-label="Notifications">' + I('bell', 18) + ((content.notifications || []).length ? '<i class="dk-dot-n"></i>' : '') + '</button>' +
       '<div class="dk-head-user">' + avatar(user.name, 36) + '<div><b>' + esc(user.name) + '</b><span>' + esc(user.role || '') + '</span></div></div>' +
       '</div></header><div class="dk-page-actions"></div><div class="dk-pages"></div></main>';
     root.appendChild(shell);
@@ -1471,6 +1589,16 @@ window.DashboardKit = window.DashboardKit || {
     shell.querySelector('.dk-bell').addEventListener('click', (e) => { e.stopPropagation(); notif.classList.toggle('on'); });
     document.addEventListener('click', (e) => { if (!notif.contains(e.target)) notif.classList.remove('on'); });
 
+    // messages popover (features.messages: [{ from, text, time, unread }])
+    if (features.messages) {
+      const mp = document.createElement('div'); mp.className = 'dk-pop dk-pop-m';
+      const un = features.messages.filter((m) => m.unread).length;
+      mp.innerHTML = '<b>Messages' + (un ? '<small>' + un + ' unread</small>' : '') + '</b>' + features.messages.map((m) => '<div class="dk-pop-i' + (m.unread ? ' unread' : '') + '" data-toast="Opened the chat with ' + esc(m.from) + '">' + avatar(m.from, 30) + '<div><b>' + esc(m.from) + '</b><span>' + esc(m.text) + '</span></div><small>' + esc(m.time || '') + (m.unread ? '<em>' + m.unread + '</em>' : '') + '</small></div>').join('');
+      const mb = shell.querySelector('.dk-msgs'); mb.after(mp);
+      mb.addEventListener('click', (e) => { e.stopPropagation(); notif.classList.remove('on'); mp.classList.toggle('on'); });
+      document.addEventListener('click', (e) => { if (!mp.contains(e.target)) mp.classList.remove('on'); });
+    }
+
     // pages
     const pagesEl = shell.querySelector('.dk-pages'); const built = {};
     function buildPage(p) {
@@ -1480,7 +1608,7 @@ window.DashboardKit = window.DashboardKit || {
         if (!fn) return '<section class="dk-card" style="grid-column:span ' + (w.span || 4) + '"><p class="dk-empty">Unknown widget type: ' + esc(w.type) + '</p></section>';
         const r = fn(w, ctx);
         const head = w.title && !r.bare ? '<header class="dk-card-h"><div><h3>' + esc(w.title) + '</h3>' + (w.subtitle ? '<p>' + esc(w.subtitle) + '</p>' : '') + '</div><div class="dk-card-x">' + (w.tabs ? '<div class="dk-seg sm">' + w.tabs.map((t, i) => '<button class="' + (i ? '' : 'on') + '">' + esc(t) + '</button>').join('') + '</div>' : '') + (w.action ? '<button class="dk-link" data-toast="' + esc(w.action) + '">' + esc(w.action) + '</button>' : '<button class="dk-ghost" aria-label="More">' + I('more', 16) + '</button>') + '</div></header>' : '';
-        const cls = 'dk-card dk-w-' + w.type + (w.accent ? ' dk-accent' : '') + (w.variant ? ' v-' + esc(w.variant) : '');
+        const cls = 'dk-card dk-w-' + w.type + (w.accent ? ' dk-accent' : '') + (w.variant ? ' v-' + esc(w.variant) : '') + (w.tilt ? ' dk-tilt ' + (w.tilt < 0 ? 'l' : 'r') : '') + (w.plain ? ' dk-plain' : '');
         const rs = (w.rowSpan ? ';grid-row:span ' + w.rowSpan : '') + (w.color ? ';--accent:' + esc(w.color) + ';--hero-bg:linear-gradient(135deg,' + esc(w.color) + ',color-mix(in srgb,' + esc(w.color) + ' 70%,#000))' : '');
         return '<section class="' + cls + '" style="--span:' + (w.span || 4) + rs + '">' + head + '<div class="dk-card-b">' + r.html + '</div></section>';
       }).join('') + '</div>';

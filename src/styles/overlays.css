@@ -63,9 +63,9 @@
 .dk-sheet-b > header b { font-size: 17px; } .dk-sheet-b > header p { margin: 2px 0 0; color: var(--muted); font-size: 12.5px; }
 .dk-sheet-c, .dk-cz-body { padding: 16px 18px; overflow-y: auto; flex: 1; display: flex; flex-direction: column; gap: 12px; }
 .dk-sheet-b > footer { display: flex; justify-content: flex-end; gap: 8px; padding: 12px 18px; border-top: 1px solid var(--line); }
-.dk-field { display: flex; flex-direction: column; gap: 6px; font-size: 12.5px; color: var(--muted); }
-.dk-field input, .dk-field select, .dk-field textarea { font: inherit; font-size: 14px; color: var(--text); background: var(--chip); border: 1px solid var(--line); border-radius: 10px; padding: 9px 11px; }
-.dk-field input:focus, .dk-field select:focus, .dk-field textarea:focus { outline: 2px solid var(--accent); outline-offset: 0; }
+.dk-sheet .dk-field { display: flex; flex-direction: column; justify-content: flex-start; padding: 0; border: 0; gap: 6px; font-size: 12.5px; color: var(--muted); }
+.dk-sheet .dk-field input, .dk-sheet .dk-field select, .dk-sheet .dk-field textarea { font: inherit; font-size: 14px; color: var(--text); background: var(--chip); border: 1px solid var(--line); border-radius: 10px; padding: 9px 11px; }
+.dk-sheet .dk-field input:focus, .dk-sheet .dk-field select:focus, .dk-sheet .dk-field textarea:focus { outline: 2px solid var(--accent); outline-offset: 0; }
 .dk-dl { display: grid; grid-template-columns: 120px 1fr; gap: 10px 12px; margin: 0; font-size: 13.5px; } .dk-dl dt { color: var(--muted); } .dk-dl dd { margin: 0; }
 
 /* customizer */
@@ -125,3 +125,16 @@
 .dk-root[data-nav="rail"] .dk-nav-end, .dk-root[data-nav="dock"] .dk-nav-end { align-items: center; }
 .dk-sheet .dk-field { align-items: stretch; text-align: left; width: 100%; }
 .dk-sheet .dk-field input, .dk-sheet .dk-field select, .dk-sheet .dk-field textarea { width: 100%; box-sizing: border-box; }
+/* messages popover + tilted / plain cards */
+.dk-pop-m { width: 340px; right: 50px; } .dk-pop > b small { float: right; font-weight: 400; font-size: 12px; color: var(--muted); }
+.dk-pop-m .dk-pop-i { cursor: pointer; align-items: center; } .dk-pop-m .dk-pop-i > div { flex: 1; min-width: 0; } .dk-pop-m .dk-pop-i span { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.dk-pop-m .dk-pop-i > small { font-size: 11px; color: var(--muted); display: grid; justify-items: end; gap: 4px; } .dk-pop-m .dk-pop-i em { font-style: normal; background: var(--accent); color: #fff; border-radius: 999px; min-width: 18px; height: 18px; display: grid; place-items: center; font-size: 11px; }
+.dk-card.dk-tilt { transition: rotate .35s cubic-bezier(.2, .8, .2, 1); } .dk-card.dk-tilt.l { rotate: -1.2deg; } .dk-card.dk-tilt.r { rotate: 1.1deg; }
+.dk-card.dk-tilt:hover, .dk-root[data-tilt="off"] .dk-card.dk-tilt, .dk-root[data-motion="off"] .dk-card.dk-tilt { rotate: 0deg; }
+.dk-card.dk-plain { background: transparent !important; border: 0 !important; box-shadow: none !important; padding: 0 !important; backdrop-filter: none !important; }
+/* centred modal variant of the sheet (features.formStyle: "modal") */
+.dk-sheet.modal .dk-sheet-b { top: 50%; left: 50%; right: auto; bottom: auto; width: min(560px, calc(100vw - 24px)); max-height: min(640px, calc(100vh - 40px)); transform: translate(-50%, -46%) scale(.97); opacity: 0; transition: transform .25s, opacity .2s; border-radius: 26px; }
+.dk-sheet.modal.on .dk-sheet-b { transform: translate(-50%, -50%); opacity: 1; }
+.dk-sheet.modal .dk-sheet-c { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 14px; } .dk-sheet.modal .dk-sheet-c > :not(.dk-field) { grid-column: 1 / -1; }
+.dk-sheet.modal .dk-sheet-b > header, .dk-sheet.modal .dk-sheet-b > footer { border: 0; }
+@media (max-width: 560px) { .dk-sheet.modal .dk-sheet-c { grid-template-columns: 1fr; } }

@@ -1,0 +1,25 @@
+/* homes: property cards with code-drawn building art */
+.dk-homes { display: grid; grid-template-columns: repeat(var(--cols, 3), minmax(0, 1fr)); gap: var(--gap, 16px); }
+@media (max-width: 1100px) { .dk-homes { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 640px) { .dk-homes { grid-template-columns: 1fr; } }
+.dk-home { background: var(--panel-solid, var(--panel)); border: 1px solid var(--panel-border, var(--line)); border-radius: calc(var(--radius, 20px) + 2px); padding: 10px; cursor: pointer; transition: transform .25s, box-shadow .25s; }
+.dk-home:hover { transform: translateY(-3px); box-shadow: 0 14px 30px rgba(0, 0, 0, .08); }
+.dk-home-art { position: relative; border-radius: var(--radius, 20px); overflow: hidden; aspect-ratio: 3 / 2; }
+.dk-home-art .dk-art, .dk-home-big .dk-art { width: 100%; height: 100%; display: block; }
+.dk-home-st { position: absolute; left: 10px; top: 10px; font-size: 12px; font-weight: 500; padding: 4px 9px; border-radius: 999px; background: rgba(255, 255, 255, .85); color: var(--muted); }
+.dk-home-st.sale { background: #e3f0e6; color: #2f6b45; } .dk-home-st.sold { background: #ececec; color: #555; } .dk-home-st.rent { background: rgba(255, 255, 255, .85); color: #6b6680; }
+.dk-home-star { position: absolute; right: 10px; top: 10px; width: 30px; height: 30px; border-radius: 50%; border: 0; background: rgba(255, 255, 255, .9); color: #555; display: grid; place-items: center; cursor: pointer; }
+.dk-home-star.on { color: #e0a420; } .dk-home-star.on svg { fill: #e0a420; }
+.dk-home-b { padding: 12px 8px 4px; display: grid; gap: 2px; }
+.dk-home-p { font-size: 22px; font-weight: 700; letter-spacing: -.02em; } .dk-home-p small { font-size: 13px; font-weight: 400; color: var(--muted); }
+.dk-home-a { font-size: 16px; font-weight: 600; } .dk-home-l { font-size: 13px; color: var(--muted); display: flex; align-items: center; gap: 5px; }
+.dk-home-f { display: flex; align-items: center; gap: 14px; margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); }
+.dk-home-f span { display: inline-flex; align-items: center; gap: 5px; } .dk-home-f .dk-av { margin-left: auto; }
+.dk-home-sheet { display: grid; gap: 14px; } .dk-home-sheet .dk-home-st { position: static; justify-self: start; }
+.dk-home-big { border-radius: 18px; overflow: hidden; aspect-ratio: 16 / 9; }
+.dk-home-row { display: flex; align-items: end; justify-content: space-between; } .dk-home-row small { display: block; color: var(--muted); font-size: 12px; }
+.dk-home-facts { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; } .dk-home-facts span { display: flex; align-items: center; gap: 8px; padding: 10px 12px; border-radius: 12px; background: var(--tile, rgba(0,0,0,.04)); font-size: 13px; }
+.dk-home-agent { display: flex; align-items: center; gap: 10px; } .dk-home-agent div { display: grid; flex: 1; } .dk-home-agent span { color: var(--muted); font-size: 12px; }
+/* list thumbnails using the same art */
+.dk-li-art { width: 64px; height: 64px; border-radius: 14px; overflow: hidden; flex: none; } .dk-li-art .dk-art { width: 100%; height: 100%; display: block; }
+.dk-list.compact .dk-li-art { width: 42px; height: 42px; border-radius: 10px; }

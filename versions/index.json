@@ -177,10 +177,10 @@
   },
   {
     "id": "dashboard-v62",
-    "name": "Workbench",
-    "category": "Field service / repairs",
-    "style": "Clean light with amber accent, comparison KPIs",
-    "bestFor": "Service businesses: repair shops, maintenance teams, equipment rental, anything with jobs plus sales.",
+    "name": "Haven",
+    "category": "Real estate / property management",
+    "style": "Greige framed app, white pill icon rail, green accent, hatched highlight bars, slightly tilted cards, code-drawn house art",
+    "bestFor": "Property managers and agencies: listings, portfolio, clients, viewings and a maintenance board.",
     "source": {
       "name": "Dashboard v62",
       "url": "https://codexrui.com/components/dashboard-v62"

@@ -11,8 +11,8 @@
       col.cards.map((c) => kcard(c, w)).join('') + '</div><button class="dk-kadd">' + I('plus', 14) + ' Add</button></div>').join('') + '</div>' };
   };
   function kcard(c, w) {
-    return '<div class="dk-kcard" draggable="true" data-v="' + (c.value || 0) + '" data-t="' + esc(c.title) + '">' + (c.tags ? '<div class="dk-ktags">' + c.tags.map((t) => badge(t)).join('') + '</div>' : '') + '<b>' + esc(c.title) + '</b>' + (c.subtitle ? '<span>' + esc(c.subtitle) + '</span>' : '') +
-      '<div class="dk-kcard-f">' + (c.value != null ? '<strong>' + fmt(c.value, w.format || 'currency') + '</strong>' : '<span></span>') + '<span class="dk-kmeta">' + (c.due ? I('clock', 13) + esc(c.due) : '') + (c.owner ? avatar(c.owner, 24) : '') + '</span></div></div>';
+    return '<div class="dk-kcard" draggable="true" data-v="' + (c.value || 0) + '" data-t="' + esc(c.title) + '">' + (c.id || c.priority ? '<div class="dk-kcard-h">' + (c.icon ? '<span class="dk-kic">' + I(c.icon, 15) + '</span>' : '') + '<small>' + esc(c.id || '') + '</small>' + (c.priority ? '<em class="dk-kpri ' + esc(String(c.priority).toLowerCase()) + '">' + esc(c.priority) + '</em>' : '') + '</div>' : '') + (c.tags ? '<div class="dk-ktags">' + c.tags.map((t) => badge(t)).join('') + '</div>' : '') + '<b>' + esc(c.title) + '</b>' + (c.subtitle ? '<span>' + esc(c.subtitle) + '</span>' : '') +
+      '<div class="dk-kcard-f">' + (c.value != null ? '<strong>' + fmt(c.value, w.format || 'currency') + '</strong>' : '<span></span>') + '<span class="dk-kmeta">' + (c.due ? I('clock', 13) + esc(c.due) : '') + (c.owner ? avatar(c.owner, 24) : '') + '</span></div>' + (c.person ? '<div class="dk-kcard-p">' + avatar(c.person, 28) + '<b>' + esc(c.person) + '</b><small>' + esc(c.when || '') + '</small>' + (c.button ? '<button type="button" class="dk-kbtn' + (/done/i.test(c.button) ? ' inv' : '') + '" data-toast="' + esc(c.button + ' · ' + c.title) + '">' + esc(c.button) + '</button>' : '') + '</div>' : '') + '</div>';
   }
   function setupKanban(el, w, ctx) {
     const sums = () => el.querySelectorAll('.dk-kcol').forEach((col) => {

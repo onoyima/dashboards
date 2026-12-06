@@ -1,6 +1,6 @@
 # Dashboard Kit
 
-53 ready-made frontend dashboard **versions**, built from 33 reusable components and 11 themes. Every version is driven by a CMS-style `content.json`, so you pick a version per project and tell your coding agent to use it.
+53 ready-made frontend dashboard **versions**, built from 35 reusable components and 11 themes. Every version is driven by a CMS-style `content.json`, so you pick a version per project and tell your coding agent to use it.
 
 The layouts are original recreations inspired by the dashboard catalogue at codexrui.com/components (one version per dashboard listed there as of December 2026). All code, copy and sample data are original; no assets were copied. Every version is branded **TechDSolution** (logo files in `assets/brand/`) with **Clinton Boniface** as the signed-in demo user.
 
@@ -47,7 +47,7 @@ dashboard-kit/
 │   ├── components/               one folder per reusable widget
 │   │   ├── kpi/                  kpi.js · kpi.css · README.md
 │   │   ├── kanban/               kanban.js · kanban.css · README.md
-│   │   └── …                     33 in total (see docs/COMPONENTS.md)
+│   │   └── …                     35 in total (see docs/COMPONENTS.md)
 │   └── styles/
 │       ├── tokens.css            all design tokens (CSS variables)
 │       ├── base.css · layout.css · ui.css · charts.css · overlays.css · responsive.css
@@ -143,7 +143,7 @@ Each version id matches the dashboard name on the inspiration site, so "Glassy D
 | [`glassy-analytics-dashboard`](versions/glassy-analytics-dashboard/) | Arcade Analytics | Neon dark, banner tiles, release gallery | Content and channel analytics: game studios, streamers, creators, media catalogs. |
 | [`dashboard-v55`](versions/dashboard-v55/) | Atlas | Light, chart-dense, top tab navigation | Reporting-heavy apps with many charts: exec dashboards, analytics portals, KPI reviews. |
 
-### Teams, agencies & operations (14)
+### Teams, agencies & operations (13)
 
 | Version | Name | Look | Best for |
 |---|---|---|---|
@@ -151,7 +151,6 @@ Each version id matches the dashboard name on the inspiration site, so "Glassy D
 | [`glassy-dashboard-v30`](versions/glassy-dashboard-v30/) | Halo Admin | Glass, sidebar with groups, 12 screens | Business admins that blend store and sales: orders, products, deals, inbox, invoices. |
 | [`glassy-dashboard-v5`](versions/glassy-dashboard-v5/) | Pane | Classic light glass, sidebar, profile + projects + calendar + inbox | Simple personal admin pages, freelancer portals, team member home screens. |
 | [`dashboard-v63`](versions/dashboard-v63/) | Studio | Warm amber liquid glass, grouped caramel sidebar, hero with progress ring, odometer numbers, timer | Studios and agencies: projects, clients, invoices, time tracking and team in one workspace. |
-| [`dashboard-v62`](versions/dashboard-v62/) | Workbench | Clean light with amber accent, comparison KPIs | Service businesses: repair shops, maintenance teams, equipment rental, anything with jobs plus sales. |
 | [`dashboard-v60`](versions/dashboard-v60/) | Nimbus | Glass panels, icon dock, rolling counters, ⌘K | Big multi-module apps (16+ screens) such as ERPs, internal tools or all-in-one SaaS. |
 | [`dashboard-v22`](versions/dashboard-v22/) | Crew | Clean light, coral accent, team-first | Team and HR spaces: members, hours, stats, training videos, notifications. |
 | [`3d-dashboard`](versions/3d-dashboard/) | Isometric Office | CSS isometric office scene + dashboard panels | Gamified or showcase dashboards: virtual offices, team presence, demo-day wow factor. |
@@ -162,11 +161,12 @@ Each version id matches the dashboard name on the inspiration site, so "Glassy D
 | [`dashboard-v10`](versions/dashboard-v10/) | Gateway | Glass light, opens on a sign-in screen | Any admin that needs a matching login screen out of the box; client portals. |
 | [`dashboard-v3`](versions/dashboard-v3/) | Homebase | Clean light with pink accent | Simple personal dashboards: projects, details, calendar, inbox. |
 
-### Health, learning & lifestyle (5)
+### Health, learning & lifestyle (6)
 
 | Version | Name | Look | Best for |
 |---|---|---|---|
 | [`glassy-dashboard`](versions/glassy-dashboard/) | Neon Study | Dark neon glass, schedule + assignments | Student portals and course platforms: schedules, assignments, upgrade prompts. |
+| [`dashboard-v62`](versions/dashboard-v62/) | Haven | Greige framed app, white pill icon rail, green accent, hatched highlight bars, slightly tilted cards, code-drawn house art | Property managers and agencies: listings, portfolio, clients, viewings and a maintenance board. |
 | [`dashboard-v17`](versions/dashboard-v17/) | Sunrise | Soft warm, greeting hero, day planning | Personal productivity apps: greeting, focus timer, daily plan, habits. |
 | [`dashboard-v15`](versions/dashboard-v15/) | Lingo | Clay pastel, playful, streaks and friends | Learning apps: courses, homework, performance chart, friends leaderboard, streaks. |
 | [`dashboard-v8`](versions/dashboard-v8/) | Pulse Health | Soft warm, rose accent, habit grid | Health trackers: activity, steps, sleep, habits; wellness and care apps. |

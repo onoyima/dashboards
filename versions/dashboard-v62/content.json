@@ -5,40 +5,45 @@
   "currency": "USD",
   "notifications": [
     {
-      "title": "New deal assigned to you",
-      "time": "2 min ago",
+      "title": "Sold: 123 Maple Avenue · closed at $1,000,000",
+      "time": "4h ago",
       "from": "Priya Raman"
     },
     {
-      "title": "Invoice INV-2043 is overdue",
-      "time": "1 h ago",
-      "from": "Billing"
+      "title": "Urgent request MR-141 · no heat in bathroom",
+      "time": "5h ago",
+      "from": "Maintenance"
     },
     {
-      "title": "Noah Fischer mentioned you",
-      "time": "3 h ago",
-      "from": "Noah Fischer"
+      "title": "Booking confirmed · 987 Villa Street",
+      "time": "1d ago",
+      "from": "Maya Okafor"
     }
   ],
-  "brand": {
-    "name": "TechDSolution",
-    "logo": "../../assets/brand/techdsolution-logo.png",
-    "logoDark": "../../assets/brand/techdsolution-logo-dark.png",
-    "logoMark": "../../assets/brand/techdsolution-mark.png",
-    "logoMarkDark": "../../assets/brand/techdsolution-mark-dark.png",
-    "favicon": "../../assets/brand/techdsolution-icon.png"
-  },
   "user": {
     "name": "Clinton Boniface",
-    "role": "Operations"
+    "role": "Portfolio manager"
   },
   "theme": {
-    "preset": "clean",
-    "accent": "#e67700",
-    "accent2": "#f59f00"
+    "preset": "soft",
+    "skin": "haven",
+    "accent": "#3e6b50",
+    "accent2": "#9cc8a2",
+    "radius": 26
   },
   "layout": {
-    "nav": "sidebar"
+    "nav": "rail",
+    "railTools": true,
+    "navFooter": [
+      {
+        "label": "Help center",
+        "icon": "help"
+      },
+      {
+        "label": "Sign out",
+        "icon": "logout"
+      }
+    ]
   },
   "features": {
     "commandPalette": true,
@@ -54,60 +59,101 @@
     "live": true,
     "sound": true,
     "undo": true,
+    "searchPlaceholder": "Search Anything...",
+    "formStyle": "modal",
     "intro": {
-      "subtitle": "Property & maintenance"
-    }
+      "subtitle": "Property management"
+    },
+    "palettes": [
+      {
+        "name": "Green",
+        "accent": "#3e6b50",
+        "accent2": "#9cc8a2"
+      },
+      {
+        "name": "Teal",
+        "accent": "#2f6378",
+        "accent2": "#9cc3d2"
+      },
+      {
+        "name": "Clay",
+        "accent": "#a85d3a",
+        "accent2": "#e2b49a"
+      },
+      {
+        "name": "Plum",
+        "accent": "#5e4a8a",
+        "accent2": "#c0b3e0"
+      },
+      {
+        "name": "Graphite",
+        "accent": "#2b2b2b",
+        "accent2": "#a9a9a9"
+      }
+    ],
+    "messages": [
+      {
+        "from": "Olivia Reyes",
+        "text": "Could you send the signed contract to me?",
+        "time": "3h ago",
+        "unread": 2
+      },
+      {
+        "from": "Jacob Jones",
+        "text": "On my way, should be there by 11.",
+        "time": "5h ago",
+        "unread": 1
+      },
+      {
+        "from": "Priya Raman",
+        "text": "You: Great work, thank you!",
+        "time": "2d ago"
+      },
+      {
+        "from": "Hana Sato",
+        "text": "You: The keys are with the concierge.",
+        "time": "3d ago"
+      }
+    ]
   },
   "pages": [
     {
-      "id": "overview",
-      "title": "Overview",
-      "icon": "home",
+      "id": "dashboard",
+      "title": "Dashboard",
+      "icon": "grid",
       "widgets": [
         {
           "type": "kpi",
-          "span": 3,
-          "label": "Total sales",
-          "value": 68240,
-          "format": "currency",
-          "icon": "wallet",
-          "delta": 9.1,
-          "deltaLabel": "vs last month"
+          "span": 4,
+          "label": "Total Property",
+          "value": 1520,
+          "icon": "building",
+          "delta": 6.8,
+          "deltaLabel": "Last month total 1,423"
         },
         {
           "type": "kpi",
-          "span": 3,
-          "label": "Repairs done",
-          "value": 214,
-          "icon": "tool",
-          "delta": 4.6,
-          "deltaLabel": "vs last month"
+          "span": 4,
+          "label": "Number of Sales",
+          "value": 357,
+          "icon": "listing",
+          "delta": 3.8,
+          "deltaLabel": "Last month total 344"
         },
         {
           "type": "kpi",
-          "span": 3,
-          "label": "Costs",
-          "value": 21870,
-          "format": "currency",
-          "icon": "card",
-          "delta": 2.2,
-          "invert": true,
-          "deltaLabel": "vs last month"
-        },
-        {
-          "type": "kpi",
-          "span": 3,
-          "label": "Avg ticket",
-          "value": 318,
-          "format": "currency",
-          "icon": "tag",
-          "delta": -1.8,
-          "deltaLabel": "vs last month"
+          "span": 4,
+          "label": "Total Sales",
+          "value": 380000,
+          "icon": "coins",
+          "format": "compactCurrency",
+          "delta": 9.5,
+          "deltaLabel": "Last month total $347k"
         },
         {
           "type": "bar",
-          "span": 8,
-          "title": "Sales by weekday",
+          "span": 7,
+          "title": "Report Sales",
           "labels": [
             "Mon",
             "Tue",
@@ -119,501 +165,1124 @@
           ],
           "series": [
             {
-              "name": "This week",
+              "name": "Sales",
               "data": [
-                8200,
-                9400,
-                7600,
-                11200,
-                12800,
-                6400,
-                2100
-              ]
-            },
-            {
-              "name": "Last week",
-              "data": [
+                13200,
+                8900,
                 7400,
-                8800,
-                8100,
-                9900,
-                11600,
-                5900,
-                1800
-              ]
+                13400,
+                15834,
+                9600,
+                12100
+              ],
+              "hatch": true
             }
           ],
-          "format": "currency"
+          "subtitle": "$82.5k on an average week",
+          "tabs": [
+            "Weekday",
+            "Weekly",
+            "Monthly"
+          ],
+          "highlight": 4,
+          "mute": "color-mix(in srgb, var(--accent) 14%, var(--tile))",
+          "radius": 12,
+          "pin": {
+            "text": "$15,834.17",
+            "sub": "Avg. Friday · last 12 weeks"
+          },
+          "format": "currency",
+          "height": 270
         },
         {
           "type": "donut",
-          "span": 4,
-          "title": "Cost breakdown",
+          "span": 5,
+          "title": "Cost Breakdown",
           "items": [
             {
-              "label": "Parts",
-              "value": 9800
+              "label": "Maintenance",
+              "value": 48200
             },
             {
-              "label": "Labour",
-              "value": 7400
+              "label": "Saving",
+              "value": 39100
             },
             {
-              "label": "Logistics",
-              "value": 2900
+              "label": "Taxes",
+              "value": 21600
             },
             {
-              "label": "Other",
-              "value": 1770
+              "label": "Repair",
+              "value": 9470
             }
           ],
-          "format": "currency"
-        },
-        {
-          "type": "table",
-          "span": 7,
-          "title": "Latest deals",
-          "columns": [
-            {
-              "key": "deal",
-              "label": "Deal",
-              "type": "strong"
-            },
-            {
-              "key": "company",
-              "label": "Company"
-            },
-            {
-              "key": "owner",
-              "label": "Owner",
-              "type": "person"
-            },
-            {
-              "key": "stage",
-              "label": "Stage",
-              "type": "badge"
-            },
-            {
-              "key": "close",
-              "label": "Close"
-            },
-            {
-              "key": "value",
-              "label": "Value",
-              "type": "money"
-            }
-          ],
-          "rows": [
-            {
-              "deal": "Platform renewal",
-              "company": "Brightline Labs",
-              "owner": "Maya Okafor",
-              "value": 48200,
-              "stage": "Won",
-              "close": "Dec 12"
-            },
-            {
-              "deal": "Annual license",
-              "company": "Kestrel Foods",
-              "owner": "Leo Brandt",
-              "value": 12500,
-              "stage": "Negotiation",
-              "close": "Dec 18"
-            },
-            {
-              "deal": "Pilot expansion",
-              "company": "Halden Group",
-              "owner": "Priya Raman",
-              "value": 86400,
-              "stage": "Proposal",
-              "close": "Jan 06"
-            },
-            {
-              "deal": "Onboarding package",
-              "company": "Northpeak Media",
-              "owner": "Tomás Ruiz",
-              "value": 9800,
-              "stage": "Won",
-              "close": "Dec 09"
-            },
-            {
-              "deal": "Enterprise seats",
-              "company": "Verde Logistics",
-              "owner": "Hana Sato",
-              "value": 132000,
-              "stage": "Lost",
-              "close": "Nov 28"
-            }
-          ]
+          "action": "See Detail",
+          "tilt": 1,
+          "format": "currency",
+          "center": {
+            "label": "Last 30 days",
+            "value": 118370
+          }
         },
         {
           "type": "list",
-          "span": 5,
-          "title": "Repairs queue",
+          "span": 6,
+          "title": "Last Transaction",
           "items": [
             {
-              "title": "Compressor swap",
-              "subtitle": "Northpeak Media · Amara Diallo",
-              "badge": "In progress",
-              "icon": "tool"
+              "title": "123 Maple Avenue Springfield",
+              "subtitle": "6 Dec 2026, 9:29",
+              "value": 30000,
+              "art": "house",
+              "tone": 3
             },
             {
-              "title": "Brake service",
-              "subtitle": "Verde Logistics · Ivan Petrov",
-              "badge": "Scheduled",
-              "icon": "tool"
+              "title": "Booking 987 Villa Street",
+              "subtitle": "5 Dec 2026, 9:29",
+              "value": 10000,
+              "art": "villa",
+              "tone": 4
             },
             {
-              "title": "Screen replacement",
-              "subtitle": "Quillstone · Sofia Marin",
-              "badge": "Urgent",
-              "icon": "tool"
+              "title": "Apartment Booking On Garden Street",
+              "subtitle": "5 Dec 2026, 8:04",
+              "value": 20000,
+              "art": "tower",
+              "tone": 5
             },
             {
-              "title": "Boiler check",
-              "subtitle": "Atlas Dental · Ethan Clarke",
-              "badge": "Done",
-              "icon": "tool"
-            },
-            {
-              "title": "HVAC filter",
-              "subtitle": "Bluefin Studio · Zara Haddad",
-              "badge": "Pending",
-              "icon": "tool"
+              "title": "Lease signed · 1708 Juniper Way",
+              "subtitle": "4 Dec 2026, 16:20",
+              "value": 2250,
+              "art": "townhouse",
+              "tone": 6
             }
-          ]
+          ],
+          "tilt": -1,
+          "action": "See All",
+          "format": "compactCurrency"
+        },
+        {
+          "type": "list",
+          "span": 6,
+          "title": "Maintenance Request",
+          "items": [
+            {
+              "title": "Plumbing | 721 Meadowview",
+              "subtitle": "Request ID: MR-142",
+              "meta": "Broken garbage disposal",
+              "icon": "droplet",
+              "avatar": "Jacob Jones"
+            },
+            {
+              "title": "Electrical | 721 Meadowview",
+              "subtitle": "Request ID: MR-141",
+              "meta": "No heat in bathroom",
+              "icon": "zap",
+              "avatar": "Albert Flores"
+            },
+            {
+              "title": "HVAC | 721 Meadowview",
+              "subtitle": "Request ID: MR-140",
+              "meta": "Non-functional fan",
+              "icon": "fan",
+              "avatar": "Robert Fox"
+            }
+          ],
+          "action": "See All"
         }
       ],
-      "subtitle": "Sales and repairs this month"
+      "greeting": "Hello, {name}!",
+      "subtitle": "Explore information and activity about your property"
     },
     {
-      "id": "maintenance",
-      "title": "Maintenance",
-      "icon": "tool",
+      "id": "listings",
+      "title": "Listings",
+      "icon": "listing",
       "widgets": [
         {
-          "type": "kanban",
+          "type": "homes",
           "span": 12,
-          "title": "Maintenance board",
-          "subtitle": "Drag cards between columns",
-          "columns": [
+          "title": "448 homes · average price $681k",
+          "tabs": [
+            "On market",
+            "For sale",
+            "For rent",
+            "Starred",
+            "Sold"
+          ],
+          "cols": 3,
+          "items": [
             {
-              "title": "Reported",
-              "cards": [
-                {
-                  "title": "Website revamp",
-                  "subtitle": "Halden Group",
-                  "value": 12000,
-                  "owner": "Tomás Ruiz",
-                  "due": "Dec 9",
-                  "tags": [
-                    "Hot"
-                  ]
-                },
-                {
-                  "title": "Fleet tracking",
-                  "subtitle": "Northpeak Media",
-                  "value": 8400,
-                  "owner": "Hana Sato",
-                  "due": "Dec 12",
-                  "tags": [
-                    "Renewal"
-                  ]
-                },
-                {
-                  "title": "POS hardware",
-                  "subtitle": "Verde Logistics",
-                  "value": 26500,
-                  "owner": "Noah Fischer",
-                  "due": "Dec 15"
-                }
-              ]
+              "status": "For rent",
+              "price": 1400,
+              "per": "mo",
+              "address": "1195 Harbor Way",
+              "area": "Maple Heights",
+              "kind": "Apartment",
+              "art": "tower",
+              "tone": 0,
+              "beds": 3,
+              "baths": 3,
+              "size": 1750,
+              "agent": "Maya Okafor",
+              "starred": true,
+              "id": "P-2331"
             },
             {
-              "title": "Diagnosed",
-              "cards": [
-                {
-                  "title": "Annual audit",
-                  "subtitle": "Quillstone",
-                  "value": 4200,
-                  "owner": "Amara Diallo",
-                  "due": "Dec 19",
-                  "tags": [
-                    "Hot"
-                  ]
-                },
-                {
-                  "title": "Clinic software",
-                  "subtitle": "Atlas Dental",
-                  "value": 61000,
-                  "owner": "Ivan Petrov",
-                  "due": "Jan 4"
-                }
-              ]
+              "status": "For rent",
+              "price": 2950,
+              "per": "mo",
+              "address": "638 Harbor Way",
+              "area": "Maple Heights",
+              "kind": "House",
+              "art": "house",
+              "tone": 1,
+              "beds": 2,
+              "baths": 2,
+              "size": 2090,
+              "agent": "Leo Brandt",
+              "starred": false,
+              "id": "P-2194"
             },
             {
-              "title": "In repair",
-              "cards": [
-                {
-                  "title": "Brand refresh",
-                  "subtitle": "Bluefin Studio",
-                  "value": 17800,
-                  "owner": "Sofia Marin",
-                  "due": "Jan 9",
-                  "tags": [
-                    "Renewal"
-                  ]
-                },
-                {
-                  "title": "Cloud backup",
-                  "subtitle": "Cobalt Energy",
-                  "value": 9300,
-                  "owner": "Ethan Clarke",
-                  "due": "Dec 9",
-                  "tags": [
-                    "Hot"
-                  ]
-                },
-                {
-                  "title": "Loyalty app",
-                  "subtitle": "Marigold Retail",
-                  "value": 33000,
-                  "owner": "Zara Haddad",
-                  "due": "Dec 12"
-                }
-              ]
+              "status": "For sale",
+              "price": 350000,
+              "per": "",
+              "address": "1021 Garden Street",
+              "area": "Willow Park",
+              "kind": "Apartment",
+              "art": "tower",
+              "tone": 2,
+              "beds": 1,
+              "baths": 1,
+              "size": 2960,
+              "agent": "Priya Raman",
+              "starred": false,
+              "id": "P-2057"
             },
             {
-              "title": "QA",
-              "cards": [
-                {
-                  "title": "Solar install",
-                  "subtitle": "Pinewood Health",
-                  "value": 74000,
-                  "owner": "Kenji Mori",
-                  "due": "Dec 15"
-                },
-                {
-                  "title": "Warehouse WMS",
-                  "subtitle": "Sable Motors",
-                  "value": 21000,
-                  "owner": "Lucia Romano",
-                  "due": "Dec 19",
-                  "tags": [
-                    "Hot"
-                  ]
-                }
-              ]
+              "status": "For sale",
+              "price": 290000,
+              "per": "",
+              "address": "1923 Aspen Court",
+              "area": "Cedar Grove",
+              "kind": "Studio",
+              "art": "loft",
+              "tone": 3,
+              "beds": 1,
+              "baths": 1,
+              "size": 570,
+              "agent": "Tomás Ruiz",
+              "starred": false,
+              "id": "P-1920"
             },
             {
-              "title": "Returned",
-              "cards": [
-                {
-                  "title": "Payroll setup",
-                  "subtitle": "Brightline Labs",
-                  "value": 6600,
-                  "owner": "Omar Haidari",
-                  "due": "Jan 4"
-                },
-                {
-                  "title": "Training program",
-                  "subtitle": "Kestrel Foods",
-                  "value": 14500,
-                  "owner": "Grace Lin",
-                  "due": "Jan 9"
-                }
-              ]
+              "status": "For rent",
+              "price": 8050,
+              "per": "mo",
+              "address": "980 Lakeview Terrace",
+              "area": "Willow Park",
+              "kind": "Villa",
+              "art": "villa",
+              "tone": 2,
+              "beds": 5,
+              "baths": 3,
+              "size": 4740,
+              "agent": "Priya Raman",
+              "starred": false,
+              "id": "P-1783"
+            },
+            {
+              "status": "For rent",
+              "price": 1575,
+              "per": "mo",
+              "address": "1336 Villa Street",
+              "area": "Willow Park",
+              "kind": "Apartment",
+              "art": "tower",
+              "tone": 1,
+              "beds": 1,
+              "baths": 1,
+              "size": 940,
+              "agent": "Hana Sato",
+              "starred": false,
+              "id": "P-1646"
+            },
+            {
+              "status": "For sale",
+              "price": 371000,
+              "per": "",
+              "address": "974 Villa Street",
+              "area": "Maple Heights",
+              "kind": "Apartment",
+              "art": "tower",
+              "tone": 4,
+              "beds": 2,
+              "baths": 2,
+              "size": 1620,
+              "agent": "Maya Okafor",
+              "starred": false,
+              "id": "P-1509"
+            },
+            {
+              "status": "For rent",
+              "price": 2250,
+              "per": "mo",
+              "address": "1708 Juniper Way",
+              "area": "Cedar Grove",
+              "kind": "Townhouse",
+              "art": "townhouse",
+              "tone": 3,
+              "beds": 3,
+              "baths": 2,
+              "size": 3000,
+              "agent": "Priya Raman",
+              "starred": false,
+              "id": "P-1372"
+            },
+            {
+              "status": "For sale",
+              "price": 928000,
+              "per": "",
+              "address": "1478 Highland Road",
+              "area": "Oakridge",
+              "kind": "House",
+              "art": "house",
+              "tone": 5,
+              "beds": 4,
+              "baths": 3,
+              "size": 1090,
+              "agent": "Priya Raman",
+              "starred": false,
+              "id": "P-1235"
             }
           ]
         }
       ],
+      "subtitle": "448 homes on the market right now",
       "actions": [
         {
-          "label": "Log job"
+          "label": "New listing",
+          "toast": "Listing added to the market",
+          "form": [
+            {
+              "name": "number",
+              "label": "Number",
+              "value": "42"
+            },
+            {
+              "name": "street",
+              "label": "Street",
+              "type": "select",
+              "options": [
+                "Maple Avenue",
+                "Harbor Way",
+                "Villa Street",
+                "Garden Street",
+                "Aspen Court"
+              ]
+            },
+            {
+              "name": "area",
+              "label": "Neighbourhood",
+              "type": "select",
+              "options": [
+                "Cedar Grove",
+                "Willow Park",
+                "Maple Heights",
+                "Springfield",
+                "Riverside",
+                "Oakridge",
+                "Lakeside",
+                "Harbor Point"
+              ]
+            },
+            {
+              "name": "type",
+              "label": "Type",
+              "type": "select",
+              "options": [
+                "House",
+                "Apartment",
+                "Townhouse",
+                "Studio",
+                "Villa",
+                "Office"
+              ]
+            },
+            {
+              "name": "for",
+              "label": "Listed for",
+              "type": "select",
+              "options": [
+                "Sale",
+                "Rent"
+              ]
+            },
+            {
+              "name": "price",
+              "label": "Asking price (USD)",
+              "type": "number",
+              "value": 650000
+            },
+            {
+              "name": "beds",
+              "label": "Bedrooms",
+              "type": "number",
+              "value": 3
+            },
+            {
+              "name": "baths",
+              "label": "Bathrooms",
+              "type": "number",
+              "value": 2
+            },
+            {
+              "name": "size",
+              "label": "Size (sq ft)",
+              "type": "number",
+              "value": 1800
+            },
+            {
+              "name": "agent",
+              "label": "Agent",
+              "type": "select",
+              "options": [
+                "Maya Okafor",
+                "Leo Brandt",
+                "Priya Raman",
+                "Tomás Ruiz",
+                "Hana Sato",
+                "Noah Fischer"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Export CSV"
         }
       ]
     },
     {
-      "id": "orders",
-      "title": "Orders",
-      "icon": "cart",
+      "id": "analytics",
+      "title": "Analytics",
+      "icon": "chart",
       "widgets": [
         {
-          "type": "stats",
+          "type": "kpi",
+          "span": 3,
+          "label": "Revenue",
+          "value": 3800000,
+          "icon": "wallet",
+          "format": "compactCurrency",
+          "delta": 26.1,
+          "deltaLabel": "last 12 full months vs the 12 before"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Deals closed",
+          "value": 3712,
+          "icon": "check",
+          "delta": 35.7,
+          "deltaLabel": "sales, leases and bookings"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Operating margin",
+          "value": 62.4,
+          "icon": "pie",
+          "format": "percent",
+          "deltaLabel": "$1.4M in running costs"
+        },
+        {
+          "type": "gauge",
+          "span": 3,
+          "title": "Occupancy",
+          "subtitle": "of rental homes have a tenant",
+          "value": 75,
+          "max": 100,
+          "format": "percent",
+          "caption": "let"
+        },
+        {
+          "type": "line",
           "span": 12,
+          "title": "Revenue vs running costs",
+          "labels": [
+            "Dec",
+            "Jan",
+            "Feb",
+            "Mar",
+            "Apr",
+            "May",
+            "Jun",
+            "Jul",
+            "Aug",
+            "Sep",
+            "Oct",
+            "Nov"
+          ],
+          "series": [
+            {
+              "name": "Revenue",
+              "data": [
+                160000,
+                335000,
+                240000,
+                300000,
+                325000,
+                200000,
+                310000,
+                450000,
+                320000,
+                365000,
+                425000,
+                330000
+              ]
+            },
+            {
+              "name": "Costs",
+              "data": [
+                95000,
+                112000,
+                92000,
+                100000,
+                102000,
+                110000,
+                128000,
+                160000,
+                125000,
+                130000,
+                140000,
+                118000
+              ],
+              "dashed": true
+            }
+          ],
+          "subtitle": "Fees earned each month against what the portfolio costs to run",
+          "tabs": [
+            "6 months",
+            "12 months",
+            "24 months"
+          ],
+          "area": true,
+          "smooth": true,
+          "format": "compactCurrency",
+          "height": 260
+        },
+        {
+          "type": "donut",
+          "span": 6,
+          "title": "Portfolio mix",
           "items": [
             {
-              "label": "New",
-              "value": 48,
-              "icon": "plus"
+              "label": "Apartment",
+              "value": 562
             },
             {
-              "label": "Processing",
-              "value": 23,
-              "icon": "clock"
+              "label": "House",
+              "value": 319
             },
             {
-              "label": "Shipped",
-              "value": 112,
-              "icon": "truck"
+              "label": "Townhouse",
+              "value": 228
             },
             {
-              "label": "Refunds",
-              "value": 3,
-              "icon": "undo"
+              "label": "Studio",
+              "value": 167
+            },
+            {
+              "label": "Villa",
+              "value": 137
+            },
+            {
+              "label": "Office",
+              "value": 107
+            }
+          ],
+          "subtitle": "1,520 homes",
+          "center": {
+            "label": "properties",
+            "value": 1520
+          }
+        },
+        {
+          "type": "bar",
+          "span": 6,
+          "title": "Revenue by deal type",
+          "labels": [
+            "Dec",
+            "Jan",
+            "Feb",
+            "Mar",
+            "Apr",
+            "May",
+            "Jun",
+            "Jul",
+            "Aug",
+            "Sep",
+            "Oct",
+            "Nov"
+          ],
+          "series": [
+            {
+              "name": "Sales",
+              "data": [
+                50000,
+                200000,
+                100000,
+                160000,
+                190000,
+                95000,
+                130000,
+                270000,
+                170000,
+                200000,
+                250000,
+                145000
+              ]
+            },
+            {
+              "name": "Leases",
+              "data": [
+                35000,
+                60000,
+                70000,
+                60000,
+                60000,
+                25000,
+                70000,
+                100000,
+                70000,
+                90000,
+                95000,
+                85000
+              ]
+            },
+            {
+              "name": "Bookings",
+              "data": [
+                55000,
+                65000,
+                60000,
+                65000,
+                60000,
+                70000,
+                75000,
+                75000,
+                65000,
+                75000,
+                80000,
+                75000
+              ]
+            }
+          ],
+          "stacked": true,
+          "radius": 8,
+          "subtitle": "Stacked by month · tap the key to hide a kind",
+          "format": "compactCurrency"
+        },
+        {
+          "type": "progress",
+          "span": 6,
+          "title": "Top neighbourhoods",
+          "items": [
+            {
+              "label": "Springfield",
+              "value": 606000,
+              "max": 650000,
+              "format": "compactCurrency",
+              "meta": "374 deals"
+            },
+            {
+              "label": "Riverside",
+              "value": 502000,
+              "max": 650000,
+              "format": "compactCurrency",
+              "meta": "441 deals"
+            },
+            {
+              "label": "Harbor Point",
+              "value": 497000,
+              "max": 650000,
+              "format": "compactCurrency",
+              "meta": "410 deals"
+            },
+            {
+              "label": "Willow Park",
+              "value": 482000,
+              "max": 650000,
+              "format": "compactCurrency",
+              "meta": "612 deals"
+            },
+            {
+              "label": "Oakridge",
+              "value": 462000,
+              "max": 650000,
+              "format": "compactCurrency",
+              "meta": "509 deals"
+            },
+            {
+              "label": "Cedar Grove",
+              "value": 423000,
+              "max": 650000,
+              "format": "compactCurrency",
+              "meta": "488 deals"
+            },
+            {
+              "label": "Maple Heights",
+              "value": 410000,
+              "max": 650000,
+              "format": "compactCurrency",
+              "meta": "459 deals"
+            },
+            {
+              "label": "Lakeside",
+              "value": 371000,
+              "max": 650000,
+              "format": "compactCurrency",
+              "meta": "366 deals"
+            }
+          ],
+          "subtitle": "Fees earned, last 12 months"
+        },
+        {
+          "type": "bar",
+          "span": 6,
+          "title": "Running costs by month",
+          "labels": [
+            "Dec",
+            "Jan",
+            "Feb",
+            "Mar",
+            "Apr",
+            "May",
+            "Jun",
+            "Jul",
+            "Aug",
+            "Sep",
+            "Oct",
+            "Nov"
+          ],
+          "series": [
+            {
+              "name": "Maintenance",
+              "data": [
+                48000,
+                62000,
+                50000,
+                52000,
+                50000,
+                70000,
+                60000,
+                68000,
+                64000,
+                62000,
+                66000,
+                64000
+              ]
+            },
+            {
+              "name": "Repair",
+              "data": [
+                4000,
+                3000,
+                5000,
+                4000,
+                4000,
+                6000,
+                10000,
+                9000,
+                12000,
+                8000,
+                10000,
+                6000
+              ]
+            },
+            {
+              "name": "Taxes",
+              "data": [
+                12000,
+                22000,
+                14000,
+                18000,
+                16000,
+                14000,
+                18000,
+                20000,
+                18000,
+                22000,
+                20000,
+                18000
+              ]
+            },
+            {
+              "name": "Saving",
+              "data": [
+                30000,
+                30000,
+                32000,
+                34000,
+                36000,
+                38000,
+                40000,
+                44000,
+                40000,
+                42000,
+                40000,
+                38000
+              ]
+            }
+          ],
+          "stacked": true,
+          "radius": 8,
+          "subtitle": "Maintenance, repairs, taxes and the reserve fund · $1,426,170",
+          "format": "compactCurrency"
+        },
+        {
+          "type": "funnel",
+          "span": 6,
+          "title": "Deal funnel",
+          "subtitle": "Last 30 days, from first enquiry to signature",
+          "stages": [
+            {
+              "label": "Enquiries",
+              "value": 639
+            },
+            {
+              "label": "Viewings",
+              "value": 107
+            },
+            {
+              "label": "Applications",
+              "value": 64
+            },
+            {
+              "label": "Offers",
+              "value": 41
+            },
+            {
+              "label": "Signed",
+              "value": 29
+            }
+          ]
+        },
+        {
+          "type": "heatmap",
+          "span": 6,
+          "title": "When viewings happen",
+          "subtitle": "Booked viewings by day and hour, six weeks either side of today",
+          "rows": [
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri",
+            "Sat"
+          ],
+          "cols": [
+            "9",
+            "10",
+            "11",
+            "12",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "values": [
+            [
+              9,
+              5,
+              2,
+              4,
+              3,
+              6,
+              4,
+              3,
+              3
+            ],
+            [
+              5,
+              6,
+              3,
+              4,
+              3,
+              6,
+              5,
+              1,
+              3
+            ],
+            [
+              2,
+              6,
+              7,
+              4,
+              4,
+              1,
+              2,
+              5,
+              3
+            ],
+            [
+              3,
+              4,
+              5,
+              6,
+              2,
+              3,
+              4,
+              2,
+              1
+            ],
+            [
+              4,
+              6,
+              3,
+              2,
+              5,
+              7,
+              3,
+              4,
+              2
+            ],
+            [
+              3,
+              7,
+              3,
+              4,
+              2,
+              5,
+              7,
+              5,
+              4
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "span": 6,
+          "title": "Agent leaderboard",
+          "items": [
+            {
+              "title": "Maya Okafor",
+              "subtitle": "Leasing agent · 473 deals",
+              "value": 724000,
+              "pct": 100,
+              "color": "var(--accent)"
+            },
+            {
+              "title": "Leo Brandt",
+              "subtitle": "Sales agent · 625 deals",
+              "value": 692000,
+              "pct": 96,
+              "color": "var(--accent)"
+            },
+            {
+              "title": "Priya Raman",
+              "subtitle": "Commercial agent · 627 deals",
+              "value": 675000,
+              "pct": 93,
+              "color": "var(--accent)"
+            },
+            {
+              "title": "Tomás Ruiz",
+              "subtitle": "Leasing agent · 685 deals",
+              "value": 588000,
+              "pct": 81,
+              "color": "var(--accent)"
+            },
+            {
+              "title": "Hana Sato",
+              "subtitle": "Senior agent · 662 deals",
+              "value": 575000,
+              "pct": 79,
+              "color": "var(--accent)"
+            },
+            {
+              "title": "Noah Fischer",
+              "subtitle": "Sales agent · 587 deals",
+              "value": 500000,
+              "pct": 69,
+              "color": "var(--accent)"
+            }
+          ],
+          "ranked": true,
+          "subtitle": "Fees brought in, last 12 months",
+          "format": "compactCurrency"
+        }
+      ],
+      "subtitle": "Revenue, deals and costs across the whole portfolio",
+      "actions": [
+        {
+          "label": "Export CSV"
+        }
+      ]
+    },
+    {
+      "id": "properties",
+      "title": "Properties",
+      "icon": "building",
+      "widgets": [
+        {
+          "type": "segbar",
+          "span": 12,
+          "title": "Where the portfolio stands",
+          "subtitle": "Tap a status to filter the table · 1,520 homes",
+          "max": 1520,
+          "format": "number",
+          "items": [
+            {
+              "label": "For sale",
+              "value": 230
+            },
+            {
+              "label": "For rent",
+              "value": 218
+            },
+            {
+              "label": "Sold",
+              "value": 219
+            },
+            {
+              "label": "Rented",
+              "value": 653
+            },
+            {
+              "label": "Off market",
+              "value": 200
+            }
+          ]
+        },
+        {
+          "type": "progress",
+          "span": 6,
+          "title": "Cedar Grove",
+          "items": [
+            {
+              "label": "214 homes",
+              "value": 73,
+              "max": 100,
+              "format": "percent",
+              "meta": "Avg. price $609k · 73% let"
+            }
+          ]
+        },
+        {
+          "type": "progress",
+          "span": 6,
+          "title": "Willow Park",
+          "items": [
+            {
+              "label": "198 homes",
+              "value": 74,
+              "max": 100,
+              "format": "percent",
+              "meta": "Avg. price $707k · 74% let"
+            }
+          ]
+        },
+        {
+          "type": "progress",
+          "span": 6,
+          "title": "Maple Heights",
+          "items": [
+            {
+              "label": "193 homes",
+              "value": 78,
+              "max": 100,
+              "format": "percent",
+              "meta": "Avg. price $886k · 78% let"
+            }
+          ]
+        },
+        {
+          "type": "progress",
+          "span": 6,
+          "title": "Springfield",
+          "items": [
+            {
+              "label": "191 homes",
+              "value": 79,
+              "max": 100,
+              "format": "percent",
+              "meta": "Avg. price $812k · 79% let"
+            }
+          ]
+        },
+        {
+          "type": "progress",
+          "span": 6,
+          "title": "Riverside",
+          "items": [
+            {
+              "label": "187 homes",
+              "value": 77,
+              "max": 100,
+              "format": "percent",
+              "meta": "Avg. price $671k · 77% let"
+            }
+          ]
+        },
+        {
+          "type": "progress",
+          "span": 6,
+          "title": "Oakridge",
+          "items": [
+            {
+              "label": "182 homes",
+              "value": 77,
+              "max": 100,
+              "format": "percent",
+              "meta": "Avg. price $599k · 77% let"
+            }
+          ]
+        },
+        {
+          "type": "progress",
+          "span": 6,
+          "title": "Lakeside",
+          "items": [
+            {
+              "label": "181 homes",
+              "value": 69,
+              "max": 100,
+              "format": "percent",
+              "meta": "Avg. price $644k · 69% let"
+            }
+          ]
+        },
+        {
+          "type": "progress",
+          "span": 6,
+          "title": "Harbor Point",
+          "items": [
+            {
+              "label": "174 homes",
+              "value": 73,
+              "max": 100,
+              "format": "percent",
+              "meta": "Avg. price $763k · 73% let"
             }
           ]
         },
         {
           "type": "table",
           "span": 12,
-          "title": "All orders",
+          "title": "All properties",
           "columns": [
             {
-              "key": "id",
-              "label": "Order",
-              "type": "mono"
+              "key": "property",
+              "label": "Property",
+              "type": "project"
             },
             {
-              "key": "customer",
-              "label": "Customer",
-              "type": "person"
-            },
-            {
-              "key": "product",
-              "label": "Product"
-            },
-            {
-              "key": "date",
-              "label": "Date"
-            },
-            {
-              "key": "status",
-              "label": "Status",
-              "type": "badge"
-            },
-            {
-              "key": "total",
-              "label": "Total",
-              "type": "money"
-            }
-          ],
-          "rows": [
-            {
-              "id": "#10482",
-              "customer": "Hana Sato",
-              "product": "Linen overshirt",
-              "date": "Dec 07",
-              "total": 128,
-              "status": "Processing"
-            },
-            {
-              "id": "#10489",
-              "customer": "Noah Fischer",
-              "product": "Ceramic pour-over",
-              "date": "Dec 07",
-              "total": 46,
-              "status": "Delivered"
-            },
-            {
-              "id": "#10496",
-              "customer": "Amara Diallo",
-              "product": "Trail runner 2",
-              "date": "Dec 06",
-              "total": 189,
-              "status": "Pending"
-            },
-            {
-              "id": "#10503",
-              "customer": "Ivan Petrov",
-              "product": "Wool beanie",
-              "date": "Dec 06",
-              "total": 32,
-              "status": "Delivered"
-            },
-            {
-              "id": "#10510",
-              "customer": "Sofia Marin",
-              "product": "Desk lamp mini",
-              "date": "Dec 05",
-              "total": 74,
-              "status": "Refunded"
-            },
-            {
-              "id": "#10517",
-              "customer": "Ethan Clarke",
-              "product": "Canvas tote",
-              "date": "Dec 05",
-              "total": 28,
-              "status": "Delivered"
-            },
-            {
-              "id": "#10524",
-              "customer": "Zara Haddad",
-              "product": "Bamboo cutlery set",
-              "date": "Dec 04",
-              "total": 22,
-              "status": "Processing"
-            },
-            {
-              "id": "#10531",
-              "customer": "Kenji Mori",
-              "product": "Weekender bag",
-              "date": "Dec 04",
-              "total": 240,
-              "status": "Cancelled"
-            },
-            {
-              "id": "#10538",
-              "customer": "Lucia Romano",
-              "product": "Glass water bottle",
-              "date": "Dec 07",
-              "total": 128,
-              "status": "Processing"
-            },
-            {
-              "id": "#10545",
-              "customer": "Omar Haidari",
-              "product": "Merino socks (3)",
-              "date": "Dec 07",
-              "total": 46,
-              "status": "Delivered"
-            }
-          ],
-          "searchable": true
-        }
-      ],
-      "subtitle": "Track fulfilment",
-      "badge": "12"
-    },
-    {
-      "id": "products",
-      "title": "Products",
-      "icon": "box",
-      "widgets": [
-        {
-          "type": "table",
-          "span": 12,
-          "title": "Catalog",
-          "columns": [
-            {
-              "key": "name",
-              "label": "Product",
-              "type": "strong"
-            },
-            {
-              "key": "sku",
-              "label": "SKU",
-              "type": "mono"
-            },
-            {
-              "key": "category",
-              "label": "Category"
-            },
-            {
-              "key": "stock",
-              "label": "Stock",
-              "type": "number"
+              "key": "type",
+              "label": "Type"
             },
             {
               "key": "status",
@@ -622,561 +1291,1124 @@
             },
             {
               "key": "price",
-              "label": "Price",
+              "label": "Price / rent",
               "type": "money"
-            }
-          ],
-          "rows": [
-            {
-              "name": "Linen overshirt",
-              "sku": "SKU-3100",
-              "category": "Apparel",
-              "stock": 124,
-              "price": 68,
-              "status": "In stock"
             },
             {
-              "name": "Ceramic pour-over",
-              "sku": "SKU-3113",
-              "category": "Kitchen",
-              "stock": 18,
-              "price": 42,
-              "status": "Low stock"
+              "key": "size",
+              "label": "Size"
             },
             {
-              "name": "Trail runner 2",
-              "sku": "SKU-3126",
-              "category": "Footwear",
-              "stock": 0,
-              "price": 129,
-              "status": "Out of stock"
-            },
-            {
-              "name": "Wool beanie",
-              "sku": "SKU-3139",
-              "category": "Apparel",
-              "stock": 342,
-              "price": 24,
-              "status": "In stock"
-            },
-            {
-              "name": "Desk lamp mini",
-              "sku": "SKU-3152",
-              "category": "Home",
-              "stock": 57,
-              "price": 59,
-              "status": "In stock"
-            },
-            {
-              "name": "Canvas tote",
-              "sku": "SKU-3165",
-              "category": "Bags",
-              "stock": 9,
-              "price": 19,
-              "status": "Low stock"
-            },
-            {
-              "name": "Bamboo cutlery set",
-              "sku": "SKU-3178",
-              "category": "Kitchen",
-              "stock": 210,
-              "price": 16,
-              "status": "In stock"
-            },
-            {
-              "name": "Weekender bag",
-              "sku": "SKU-3191",
-              "category": "Bags",
-              "stock": 33,
-              "price": 148,
-              "status": "In stock"
-            },
-            {
-              "name": "Glass water bottle",
-              "sku": "SKU-3204",
-              "category": "Apparel",
-              "stock": 124,
-              "price": 68,
-              "status": "In stock"
-            },
-            {
-              "name": "Merino socks (3)",
-              "sku": "SKU-3217",
-              "category": "Kitchen",
-              "stock": 18,
-              "price": 42,
-              "status": "Low stock"
-            }
-          ],
-          "searchable": true
-        }
-      ],
-      "subtitle": "10 products",
-      "actions": [
-        {
-          "label": "Add product"
-        }
-      ]
-    },
-    {
-      "id": "contacts",
-      "title": "Customers",
-      "icon": "users",
-      "widgets": [
-        {
-          "type": "table",
-          "span": 12,
-          "title": "Customers",
-          "columns": [
-            {
-              "key": "name",
-              "label": "Name",
+              "key": "agent",
+              "label": "Agent",
               "type": "person"
             },
             {
-              "key": "company",
-              "label": "Company"
-            },
-            {
-              "key": "email",
-              "label": "Email"
-            },
-            {
-              "key": "status",
-              "label": "Status",
-              "type": "badge"
-            },
-            {
-              "key": "last",
-              "label": "Last touch"
-            },
-            {
-              "key": "value",
-              "label": "Lifetime value",
-              "type": "money"
+              "key": "added",
+              "label": "Added"
             }
           ],
           "rows": [
             {
-              "name": "Maya Okafor",
-              "company": "Brightline Labs",
-              "email": "maya.okafor@example.com",
-              "status": "Active",
-              "value": 24000,
-              "last": "2h ago"
+              "property": {
+                "name": "1195 Harbor Way",
+                "sub": "Maple Heights · P-2331"
+              },
+              "type": "Apartment",
+              "status": "For rent",
+              "price": 1400,
+              "size": "1,750 ft²",
+              "agent": "Maya Okafor",
+              "added": "6 Dec 2026"
             },
             {
-              "name": "Leo Brandt",
-              "company": "Kestrel Foods",
-              "email": "leo.brandt@example.com",
-              "status": "Lead",
-              "value": 8000,
-              "last": "Yesterday"
+              "property": {
+                "name": "638 Harbor Way",
+                "sub": "Maple Heights · P-2194"
+              },
+              "type": "House",
+              "status": "For rent",
+              "price": 2950,
+              "size": "2,090 ft²",
+              "agent": "Leo Brandt",
+              "added": "6 Dec 2026"
             },
             {
-              "name": "Priya Raman",
-              "company": "Halden Group",
-              "email": "priya.raman@example.com",
-              "status": "Active",
-              "value": 52000,
-              "last": "3d ago"
+              "property": {
+                "name": "1021 Garden Street",
+                "sub": "Willow Park · P-2057"
+              },
+              "type": "Apartment",
+              "status": "For sale",
+              "price": 350000,
+              "size": "2,960 ft²",
+              "agent": "Priya Raman",
+              "added": "6 Dec 2026"
             },
             {
-              "name": "Tomás Ruiz",
-              "company": "Northpeak Media",
-              "email": "tom.s.ruiz@example.com",
-              "status": "Away",
-              "value": 3100,
-              "last": "Today"
+              "property": {
+                "name": "1923 Aspen Court",
+                "sub": "Cedar Grove · P-1920"
+              },
+              "type": "Studio",
+              "status": "For sale",
+              "price": 290000,
+              "size": "570 ft²",
+              "agent": "Tomás Ruiz",
+              "added": "5 Dec 2026"
             },
             {
-              "name": "Hana Sato",
-              "company": "Verde Logistics",
-              "email": "hana.sato@example.com",
-              "status": "Lead",
-              "value": 12800,
-              "last": "1w ago"
+              "property": {
+                "name": "980 Lakeview Terrace",
+                "sub": "Willow Park · P-1783"
+              },
+              "type": "Villa",
+              "status": "For rent",
+              "price": 8050,
+              "size": "4,740 ft²",
+              "agent": "Priya Raman",
+              "added": "5 Dec 2026"
             },
             {
-              "name": "Noah Fischer",
-              "company": "Quillstone",
-              "email": "noah.fischer@example.com",
-              "status": "Active",
-              "value": 41000,
-              "last": "Today"
+              "property": {
+                "name": "1336 Villa Street",
+                "sub": "Willow Park · P-1646"
+              },
+              "type": "Apartment",
+              "status": "For rent",
+              "price": 1575,
+              "size": "940 ft²",
+              "agent": "Hana Sato",
+              "added": "5 Dec 2026"
             },
             {
-              "name": "Amara Diallo",
-              "company": "Atlas Dental",
-              "email": "amara.diallo@example.com",
-              "status": "Churned",
-              "value": 0,
-              "last": "2mo ago"
+              "property": {
+                "name": "974 Villa Street",
+                "sub": "Maple Heights · P-1509"
+              },
+              "type": "Apartment",
+              "status": "For sale",
+              "price": 371000,
+              "size": "1,620 ft²",
+              "agent": "Maya Okafor",
+              "added": "4 Dec 2026"
             },
             {
-              "name": "Ivan Petrov",
-              "company": "Bluefin Studio",
-              "email": "ivan.petrov@example.com",
-              "status": "Active",
-              "value": 18500,
-              "last": "4d ago"
+              "property": {
+                "name": "1708 Juniper Way",
+                "sub": "Cedar Grove · P-1372"
+              },
+              "type": "Townhouse",
+              "status": "For rent",
+              "price": 2250,
+              "size": "3,000 ft²",
+              "agent": "Priya Raman",
+              "added": "4 Dec 2026"
             },
             {
-              "name": "Sofia Marin",
-              "company": "Cobalt Energy",
-              "email": "sofia.marin@example.com",
-              "status": "Active",
-              "value": 24000,
-              "last": "2h ago"
-            },
-            {
-              "name": "Ethan Clarke",
-              "company": "Marigold Retail",
-              "email": "ethan.clarke@example.com",
-              "status": "Lead",
-              "value": 8000,
-              "last": "Yesterday"
+              "property": {
+                "name": "1478 Highland Road",
+                "sub": "Oakridge · P-1235"
+              },
+              "type": "House",
+              "status": "For sale",
+              "price": 928000,
+              "size": "1,090 ft²",
+              "agent": "Priya Raman",
+              "added": "4 Dec 2026"
             }
           ],
-          "searchable": true
+          "searchable": true,
+          "subtitle": "1,520 shown"
         }
       ],
-      "subtitle": "10 people · 8 companies",
-      "actions": [
-        {
-          "label": "Add contact"
-        },
-        {
-          "label": "Import CSV",
-          "icon": "download"
-        }
-      ]
+      "subtitle": "1,520 properties in 8 neighbourhoods"
     },
     {
-      "id": "invoices",
-      "title": "Invoices",
-      "icon": "invoice",
-      "widgets": [
-        {
-          "type": "kpi",
-          "span": 4,
-          "label": "Outstanding",
-          "value": 30425,
-          "format": "currency",
-          "icon": "clock"
-        },
-        {
-          "type": "kpi",
-          "span": 4,
-          "label": "Paid this month",
-          "value": 42890,
-          "format": "currency",
-          "icon": "check",
-          "delta": 12
-        },
-        {
-          "type": "kpi",
-          "span": 4,
-          "label": "Overdue",
-          "value": 12750,
-          "format": "currency",
-          "icon": "bell",
-          "delta": 4,
-          "invert": true
-        },
-        {
-          "type": "table",
-          "span": 12,
-          "title": "Recent invoices",
-          "columns": [
-            {
-              "key": "id",
-              "label": "Invoice",
-              "type": "mono"
-            },
-            {
-              "key": "client",
-              "label": "Client"
-            },
-            {
-              "key": "issued",
-              "label": "Issued"
-            },
-            {
-              "key": "due",
-              "label": "Due"
-            },
-            {
-              "key": "status",
-              "label": "Status",
-              "type": "badge"
-            },
-            {
-              "key": "amount",
-              "label": "Amount",
-              "type": "money"
-            }
-          ],
-          "rows": [
-            {
-              "id": "INV-2041",
-              "client": "Kestrel Foods",
-              "issued": "Nov 02",
-              "due": "Dec 02",
-              "amount": 4200,
-              "status": "Paid"
-            },
-            {
-              "id": "INV-2042",
-              "client": "Halden Group",
-              "issued": "Nov 09",
-              "due": "Dec 09",
-              "amount": 1890,
-              "status": "Paid"
-            },
-            {
-              "id": "INV-2043",
-              "client": "Northpeak Media",
-              "issued": "Nov 15",
-              "due": "Dec 15",
-              "amount": 12750,
-              "status": "Overdue"
-            },
-            {
-              "id": "INV-2044",
-              "client": "Verde Logistics",
-              "issued": "Nov 21",
-              "due": "Dec 21",
-              "amount": 640,
-              "status": "Pending"
-            },
-            {
-              "id": "INV-2045",
-              "client": "Quillstone",
-              "issued": "Nov 28",
-              "due": "Dec 28",
-              "amount": 8300,
-              "status": "Paid"
-            },
-            {
-              "id": "INV-2046",
-              "client": "Atlas Dental",
-              "issued": "Dec 01",
-              "due": "Dec 31",
-              "amount": 2275,
-              "status": "Draft"
-            },
-            {
-              "id": "INV-2047",
-              "client": "Bluefin Studio",
-              "issued": "Dec 04",
-              "due": "Jan 03",
-              "amount": 15400,
-              "status": "Pending"
-            }
-          ],
-          "searchable": true
-        }
-      ],
-      "subtitle": "Billing and payments",
-      "actions": [
-        {
-          "label": "New invoice"
-        },
-        {
-          "label": "Export CSV",
-          "icon": "download",
-          "toast": "invoices.csv exported"
-        }
-      ]
-    },
-    {
-      "id": "calendar",
-      "title": "Calendar",
-      "icon": "calendar",
-      "widgets": [
-        {
-          "type": "calendar",
-          "span": 5,
-          "title": "December",
-          "today": "2026-12-07",
-          "events": [
-            {
-              "date": "2026-12-03",
-              "title": "Team sync",
-              "time": "10:00"
-            },
-            {
-              "date": "2026-12-07",
-              "title": "Client demo",
-              "time": "14:30"
-            },
-            {
-              "date": "2026-12-09",
-              "title": "Design review",
-              "time": "11:00"
-            },
-            {
-              "date": "2026-12-12",
-              "title": "Quarterly review",
-              "time": "09:00"
-            },
-            {
-              "date": "2026-12-15",
-              "title": "Launch day",
-              "time": "All day"
-            },
-            {
-              "date": "2026-12-18",
-              "title": "Board meeting",
-              "time": "16:00"
-            },
-            {
-              "date": "2026-12-22",
-              "title": "Holiday party",
-              "time": "18:00"
-            },
-            {
-              "date": "2026-12-28",
-              "title": "Year-end close",
-              "time": "12:00"
-            }
-          ],
-          "upcoming": 4
-        },
-        {
-          "type": "agenda",
-          "span": 7,
-          "title": "Today",
-          "items": [
-            {
-              "time": "09:00",
-              "title": "Stand-up",
-              "subtitle": "Daily sync · 15 min"
-            },
-            {
-              "time": "10:30",
-              "title": "Discovery call",
-              "subtitle": "Kestrel Foods",
-              "people": [
-                "Leo Brandt",
-                "Tomás Ruiz"
-              ]
-            },
-            {
-              "time": "13:00",
-              "title": "Lunch & learn",
-              "subtitle": "Pricing strategy"
-            },
-            {
-              "time": "15:00",
-              "title": "Contract review",
-              "subtitle": "Northpeak Media",
-              "people": [
-                "Tomás Ruiz",
-                "Noah Fischer"
-              ]
-            },
-            {
-              "time": "17:30",
-              "title": "Wrap-up notes",
-              "subtitle": "Personal"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "team",
-      "title": "Team",
+      "id": "clients",
+      "title": "Clients",
       "icon": "users",
       "widgets": [
         {
           "type": "list",
-          "span": 6,
-          "title": "Members",
+          "span": 4,
+          "title": "Clients · 64",
           "items": [
             {
-              "title": "Maya Okafor",
-              "subtitle": "Product designer",
-              "badge": "Online"
+              "title": "Ethan Ross",
+              "subtitle": "Tenant · $5,750/mo",
+              "badge": "Active",
+              "tag": "★"
             },
             {
-              "title": "Leo Brandt",
-              "subtitle": "Frontend engineer",
-              "badge": "Away"
+              "title": "Olivia Reyes",
+              "subtitle": "Buyer · $835k",
+              "badge": "Active",
+              "tag": "★"
             },
             {
-              "title": "Priya Raman",
-              "subtitle": "Account executive",
-              "badge": "Online"
+              "title": "Chloe Fisher",
+              "subtitle": "Buyer · $1.2M",
+              "badge": "Active",
+              "tag": "★"
             },
             {
-              "title": "Tomás Ruiz",
-              "subtitle": "Data analyst",
-              "badge": "Online"
+              "title": "Maya Myers",
+              "subtitle": "Owner · $1.4M",
+              "badge": "Active",
+              "tag": "★"
             },
             {
-              "title": "Hana Sato",
-              "subtitle": "Support lead",
-              "badge": "Away"
+              "title": "Logan Foster",
+              "subtitle": "Owner · $355k",
+              "badge": "Active",
+              "tag": "★"
             },
             {
-              "title": "Noah Fischer",
-              "subtitle": "Project manager",
-              "badge": "Online"
+              "title": "Wyatt Henderson",
+              "subtitle": "Tenant · $4,900/mo",
+              "badge": "Active",
+              "tag": "★"
             },
             {
-              "title": "Amara Diallo",
-              "subtitle": "Backend engineer",
-              "badge": "Online"
+              "title": "Ava Lindqvist",
+              "subtitle": "Buyer · $610k",
+              "badge": "Active",
+              "tag": "★"
+            }
+          ],
+          "rowSpan": 2,
+          "tabs": [
+            "All",
+            "Buyers",
+            "Tenants",
+            "Owners"
+          ],
+          "badges": {
+            "Active": "good"
+          }
+        },
+        {
+          "type": "profile",
+          "span": 8,
+          "name": "Ethan Ross",
+          "role": "Tenant · Active · client since 7 Oct 2026",
+          "tags": [
+            "ethan.ross@example.com",
+            "+1 (691) 555-6877",
+            "Agent: Tomás Ruiz"
+          ],
+          "stats": [
+            {
+              "label": "Monthly budget",
+              "value": "$5,750"
             },
             {
-              "title": "Ivan Petrov",
-              "subtitle": "Marketing lead",
-              "badge": "Away"
+              "label": "Deals",
+              "value": 7
+            },
+            {
+              "label": "Deal value",
+              "value": "$778k"
             }
           ]
         },
         {
-          "type": "progress",
-          "span": 6,
-          "title": "Capacity this week",
+          "type": "list",
+          "span": 4,
+          "title": "Deals",
           "items": [
             {
-              "label": "Maya Okafor",
-              "value": 32,
-              "max": 40,
-              "format": "number",
-              "meta": "hours booked"
+              "title": "83 Willow Drive Riverside",
+              "subtitle": "26 Jun 2026, 16:20",
+              "value": 364000,
+              "art": "tower",
+              "tone": 0
             },
             {
-              "label": "Leo Brandt",
-              "value": 38,
-              "max": 40,
-              "format": "number",
-              "meta": "hours booked"
+              "title": "1078 Elm Street Cedar Grove",
+              "subtitle": "24 Jun 2026, 12:25",
+              "value": 323000,
+              "art": "tower",
+              "tone": 1
             },
             {
-              "label": "Priya Raman",
-              "value": 24,
-              "max": 40,
-              "format": "number",
-              "meta": "hours booked"
+              "title": "Lease signed · 234 Willow Drive",
+              "subtitle": "24 Feb 2026, 9:29",
+              "value": 15300,
+              "art": "tower",
+              "tone": 2
             },
             {
-              "label": "Tomás Ruiz",
-              "value": 40,
-              "max": 40,
-              "format": "number",
-              "meta": "hours booked"
+              "title": "Lease signed · 922 Juniper Way",
+              "subtitle": "4 Dec 2025, 16:23",
+              "value": 16800,
+              "art": "loft",
+              "tone": 3
+            }
+          ],
+          "variant": "compact",
+          "format": "compactCurrency"
+        },
+        {
+          "type": "list",
+          "span": 4,
+          "title": "Visits",
+          "items": [
+            {
+              "title": "Inspection · 1761 Oak Ridge Road",
+              "subtitle": "31 Dec · 9:00 AM · upcoming",
+              "icon": "calendar"
             },
             {
-              "label": "Hana Sato",
-              "value": 29,
-              "max": 40,
-              "format": "number",
-              "meta": "hours booked"
+              "title": "Viewing · 1774 Elm Street",
+              "subtitle": "14 Nov · 2:30 PM · past",
+              "icon": "home"
+            },
+            {
+              "title": "Viewing · 1358 Sunset Boulevard",
+              "subtitle": "22 Oct · 10:00 AM · past",
+              "icon": "home"
+            }
+          ],
+          "action": "Book viewing"
+        }
+      ],
+      "subtitle": "Buyers, tenants and owners, with the agents who look after them",
+      "actions": [
+        {
+          "label": "Add client",
+          "form": [
+            {
+              "name": "name",
+              "label": "Full name",
+              "required": true
+            },
+            {
+              "name": "email",
+              "label": "Email",
+              "type": "email"
+            },
+            {
+              "name": "kind",
+              "label": "Kind",
+              "type": "select",
+              "options": [
+                "Buyer",
+                "Tenant",
+                "Owner"
+              ]
+            },
+            {
+              "name": "budget",
+              "label": "Budget (USD)",
+              "type": "number"
+            },
+            {
+              "name": "agent",
+              "label": "Agent",
+              "type": "select",
+              "options": [
+                "Maya Okafor",
+                "Leo Brandt",
+                "Priya Raman",
+                "Tomás Ruiz",
+                "Hana Sato",
+                "Noah Fischer"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "schedule",
+      "title": "Schedule",
+      "icon": "calendar",
+      "widgets": [
+        {
+          "type": "monthgrid",
+          "span": 8,
+          "rowSpan": 2,
+          "month": "2026-12",
+          "today": "2026-12-06",
+          "kinds": {
+            "Viewing": "#3e6b50",
+            "Inspection": "#c98a1c",
+            "Closing": "#161616",
+            "Signing": "#7b6fc0"
+          },
+          "events": [
+            {
+              "date": "2026-12-01",
+              "time": "10 AM",
+              "title": "Viewing · Oak Ridge Rd",
+              "kind": "Viewing",
+              "strong": false
+            },
+            {
+              "date": "2026-12-01",
+              "time": "3:30 PM",
+              "title": "Viewing · Villa St",
+              "kind": "Viewing",
+              "strong": false
+            },
+            {
+              "date": "2026-12-02",
+              "time": "10:30 AM",
+              "title": "Viewing · Villa St",
+              "kind": "Viewing",
+              "strong": false
+            },
+            {
+              "date": "2026-12-03",
+              "time": "2 PM",
+              "title": "Signing · Garden St",
+              "kind": "Signing",
+              "strong": false
+            },
+            {
+              "date": "2026-12-04",
+              "time": "10:30 AM",
+              "title": "Viewing · Aspen Ct",
+              "kind": "Viewing",
+              "strong": false
+            },
+            {
+              "date": "2026-12-04",
+              "time": "12 PM",
+              "title": "Closing · Elm St",
+              "kind": "Closing",
+              "strong": false
+            },
+            {
+              "date": "2026-12-04",
+              "time": "1 PM",
+              "title": "Viewing · Oak Ridge Rd",
+              "kind": "Viewing",
+              "strong": false
+            },
+            {
+              "date": "2026-12-05",
+              "time": "11:30 AM",
+              "title": "Viewing · Elm St",
+              "kind": "Viewing",
+              "strong": false
+            },
+            {
+              "date": "2026-12-05",
+              "time": "11:30 AM",
+              "title": "Inspection · Oak Ridge Rd",
+              "kind": "Inspection",
+              "strong": false
+            },
+            {
+              "date": "2026-12-05",
+              "time": "12:30 PM",
+              "title": "Closing · Villa St",
+              "kind": "Closing",
+              "strong": false
+            },
+            {
+              "date": "2026-12-05",
+              "time": "2 PM",
+              "title": "Viewing · Garden St",
+              "kind": "Viewing",
+              "strong": false
+            },
+            {
+              "date": "2026-12-05",
+              "time": "4 PM",
+              "title": "Signing · Aspen Ct",
+              "kind": "Signing",
+              "strong": false
+            },
+            {
+              "date": "2026-12-07",
+              "time": "4 PM",
+              "title": "Signing · Villa St",
+              "kind": "Signing",
+              "strong": false
+            },
+            {
+              "date": "2026-12-08",
+              "time": "12:30 PM",
+              "title": "Viewing · Garden St",
+              "kind": "Viewing",
+              "strong": false
+            },
+            {
+              "date": "2026-12-09",
+              "time": "10 AM",
+              "title": "Inspection · Aspen Ct",
+              "kind": "Inspection",
+              "strong": false
+            },
+            {
+              "date": "2026-12-09",
+              "time": "11 AM",
+              "title": "Viewing · Elm St",
+              "kind": "Viewing",
+              "strong": false
+            },
+            {
+              "date": "2026-12-09",
+              "time": "4 PM",
+              "title": "Viewing · Oak Ridge Rd",
+              "kind": "Viewing",
+              "strong": false
+            },
+            {
+              "date": "2026-12-10",
+              "time": "12 PM",
+              "title": "Inspection · Elm St",
+              "kind": "Inspection",
+              "strong": false
+            },
+            {
+              "date": "2026-12-10",
+              "time": "12:30 PM",
+              "title": "Viewing · Oak Ridge Rd",
+              "kind": "Viewing",
+              "strong": false
+            },
+            {
+              "date": "2026-12-11",
+              "time": "3 PM",
+              "title": "Signing · Oak Ridge Rd",
+              "kind": "Signing",
+              "strong": false
+            },
+            {
+              "date": "2026-12-12",
+              "time": "9:30 AM",
+              "title": "Inspection · Villa St",
+              "kind": "Inspection",
+              "strong": false
+            },
+            {
+              "date": "2026-12-12",
+              "time": "10 AM",
+              "title": "Viewing · Garden St",
+              "kind": "Viewing",
+              "strong": false
+            },
+            {
+              "date": "2026-12-12",
+              "time": "12 PM",
+              "title": "Viewing · Aspen Ct",
+              "kind": "Viewing",
+              "strong": false
+            },
+            {
+              "date": "2026-12-12",
+              "time": "2 PM",
+              "title": "Viewing · Elm St",
+              "kind": "Viewing",
+              "strong": false
+            },
+            {
+              "date": "2026-12-12",
+              "time": "3:30 PM",
+              "title": "Signing · Oak Ridge Rd",
+              "kind": "Signing",
+              "strong": false
+            },
+            {
+              "date": "2026-12-14",
+              "time": "1:30 PM",
+              "title": "Viewing · Aspen Ct",
+              "kind": "Viewing",
+              "strong": false
+            },
+            {
+              "date": "2026-12-14",
+              "time": "4:30 PM",
+              "title": "Inspection · Elm St",
+              "kind": "Inspection",
+              "strong": false
+            },
+            {
+              "date": "2026-12-15",
+              "time": "3:30 PM",
+              "title": "Viewing · Elm St",
+              "kind": "Viewing",
+              "strong": false
+            },
+            {
+              "date": "2026-12-15",
+              "time": "4 PM",
+              "title": "Closing · Oak Ridge Rd",
+              "kind": "Closing",
+              "strong": true
+            },
+            {
+              "date": "2026-12-16",
+              "time": "9:30 AM",
+              "title": "Signing · Oak Ridge Rd",
+              "kind": "Signing",
+              "strong": false
+            },
+            {
+              "date": "2026-12-16",
+              "time": "1 PM",
+              "title": "Viewing · Villa St",
+              "kind": "Viewing",
+              "strong": false
+            },
+            {
+              "date": "2026-12-17",
+              "time": "10:30 AM",
+              "title": "Viewing · Villa St",
+              "kind": "Viewing",
+              "strong": false
+            },
+            {
+              "date": "2026-12-17",
+              "time": "3 PM",
+              "title": "Closing · Garden St",
+              "kind": "Closing",
+              "strong": true
+            },
+            {
+              "date": "2026-12-18",
+              "time": "10:30 AM",
+              "title": "Inspection · Garden St",
+              "kind": "Inspection",
+              "strong": false
+            },
+            {
+              "date": "2026-12-19",
+              "time": "9:30 AM",
+              "title": "Viewing · Aspen Ct",
+              "kind": "Viewing",
+              "strong": false
+            },
+            {
+              "date": "2026-12-19",
+              "time": "10 AM",
+              "title": "Inspection · Elm St",
+              "kind": "Inspection",
+              "strong": false
+            },
+            {
+              "date": "2026-12-19",
+              "time": "10:30 AM",
+              "title": "Closing · Oak Ridge Rd",
+              "kind": "Closing",
+              "strong": true
+            },
+            {
+              "date": "2026-12-19",
+              "time": "1 PM",
+              "title": "Viewing · Villa St",
+              "kind": "Viewing",
+              "strong": false
+            },
+            {
+              "date": "2026-12-19",
+              "time": "3 PM",
+              "title": "Viewing · Garden St",
+              "kind": "Viewing",
+              "strong": false
+            },
+            {
+              "date": "2026-12-21",
+              "time": "9 AM",
+              "title": "Viewing · Oak Ridge Rd",
+              "kind": "Viewing",
+              "strong": false
+            },
+            {
+              "date": "2026-12-21",
+              "time": "11 AM",
+              "title": "Inspection · Villa St",
+              "kind": "Inspection",
+              "strong": false
+            },
+            {
+              "date": "2026-12-21",
+              "time": "11:30 AM",
+              "title": "Inspection · Garden St",
+              "kind": "Inspection",
+              "strong": false
+            },
+            {
+              "date": "2026-12-22",
+              "time": "9 AM",
+              "title": "Viewing · Villa St",
+              "kind": "Viewing",
+              "strong": false
+            },
+            {
+              "date": "2026-12-22",
+              "time": "2:30 PM",
+              "title": "Viewing · Garden St",
+              "kind": "Viewing",
+              "strong": false
+            },
+            {
+              "date": "2026-12-23",
+              "time": "10 AM",
+              "title": "Viewing · Garden St",
+              "kind": "Viewing",
+              "strong": false
+            },
+            {
+              "date": "2026-12-23",
+              "time": "11 AM",
+              "title": "Viewing · Aspen Ct",
+              "kind": "Viewing",
+              "strong": false
+            },
+            {
+              "date": "2026-12-23",
+              "time": "12:30 PM",
+              "title": "Inspection · Elm St",
+              "kind": "Inspection",
+              "strong": false
+            },
+            {
+              "date": "2026-12-24",
+              "time": "11:30 AM",
+              "title": "Inspection · Aspen Ct",
+              "kind": "Inspection",
+              "strong": false
+            },
+            {
+              "date": "2026-12-24",
+              "time": "2:30 PM",
+              "title": "Viewing · Elm St",
+              "kind": "Viewing",
+              "strong": false
+            },
+            {
+              "date": "2026-12-24",
+              "time": "3 PM",
+              "title": "Viewing · Oak Ridge Rd",
+              "kind": "Viewing",
+              "strong": false
+            },
+            {
+              "date": "2026-12-25",
+              "time": "1 PM",
+              "title": "Viewing · Elm St",
+              "kind": "Viewing",
+              "strong": false
+            },
+            {
+              "date": "2026-12-25",
+              "time": "3:30 PM",
+              "title": "Inspection · Oak Ridge Rd",
+              "kind": "Inspection",
+              "strong": false
+            },
+            {
+              "date": "2026-12-26",
+              "time": "9:30 AM",
+              "title": "Closing · Oak Ridge Rd",
+              "kind": "Closing",
+              "strong": true
+            },
+            {
+              "date": "2026-12-26",
+              "time": "3 PM",
+              "title": "Viewing · Villa St",
+              "kind": "Viewing",
+              "strong": false
+            },
+            {
+              "date": "2026-12-26",
+              "time": "4:30 PM",
+              "title": "Viewing · Garden St",
+              "kind": "Viewing",
+              "strong": false
+            },
+            {
+              "date": "2026-12-28",
+              "time": "9:30 AM",
+              "title": "Viewing · Garden St",
+              "kind": "Viewing",
+              "strong": false
+            },
+            {
+              "date": "2026-12-29",
+              "time": "2 PM",
+              "title": "Viewing · Aspen Ct",
+              "kind": "Viewing",
+              "strong": false
+            },
+            {
+              "date": "2026-12-30",
+              "time": "10 AM",
+              "title": "Signing · Elm St",
+              "kind": "Signing",
+              "strong": false
+            },
+            {
+              "date": "2026-12-30",
+              "time": "1:30 PM",
+              "title": "Viewing · Oak Ridge Rd",
+              "kind": "Viewing",
+              "strong": false
+            },
+            {
+              "date": "2026-12-31",
+              "time": "9 AM",
+              "title": "Inspection · Oak Ridge Rd",
+              "kind": "Inspection",
+              "strong": false
+            },
+            {
+              "date": "2026-12-31",
+              "time": "2 PM",
+              "title": "Closing · Villa St",
+              "kind": "Closing",
+              "strong": true
+            },
+            {
+              "date": "2026-12-31",
+              "time": "4:30 PM",
+              "title": "Viewing · Garden St",
+              "kind": "Viewing",
+              "strong": false
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "span": 4,
+          "title": "Today",
+          "text": "A free day. Nothing booked. Double-click a day on the calendar to add something.",
+          "icon": "calendar",
+          "cta": {
+            "label": "+ Event"
+          }
+        },
+        {
+          "type": "progress",
+          "span": 4,
+          "title": "Next 7 days",
+          "items": [
+            {
+              "label": "Today",
+              "value": 0,
+              "max": 5,
+              "format": "number"
+            },
+            {
+              "label": "Mon",
+              "value": 1,
+              "max": 5,
+              "format": "number"
+            },
+            {
+              "label": "Tue",
+              "value": 1,
+              "max": 5,
+              "format": "number"
+            },
+            {
+              "label": "Wed",
+              "value": 3,
+              "max": 5,
+              "format": "number"
+            },
+            {
+              "label": "Thu",
+              "value": 2,
+              "max": 5,
+              "format": "number"
+            },
+            {
+              "label": "Fri",
+              "value": 1,
+              "max": 5,
+              "format": "number"
+            },
+            {
+              "label": "Sat",
+              "value": 5,
+              "max": 5,
+              "format": "number"
+            }
+          ],
+          "subtitle": "13 events",
+          "valueOnly": true
+        }
+      ],
+      "subtitle": "Viewings, inspections, closings and lease signings",
+      "actions": [
+        {
+          "label": "New event",
+          "form": [
+            {
+              "name": "title",
+              "label": "Title",
+              "required": true
+            },
+            {
+              "name": "date",
+              "label": "Date",
+              "type": "date",
+              "value": "2026-12-07"
+            },
+            {
+              "name": "kind",
+              "label": "Kind",
+              "type": "select",
+              "options": [
+                "Viewing",
+                "Inspection",
+                "Closing",
+                "Signing"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maintenance",
+      "title": "Maintenance",
+      "icon": "wrench",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Open",
+          "value": 5,
+          "icon": "clock",
+          "deltaLabel": "6 high or urgent",
+          "menu": false
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "In progress",
+          "value": 6,
+          "icon": "wrench",
+          "deltaLabel": "with a technician",
+          "menu": false
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Done, 30 days",
+          "value": 9,
+          "icon": "check",
+          "deltaLabel": "4.4 days on average",
+          "menu": false
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Repairs billed",
+          "value": 7125,
+          "icon": "coins",
+          "format": "currency",
+          "deltaLabel": "last 30 days",
+          "menu": false
+        },
+        {
+          "type": "kanban",
+          "span": 12,
+          "title": "Requests",
+          "subtitle": "Drag a card to another column, or use its buttons.",
+          "tabs": [
+            "Every trade",
+            "Plumbing",
+            "Electrical",
+            "HVAC",
+            "Appliances",
+            "Roofing"
+          ],
+          "columns": [
+            {
+              "title": "Open",
+              "onDrop": "Reopened “{title}”",
+              "cards": [
+                {
+                  "id": "MR-141",
+                  "title": "No heat in bathroom",
+                  "subtitle": "Electrical | 721 Meadowview",
+                  "priority": "Urgent",
+                  "icon": "zap",
+                  "person": "Albert Flores",
+                  "when": "5h ago",
+                  "button": "Start"
+                },
+                {
+                  "id": "MR-140",
+                  "title": "Non-functional fan",
+                  "subtitle": "HVAC | 721 Meadowview",
+                  "priority": "High",
+                  "icon": "fan",
+                  "person": "Robert Fox",
+                  "when": "6h ago",
+                  "button": "Start"
+                },
+                {
+                  "id": "MR-142",
+                  "title": "Broken garbage disposal",
+                  "subtitle": "Plumbing | 721 Meadowview",
+                  "priority": "Medium",
+                  "icon": "droplet",
+                  "person": "Jacob Jones",
+                  "when": "4h ago",
+                  "button": "Start"
+                },
+                {
+                  "id": "MR-053",
+                  "title": "Dead power outlet",
+                  "subtitle": "Electrical | 534 Park",
+                  "priority": "Medium",
+                  "icon": "zap",
+                  "person": "Albert Flores",
+                  "when": "1d ago",
+                  "button": "Start"
+                },
+                {
+                  "id": "MR-061",
+                  "title": "Leaking kitchen tap",
+                  "subtitle": "Plumbing | 88 Cedar",
+                  "priority": "Low",
+                  "icon": "droplet",
+                  "person": "Jacob Jones",
+                  "when": "2d ago",
+                  "button": "Start"
+                }
+              ]
+            },
+            {
+              "title": "In progress",
+              "onDrop": "Technician started “{title}”",
+              "cards": [
+                {
+                  "id": "MR-039",
+                  "title": "Tripping breaker",
+                  "subtitle": "Electrical | 556 Meadowview",
+                  "priority": "Urgent",
+                  "icon": "zap",
+                  "person": "Albert Flores",
+                  "when": "28 Nov 2026",
+                  "button": "Done"
+                },
+                {
+                  "id": "MR-044",
+                  "title": "No heat in bathroom",
+                  "subtitle": "Electrical | 698 Maple",
+                  "priority": "Urgent",
+                  "icon": "zap",
+                  "person": "Albert Flores",
+                  "when": "12 Nov 2026",
+                  "button": "Done"
+                },
+                {
+                  "id": "MR-005",
+                  "title": "Dishwasher not draining",
+                  "subtitle": "Appliances | 1564 Rosewood",
+                  "priority": "High",
+                  "icon": "box",
+                  "person": "Kristin Watson",
+                  "when": "4d ago",
+                  "button": "Done"
+                },
+                {
+                  "id": "MR-087",
+                  "title": "Filter replacement due",
+                  "subtitle": "HVAC | 1757 Aspen",
+                  "priority": "High",
+                  "icon": "fan",
+                  "person": "Robert Fox",
+                  "when": "2d ago",
+                  "button": "Done"
+                }
+              ]
+            },
+            {
+              "title": "Done",
+              "onDrop": "Closed “{title}”",
+              "cards": [
+                {
+                  "id": "MR-111",
+                  "title": "Tripping breaker",
+                  "subtitle": "Electrical | 1411 Highland",
+                  "priority": "Medium",
+                  "icon": "zap",
+                  "person": "Albert Flores",
+                  "when": "$545 · just now"
+                },
+                {
+                  "id": "MR-113",
+                  "title": "Doorbell not working",
+                  "subtitle": "Electrical | 323 Chestnut",
+                  "priority": "Medium",
+                  "icon": "zap",
+                  "person": "Albert Flores",
+                  "when": "$870 · 4d ago"
+                },
+                {
+                  "id": "MR-101",
+                  "title": "Gutter overflow",
+                  "subtitle": "Roofing | 875 Willow",
+                  "priority": "Low",
+                  "icon": "home",
+                  "person": "Devon Lane",
+                  "when": "$805 · 5d ago"
+                },
+                {
+                  "id": "MR-032",
+                  "title": "Thermostat offline",
+                  "subtitle": "HVAC | 606 Highland",
+                  "priority": "High",
+                  "icon": "fan",
+                  "person": "Robert Fox",
+                  "when": "$475 · 8 Nov 2026"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "badge": "5",
+      "subtitle": "5 open requests across your rentals",
+      "actions": [
+        {
+          "label": "New request",
+          "form": [
+            {
+              "name": "title",
+              "label": "Issue",
+              "required": true
+            },
+            {
+              "name": "trade",
+              "label": "Trade",
+              "type": "select",
+              "options": [
+                "Plumbing",
+                "Electrical",
+                "HVAC",
+                "Appliances",
+                "Roofing"
+              ]
+            },
+            {
+              "name": "address",
+              "label": "Property",
+              "value": "721 Meadowview"
+            },
+            {
+              "name": "priority",
+              "label": "Priority",
+              "type": "select",
+              "options": [
+                "Low",
+                "Medium",
+                "High",
+                "Urgent"
+              ]
             }
           ]
         }
@@ -1189,65 +2421,107 @@
       "widgets": [
         {
           "type": "settings",
-          "span": 7,
-          "title": "Workspace",
+          "span": 8,
+          "title": "Profile",
+          "subtitle": "Your name greets you on the dashboard",
           "fields": [
             {
-              "label": "Workspace name",
+              "label": "First name",
               "type": "text",
-              "value": "My workspace"
+              "value": "Clinton"
             },
             {
-              "label": "Currency",
-              "type": "select",
-              "options": [
-                "USD",
-                "EUR",
-                "GBP",
-                "NGN"
-              ],
-              "value": "USD"
+              "label": "Last name",
+              "type": "text",
+              "value": "Boniface"
             },
             {
-              "label": "Email digests",
-              "help": "Weekly summary every Monday",
-              "type": "toggle",
-              "value": true
+              "label": "Email",
+              "type": "text",
+              "value": "clinton@techdsolution.example"
             },
             {
-              "label": "Two-factor sign-in",
-              "type": "toggle",
-              "value": true
-            },
-            {
-              "label": "Compact tables",
-              "type": "toggle",
-              "value": false
+              "label": "Role",
+              "type": "text",
+              "value": "Portfolio manager"
             }
           ],
           "save": "Save changes"
         },
         {
           "type": "profile",
-          "span": 5,
-          "name": "Maya Okafor",
-          "role": "Owner",
+          "span": 4,
+          "name": "Clinton Boniface",
+          "role": "Portfolio manager",
           "stats": [
             {
-              "label": "Projects",
-              "value": 12
+              "label": "Homes",
+              "value": "1,520"
             },
             {
-              "label": "Clients",
-              "value": 48
+              "label": "Agents",
+              "value": 6
             },
             {
-              "label": "Years",
-              "value": 4
+              "label": "Areas",
+              "value": 8
             }
           ]
+        },
+        {
+          "type": "settings",
+          "span": 6,
+          "title": "Appearance",
+          "subtitle": "Saved in this browser",
+          "fields": [
+            {
+              "label": "Tilted cards",
+              "help": "The playful turn; cards straighten when you reach for them",
+              "type": "toggle",
+              "value": true
+            },
+            {
+              "label": "Reduce motion",
+              "help": "Turns the entrance animations off",
+              "type": "toggle",
+              "value": false
+            }
+          ]
+        },
+        {
+          "type": "settings",
+          "span": 6,
+          "title": "Region",
+          "subtitle": "Amounts are kept in US dollars",
+          "fields": [
+            {
+              "label": "Currency",
+              "type": "select",
+              "options": [
+                "$ USD",
+                "€ EUR",
+                "£ GBP"
+              ],
+              "value": "$ USD"
+            }
+          ],
+          "save": "Save"
+        }
+      ],
+      "subtitle": "Your profile, the look of the workspace and your data",
+      "actions": [
+        {
+          "label": "Export the portfolio"
         }
       ]
     }
-  ]
+  ],
+  "brand": {
+    "name": "TechDSolution",
+    "logo": "../../assets/brand/techdsolution-logo.png",
+    "logoDark": "../../assets/brand/techdsolution-logo-dark.png",
+    "logoMark": "../../assets/brand/techdsolution-mark.png",
+    "logoMarkDark": "../../assets/brand/techdsolution-mark-dark.png",
+    "favicon": "../../assets/brand/techdsolution-icon.png"
+  }
 }

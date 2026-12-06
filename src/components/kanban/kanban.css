@@ -14,3 +14,12 @@
 .dk-kcard-f { display: flex; align-items: center; justify-content: space-between; margin-top: 6px; }
 .dk-kmeta { display: inline-flex; align-items: center; gap: 6px; color: var(--muted); font-size: 12px; }
 .dk-kadd { border: 1px dashed var(--line); background: none; border-radius: 10px; padding: 7px; color: var(--muted); display: flex; align-items: center; justify-content: center; gap: 6px; font-size: 12.5px; }
+/* ticket cards: id + priority header, assignee row with action button */
+.dk-kcard-h { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; } .dk-kcard-h small { color: var(--muted); font-weight: 600; font-size: 12px; }
+.dk-kic { width: 30px; height: 30px; border-radius: 50%; border: 1px solid var(--line); display: grid; place-items: center; color: var(--muted); }
+.dk-kpri { margin-left: auto; font-style: normal; font-size: 11.5px; font-weight: 500; padding: 3px 9px; border-radius: 999px; background: var(--chip, rgba(0,0,0,.05)); color: var(--muted); }
+.dk-kpri.urgent { background: #fbe4e1; color: #c2453a; } .dk-kpri.high { background: #fbeed6; color: #b9791b; } .dk-kpri.medium { background: #e9e7f6; color: #6a62a6; } .dk-kpri.low { background: #eeeeec; color: #555; }
+.dk-kcard-p { display: flex; align-items: center; gap: 8px; margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--line); } .dk-kcard-p b { font-size: 13px; } .dk-kcard-p small { color: var(--muted); font-size: 11.5px; }
+.dk-kbtn { margin-left: auto; border: 1px solid var(--line); background: transparent; color: var(--text); border-radius: 999px; padding: 5px 12px; font: inherit; font-size: 12.5px; font-weight: 600; cursor: pointer; }
+.dk-kbtn.inv { background: var(--ink, #111); color: var(--panel-solid, #fff); border-color: transparent; }
+.dk-kcard:has(.dk-kcard-p) .dk-kcard-f { display: none; }

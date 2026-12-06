@@ -1,0 +1,17 @@
+.dk-mg-h { display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; }
+.dk-mg-h b { display: block; font-size: 26px; font-weight: 600; letter-spacing: -.02em; } .dk-mg-h span { color: var(--muted); font-size: 13px; }
+.dk-mg-nav { display: flex; align-items: center; gap: 6px; }
+.dk-mg-b { width: 34px; height: 34px; border: 0; background: transparent; color: var(--text); border-radius: 50%; display: grid; place-items: center; cursor: pointer; transform: rotate(-90deg); } .dk-mg-b.nx { transform: rotate(90deg); }
+.dk-mg-t { border: 1px solid var(--line); background: var(--panel-solid, transparent); color: var(--text); border-radius: 999px; padding: 7px 14px; font: inherit; font-size: 13px; cursor: pointer; }
+.dk-mg-f { margin-bottom: 16px; }
+.dk-mg { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 6px; }
+.dk-mg-w { text-align: center; font-size: 13px; color: var(--muted); padding-bottom: 4px; }
+.dk-mg-d { min-height: 104px; border-radius: 14px; background: var(--tile, rgba(0, 0, 0, .04)); padding: 8px 6px; display: flex; flex-direction: column; gap: 4px; min-width: 0; cursor: default; user-select: none; }
+.dk-mg-d.out { opacity: .45; background: transparent; } .dk-mg-d.past .dk-mg-e { opacity: .55; text-decoration: line-through; }
+.dk-mg-d.today { box-shadow: inset 0 0 0 2px var(--accent); background: transparent; }
+.dk-mg-d.today .dk-mg-n { background: var(--ink, #111); color: var(--panel-solid, #fff); width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; }
+.dk-mg-n { font-size: 14px; font-weight: 600; padding-left: 2px; }
+.dk-mg-e { font-size: 11px; font-weight: 600; padding: 2px 6px; border-radius: 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: color-mix(in srgb, var(--k) 80%, #000); background: color-mix(in srgb, var(--k) 22%, transparent); }
+.dk-mg-e.strong { background: var(--ink, #111); color: var(--panel-solid, #fff); }
+.dk-mg-d small { font-size: 11px; color: var(--muted); padding-left: 4px; }
+@media (max-width: 700px) { .dk-mg-d { min-height: 64px; } .dk-mg-e { font-size: 0; height: 6px; padding: 0; } }

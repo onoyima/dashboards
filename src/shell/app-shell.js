@@ -10,7 +10,7 @@
     const layout = Object.assign({ nav: 'sidebar' }, content.layout || {});
     root.classList.add('dk-root'); root.innerHTML = '';
     DK.applyTheme(root, content.theme);
-    root.dataset.nav = layout.nav;
+    root.dataset.nav = layout.nav; if (features.formStyle) root.dataset.forms = features.formStyle;
     if (content.theme && content.theme.skin) root.dataset.skin = content.theme.skin;
     const pages = content.pages || [];
     const reg = {}; let regN = 0;
@@ -49,7 +49,7 @@
       (features.dateRange ? '<div class="dk-seg" role="tablist">' + features.dateRange.map((d, i) => '<button class="' + (i === (features.dateRangeDefault || 0) ? 'on' : '') + '">' + esc(d) + '</button>').join('') + '</div>' : '') +
       (features.commandPalette || features.search ? '<button class="dk-search">' + I('search', 16) + '<span>' + esc(features.searchPlaceholder || 'Search') + '</span>' + (features.commandPalette ? '<kbd>⌘K</kbd>' : '') + '</button>' : '') +
       (features.sound !== false ? '<button class="dk-icon-btn dk-sound" aria-label="Mute click sounds" aria-pressed="false">' + I('volume', 18) + '</button>' : '') +
-      '<button class="dk-icon-btn dk-bell" aria-label="Notifications">' + I('bell', 18) + ((content.notifications || []).length ? '<i class="dk-dot-n"></i>' : '') + '</button>' +
+      (features.messages ? '<button class="dk-icon-btn dk-msgs" aria-label="Messages">' + I('chat', 18) + (features.messages.some((m) => m.unread) ? '<i class="dk-dot-n"></i>' : '') + '</button>' : '') + '<button class="dk-icon-btn dk-bell" aria-label="Notifications">' + I('bell', 18) + ((content.notifications || []).length ? '<i class="dk-dot-n"></i>' : '') + '</button>' +
       '<div class="dk-head-user">' + avatar(user.name, 36) + '<div><b>' + esc(user.name) + '</b><span>' + esc(user.role || '') + '</span></div></div>' +
       '</div></header><div class="dk-page-actions"></div><div class="dk-pages"></div></main>';
     root.appendChild(shell);
@@ -63,6 +63,16 @@
     shell.querySelector('.dk-bell').addEventListener('click', (e) => { e.stopPropagation(); notif.classList.toggle('on'); });
     document.addEventListener('click', (e) => { if (!notif.contains(e.target)) notif.classList.remove('on'); });
 
+    // messages popover (features.messages: [{ from, text, time, unread }])
+    if (features.messages) {
+      const mp = document.createElement('div'); mp.className = 'dk-pop dk-pop-m';
+      const un = features.messages.filter((m) => m.unread).length;
+      mp.innerHTML = '<b>Messages' + (un ? '<small>' + un + ' unread</small>' : '') + '</b>' + features.messages.map((m) => '<div class="dk-pop-i' + (m.unread ? ' unread' : '') + '" data-toast="Opened the chat with ' + esc(m.from) + '">' + avatar(m.from, 30) + '<div><b>' + esc(m.from) + '</b><span>' + esc(m.text) + '</span></div><small>' + esc(m.time || '') + (m.unread ? '<em>' + m.unread + '</em>' : '') + '</small></div>').join('');
+      const mb = shell.querySelector('.dk-msgs'); mb.after(mp);
+      mb.addEventListener('click', (e) => { e.stopPropagation(); notif.classList.remove('on'); mp.classList.toggle('on'); });
+      document.addEventListener('click', (e) => { if (!mp.contains(e.target)) mp.classList.remove('on'); });
+    }
+
     // pages
     const pagesEl = shell.querySelector('.dk-pages'); const built = {};
     function buildPage(p) {
@@ -72,7 +82,7 @@
         if (!fn) return '<section class="dk-card" style="grid-column:span ' + (w.span || 4) + '"><p class="dk-empty">Unknown widget type: ' + esc(w.type) + '</p></section>';
         const r = fn(w, ctx);
         const head = w.title && !r.bare ? '<header class="dk-card-h"><div><h3>' + esc(w.title) + '</h3>' + (w.subtitle ? '<p>' + esc(w.subtitle) + '</p>' : '') + '</div><div class="dk-card-x">' + (w.tabs ? '<div class="dk-seg sm">' + w.tabs.map((t, i) => '<button class="' + (i ? '' : 'on') + '">' + esc(t) + '</button>').join('') + '</div>' : '') + (w.action ? '<button class="dk-link" data-toast="' + esc(w.action) + '">' + esc(w.action) + '</button>' : '<button class="dk-ghost" aria-label="More">' + I('more', 16) + '</button>') + '</div></header>' : '';
-        const cls = 'dk-card dk-w-' + w.type + (w.accent ? ' dk-accent' : '') + (w.variant ? ' v-' + esc(w.variant) : '');
+        const cls = 'dk-card dk-w-' + w.type + (w.accent ? ' dk-accent' : '') + (w.variant ? ' v-' + esc(w.variant) : '') + (w.tilt ? ' dk-tilt ' + (w.tilt < 0 ? 'l' : 'r') : '') + (w.plain ? ' dk-plain' : '');
         const rs = (w.rowSpan ? ';grid-row:span ' + w.rowSpan : '') + (w.color ? ';--accent:' + esc(w.color) + ';--hero-bg:linear-gradient(135deg,' + esc(w.color) + ',color-mix(in srgb,' + esc(w.color) + ' 70%,#000))' : '');
         return '<section class="' + cls + '" style="--span:' + (w.span || 4) + rs + '">' + head + '<div class="dk-card-b">' + r.html + '</div></section>';
       }).join('') + '</div>';

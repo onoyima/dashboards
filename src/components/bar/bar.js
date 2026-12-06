@@ -21,7 +21,7 @@
     svg += '<defs>' + series.map((sr, k) => '<pattern id="' + pid + k + '" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="' + sColor(k, m) + '" fill-opacity=".35"/><rect width="3" height="7" fill="' + sColor(k, m) + '"/></pattern>').join('') + '</defs>';
     const tgt = w.target != null ? (typeof w.target === 'object' ? w.target : { value: w.target }) : null;
     const rr = (bx, by, bw2, bh, round) => {
-      const r = Math.min(round ? 4 : 0, bw2 / 2, bh);
+      const r = Math.min(round ? (w.radius || 4) : 0, bw2 / 2, bh);
       return 'M' + bx + ',' + (by + bh) + ' V' + (by + r) + ' Q' + bx + ',' + by + ' ' + (bx + r) + ',' + by + ' H' + (bx + bw2 - r) + ' Q' + (bx + bw2) + ',' + by + ' ' + (bx + bw2) + ',' + (by + r) + ' V' + (by + bh) + ' Z';
     };
     labels.forEach((_, i) => {
@@ -32,7 +32,7 @@
         const by = stacked ? base - h : H - pad.b - h;
         const top = !stacked || k === m - 1;
         let fill = (s.hatch || (w.now === i)) ? 'url(#' + pid + k + ')' : (s.color || sColor(k, m)), op = '';
-        if (m === 1 && w.highlight != null) op = i === w.highlight ? '' : ' fill-opacity=".32"';
+        if (m === 1 && w.highlight != null) { if (w.mute) fill = i === w.highlight ? 'url(#' + pid + k + ')' : w.mute; else op = i === w.highlight ? '' : ' fill-opacity=".32"'; }
         if (w.below != null && m === 1 && v < w.below && w.now !== i) op = ' fill-opacity=".45"';
         svg += '<path class="dk-bar" data-i="' + i + '" data-k="' + k + '" d="' + rr(bx, by, bw, h, top) + '" fill="' + fill + '"' + op + '/>';
         if (stacked) base = by - 2;
@@ -40,7 +40,8 @@
     });
     if (tgt) { const ty = H - pad.b - yS(tgt.value); svg += '<line x1="' + pad.l + '" x2="' + (W - pad.r) + '" y1="' + ty + '" y2="' + ty + '" stroke="' + (tgt.color || '#ef4444') + '" stroke-dasharray="4 4" stroke-width="1.3"/>'; }
     if (w.now != null && labels[w.now] != null) { const nv = Math.max(...series.map((sr) => sr.data[w.now] || 0)); svg += '<g class="dk-now"><rect x="' + (x(w.now) - 17) + '" y="' + (H - pad.b - yS(nv) - 24) + '" width="34" height="17" rx="8.5" fill="var(--text)"/><text x="' + x(w.now) + '" y="' + (H - pad.b - yS(nv) - 12) + '" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--panel-solid)">' + esc(w.nowLabel || 'Now') + '</text></g>'; }
-    el.innerHTML = svg + '</svg>' + legend(series) + (tgt && tgt.label ? '<div class="dk-legend sm dk-tgt-l"><span><i class="dash"></i>' + esc(tgt.label) + '</span></div>' : '');
+    const pin = w.pin && w.highlight != null ? '<div class="dk-bar-pin" style="left:' + (x(w.highlight) / W * 100) + '%;top:' + ((H - pad.b - yS(series[0].data[w.highlight] || 0)) / H * 100) + '%"><b><i></i>' + esc(w.pin.text || fmt(series[0].data[w.highlight], w.format)) + '</b>' + (w.pin.sub ? '<span>' + esc(w.pin.sub) + '</span>' : '') + '</div>' : '';
+    el.innerHTML = svg + '</svg>' + pin + legend(series) + (tgt && tgt.label ? '<div class="dk-legend sm dk-tgt-l"><span><i class="dash"></i>' + esc(tgt.label) + '</span></div>' : '');
     el.querySelectorAll('.dk-bar').forEach((b) => {
       b.addEventListener('mousemove', (e) => {
         const i = +b.dataset.i, k = +b.dataset.k;

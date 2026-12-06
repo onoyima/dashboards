@@ -1,8 +1,8 @@
-# Workbench · `dashboard-v62`
+# Haven · `dashboard-v62`
 
-**Field service / repairs.** Clean light with amber accent, comparison KPIs.
+**Real estate / property management.** Greige framed app, white pill icon rail, green accent, hatched highlight bars, slightly tilted cards, code-drawn house art.
 
-**Best for:** Service businesses: repair shops, maintenance teams, equipment rental, anything with jobs plus sales.
+**Best for:** Property managers and agencies: listings, portfolio, clients, viewings and a maintenance board.
 
 Inspired by: [Dashboard v62](https://codexrui.com/components/dashboard-v62) (layout reference only; code, names and data are original).
 
@@ -17,8 +17,8 @@ Inspired by: [Dashboard v62](https://codexrui.com/components/dashboard-v62) (lay
 
 | | |
 |---|---|
-| Theme | preset `clean`, accent `#e67700` |
-| Navigation | `sidebar` |
-| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo`, `intro` |
-| Pages (9) | Overview, Maintenance, Orders, Products, Customers, Invoices, Calendar, Team, Settings |
-| Components | [agenda](../../src/components/agenda/), [bar](../../src/components/bar/), [calendar](../../src/components/calendar/), [donut](../../src/components/donut/), [kanban](../../src/components/kanban/), [kpi](../../src/components/kpi/), [list](../../src/components/list/), [profile](../../src/components/profile/), [progress](../../src/components/progress/), [settings](../../src/components/settings/), [stats](../../src/components/stats/), [table](../../src/components/table/) |
+| Theme | preset `soft`, accent `#3e6b50` |
+| Navigation | `rail` |
+| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo`, `searchPlaceholder`, `formStyle`, `intro`, `palettes`, `messages` |
+| Pages (8) | Dashboard, Listings, Analytics, Properties, Clients, Schedule, Maintenance, Settings |
+| Components | [bar](../../src/components/bar/), [donut](../../src/components/donut/), [funnel](../../src/components/funnel/), [gauge](../../src/components/gauge/), [heatmap](../../src/components/heatmap/), [homes](../../src/components/homes/), [kanban](../../src/components/kanban/), [kpi](../../src/components/kpi/), [line](../../src/components/line/), [list](../../src/components/list/), [monthgrid](../../src/components/monthgrid/), [note](../../src/components/note/), [profile](../../src/components/profile/), [progress](../../src/components/progress/), [segbar](../../src/components/segbar/), [settings](../../src/components/settings/), [table](../../src/components/table/) |

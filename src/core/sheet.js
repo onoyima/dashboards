@@ -8,7 +8,7 @@
   function sheet(o) {
     if (last) last.close();
     const root = document.querySelector('.dk-root') || document.body;
-    const el = document.createElement('div'); el.className = 'dk-sheet'; el.setAttribute('role', 'dialog'); el.setAttribute('aria-label', o.title || 'Details');
+    const el = document.createElement('div'); el.className = 'dk-sheet' + ((o.modal || (o.onSubmit && root.dataset && root.dataset.forms === 'modal')) ? ' modal' : ''); el.setAttribute('role', 'dialog'); el.setAttribute('aria-label', o.title || 'Details');
     el.innerHTML = '<form class="dk-sheet-b"><header><div><b>' + esc(o.title || '') + '</b>' + (o.subtitle ? '<p>' + esc(o.subtitle) + '</p>' : '') + '</div><button type="button" class="dk-ghost dk-sheet-x" aria-label="Close">' + I('x', 18) + '</button></header><div class="dk-sheet-c">' + (o.body || '') + '</div>' + (o.footer ? '<footer>' + o.footer + '</footer>' : '') + '</form>';
     root.appendChild(el);
     const prev = document.activeElement;
