@@ -122,7 +122,7 @@ const PARITY = {
 
 export function applyParity(all) {
   for (const v of all) {
-    const rule = PARITY[v.meta.id]; if (!rule) continue;
+    const rule = PARITY[v.meta.id]; if (!rule || v.meta.rebuilt) continue;
     if (rule.replace) v.content.pages = v.content.pages.map((pg) => (rule.replace[pg.id] ? rule.replace[pg.id] : pg));
     if (rule.pages) insertBeforeSettings(v, rule.pages);
     if (rule.features) for (const [k, val] of Object.entries(rule.features)) { if (val === undefined) continue; v.content.features[k] = val; }

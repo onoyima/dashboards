@@ -3,3 +3,6 @@
 .dk-prog-h { display: flex; align-items: center; gap: 10px; margin-bottom: 7px; font-size: 13px; } .dk-prog-h b { margin-left: auto; } .dk-prog-h small { color: var(--muted); font-weight: 500; }
 .dk-bar-t { height: 8px; border-radius: 99px; background: var(--track); overflow: hidden; } .dk-bar-t i { display: block; height: 100%; border-radius: 99px; }
 .dk-prog-m { color: var(--muted); font-size: 12px; display: block; margin-top: 5px; }
+.dk-bar-t.hatch { background: repeating-linear-gradient(-45deg, var(--track) 0 2px, transparent 2px 5px); }
+.dk-prog-h .dk-dot { width: 8px; height: 8px; border-radius: 50%; flex: none; }
+.dk-cnt { font-style: normal; font-size: 11px; background: var(--chip); border-radius: 6px; padding: 1px 6px; margin-left: 4px; color: var(--muted); }

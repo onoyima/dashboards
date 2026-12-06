@@ -58,3 +58,25 @@
 .dk-root[data-nav="bottom"] .dk-brand, .dk-root[data-nav="bottom"] .dk-nav-end { display: none; }
 .dk-root[data-nav="bottom"] .dk-nav-list { flex-direction: row; gap: 4px; overflow-x: auto; }
 .dk-root[data-nav="bottom"] .dk-nav-i { flex-direction: column; gap: 2px; font-size: 10.5px; padding: 8px 14px; border-radius: 99px; white-space: nowrap; }
+
+/* ---------------------------------------------------------------- tabs in the header (layout.tabs) + rail tools (layout.railTools) */
+.dk-head-bar { display: flex; align-items: center; gap: 16px; order: -1; flex: 1 1 auto; min-width: 0; }
+.dk-tabs { display: flex; gap: 4px; padding: 6px; border-radius: 999px; background: var(--panel-solid); position: relative; overflow-x: auto; scrollbar-width: none; }
+.dk-tabs::before { content: ""; position: absolute; top: 6px; bottom: 6px; left: 0; width: var(--tw, 0); transform: translateX(var(--tx, 0)); border-radius: 999px; background: var(--tab-active, var(--text)); transition: transform .35s cubic-bezier(.3, .9, .3, 1), width .35s; opacity: 0; }
+.dk-tabs.has-on::before { opacity: 1; }
+.dk-tab { position: relative; padding: 11px 18px; border-radius: 999px; color: var(--text); text-decoration: none; font-weight: 500; white-space: nowrap; transition: color .25s; }
+.dk-tab.on { color: var(--tab-active-ink, var(--panel-solid)); }
+.dk-root .dk-nav-i.dk-in-tabs { display: none; }
+.dk-brand-pill { background: var(--panel-solid); border-radius: 999px; padding: 8px 18px 8px 8px; height: 56px; flex: none; }
+.dk-rail-tools { display: flex; flex-direction: column; gap: 10px; }
+.dk-rail-grp { display: flex; flex-direction: column; gap: 4px; padding: 4px; border-radius: 999px; background: var(--panel-solid); }
+.dk-rail-b { width: 40px; height: 40px; border-radius: 50%; border: 0; background: none; color: var(--text); display: grid; place-items: center; cursor: pointer; }
+.dk-rail-b.on { background: var(--chip); }
+.dk-flower { width: 22px; height: 22px; border-radius: 50%; display: block; -webkit-mask: radial-gradient(circle at 30% 30%, #000 5.2px, transparent 5.6px), radial-gradient(circle at 70% 30%, #000 5.2px, transparent 5.6px), radial-gradient(circle at 30% 70%, #000 5.2px, transparent 5.6px), radial-gradient(circle at 70% 70%, #000 5.2px, transparent 5.6px); }
+.dk-palpop { position: fixed; z-index: 970; display: none; width: 250px; background: var(--panel-solid); border: 1px solid var(--line); border-radius: 18px; padding: 10px; box-shadow: 0 20px 50px rgba(0, 0, 0, .18); }
+.dk-palpop.on { display: block; animation: dk-in .25s ease both; }
+.dk-palpop > b { display: block; padding: 4px 6px 8px; font-size: 13.5px; }
+.dk-palpop button { display: flex; align-items: center; gap: 10px; width: 100%; padding: 8px; border: 0; border-radius: 12px; background: none; color: var(--text); font: inherit; text-align: left; cursor: pointer; }
+.dk-palpop button:hover, .dk-palpop button[aria-checked="true"] { background: var(--chip); }
+.dk-palpop button small { display: block; color: var(--muted); font-size: 11px; } .dk-palpop button > svg { margin-left: auto; }
+.dk-dots { display: flex; } .dk-dots i { width: 16px; height: 16px; border-radius: 50%; border: 2px solid var(--panel-solid); margin-left: -6px; } .dk-dots i:first-child { margin-left: 0; }

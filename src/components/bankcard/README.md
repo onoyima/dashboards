@@ -8,7 +8,7 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
 
 **Files:** `bankcard.css`, `bankcard.js`
 
-**Used in 3 versions:** [dashboard-v12](../../../versions/dashboard-v12/), [dashboard-v64](../../../versions/dashboard-v64/), [glassy-dashboard-v2](../../../versions/glassy-dashboard-v2/)
+**Used in 2 versions:** [dashboard-v12](../../../versions/dashboard-v12/), [glassy-dashboard-v2](../../../versions/glassy-dashboard-v2/)
 
 ## Example (from `dashboard-v12`)
 

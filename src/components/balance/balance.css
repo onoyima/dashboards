@@ -1,0 +1,15 @@
+.dk-bal-h { display: flex; align-items: center; justify-content: space-between; color: var(--text); font-size: 15px; }
+.dk-cur { display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--line); background: var(--panel-solid); color: var(--text); border-radius: 10px; padding: 5px 9px; font: inherit; font-size: 12.5px; font-weight: 600; cursor: pointer; }
+.dk-cur em, .dk-wallet-h em { font-style: normal; }
+.dk-bal-v { font-size: 30px; font-weight: 650; letter-spacing: -.02em; margin: 10px 0 6px; }
+.dk-bal-d { display: flex; align-items: center; gap: 8px; font-size: 12.5px; color: var(--muted); }
+.dk-bal-a { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 18px 0; }
+.dk-bal-a .dk-btn { height: 46px; border-radius: 999px; font-size: 15px; }
+.dk-btn-dark { background: var(--ink, #181818) !important; color: #fff !important; }
+.dk-wallets { background: var(--tile, var(--chip)); border-radius: calc(var(--radius) * .72); padding: 12px; }
+.dk-wallets-h { display: flex; gap: 8px; align-items: center; font-size: 13px; margin-bottom: 10px; } .dk-wallets-h span { color: var(--muted); border-left: 1px solid var(--line); padding-left: 8px; }
+.dk-wallets-r { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(130px, 1fr); gap: 10px; overflow-x: auto; scrollbar-width: none; }
+.dk-wallet { background: var(--panel-solid); border-radius: 12px; padding: 10px 12px; display: flex; flex-direction: column; gap: 3px; }
+.dk-wallet-h { display: flex; align-items: center; gap: 6px; font-size: 13px; } .dk-wallet-h .dk-ghost { margin-left: auto; padding: 0; }
+.dk-wallet-v { font-weight: 650; font-size: 15px; margin-top: 6px; } .dk-wallet small { color: var(--muted); font-size: 10.5px; }
+.dk-wallet-s { font-size: 11.5px; font-weight: 600; margin-top: 6px; } .dk-wallet-s.on { color: var(--good, #16a34a); } .dk-wallet-s.off { color: var(--bad, #dc2626); }

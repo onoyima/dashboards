@@ -1,0 +1,10 @@
+.dk-scol-lg { margin: -6px 0 14px; } .dk-scol-lg i { width: 9px; height: 9px; border-radius: 2px; background: var(--text); }
+.dk-scol-lg i.st-hatch { background: repeating-linear-gradient(-45deg, var(--text) 0 2px, transparent 2px 4px); } .dk-scol-lg i.st-muted { background: var(--track); }
+.dk-scols { display: flex; gap: 12px; align-items: stretch; padding-bottom: 40px; }
+.dk-scol { flex: 1; display: flex; flex-direction: column; justify-content: flex-end; align-items: stretch; text-align: center; position: relative; }
+.dk-scol-b { display: flex; flex-direction: column; gap: 4px; }
+.dk-scol-s { display: block; border-radius: 10px; min-height: 8px; background: var(--c); }
+.dk-scol-s.st-hatch { background: repeating-linear-gradient(-45deg, color-mix(in srgb, var(--c) 75%, transparent) 0 3px, color-mix(in srgb, var(--c) 28%, transparent) 3px 7px); }
+.dk-scol-s.st-muted { background: var(--track); }
+.dk-scol > b { position: absolute; bottom: -22px; left: 0; right: 0; font-size: 11.5px; font-weight: 500; }
+.dk-scol > small { position: absolute; bottom: -38px; left: 0; right: 0; font-size: 10.5px; color: var(--muted); }

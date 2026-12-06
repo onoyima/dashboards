@@ -35,6 +35,8 @@
   const load = (k) => { try { return JSON.parse(localStorage.getItem(k) || '{}') || {}; } catch (e) { return {}; } };
   const save = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* storage blocked */ } };
 
+  const swBg = (pl) => esc(pl.colors ? 'conic-gradient(' + pl.colors.map((c, i, a) => c + ' ' + (i * 100 / a.length) + '% ' + ((i + 1) * 100 / a.length) + '%').join(',') + ')' : 'linear-gradient(135deg,' + pl.accent + ',' + (pl.accent2 || pl.accent) + ')');
+
   function customizer(api) {
     const { root, shell, content, features, layout } = api;
     const theme = Object.assign({}, content.theme || {});
@@ -67,6 +69,8 @@
       root.dataset.preset = preset;
       const mode = prefs.mode === 'system' ? (mq && mq.matches ? 'dark' : 'light') : prefs.mode || nativeMode(preset);
       root.dataset.mode = mode;
+      const cols = prefs.colors || theme.colors;
+      for (let i = 1; i <= 4; i++) { if (cols && cols[i - 1]) root.style.setProperty('--s' + i, cols[i - 1]); else root.style.removeProperty('--s' + i); }
       const acc = prefs.accent || theme.accent, acc2 = prefs.accent2 || (prefs.accent ? prefs.accent : theme.accent2);
       if (acc) root.style.setProperty('--accent', acc); else root.style.removeProperty('--accent');
       if (acc2) root.style.setProperty('--accent-2', acc2); else if (!theme.accent2) root.style.removeProperty('--accent-2');
@@ -95,20 +99,43 @@
     }
     function pickPalette(i, el) {
       const pl = palettes[i]; if (!pl) return;
-      reveal(el, pl.accent, () => set({ accent: i === 0 && !features.palettes ? null : pl.accent, accent2: i === 0 && !features.palettes ? null : pl.accent2 || pl.accent, preset: pl.preset || prefs.preset, palette: i }));
+      reveal(el, pl.accent || (pl.colors && pl.colors[0]), () => set({ accent: i === 0 && !features.palettes ? null : pl.accent || pl.colors[0], accent2: i === 0 && !features.palettes ? null : pl.accent2 || (pl.colors ? pl.colors[1] : pl.accent), colors: pl.colors || null, preset: pl.preset || prefs.preset, palette: i }));
     }
 
     // ---- header controls
     const headA = shell.querySelector('.dk-head-a');
     const bell = shell.querySelector('.dk-sound') || shell.querySelector('.dk-bell');
     const before = (html) => { const t = document.createElement('template'); t.innerHTML = html; const n = t.content.firstElementChild; headA.insertBefore(n, bell); return n; };
-    let pals = null;
-    if (features.palettes !== false) {
-      pals = before('<div class="dk-palettes" role="group" aria-label="Colour palette">' + palettes.map((pl, i) => '<button class="dk-sw" data-i="' + i + '" title="' + esc(pl.name) + '" aria-label="' + esc(pl.name) + ' palette" style="background:linear-gradient(135deg,' + esc(pl.accent) + ',' + esc(pl.accent2 || pl.accent) + ')"></button>').join('') + '</div>');
+    let pals = null, railTools = null;
+    if (layout.railTools) {
+      const nav = shell.querySelector('.dk-nav'), list = nav.querySelector('.dk-nav-list');
+      railTools = document.createElement('div'); railTools.className = 'dk-rail-tools';
+      railTools.innerHTML = '<div class="dk-rail-grp"><button type="button" class="dk-rail-b" data-mode="light" aria-label="Light mode" title="Light mode">' + I('sun', 18) + '</button><button type="button" class="dk-rail-b" data-mode="dark" aria-label="Dark mode" title="Dark mode">' + I('moon', 18) + '</button></div>' +
+        (features.palettes !== false ? '<div class="dk-rail-grp"><button type="button" class="dk-rail-b dk-palbtn" aria-label="Colour palette" title="Colour palette" aria-haspopup="true"><i class="dk-flower" style="background:' + swBg(palettes[0]) + '"></i></button></div>' : '');
+      nav.insertBefore(railTools, list);
+      railTools.addEventListener('click', (e) => {
+        const m = e.target.closest('[data-mode]'); if (m) { reveal(m, m.dataset.mode === 'dark' ? '#0f1117' : '#f5f6fa', () => set({ mode: m.dataset.mode })); return; }
+        if (e.target.closest('.dk-palbtn')) { e.stopPropagation(); togglePalPop(e.target.closest('.dk-palbtn')); }
+      });
+    }
+    let palPop = null;
+    function togglePalPop(btn) {
+      if (!palPop) {
+        palPop = document.createElement('div'); palPop.className = 'dk-palpop'; palPop.setAttribute('role', 'menu');
+        root.appendChild(palPop);
+        palPop.addEventListener('click', (e) => { const b = e.target.closest('[data-i]'); if (b) { pickPalette(+b.dataset.i, b); setTimeout(() => palPop.classList.remove('on'), 250); } e.stopPropagation(); });
+        document.addEventListener('click', () => palPop.classList.remove('on'));
+      }
+      palPop.innerHTML = '<b>Colour palette</b>' + palettes.map((pl, i) => '<button type="button" role="menuitemradio" aria-checked="' + ((prefs.palette || 0) === i) + '" data-i="' + i + '"><span class="dk-dots">' + (pl.colors || [pl.accent, pl.accent2 || pl.accent]).map((c) => '<i style="background:' + esc(c) + '"></i>').join('') + '</span><span><b>' + esc(pl.name) + '</b>' + (pl.desc ? '<small>' + esc(pl.desc) + '</small>' : '') + '</span>' + ((prefs.palette || 0) === i ? I('check', 16) : '') + '</button>').join('');
+      const r = btn.getBoundingClientRect(); palPop.style.left = r.right + 10 + 'px'; palPop.style.top = Math.max(10, r.top - 10) + 'px';
+      palPop.classList.toggle('on');
+    }
+    if (features.palettes !== false && !layout.railTools) {
+      pals = before('<div class="dk-palettes" role="group" aria-label="Colour palette">' + palettes.map((pl, i) => '<button class="dk-sw" data-i="' + i + '" title="' + esc(pl.name) + '" aria-label="' + esc(pl.name) + ' palette" style="background:' + swBg(pl) + '"></button>').join('') + '</div>');
       pals.addEventListener('click', (e) => { const b = e.target.closest('.dk-sw'); if (b) pickPalette(+b.dataset.i, b); });
     }
     let modeBtn = null;
-    if (features.themeToggle !== false) {
+    if (features.themeToggle !== false && !layout.railTools) {
       modeBtn = before('<button class="dk-icon-btn dk-mode" aria-label="Toggle dark mode"></button>');
       modeBtn.addEventListener('click', () => reveal(modeBtn, root.dataset.mode === 'dark' ? '#f5f6fa' : '#0f1117', () => set({ mode: root.dataset.mode === 'dark' ? 'light' : 'dark' })));
     }
@@ -136,7 +163,7 @@
       const cur = (k, d) => (prefs[k] != null ? prefs[k] : d);
       const sec = {
         mode: () => '<h4>Mode</h4>' + seg('mode', [['light', 'Light'], ['dark', 'Dark'], ['system', 'System']], prefs.mode || root.dataset.mode),
-        color: () => '<h4>Colour</h4><div class="dk-cz-sw">' + palettes.map((pl, i) => '<button type="button" class="dk-sw' + (cur('palette', 0) === i && !prefs.custom ? ' on' : '') + '" data-pal="' + i + '" title="' + esc(pl.name) + '" style="background:linear-gradient(135deg,' + esc(pl.accent) + ',' + esc(pl.accent2 || pl.accent) + ')"></button>').join('') + '<label class="dk-cz-pick" title="Custom colour">' + I('plus', 14) + '<input type="color" value="' + esc(prefs.accent || theme.accent || '#4f5bd5') + '" aria-label="Custom colour"></label></div>',
+        color: () => '<h4>Colour</h4><div class="dk-cz-sw">' + palettes.map((pl, i) => '<button type="button" class="dk-sw' + (cur('palette', 0) === i && !prefs.custom ? ' on' : '') + '" data-pal="' + i + '" title="' + esc(pl.name) + '" style="background:' + swBg(pl) + '"></button>').join('') + '<label class="dk-cz-pick" title="Custom colour">' + I('plus', 14) + '<input type="color" value="' + esc(prefs.accent || theme.accent || '#4f5bd5') + '" aria-label="Custom colour"></label></div>',
         style: () => '<h4>Style</h4><div class="dk-cz-grid">' + PRESETS.map(([v, l]) => '<button type="button" data-preset="' + v + '" class="dk-cz-pre p-' + v + (cur('preset', theme.preset || 'clean') === v ? ' on' : '') + '"><i></i>' + esc(l) + '</button>').join('') + '</div>',
         wallpaper: () => '<h4>Wallpaper</h4><div class="dk-cz-grid">' + [['', 'Default'], ['none', 'Plain']].concat(Object.keys(WALLPAPERS).map((k) => [k, WALLPAPERS[k].name])).map(([v, l]) => '<button type="button" data-wall="' + v + '" class="dk-cz-wall' + (cur('wallpaper', '') === v ? ' on' : '') + '" style="--w:' + esc(v && WALLPAPERS[v] ? WALLPAPERS[v].css : 'none') + '"><i></i>' + esc(l) + '</button>').join('') + '</div>',
         layout: () => '<h4>Navigation</h4>' + seg('nav', NAVS, root.dataset.nav),
@@ -200,7 +227,7 @@
       if (typing || e.metaKey || e.ctrlKey || e.altKey) return;
       const k = e.key;
       if (k === '?') toggleHelp();
-      else if ((k === 'd' || k === 'D') && modeBtn) modeBtn.click();
+      else if ((k === 'd' || k === 'D') && features.themeToggle !== false) set({ mode: root.dataset.mode === 'dark' ? 'light' : 'dark' });
       else if (k === ',' && cusBtn) openPanel();
       else if (k === '[' && features.sidebarCollapse !== false && (root.dataset.nav === 'sidebar' || root.dataset.nav === 'rail')) set({ nav: root.dataset.nav === 'rail' ? 'sidebar' : 'rail' });
       else if ((k === 'f' || k === 'F') && fsBtn) toggleFs();
@@ -213,6 +240,7 @@
 
     function syncControls() {
       if (modeBtn) { const dark = root.dataset.mode === 'dark'; modeBtn.innerHTML = I(dark ? 'sun' : 'moon', 18); modeBtn.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode'); modeBtn.title = (dark ? 'Light' : 'Dark') + ' mode (D)'; }
+      if (railTools) { railTools.querySelectorAll('[data-mode]').forEach((b) => b.classList.toggle('on', b.dataset.mode === root.dataset.mode)); const fl = railTools.querySelector('.dk-flower'); if (fl) fl.style.background = swBg(palettes[prefs.palette || 0]); }
       if (pals) pals.querySelectorAll('.dk-sw').forEach((x) => x.classList.toggle('on', +x.dataset.i === (prefs.palette || 0) && !prefs.custom));
     }
 

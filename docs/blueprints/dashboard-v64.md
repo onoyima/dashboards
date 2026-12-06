@@ -1,0 +1,13 @@
+# dashboard-v64 (Spectra) — observed from full preview, 2026-12-06
+Page bg #e9e9e9; app frame #f4f4f4 radius 36 (inset 60px sides, 32 top). Font Inter. Text #141414.
+Header row (all white pills r999, h60): brand pill (logo + name) | nav pill with 6 tabs (Overview, Activity, Manage, Program, Account, Reports), active = black pill white text | icon pill (search, bell w/ dot, info) | user pill (avatar, name, email, chevron).
+Left mini rail (x≈90, white pill column r999): Light, Dark (circles), Palette (4-colour flower icon) as separate pill; then nav circle icons: Dashboard (active black circle), Deals, Schedule, Messages, Invoices, Contacts, Savings, Settings; bottom Help Center, Log out.
+Palette popover: 4 palettes of 4 colours each (Spectrum violet/pink/lime/amber; Citrus orange/sun/green/violet; Lagoon teal/coral/sand/lilac; Berry magenta/violet/peach/mint), check on active. Liquid reveal on change.
+Greeting h1 ~44px "Good afternoon, <name>", grey subtitle.
+Cards: white r22 soft shadow; inner tiles #f5f5f5 r16-18; primary buttons black pill, secondary #f3f3f3 pill.
+Overview grid (3 cols): [Total Balance card: big $ value, delta chip, Transfer(black)/Request(grey) pills, Wallets tile row of currency mini-cards w/ flags, limit, Active/Inactive] [2x2 KPI tiles: Total Earnings highlighted purple gradient, Spending, Income, Revenue with coloured icon chips] [Total Income: Profit & Loss bars, hatched violet profit + black loss].
+Row2: Monthly Spending Limit (segmented multi-colour bar + legend) + My Cards (black card, gradient card carousel, + Add new) | Recent Activities table (search, Filter, checkboxes, Order ID, Activity w/ icon, Price, Status dot, Date, more).
+Row3: Sales Pipeline (stage list with coloured progress bars + hatched remainder, Win rate/Avg deal/Weighted tiles) | Sales Performance (Revenue/Deals segmented, 4 stat tiles, bars violet target hit/lilac below + dashed target line, current month hatched with "Now" tag).
+Row4: Top Clients (avatar list + coloured progress bars) | Team Leaderboard (rank, avatar, % to quota green, bars) | Lead Sources (stacked rounded columns: won solid / open hatched / lost grey, per source).
+Deals page: title + subtitle, Search deals + black Add deal; 4 KPI tiles w/ icon chips; kanban: 5 columns (New lead, Qualified, Proposal, Negotiation, Won) coloured dot + count + total, colored underline bar; cards #f5f5f5 with company chip + source tag, title, value, progress bar, owner, "Closes in".
+Activity page: Request / New transfer buttons; KPI tiles Money in/out/Awaiting; table with status tabs (All, Pending, In progress...), Live feed card with green Live dot.

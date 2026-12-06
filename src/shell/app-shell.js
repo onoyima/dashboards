@@ -11,6 +11,7 @@
     root.classList.add('dk-root'); root.innerHTML = '';
     DK.applyTheme(root, content.theme);
     root.dataset.nav = layout.nav;
+    if (content.theme && content.theme.skin) root.dataset.skin = content.theme.skin;
     const pages = content.pages || [];
     const reg = {}; let regN = 0;
     const ctx = { content, features, reg: (fn) => { const k = 'r' + (++regN); reg[k] = fn; return k; }, toast: null };
@@ -32,7 +33,9 @@
       ? '<span class="dk-brand-img">' + logoImg(brand.logoMark || brand.logo, brand.logoMark ? brand.logoMarkDark : brand.logoDark, brand.logoMark ? '' : brand.name) + '</span>'
       : '<span class="dk-logo">' + esc(brand.mark || initials(brand.name)) + '</span>';
     if (brand.favicon) { let fav = document.querySelector('link[rel="icon"]'); if (!fav) { fav = document.createElement('link'); fav.rel = 'icon'; document.head.appendChild(fav); } fav.href = brand.favicon; }
-    const navItems = pages.map((p) => '<a href="#' + esc(p.id) + '" class="dk-nav-i" data-page="' + esc(p.id) + '" title="' + esc(p.title) + '">' + I(p.icon || 'grid', 19) + '<span>' + esc(p.navLabel || p.title) + '</span>' + (p.badge ? '<em>' + esc(p.badge) + '</em>' : '') + '</a>');
+    const tabIds = layout.tabs || [];
+    const tabsHtml = tabIds.length ? '<nav class="dk-tabs" aria-label="Sections">' + tabIds.map((id) => pages.find((p) => p.id === id)).filter(Boolean).map((p) => '<a href="#' + esc(p.id) + '" class="dk-tab" data-page="' + esc(p.id) + '">' + esc(p.navLabel || p.title) + '</a>').join('') + '</nav>' : '';
+    const navItems = pages.map((p) => '<a href="#' + esc(p.id) + '" class="dk-nav-i' + (tabIds.includes(p.id) && !(layout.railAlso || []).includes(p.id) ? ' dk-in-tabs' : '') + '" data-page="' + esc(p.id) + '" title="' + esc(p.title) + '">' + I(p.icon || 'grid', 19) + '<span>' + esc(p.navLabel || p.title) + '</span>' + (p.badge ? '<em>' + esc(p.badge) + '</em>' : '') + '</a>');
     let navHtml = '', lastGroup;
     pages.forEach((p, i) => { if (layout.nav === 'sidebar' && p.group && p.group !== lastGroup) { navHtml += '<div class="dk-nav-g">' + esc(p.group) + '</div>'; lastGroup = p.group; } navHtml += navItems[i]; });
     const foot = (layout.navFooter || []).map((f) => '<a href="#" class="dk-nav-i dk-nav-foot" data-toast="' + esc(f.label) + '" title="' + esc(f.label) + '">' + I(f.icon || 'settings', 19) + '<span>' + esc(f.label) + '</span></a>').join('');
@@ -41,7 +44,7 @@
     const shell = document.createElement('div'); shell.className = 'dk-app';
     shell.innerHTML =
       '<nav class="dk-nav" aria-label="Main"><div class="dk-brand">' + brandMark + '<b>' + esc(brand.name) + '</b></div><div class="dk-nav-list">' + navHtml + '</div><div class="dk-nav-end">' + promo + foot + (layout.nav === 'sidebar' ? '<div class="dk-nav-user">' + avatar(user.name, 34) + '<div><b>' + esc(user.name) + '</b><span>' + esc(user.role || '') + '</span></div></div>' : '') + '</div></nav>' +
-      '<main class="dk-main"><header class="dk-head"><div class="dk-head-t"><h1></h1><p></p></div><div class="dk-head-a">' +
+      '<main class="dk-main"><header class="dk-head">' + (tabIds.length ? '<div class="dk-head-bar"><div class="dk-brand dk-brand-pill">' + brandMark + '<b>' + esc(brand.name) + '</b></div>' + tabsHtml + '</div>' : '') + '<div class="dk-head-t"><h1></h1><p></p></div><div class="dk-head-a">' +
       (layout.nav === 'topbar' ? '' : '') +
       (features.dateRange ? '<div class="dk-seg" role="tablist">' + features.dateRange.map((d, i) => '<button class="' + (i === (features.dateRangeDefault || 0) ? 'on' : '') + '">' + esc(d) + '</button>').join('') + '</div>' : '') +
       (features.commandPalette || features.search ? '<button class="dk-search">' + I('search', 16) + '<span>' + esc(features.searchPlaceholder || 'Search') + '</span>' + (features.commandPalette ? '<kbd>⌘K</kbd>' : '') + '</button>' : '') +
@@ -95,7 +98,8 @@
       const p = pages.find((x) => x.id === id) || pages[0]; if (!p) return;
       if (!built[p.id]) built[p.id] = buildPage(p);
       Object.values(built).forEach((s) => s.classList.toggle('on', s === built[p.id]));
-      shell.querySelectorAll('.dk-nav-i[data-page]').forEach((a) => a.classList.toggle('on', a.dataset.page === p.id));
+      shell.querySelectorAll('.dk-nav-i[data-page], .dk-tab[data-page]').forEach((a) => a.classList.toggle('on', a.dataset.page === p.id || (a.dataset.page === (layout.home || '') && p.id === pages[0].id)));
+      const tabsEl = shell.querySelector('.dk-tabs'); if (tabsEl) { const on = tabsEl.querySelector('.on'); tabsEl.style.setProperty('--tx', on ? on.offsetLeft + 'px' : '0px'); tabsEl.style.setProperty('--tw', on ? on.offsetWidth + 'px' : '0px'); tabsEl.classList.toggle('has-on', !!on); }
       const greet = p.greeting && user.name ? p.greeting.replace('{name}', user.name.split(' ')[0]) : p.title;
       shell.querySelector('.dk-head-t h1').textContent = greet;
       shell.querySelector('.dk-head-t p').textContent = p.subtitle || '';
@@ -108,6 +112,7 @@
       animateCounts(built[p.id]); enter(built[p.id]);
       shell.querySelector('.dk-main').scrollTop = 0;
     }
+    const tb = shell.querySelector('.dk-tabs'); if (tb) tb.addEventListener('click', (e) => { const a = e.target.closest('[data-page]'); if (!a) return; e.preventDefault(); if (history.replaceState) history.replaceState(null, '', '#' + a.dataset.page); show(a.dataset.page); });
     shell.querySelector('.dk-nav').addEventListener('click', (e) => { const a = e.target.closest('[data-page]'); if (!a) return; e.preventDefault(); if (history.replaceState) history.replaceState(null, '', '#' + a.dataset.page); show(a.dataset.page); });
     root.addEventListener('click', (e) => { const t = e.target.closest('[data-toast]'); if (t) { e.preventDefault(); ctx.toast(t.dataset.toast); } });
 

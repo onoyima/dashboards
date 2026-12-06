@@ -155,9 +155,9 @@
   },
   {
     "id": "dashboard-v64",
-    "name": "Prism",
+    "name": "Spectra",
     "category": "Finance + Sales",
-    "style": "Clean light, colour-coded stat tiles, 4 switchable palettes",
+    "style": "Framed light-grey app, white pill header with tabs, round tool rail, 4-colour palettes with liquid reveal",
     "bestFor": "Products that mix money movement and a sales pipeline: agencies, B2B SaaS back-offices, small-business finance + CRM in one app.",
     "source": {
       "name": "Dashboard v64",

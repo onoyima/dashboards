@@ -23,7 +23,7 @@
   const linePath = (pts) => pts.map((p, i) => (i ? 'L' : 'M') + p[0] + ',' + p[1]).join(' ');
   function legend(series) {
     if (series.length < 2) return '';
-    return '<div class="dk-legend">' + series.map((s, i) => '<span><i style="background:' + sColor(i, series.length) + '"></i>' + esc(s.name) + '</span>').join('') + '</div>';
+    return '<div class="dk-legend">' + series.map((s, i) => '<span><i style="background:' + (s.color || sColor(i, series.length)) + '"' + (s.hatch ? ' class="hatch"' : '') + '></i>' + esc(s.name) + '</span>').join('') + '</div>';
   }
   function axes(W, H, pad, max, ticks, f) {
     let g = '';

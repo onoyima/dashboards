@@ -1,6 +1,6 @@
-# Prism · `dashboard-v64`
+# Spectra · `dashboard-v64`
 
-**Finance + Sales.** Clean light, colour-coded stat tiles, 4 switchable palettes.
+**Finance + Sales.** Framed light-grey app, white pill header with tabs, round tool rail, 4-colour palettes with liquid reveal.
 
 **Best for:** Products that mix money movement and a sales pipeline: agencies, B2B SaaS back-offices, small-business finance + CRM in one app.
 
@@ -17,8 +17,8 @@ Inspired by: [Dashboard v64](https://codexrui.com/components/dashboard-v64) (lay
 
 | | |
 |---|---|
-| Theme | preset `clean`, accent `#4f5bd5` |
-| Navigation | `sidebar` |
-| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo`, `dateRange`, `dateRangeDefault`, `palettes` |
-| Pages (14) | Overview, Accounts, Spending, Pipeline, Clients, Team, Invoices, Calendar, Inbox, Reports, Cards, Transfers, Goals, Settings |
-| Components | [actions](../../src/components/actions/), [agenda](../../src/components/agenda/), [bankcard](../../src/components/bankcard/), [bar](../../src/components/bar/), [calendar](../../src/components/calendar/), [chat](../../src/components/chat/), [donut](../../src/components/donut/), [gauge](../../src/components/gauge/), [heatmap](../../src/components/heatmap/), [kanban](../../src/components/kanban/), [kpi](../../src/components/kpi/), [line](../../src/components/line/), [list](../../src/components/list/), [profile](../../src/components/profile/), [progress](../../src/components/progress/), [settings](../../src/components/settings/), [table](../../src/components/table/) |
+| Theme | preset `clean`, accent `#7b5cf5` |
+| Navigation | `rail` |
+| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo`, `palettes` |
+| Pages (13) | Overview, Activity, Manage, Program, Account, Reports, Deals, Schedule, Messages, Invoices, Contacts, Savings, Settings |
+| Components | [agenda](../../src/components/agenda/), [balance](../../src/components/balance/), [bar](../../src/components/bar/), [calendar](../../src/components/calendar/), [cardstack](../../src/components/cardstack/), [chat](../../src/components/chat/), [donut](../../src/components/donut/), [gauge](../../src/components/gauge/), [heatmap](../../src/components/heatmap/), [kanban](../../src/components/kanban/), [kpi](../../src/components/kpi/), [kpigrid](../../src/components/kpigrid/), [list](../../src/components/list/), [profile](../../src/components/profile/), [progress](../../src/components/progress/), [segbar](../../src/components/segbar/), [settings](../../src/components/settings/), [stackcols](../../src/components/stackcols/), [table](../../src/components/table/) |

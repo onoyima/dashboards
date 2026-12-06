@@ -7,7 +7,7 @@
 
   const item = (w, it, i) => '<li class="' + (it.unread ? 'unread' : '') + '">' + (w.ranked ? '<span class="dk-rank">' + (i + 1) + '</span>' : '') +
     (it.icon ? '<span class="dk-ichip sm t' + hashTone(it.icon) + '">' + I(it.icon, 16) + '</span>' : it.avatar !== false ? avatar(it.avatar || it.title, w.variant === 'compact' ? 28 : 36) : '') +
-    '<div class="dk-li-m"><b>' + esc(it.title) + '</b>' + (it.subtitle ? '<span>' + esc(it.subtitle) + '</span>' : '') + '</div>' +
+    '<div class="dk-li-m"><b>' + esc(it.title) + (it.tag ? '<em class="dk-li-tag">' + esc(it.tag) + '</em>' : '') + '</b>' + (it.pct != null ? '<span class="dk-li-bar"><i style="width:' + Math.min(100, it.pct) + '%;background:' + (it.color || DK.util.sColor(i, 8)) + '"></i></span>' : '') + (it.subtitle ? '<span>' + esc(it.subtitle) + '</span>' : '') + '</div>' +
     '<div class="dk-li-r">' + (it.value != null ? '<b>' + fmt(it.value, it.format || w.format) + '</b>' : '') + (it.badge ? badge(it.badge, w.badges) : '') + (it.meta ? '<small>' + esc(it.meta) + '</small>' : '') + '</div></li>';
 
   W.list = (w, ctx) => {
