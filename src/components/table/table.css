@@ -3,7 +3,7 @@
 .dk-table-w { overflow-x: auto; margin: 0 -4px; }
 .dk-table { width: 100%; border-collapse: collapse; font-size: 13px; }
 .dk-table th { text-align: left; font-weight: 500; color: var(--muted); font-size: 12px; padding: 8px 10px; border-bottom: 1px solid var(--line); cursor: pointer; white-space: nowrap; user-select: none; }
-.dk-table th[data-sort="asc"]::after { content: " ↑"; } .dk-table th[data-sort="desc"]::after { content: " ↓"; }
+.dk-table th[aria-sort="ascending"]::after { content: " ↑"; } .dk-table th[aria-sort="descending"]::after { content: " ↓"; }
 .dk-table td { padding: 11px 10px; border-bottom: 1px solid var(--line); white-space: nowrap; }
 .dk-table tr:last-child td { border-bottom: 0; }
 .dk-table tbody tr:hover { background: var(--chip); }

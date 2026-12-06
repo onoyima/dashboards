@@ -19,6 +19,6 @@ Inspired by: [CRM Dashboard v2](https://codexrui.com/components/crm-dashboard-v2
 |---|---|
 | Theme | preset `clean`, accent `#e03131` |
 | Navigation | `topbar` |
-| Features | `commandPalette`, `undo` |
+| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo` |
 | Pages (5) | Deals, Contacts, Companies, Tasks, Reports |
 | Components | [agenda](../../src/components/agenda/), [bar](../../src/components/bar/), [checklist](../../src/components/checklist/), [donut](../../src/components/donut/), [heatmap](../../src/components/heatmap/), [kpi](../../src/components/kpi/), [list](../../src/components/list/), [table](../../src/components/table/) |

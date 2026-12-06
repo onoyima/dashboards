@@ -19,6 +19,6 @@ Inspired by: [AI Dashboard v5](https://codexrui.com/components/ai-dashboard-v5) 
 |---|---|
 | Theme | preset `soft`, accent `#f59f00` |
 | Navigation | `sidebar` |
-| Features | defaults |
+| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo` |
 | Pages (5) | Home, Tasks, Team, Calendar, Settings |
 | Components | [agenda](../../src/components/agenda/), [bar](../../src/components/bar/), [calendar](../../src/components/calendar/), [chat](../../src/components/chat/), [checklist](../../src/components/checklist/), [list](../../src/components/list/), [profile](../../src/components/profile/), [progress](../../src/components/progress/), [settings](../../src/components/settings/), [timer](../../src/components/timer/) |

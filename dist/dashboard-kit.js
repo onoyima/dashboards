@@ -73,7 +73,14 @@ window.DashboardKit = window.DashboardKit || {
     pie: 'M21 12A9 9 0 1 1 12 3v9zM14 2.5A9 9 0 0 1 21.5 10H14z',
     briefcase: 'M3 8h18v12H3zM8 8V5a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v3M3 13h18',
     shield: 'M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z',
-    menu: 'M4 6h16M4 12h16M4 18h16'
+    menu: 'M4 6h16M4 12h16M4 18h16',
+    volume: 'M11 5L6 9H2v6h4l5 4zM15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13',
+    expand: 'M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7',
+    shrink: 'M4 14h6v6M20 10h-6V4M14 10l7-7M3 21l7-7',
+    sliders: 'M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0M16 4v4M10 10v4M18 16v4',
+    sidebar: 'M3 5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zM9 3v18M15 9l-3 3 3 3',
+    keyboard: 'M2 6h20v12H2zM6 10h0M10 10h0M14 10h0M18 10h0M7 14h10',
+    'volume-x': 'M11 5L6 9H2v6h4l5 4zM22 9l-6 6M16 9l6 6'
   };
   function icon(name, size) {
     const d = P[name] || P.grid;
@@ -137,8 +144,80 @@ window.DashboardKit = window.DashboardKit || {
 
   const setLocale = (locale, currency) => { LOCALE = locale || 'en-US'; CURRENCY = currency || 'USD'; };
   const locale = () => LOCALE;
-  Object.assign(DK.util, { I, esc, nid, fmt, initials, hashTone, avatar, delta, count, badge, setLocale, locale });
+  // number animation: tween (count up) or odometer (each digit rolls like a reel), chosen by data-counter on .dk-root
+  function odometer(el, v, f) {
+    const txt = fmt(v, f);
+    el.classList.add('dk-odo-w'); el.setAttribute('aria-label', txt);
+    const old = el.querySelectorAll('.dk-odo');
+    if (old.length !== [...txt].filter((ch) => /\d/.test(ch)).length || !old.length) {
+      el.innerHTML = [...txt].map((ch) => (/\d/.test(ch) ? '<span class="dk-odo" aria-hidden="true"><span style="transform:translateY(0)">' + '0123456789'.split('').join('<br>') + '</span></span>' : '<span aria-hidden="true">' + esc(ch) + '</span>')).join('');
+      el.offsetWidth; // start every reel at 0 so it rolls in
+    }
+    let i = 0; const digits = [...txt].filter((ch) => /\d/.test(ch));
+    el.querySelectorAll('.dk-odo > span').forEach((col) => { col.style.transform = 'translateY(' + (-digits[i++] * 10) + '%)'; });
+  }
+  function roll(el, from, to, dur) {
+    const f = el.dataset.f || 'number', root = el.closest('.dk-root');
+    if (root && root.dataset.counter === 'odometer') { odometer(el, to, f); return; }
+    const t0 = performance.now(); dur = dur || 900;
+    const step = (t) => { const k = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - k, 3), x = from + (to - from) * e; el.textContent = fmt(k < 1 ? (Number.isInteger(to) ? Math.round(x) : +x.toFixed(2)) : to, f); if (k < 1) requestAnimationFrame(step); };
+    requestAnimationFrame(step);
+    el.classList.remove('dk-tick'); el.offsetWidth; if (from !== 0) el.classList.add('dk-tick');
+  }
+  Object.assign(DK.util, { I, esc, nid, fmt, initials, hashTone, avatar, delta, count, badge, setLocale, locale, roll, odometer });
   DK.format = fmt;
+})(window.DashboardKit);
+
+/* ---- src/core/sheet.js ---- */
+/* Side sheet: a panel that slides in from the right. Used for record details (table rows), "New …" forms and the customizer.
+   DK.sheet({ title, subtitle, body, footer, onSubmit }) → { el, close }. onSubmit(values) gets the form's named inputs. */
+(function (DK) {
+  'use strict';
+  const { I, esc } = DK.util;
+  let last = null;
+
+  function sheet(o) {
+    if (last) last.close();
+    const root = document.querySelector('.dk-root') || document.body;
+    const el = document.createElement('div'); el.className = 'dk-sheet'; el.setAttribute('role', 'dialog'); el.setAttribute('aria-label', o.title || 'Details');
+    el.innerHTML = '<form class="dk-sheet-b"><header><div><b>' + esc(o.title || '') + '</b>' + (o.subtitle ? '<p>' + esc(o.subtitle) + '</p>' : '') + '</div><button type="button" class="dk-ghost dk-sheet-x" aria-label="Close">' + I('x', 18) + '</button></header><div class="dk-sheet-c">' + (o.body || '') + '</div>' + (o.footer ? '<footer>' + o.footer + '</footer>' : '') + '</form>';
+    root.appendChild(el);
+    const prev = document.activeElement;
+    const close = () => { el.classList.remove('on'); setTimeout(() => el.remove(), 260); if (last === api) last = null; if (prev && prev.focus) prev.focus(); };
+    const api = { el, close };
+    el.addEventListener('click', (e) => { if (e.target === el || e.target.closest('.dk-sheet-x') || e.target.closest('[data-close]')) close(); });
+    el.addEventListener('keydown', (e) => { if (e.key === 'Escape') { e.stopPropagation(); close(); } });
+    el.querySelector('form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const vals = {}; el.querySelectorAll('[name]').forEach((f) => { vals[f.name] = f.type === 'number' ? +f.value : f.value; });
+      if (!o.onSubmit || o.onSubmit(vals) !== false) close();
+    });
+    requestAnimationFrame(() => { el.classList.add('on'); const f = el.querySelector('input, select, textarea, .dk-sheet-x'); if (f) f.focus(); });
+    last = api;
+    return api;
+  }
+
+  // a form built from field definitions: [{ name, label, type: text|number|email|date|select|textarea, options, value }]
+  function fields(list) {
+    return list.map((f) => '<label class="dk-field">' + esc(f.label) + (f.type === 'select'
+      ? '<select name="' + esc(f.name) + '">' + (f.options || []).map((op) => '<option' + (op === f.value ? ' selected' : '') + '>' + esc(op) + '</option>').join('') + '</select>'
+      : f.type === 'textarea' ? '<textarea name="' + esc(f.name) + '" rows="3">' + esc(f.value || '') + '</textarea>'
+      : '<input name="' + esc(f.name) + '" type="' + esc(f.type || 'text') + '" value="' + esc(f.value == null ? '' : f.value) + '"' + (f.required ? ' required' : '') + '>') + '</label>').join('');
+  }
+
+  // CSV download of rows using column definitions
+  function csv(name, columns, rows) {
+    const q = (v) => { const s = v == null ? '' : String(v); return /[",\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s; };
+    const text = [columns.map((c) => q(c.label)).join(',')].concat(rows.map((r) => columns.map((c) => q(r[c.key])).join(','))).join('\n');
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([text], { type: 'text/csv;charset=utf-8' }));
+    a.download = (name || 'export').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') + '.csv';
+    document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 500);
+    return a.download;
+  }
+
+  Object.assign(DK, { sheet });
+  Object.assign(DK.util, { fields, csv });
 })(window.DashboardKit);
 
 /* ---- src/core/tooltip.js ---- */
@@ -606,17 +685,35 @@ window.DashboardKit = window.DashboardKit || {
 })(window.DashboardKit);
 
 /* ---- src/components/list/list.js ---- */
-/* Component: list. Registered as widget type "list". */
+/* Component: list. Registered as widget type "list".
+   live: [items] turns it into a live feed: every few seconds the next item slides in at the top (liveInterval ms). */
 (function (DK) {
   'use strict';
   const { I, esc, fmt, hashTone, avatar, badge } = DK.util;
   const W = DK.widgets;
 
-  W.list = (w) => ({ html: '<ul class="dk-list ' + esc(w.variant || '') + '">' + (w.items || []).map((it, i) =>
-    '<li class="' + (it.unread ? 'unread' : '') + '">' + (w.ranked ? '<span class="dk-rank">' + (i + 1) + '</span>' : '') +
+  const item = (w, it, i) => '<li class="' + (it.unread ? 'unread' : '') + '">' + (w.ranked ? '<span class="dk-rank">' + (i + 1) + '</span>' : '') +
     (it.icon ? '<span class="dk-ichip sm t' + hashTone(it.icon) + '">' + I(it.icon, 16) + '</span>' : it.avatar !== false ? avatar(it.avatar || it.title, w.variant === 'compact' ? 28 : 36) : '') +
     '<div class="dk-li-m"><b>' + esc(it.title) + '</b>' + (it.subtitle ? '<span>' + esc(it.subtitle) + '</span>' : '') + '</div>' +
-    '<div class="dk-li-r">' + (it.value != null ? '<b>' + fmt(it.value, it.format || w.format) + '</b>' : '') + (it.badge ? badge(it.badge, w.badges) : '') + (it.meta ? '<small>' + esc(it.meta) + '</small>' : '') + '</div></li>').join('') + '</ul>' });
+    '<div class="dk-li-r">' + (it.value != null ? '<b>' + fmt(it.value, it.format || w.format) + '</b>' : '') + (it.badge ? badge(it.badge, w.badges) : '') + (it.meta ? '<small>' + esc(it.meta) + '</small>' : '') + '</div></li>';
+
+  W.list = (w, ctx) => {
+    let live = '';
+    if (Array.isArray(w.live) && w.live.length && ctx) {
+      const id = ctx.reg((ul) => {
+        if (ul.dkLive) return; let n = 0;
+        ul.dkLive = setInterval(() => {
+          const root = ul.closest('.dk-root');
+          if (document.hidden || !ul.offsetParent || (root && root.dataset.motion === 'off')) return;
+          const it = Object.assign({}, w.live[n++ % w.live.length], { meta: w.liveMeta || 'just now' });
+          ul.insertAdjacentHTML('afterbegin', item(w, it, 0)); ul.firstElementChild.classList.add('dk-live-in');
+          const max = w.liveMax || (w.items || []).length || 5; while (ul.children.length > max) ul.lastElementChild.remove();
+        }, w.liveInterval || 5000);
+      });
+      live = ' data-draw="' + id + '" aria-live="polite"';
+    }
+    return { html: (live ? '<span class="dk-live-dot">Live</span>' : '') + '<ul class="dk-list ' + esc(w.variant || '') + '"' + live + '>' + (w.items || []).map((it, i) => item(w, it, i)).join('') + '</ul>' };
+  };
 })(window.DashboardKit);
 
 /* ---- src/components/note/note.js ---- */
@@ -675,7 +772,9 @@ window.DashboardKit = window.DashboardKit || {
 })(window.DashboardKit);
 
 /* ---- src/components/table/table.js ---- */
-/* Component: table. Registered as widget type "table". */
+/* Component: table. Registered as widget type "table".
+   Sort by clicking a header, filter with the search box, export the visible rows as CSV, click a row to open its
+   details in a side sheet, and add rows from the page's "New …" form (see app-shell). */
 (function (DK) {
   'use strict';
   const { I, esc, fmt, avatar, delta, badge } = DK.util;
@@ -695,23 +794,52 @@ window.DashboardKit = window.DashboardKit || {
       default: return esc(v);
     }
   }
+  const right = (c) => c.align === 'right' || c.type === 'money' || c.type === 'number';
+
   W.table = (w, ctx) => {
+    const exportable = w.export !== false && ctx.features.exportCsv !== false;
+    const details = w.details !== false && ctx.features.rowDetails !== false;
     const id = ctx.reg((el) => {
-      let rows = w.rows.slice(), sortKey = null, dir = 1, q = '';
+      const card = el.closest('.dk-card-b') || el.parentNode;
+      let rows = w.rows.slice(), sortKey = null, dir = 1, q = '', shown = rows;
       const body = el.querySelector('tbody');
       const paint = () => {
-        const shown = rows.filter((r) => !q || Object.values(r).join(' ').toLowerCase().includes(q));
-        body.innerHTML = shown.map((r) => '<tr>' + w.columns.map((c) => '<td class="' + (c.align === 'right' || c.type === 'money' || c.type === 'number' ? 'r' : '') + '">' + cell(c, r[c.key], w) + '</td>').join('') + '</tr>').join('') || '<tr><td colspan="' + w.columns.length + '" class="dk-empty">No matches</td></tr>';
+        shown = rows.filter((r) => !q || Object.values(r).join(' ').toLowerCase().includes(q));
+        body.innerHTML = shown.map((r, i) => '<tr' + (details ? ' tabindex="0" data-i="' + i + '"' : '') + (r._new ? ' class="dk-new"' : '') + '>' + w.columns.map((c) => '<td class="' + (right(c) ? 'r' : '') + '">' + cell(c, r[c.key], w) + '</td>').join('') + '</tr>').join('') || '<tr><td colspan="' + w.columns.length + '" class="dk-empty">No matches</td></tr>';
+        const n = card.querySelector('.dk-tcount'); if (n) n.textContent = shown.length + ' of ' + rows.length;
       };
       el.querySelectorAll('th').forEach((th, i) => th.addEventListener('click', () => {
         const k = w.columns[i].key; dir = sortKey === k ? -dir : 1; sortKey = k;
         rows.sort((a, b) => (a[k] > b[k] ? 1 : a[k] < b[k] ? -1 : 0) * dir);
-        el.querySelectorAll('th').forEach((t) => t.removeAttribute('data-sort')); th.setAttribute('data-sort', dir > 0 ? 'asc' : 'desc'); paint();
+        el.querySelectorAll('th').forEach((t) => t.removeAttribute('aria-sort')); th.setAttribute('aria-sort', dir > 0 ? 'ascending' : 'descending'); paint();
       }));
-      const inp = el.querySelector('.dk-tsearch'); if (inp) inp.addEventListener('input', () => { q = inp.value.toLowerCase(); paint(); });
+      const inp = card.querySelector('.dk-tsearch'); if (inp) inp.addEventListener('input', () => { q = inp.value.toLowerCase(); paint(); });
+      const ex = card.querySelector('.dk-texport'); if (ex) ex.addEventListener('click', () => ctx.toast(DK.util.csv(w.title || 'table', w.columns, shown) + ' downloaded (' + shown.length + ' rows)'));
+      const open = (tr) => {
+        const r = shown[+tr.dataset.i]; if (!r) return;
+        const lead = w.columns.find((c) => c.type === 'strong' || c.type === 'person' || c.type === 'mono') || w.columns[0];
+        DK.sheet({
+          title: String(r[lead.key]), subtitle: w.title,
+          body: '<dl class="dk-dl">' + w.columns.map((c) => '<dt>' + esc(c.label) + '</dt><dd>' + cell(c, r[c.key], w) + '</dd>').join('') + '</dl>' +
+            '<label class="dk-field">Note<textarea rows="3" placeholder="Add a note to this record"></textarea></label>',
+          footer: '<button type="button" class="dk-btn dk-btn-sec" data-close>Close</button><button class="dk-btn">' + I('check', 16) + ' Save</button>',
+          onSubmit: () => ctx.toast('Saved ' + r[lead.key])
+        });
+      };
+      if (details) {
+        body.addEventListener('click', (e) => { const tr = e.target.closest('tr[data-i]'); if (tr) open(tr); });
+        body.addEventListener('keydown', (e) => { const tr = e.target.closest('tr[data-i]'); if (tr && e.key === 'Enter') open(tr); });
+      }
+      // used by "New …" forms on the same page
+      el.dkAdd = (row) => { rows.unshift(Object.assign({ _new: true }, row)); q = ''; if (inp) inp.value = ''; paint(); };
+      el.dkColumns = w.columns;
       paint();
     });
-    return { html: (w.searchable ? '<label class="dk-tsearch-w">' + I('search', 15) + '<input class="dk-tsearch" placeholder="Filter ' + esc((w.title || 'rows').toLowerCase()) + '…"></label>' : '') + '<div class="dk-table-w" data-draw="' + id + '"><table class="dk-table"><thead><tr>' + w.columns.map((c) => '<th class="' + (c.align === 'right' || c.type === 'money' || c.type === 'number' ? 'r' : '') + '">' + esc(c.label) + '</th>').join('') + '</tr></thead><tbody></tbody></table></div>' };
+    const tools = (w.searchable || exportable) ? '<div class="dk-ttools">' +
+      (w.searchable ? '<label class="dk-tsearch-w">' + I('search', 15) + '<input class="dk-tsearch" placeholder="Filter ' + esc((w.title || 'rows').toLowerCase()) + '…" aria-label="Filter ' + esc(w.title || 'rows') + '"></label>' : '<span></span>') +
+      '<small class="dk-tcount"></small>' +
+      (exportable ? '<button type="button" class="dk-btn dk-btn-sec sm dk-texport">' + I('download', 15) + ' Export CSV</button>' : '') + '</div>' : '';
+    return { html: tools + '<div class="dk-table-w" data-draw="' + id + '"><table class="dk-table' + (details ? ' dk-rows-click' : '') + '"><thead><tr>' + w.columns.map((c) => '<th class="' + (right(c) ? 'r' : '') + '" tabindex="0">' + esc(c.label) + '</th>').join('') + '</tr></thead><tbody></tbody></table></div>' };
   };
 })(window.DashboardKit);
 
@@ -800,6 +928,313 @@ window.DashboardKit = window.DashboardKit || {
   DK.commandPalette = setupPalette;
 })(window.DashboardKit);
 
+/* ---- src/shell/sound.js ---- */
+/* Click sounds: a short synthesized "tick" (Web Audio, no audio files) on buttons, links, tabs and toggles,
+   plus a header volume button to mute or unmute. The choice is remembered per browser in localStorage.
+   content.features.sound: false (off, no button) | true (default) | { volume: 0-1, muted: bool } */
+(function (DK) {
+  'use strict';
+  const KEY = 'dk-sound-muted';
+  const TARGETS = 'button, a[href], [role="button"], [role="tab"], [data-page], [data-toast], label, select, summary, input[type="checkbox"], input[type="radio"], .dk-sw';
+  let ctx = null;
+
+  const store = {
+    get() { try { return localStorage.getItem(KEY); } catch (e) { return null; } },
+    set(v) { try { localStorage.setItem(KEY, v); } catch (e) { /* storage blocked: keep in memory only */ } }
+  };
+
+  function audio() {
+    const AC = window.AudioContext || window.webkitAudioContext;
+    if (!AC) return null;
+    if (!ctx) ctx = new AC();
+    if (ctx.state === 'suspended') ctx.resume();
+    return ctx;
+  }
+
+  // soft two-layer click: a quick pitched blip + a tiny noise transient
+  function play(volume, kind) {
+    const ac = audio(); if (!ac) return;
+    const t = ac.currentTime, v = Math.max(0, Math.min(1, volume));
+    const out = ac.createGain(); out.gain.value = v; out.connect(ac.destination);
+
+    const osc = ac.createOscillator(), g = ac.createGain();
+    osc.type = 'triangle';
+    const f = kind === 'on' ? 1320 : kind === 'off' ? 660 : 1050;
+    osc.frequency.setValueAtTime(f, t);
+    osc.frequency.exponentialRampToValueAtTime(f * 0.55, t + 0.05);
+    g.gain.setValueAtTime(0.0001, t);
+    g.gain.exponentialRampToValueAtTime(0.35, t + 0.004);
+    g.gain.exponentialRampToValueAtTime(0.0001, t + 0.07);
+    osc.connect(g).connect(out); osc.start(t); osc.stop(t + 0.08);
+
+    const len = Math.floor(ac.sampleRate * 0.012), buf = ac.createBuffer(1, len, ac.sampleRate), d = buf.getChannelData(0);
+    for (let i = 0; i < len; i++) d[i] = (Math.random() * 2 - 1) * (1 - i / len);
+    const n = ac.createBufferSource(), hp = ac.createBiquadFilter(), ng = ac.createGain();
+    hp.type = 'highpass'; hp.frequency.value = 2500; ng.gain.value = 0.18;
+    n.buffer = buf; n.connect(hp).connect(ng).connect(out); n.start(t);
+  }
+
+  function attach(root, btn, opts) {
+    const volume = opts.volume == null ? 0.5 : +opts.volume;
+    const saved = store.get();
+    let muted = saved == null ? !!opts.muted : saved === '1';
+    const I = DK.util.I;
+    const sync = () => {
+      root.dataset.sound = muted ? 'off' : 'on';
+      if (!btn) return;
+      btn.innerHTML = I(muted ? 'volume-x' : 'volume', 18);
+      btn.setAttribute('aria-pressed', String(muted));
+      btn.setAttribute('aria-label', muted ? 'Unmute click sounds' : 'Mute click sounds');
+      btn.title = muted ? 'Sound off: click to unmute' : 'Sound on: click to mute';
+    };
+    sync();
+    if (btn) btn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      muted = !muted; store.set(muted ? '1' : '0'); sync();
+      if (!muted) play(volume, 'on');
+    });
+    root.addEventListener('pointerdown', (e) => {
+      if (muted || e.button > 0) return;
+      const t = e.target.closest(TARGETS);
+      if (!t || t === btn || t.disabled || !root.contains(t)) return;
+      play(volume);
+    }, true);
+    root.addEventListener('keydown', (e) => {
+      if (muted || (e.key !== 'Enter' && e.key !== ' ')) return;
+      if (e.target.closest && e.target.closest(TARGETS) && e.target !== btn) play(volume);
+    }, true);
+    return { mute: () => { muted = true; store.set('1'); sync(); }, unmute: () => { muted = false; store.set('0'); sync(); }, get muted() { return muted; } };
+  }
+
+  DK.sound = { attach, play: (v) => play(v == null ? 0.5 : v) };
+})(window.DashboardKit);
+
+/* ---- src/shell/customizer.js ---- */
+/* Customizer: everything a person can change about how a dashboard looks, saved per version in localStorage.
+   - header palette swatches with the liquid colour reveal (features.palettes)
+   - light / dark toggle (features.themeToggle) and a "System" option in the panel
+   - "Customize" side panel (features.customizer): mode, colour, custom colour, style preset, wallpaper,
+     navigation layout, density, corner radius, font, motion and sound
+   - sidebar collapse to an icon rail (features.sidebarCollapse)
+   - fullscreen (features.fullscreen) and a keyboard shortcuts sheet (features.shortcuts, press ?)
+   Exposes DK.customizer(api) → { apply, prefs, set, reset }. */
+(function (DK) {
+  'use strict';
+  const { I, esc } = DK.util;
+
+  const PRESETS = [['clean', 'Clean'], ['midnight', 'Midnight'], ['glass', 'Glass'], ['glass-dark', 'Glass dark'], ['spatial', 'Spatial'], ['clay', 'Clay'], ['skeuo', 'Skeuo'], ['sketch', 'Sketch'], ['soft', 'Soft'], ['mono', 'Mono'], ['neon', 'Neon']];
+  const NATIVE_DARK = { midnight: 1, 'glass-dark': 1, spatial: 1, neon: 1 };
+  const WALLPAPERS = {
+    aurora: { name: 'Aurora', css: 'radial-gradient(at 12% 8%, rgba(129,140,248,.38) 0, transparent 50%), radial-gradient(at 88% 4%, rgba(244,114,182,.32) 0, transparent 46%), radial-gradient(at 50% 100%, rgba(52,211,153,.3) 0, transparent 55%)' },
+    sunset: { name: 'Sunset', css: 'linear-gradient(160deg, rgba(253,186,116,.35), rgba(244,114,182,.28) 50%, rgba(167,139,250,.32))' },
+    ocean: { name: 'Ocean', css: 'radial-gradient(at 0% 0%, rgba(56,189,248,.35) 0, transparent 55%), radial-gradient(at 100% 100%, rgba(37,99,235,.32) 0, transparent 55%)' },
+    glow: { name: 'Accent glow', css: 'radial-gradient(at 18% 0%, color-mix(in srgb, var(--accent) 34%, transparent) 0, transparent 55%), radial-gradient(at 100% 90%, color-mix(in srgb, var(--accent-2) 30%, transparent) 0, transparent 55%)' },
+    grid: { name: 'Grid', css: 'repeating-linear-gradient(0deg, var(--line) 0 1px, transparent 1px 32px), repeating-linear-gradient(90deg, var(--line) 0 1px, transparent 1px 32px)' }
+  };
+  const FONTS = {
+    system: { name: 'System', css: '' },
+    rounded: { name: 'Rounded', css: 'ui-rounded, "SF Pro Rounded", "Nunito", "Quicksand", system-ui, sans-serif' },
+    serif: { name: 'Serif', css: '"Iowan Old Style", "Palatino Linotype", Georgia, serif' },
+    mono: { name: 'Mono', css: 'ui-monospace, "SF Mono", "Cascadia Code", Menlo, monospace' }
+  };
+  const NAVS = [['sidebar', 'Sidebar'], ['rail', 'Icon rail'], ['dock', 'Dock'], ['topbar', 'Top bar'], ['bottom', 'Bottom']];
+  const DEFAULT_PALETTES = [
+    { name: 'Indigo', accent: '#4f5bd5', accent2: '#8b5cf6' }, { name: 'Ocean', accent: '#0284c7', accent2: '#06b6d4' },
+    { name: 'Emerald', accent: '#0e9f6e', accent2: '#14b8a6' }, { name: 'Sunset', accent: '#e8590c', accent2: '#e64980' },
+    { name: 'Rose', accent: '#db2777', accent2: '#f472b6' }, { name: 'Graphite', accent: '#343a40', accent2: '#868e96' }
+  ];
+
+  const load = (k) => { try { return JSON.parse(localStorage.getItem(k) || '{}') || {}; } catch (e) { return {}; } };
+  const save = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* storage blocked */ } };
+
+  function customizer(api) {
+    const { root, shell, content, features, layout } = api;
+    const theme = Object.assign({}, content.theme || {});
+    const key = 'dk-prefs:' + (content.version || location.pathname);
+    const baseNav = layout.nav;
+    const palettes = (Array.isArray(features.palettes) && features.palettes.length ? features.palettes : null) ||
+      [{ name: 'Default', accent: theme.accent || '#4f5bd5', accent2: theme.accent2 || theme.accent || '#8b5cf6' }].concat(DEFAULT_PALETTES.filter((p) => p.accent.toLowerCase() !== String(theme.accent || '').toLowerCase()).slice(0, 5));
+    const cfg = typeof features.customizer === 'object' ? features.customizer : {};
+    const sections = cfg.sections || ['mode', 'color', 'style', 'wallpaper', 'layout', 'density', 'radius', 'font', 'motion', 'sound'];
+    let prefs = load(key);
+    const mq = window.matchMedia ? matchMedia('(prefers-color-scheme: dark)') : null;
+
+    function nativeMode(preset) { return theme.mode && preset === (theme.preset || 'clean') ? theme.mode : NATIVE_DARK[preset] ? 'dark' : 'light'; }
+
+    function placeNav(nav) {
+      const navEl = shell.querySelector('.dk-nav'), head = shell.querySelector('.dk-head');
+      root.dataset.nav = nav;
+      if (nav === 'topbar') { if (navEl.parentNode !== head) head.insertBefore(navEl, shell.querySelector('.dk-head-a')); }
+      else if (navEl.parentNode !== shell) shell.insertBefore(navEl, shell.firstChild);
+      const col = shell.querySelector('.dk-collapse');
+      if (col) { col.hidden = !(nav === 'sidebar' || nav === 'rail'); col.querySelector('span').textContent = nav === 'rail' ? 'Expand' : 'Collapse'; col.title = (nav === 'rail' ? 'Expand' : 'Collapse') + ' sidebar ( [ )'; }
+    }
+
+    function apply(opts) {
+      const preset = prefs.preset || theme.preset || 'clean';
+      if (prefs.preset && prefs.preset !== (theme.preset || 'clean')) {
+        // a different style: drop the version's fine-grained colour overrides so the preset shows as designed
+        ['--panel', '--text', '--nav-bg', '--nav-text', '--nav-brand', '--nav-active-bg', '--nav-active-text', '--hero-bg', '--bg-image', '--font'].forEach((v) => root.style.removeProperty(v));
+      } else DK.applyTheme(root, Object.assign({}, theme, { mode: root.dataset.mode }));
+      root.dataset.preset = preset;
+      const mode = prefs.mode === 'system' ? (mq && mq.matches ? 'dark' : 'light') : prefs.mode || nativeMode(preset);
+      root.dataset.mode = mode;
+      const acc = prefs.accent || theme.accent, acc2 = prefs.accent2 || (prefs.accent ? prefs.accent : theme.accent2);
+      if (acc) root.style.setProperty('--accent', acc); else root.style.removeProperty('--accent');
+      if (acc2) root.style.setProperty('--accent-2', acc2); else if (!theme.accent2) root.style.removeProperty('--accent-2');
+      if (prefs.wallpaper && WALLPAPERS[prefs.wallpaper]) root.style.setProperty('--bg-image', WALLPAPERS[prefs.wallpaper].css);
+      else if (prefs.wallpaper === 'none') root.style.setProperty('--bg-image', 'none');
+      if (prefs.density) root.dataset.density = prefs.density; else if (theme.density) root.dataset.density = theme.density; else delete root.dataset.density;
+      if (prefs.radius != null) root.style.setProperty('--radius', prefs.radius + 'px');
+      if (prefs.font && FONTS[prefs.font] && FONTS[prefs.font].css) root.style.setProperty('--font', FONTS[prefs.font].css);
+      else if (prefs.font === 'system') { if (theme.font) root.style.setProperty('--font', theme.font); else root.style.removeProperty('--font'); }
+      root.dataset.motion = prefs.motion === false ? 'off' : 'on';
+      placeNav(prefs.nav || baseNav);
+      syncControls();
+      if (!opts || opts.redraw !== false) api.redraw();
+    }
+
+    function set(patch, opts) { Object.assign(prefs, patch); Object.keys(prefs).forEach((k) => prefs[k] == null && delete prefs[k]); save(key, prefs); apply(opts); }
+    function reset() { prefs = {}; save(key, prefs); root.removeAttribute('style'); apply(); api.toast('Restored this version’s default look'); }
+
+    // liquid colour reveal from the clicked point
+    function reveal(fromEl, color, fn) {
+      const reduce = prefs.motion === false || (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches);
+      if (reduce || !fromEl) { fn(); return; }
+      const wipe = document.createElement('div'); wipe.className = 'dk-wipe'; wipe.style.background = color;
+      const r = fromEl.getBoundingClientRect(); wipe.style.left = r.left + r.width / 2 + 'px'; wipe.style.top = r.top + r.height / 2 + 'px';
+      root.appendChild(wipe); setTimeout(fn, 260); setTimeout(() => wipe.remove(), 900);
+    }
+    function pickPalette(i, el) {
+      const pl = palettes[i]; if (!pl) return;
+      reveal(el, pl.accent, () => set({ accent: i === 0 && !features.palettes ? null : pl.accent, accent2: i === 0 && !features.palettes ? null : pl.accent2 || pl.accent, preset: pl.preset || prefs.preset, palette: i }));
+    }
+
+    // ---- header controls
+    const headA = shell.querySelector('.dk-head-a');
+    const bell = shell.querySelector('.dk-sound') || shell.querySelector('.dk-bell');
+    const before = (html) => { const t = document.createElement('template'); t.innerHTML = html; const n = t.content.firstElementChild; headA.insertBefore(n, bell); return n; };
+    let pals = null;
+    if (features.palettes !== false) {
+      pals = before('<div class="dk-palettes" role="group" aria-label="Colour palette">' + palettes.map((pl, i) => '<button class="dk-sw" data-i="' + i + '" title="' + esc(pl.name) + '" aria-label="' + esc(pl.name) + ' palette" style="background:linear-gradient(135deg,' + esc(pl.accent) + ',' + esc(pl.accent2 || pl.accent) + ')"></button>').join('') + '</div>');
+      pals.addEventListener('click', (e) => { const b = e.target.closest('.dk-sw'); if (b) pickPalette(+b.dataset.i, b); });
+    }
+    let modeBtn = null;
+    if (features.themeToggle !== false) {
+      modeBtn = before('<button class="dk-icon-btn dk-mode" aria-label="Toggle dark mode"></button>');
+      modeBtn.addEventListener('click', () => reveal(modeBtn, root.dataset.mode === 'dark' ? '#f5f6fa' : '#0f1117', () => set({ mode: root.dataset.mode === 'dark' ? 'light' : 'dark' })));
+    }
+    let fsBtn = null;
+    if (features.fullscreen !== false && document.documentElement.requestFullscreen) {
+      fsBtn = before('<button class="dk-icon-btn dk-fs" aria-label="Enter fullscreen" title="Fullscreen (F)">' + I('expand', 18) + '</button>');
+      fsBtn.addEventListener('click', toggleFs);
+      document.addEventListener('fullscreenchange', () => { const on = !!document.fullscreenElement; fsBtn.innerHTML = I(on ? 'shrink' : 'expand', 18); fsBtn.setAttribute('aria-label', on ? 'Exit fullscreen' : 'Enter fullscreen'); });
+    }
+    function toggleFs() { if (document.fullscreenElement) document.exitFullscreen(); else document.documentElement.requestFullscreen().catch(() => api.toast('Fullscreen is not allowed here')); }
+    let cusBtn = null;
+    if (features.customizer !== false) cusBtn = before('<button class="dk-icon-btn dk-cus" aria-label="Customize" title="Customize (,)">' + I('sliders', 18) + '</button>');
+
+    // ---- sidebar collapse
+    if (features.sidebarCollapse !== false) {
+      const end = shell.querySelector('.dk-nav-end');
+      end.insertAdjacentHTML('beforeend', '<button class="dk-nav-i dk-collapse" type="button">' + I('sidebar', 19) + '<span>Collapse</span></button>');
+      end.querySelector('.dk-collapse').addEventListener('click', () => set({ nav: root.dataset.nav === 'rail' ? 'sidebar' : 'rail' }));
+    }
+
+    // ---- customize panel
+    let panel = null;
+    function seg(name, opts, cur) { return '<div class="dk-cz-seg" data-k="' + name + '">' + opts.map(([v, l]) => '<button type="button" data-v="' + esc(v) + '" class="' + (String(cur) === String(v) ? 'on' : '') + '">' + esc(l) + '</button>').join('') + '</div>'; }
+    function renderPanel() {
+      const cur = (k, d) => (prefs[k] != null ? prefs[k] : d);
+      const sec = {
+        mode: () => '<h4>Mode</h4>' + seg('mode', [['light', 'Light'], ['dark', 'Dark'], ['system', 'System']], prefs.mode || root.dataset.mode),
+        color: () => '<h4>Colour</h4><div class="dk-cz-sw">' + palettes.map((pl, i) => '<button type="button" class="dk-sw' + (cur('palette', 0) === i && !prefs.custom ? ' on' : '') + '" data-pal="' + i + '" title="' + esc(pl.name) + '" style="background:linear-gradient(135deg,' + esc(pl.accent) + ',' + esc(pl.accent2 || pl.accent) + ')"></button>').join('') + '<label class="dk-cz-pick" title="Custom colour">' + I('plus', 14) + '<input type="color" value="' + esc(prefs.accent || theme.accent || '#4f5bd5') + '" aria-label="Custom colour"></label></div>',
+        style: () => '<h4>Style</h4><div class="dk-cz-grid">' + PRESETS.map(([v, l]) => '<button type="button" data-preset="' + v + '" class="dk-cz-pre p-' + v + (cur('preset', theme.preset || 'clean') === v ? ' on' : '') + '"><i></i>' + esc(l) + '</button>').join('') + '</div>',
+        wallpaper: () => '<h4>Wallpaper</h4><div class="dk-cz-grid">' + [['', 'Default'], ['none', 'Plain']].concat(Object.keys(WALLPAPERS).map((k) => [k, WALLPAPERS[k].name])).map(([v, l]) => '<button type="button" data-wall="' + v + '" class="dk-cz-wall' + (cur('wallpaper', '') === v ? ' on' : '') + '" style="--w:' + esc(v && WALLPAPERS[v] ? WALLPAPERS[v].css : 'none') + '"><i></i>' + esc(l) + '</button>').join('') + '</div>',
+        layout: () => '<h4>Navigation</h4>' + seg('nav', NAVS, root.dataset.nav),
+        density: () => '<h4>Density</h4>' + seg('density', [['compact', 'Compact'], ['comfortable', 'Comfortable'], ['roomy', 'Roomy']], prefs.density || theme.density || 'comfortable'),
+        radius: () => '<h4>Corners <small>' + cur('radius', theme.radius != null ? theme.radius : 16) + 'px</small></h4><input class="dk-cz-range" type="range" min="0" max="32" step="2" value="' + cur('radius', theme.radius != null ? theme.radius : 16) + '" aria-label="Corner radius">',
+        font: () => '<h4>Font</h4>' + seg('font', Object.keys(FONTS).map((k) => [k, FONTS[k].name]), prefs.font || 'system'),
+        motion: () => '<h4>Animations</h4>' + seg('motion', [['true', 'On'], ['false', 'Off']], prefs.motion === false ? 'false' : 'true'),
+        sound: () => (DK.sound && features.sound !== false ? '<h4>Click sounds</h4>' + seg('sound', [['on', 'On'], ['off', 'Off']], root.dataset.sound || 'on') : '')
+      };
+      panel.querySelector('.dk-cz-body').innerHTML = sections.map((s) => (sec[s] ? '<section>' + sec[s]() + '</section>' : '')).join('');
+    }
+    function openPanel() {
+      if (!panel) {
+        panel = document.createElement('div'); panel.className = 'dk-sheet dk-cz'; panel.setAttribute('role', 'dialog'); panel.setAttribute('aria-label', 'Customize');
+        panel.innerHTML = '<div class="dk-sheet-b"><header><div><b>Customize</b><p>Saved on this device for this dashboard</p></div><button class="dk-ghost dk-sheet-x" aria-label="Close">' + I('x', 18) + '</button></header><div class="dk-cz-body"></div><footer><button type="button" class="dk-btn dk-btn-sec dk-cz-reset">' + I('undo', 15) + ' Reset to default</button></footer></div>';
+        root.appendChild(panel);
+        panel.addEventListener('click', (e) => {
+          if (e.target === panel || e.target.closest('.dk-sheet-x')) return closePanel();
+          if (e.target.closest('.dk-cz-reset')) { reset(); return renderPanel(); }
+          const b = e.target.closest('button'); if (!b) return;
+          const segEl = b.closest('.dk-cz-seg');
+          if (segEl) {
+            const k = segEl.dataset.k, v = b.dataset.v;
+            if (k === 'sound') { if (api.sound) (v === 'off' ? api.sound.mute() : api.sound.unmute()); }
+            else if (k === 'motion') set({ motion: v === 'true' ? null : false });
+            else if (k === 'mode') reveal(b, v === 'dark' ? '#0f1117' : '#f5f6fa', () => { set({ mode: v }); renderPanel(); });
+            else set({ [k]: v });
+            if (k !== 'mode') renderPanel(); return;
+          }
+          if (b.dataset.pal != null) { pickPalette(+b.dataset.pal, b); prefs.custom = null; setTimeout(renderPanel, 300); return; }
+          if (b.dataset.preset) { set({ preset: b.dataset.preset, mode: null }); return renderPanel(); }
+          if (b.dataset.wall != null) { set({ wallpaper: b.dataset.wall || null }); return renderPanel(); }
+        });
+        panel.addEventListener('input', (e) => {
+          if (e.target.type === 'color') set({ accent: e.target.value, accent2: e.target.value, custom: true }, { redraw: false });
+          if (e.target.type === 'range') { set({ radius: +e.target.value }, { redraw: false }); panel.querySelector('.dk-cz-range').previousElementSibling.querySelector('small').textContent = e.target.value + 'px'; }
+        });
+        panel.addEventListener('change', (e) => { if (e.target.type === 'color' || e.target.type === 'range') { api.redraw(); renderPanel(); } });
+      }
+      renderPanel(); panel.classList.add('on');
+      setTimeout(() => { const f = panel.querySelector('.dk-sheet-x'); if (f) f.focus(); }, 30);
+    }
+    function closePanel() { if (panel) panel.classList.remove('on'); if (cusBtn) cusBtn.focus(); }
+    if (cusBtn) cusBtn.addEventListener('click', (e) => { e.stopPropagation(); panel && panel.classList.contains('on') ? closePanel() : openPanel(); });
+
+    // ---- keyboard shortcuts
+    let help = null;
+    const SHORTCUTS = [['⌘K / Ctrl+K', 'Search everything', features.commandPalette], ['D', 'Light / dark mode', features.themeToggle !== false], [',', 'Customize', features.customizer !== false], ['[', 'Collapse / expand sidebar', features.sidebarCollapse !== false], ['F', 'Fullscreen', !!fsBtn], ['M', 'Mute / unmute click sounds', features.sound !== false], ['1 – 9', 'Go to page', true], ['?', 'Show this list', true], ['Esc', 'Close panels', true]].filter((s) => s[2]);
+    function toggleHelp() {
+      if (!help) {
+        help = document.createElement('div'); help.className = 'dk-cmd dk-keys';
+        help.innerHTML = '<div class="dk-cmd-b"><label>' + I('keyboard', 18) + '<b>Keyboard shortcuts</b><kbd>esc</kbd></label><ul>' + SHORTCUTS.map(([k, l]) => '<li><span>' + esc(l) + '</span><small><kbd>' + esc(k) + '</kbd></small></li>').join('') + '</ul></div>';
+        help.addEventListener('click', (e) => { if (e.target === help) help.classList.remove('on'); });
+        root.appendChild(help);
+      }
+      help.classList.toggle('on');
+    }
+    if (features.shortcuts !== false) document.addEventListener('keydown', (e) => {
+      const t = e.target, typing = t && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName));
+      if (e.key === 'Escape') { closePanel(); if (help) help.classList.remove('on'); return; }
+      if (typing || e.metaKey || e.ctrlKey || e.altKey) return;
+      const k = e.key;
+      if (k === '?') toggleHelp();
+      else if ((k === 'd' || k === 'D') && modeBtn) modeBtn.click();
+      else if (k === ',' && cusBtn) openPanel();
+      else if (k === '[' && features.sidebarCollapse !== false && (root.dataset.nav === 'sidebar' || root.dataset.nav === 'rail')) set({ nav: root.dataset.nav === 'rail' ? 'sidebar' : 'rail' });
+      else if ((k === 'f' || k === 'F') && fsBtn) toggleFs();
+      else if ((k === 'm' || k === 'M') && api.sound) (api.sound.muted ? api.sound.unmute() : api.sound.mute());
+      else if (/^[1-9]$/.test(k)) { const pg = (content.pages || [])[+k - 1]; if (pg) api.go(pg.id); }
+      else return;
+      e.preventDefault();
+    });
+    if (mq && mq.addEventListener) mq.addEventListener('change', () => prefs.mode === 'system' && apply());
+
+    function syncControls() {
+      if (modeBtn) { const dark = root.dataset.mode === 'dark'; modeBtn.innerHTML = I(dark ? 'sun' : 'moon', 18); modeBtn.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode'); modeBtn.title = (dark ? 'Light' : 'Dark') + ' mode (D)'; }
+      if (pals) pals.querySelectorAll('.dk-sw').forEach((x) => x.classList.toggle('on', +x.dataset.i === (prefs.palette || 0) && !prefs.custom));
+    }
+
+    apply({ redraw: false });
+    return { apply, set, reset, get prefs() { return prefs; }, open: openPanel };
+  }
+
+  DK.customizer = customizer;
+})(window.DashboardKit);
+
 /* ---- src/shell/app-shell.js ---- */
 /* App shell: navigation, header, pages grid, toasts, notifications, palette switcher, timer pill, sign-in. Exposes DK.mount(element, content). */
 (function (DK) {
@@ -829,6 +1264,12 @@ window.DashboardKit = window.DashboardKit || {
 
     const brand = content.brand || { name: 'Dashboard' };
     const user = content.user || { name: 'Guest' };
+    // brand: image logos (light + optional dark variant) or a text monogram fallback
+    const logoImg = (src, dark, alt) => '<img class="dk-logo-i" src="' + esc(src) + '" alt="' + esc(alt || '') + '">' + (dark ? '<img class="dk-logo-i dk-logo-d" src="' + esc(dark) + '" alt="">' : '');
+    const brandMark = brand.logoMark || brand.logo
+      ? '<span class="dk-brand-img">' + logoImg(brand.logoMark || brand.logo, brand.logoMark ? brand.logoMarkDark : brand.logoDark, brand.logoMark ? '' : brand.name) + '</span>'
+      : '<span class="dk-logo">' + esc(brand.mark || initials(brand.name)) + '</span>';
+    if (brand.favicon) { let fav = document.querySelector('link[rel="icon"]'); if (!fav) { fav = document.createElement('link'); fav.rel = 'icon'; document.head.appendChild(fav); } fav.href = brand.favicon; }
     const navItems = pages.map((p) => '<a href="#' + esc(p.id) + '" class="dk-nav-i" data-page="' + esc(p.id) + '" title="' + esc(p.title) + '">' + I(p.icon || 'grid', 19) + '<span>' + esc(p.navLabel || p.title) + '</span>' + (p.badge ? '<em>' + esc(p.badge) + '</em>' : '') + '</a>');
     let navHtml = '', lastGroup;
     pages.forEach((p, i) => { if (layout.nav === 'sidebar' && p.group && p.group !== lastGroup) { navHtml += '<div class="dk-nav-g">' + esc(p.group) + '</div>'; lastGroup = p.group; } navHtml += navItems[i]; });
@@ -837,13 +1278,12 @@ window.DashboardKit = window.DashboardKit || {
 
     const shell = document.createElement('div'); shell.className = 'dk-app';
     shell.innerHTML =
-      '<nav class="dk-nav" aria-label="Main"><div class="dk-brand"><span class="dk-logo">' + esc(brand.mark || initials(brand.name)) + '</span><b>' + esc(brand.name) + '</b></div><div class="dk-nav-list">' + navHtml + '</div><div class="dk-nav-end">' + promo + foot + (layout.nav === 'sidebar' ? '<div class="dk-nav-user">' + avatar(user.name, 34) + '<div><b>' + esc(user.name) + '</b><span>' + esc(user.role || '') + '</span></div></div>' : '') + '</div></nav>' +
+      '<nav class="dk-nav" aria-label="Main"><div class="dk-brand">' + brandMark + '<b>' + esc(brand.name) + '</b></div><div class="dk-nav-list">' + navHtml + '</div><div class="dk-nav-end">' + promo + foot + (layout.nav === 'sidebar' ? '<div class="dk-nav-user">' + avatar(user.name, 34) + '<div><b>' + esc(user.name) + '</b><span>' + esc(user.role || '') + '</span></div></div>' : '') + '</div></nav>' +
       '<main class="dk-main"><header class="dk-head"><div class="dk-head-t"><h1></h1><p></p></div><div class="dk-head-a">' +
       (layout.nav === 'topbar' ? '' : '') +
       (features.dateRange ? '<div class="dk-seg" role="tablist">' + features.dateRange.map((d, i) => '<button class="' + (i === (features.dateRangeDefault || 0) ? 'on' : '') + '">' + esc(d) + '</button>').join('') + '</div>' : '') +
       (features.commandPalette || features.search ? '<button class="dk-search">' + I('search', 16) + '<span>' + esc(features.searchPlaceholder || 'Search') + '</span>' + (features.commandPalette ? '<kbd>⌘K</kbd>' : '') + '</button>' : '') +
-      (features.palettes ? '<div class="dk-palettes" role="group" aria-label="Color palette">' + features.palettes.map((pl, i) => '<button class="dk-sw' + (i ? '' : ' on') + '" data-i="' + i + '" title="' + esc(pl.name) + '" style="background:linear-gradient(135deg,' + esc(pl.accent) + ',' + esc(pl.accent2 || pl.accent) + ')"></button>').join('') + '</div>' : '') +
-      (features.themeToggle ? '<button class="dk-icon-btn dk-mode" aria-label="Toggle dark mode">' + I('moon', 18) + '</button>' : '') +
+      (features.sound !== false ? '<button class="dk-icon-btn dk-sound" aria-label="Mute click sounds" aria-pressed="false">' + I('volume', 18) + '</button>' : '') +
       '<button class="dk-icon-btn dk-bell" aria-label="Notifications">' + I('bell', 18) + ((content.notifications || []).length ? '<i class="dk-dot-n"></i>' : '') + '</button>' +
       '<div class="dk-head-user">' + avatar(user.name, 36) + '<div><b>' + esc(user.name) + '</b><span>' + esc(user.role || '') + '</span></div></div>' +
       '</div></header><div class="dk-page-actions"></div><div class="dk-pages"></div></main>';
@@ -880,13 +1320,14 @@ window.DashboardKit = window.DashboardKit || {
       sec.querySelectorAll('.dk-seg').forEach((seg) => seg.addEventListener('click', (e) => { const b = e.target.closest('button'); if (!b) return; seg.querySelectorAll('button').forEach((x) => x.classList.remove('on')); b.classList.add('on'); }));
       return sec;
     }
+    if (features.countUp === 'odometer') root.dataset.counter = 'odometer';
     function animateCounts(sec) {
-      if (!features.countUp || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-      sec.querySelectorAll('.dk-count').forEach((el) => {
-        const v = +el.dataset.v, f = el.dataset.f || 'number', t0 = performance.now(), dur = 900;
-        const step = (t) => { const k = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - k, 3); el.textContent = fmt(k < 1 ? (Number.isInteger(v) ? Math.round(v * e) : +(v * e).toFixed(2)) : v, f); if (k < 1) requestAnimationFrame(step); };
-        requestAnimationFrame(step);
-      });
+      if (!features.countUp || root.dataset.motion === 'off' || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      sec.querySelectorAll('.dk-count').forEach((el) => DK.util.roll(el, 0, +el.dataset.v));
+    }
+    function enter(sec) {
+      if (features.entrance === false || root.dataset.motion === 'off') return;
+      sec.querySelectorAll('.dk-grid > .dk-card').forEach((c, i) => { c.style.setProperty('--i', Math.min(i, 12)); c.classList.remove('dk-enter'); void c.offsetWidth; c.classList.add('dk-enter'); });
     }
     function show(id) {
       const p = pages.find((x) => x.id === id) || pages[0]; if (!p) return;
@@ -896,30 +1337,62 @@ window.DashboardKit = window.DashboardKit || {
       const greet = p.greeting && user.name ? p.greeting.replace('{name}', user.name.split(' ')[0]) : p.title;
       shell.querySelector('.dk-head-t h1').textContent = greet;
       shell.querySelector('.dk-head-t p').textContent = p.subtitle || '';
-      shell.querySelector('.dk-page-actions').innerHTML = (p.actions || []).map((a, i) => '<button class="dk-btn' + (i ? ' dk-btn-sec' : '') + '" data-toast="' + esc(a.toast || a.label) + '">' + I(a.icon || 'plus', 16) + esc(a.label) + '</button>').join('');
+      shell.querySelector('.dk-page-actions').innerHTML = (p.actions || []).map((a, i) => {
+        const kind = a.form || (features.forms !== false && /^(new|add|create|invite|log|book|schedule)\b/i.test(a.label)) ? 'form' : /export|download/i.test(a.label) ? 'export' : '';
+        return '<button class="dk-btn' + (i ? ' dk-btn-sec' : '') + '" ' + (kind ? 'data-act="' + kind + '" data-i="' + i + '"' : 'data-toast="' + esc(a.toast || a.label) + '"') + '>' + I(a.icon || (kind === 'export' ? 'download' : 'plus'), 16) + esc(a.label) + '</button>';
+      }).join('');
+      current = p;
       built[p.id].querySelectorAll('.dk-chart[data-draw]').forEach((el) => { const fn = reg[el.dataset.draw]; if (fn && el.clientWidth) fn(el); });
-      animateCounts(built[p.id]);
+      animateCounts(built[p.id]); enter(built[p.id]);
       shell.querySelector('.dk-main').scrollTop = 0;
     }
     shell.querySelector('.dk-nav').addEventListener('click', (e) => { const a = e.target.closest('[data-page]'); if (!a) return; e.preventDefault(); if (history.replaceState) history.replaceState(null, '', '#' + a.dataset.page); show(a.dataset.page); });
     root.addEventListener('click', (e) => { const t = e.target.closest('[data-toast]'); if (t) { e.preventDefault(); ctx.toast(t.dataset.toast); } });
 
-    // theme toggle
-    const modeBtn = shell.querySelector('.dk-mode');
-    if (modeBtn) { const sync = () => (modeBtn.innerHTML = I(root.dataset.mode === 'dark' ? 'sun' : 'moon', 18)); sync(); modeBtn.addEventListener('click', () => { root.dataset.mode = root.dataset.mode === 'dark' ? 'light' : 'dark'; sync(); }); }
-
-    // palette switcher (animated wipe)
-    const pals = shell.querySelector('.dk-palettes');
-    if (pals) pals.addEventListener('click', (e) => {
-      const b = e.target.closest('.dk-sw'); if (!b) return;
-      const pl = features.palettes[+b.dataset.i];
-      const wipe = document.createElement('div'); wipe.className = 'dk-wipe'; wipe.style.background = pl.accent;
-      const r = b.getBoundingClientRect(); wipe.style.left = r.left + r.width / 2 + 'px'; wipe.style.top = r.top + r.height / 2 + 'px';
-      root.appendChild(wipe);
-      setTimeout(() => { root.style.setProperty('--accent', pl.accent); root.style.setProperty('--accent-2', pl.accent2 || pl.accent); if (pl.preset) root.dataset.preset = pl.preset; Object.values(built).forEach((sec) => sec.querySelectorAll('.dk-chart[data-draw]').forEach((el) => reg[el.dataset.draw](el))); }, 260);
-      setTimeout(() => wipe.remove(), 900);
-      pals.querySelectorAll('.dk-sw').forEach((x) => x.classList.toggle('on', x === b));
+    // page actions: "New …" opens a form in a side sheet and adds the record to the page's table; "Export …" downloads CSV
+    let current = null;
+    shell.querySelector('.dk-page-actions').addEventListener('click', (e) => {
+      const b = e.target.closest('[data-act]'); if (!b || !current) return;
+      const a = current.actions[+b.dataset.i], sec = built[current.id];
+      const tableEl = sec && [...sec.querySelectorAll('.dk-table-w')].find((t) => t.dkAdd);
+      if (b.dataset.act === 'export') {
+        const tw = sec && sec.querySelector('.dk-texport'); if (tw) tw.click(); else ctx.toast(a.toast || a.label);
+        return;
+      }
+      const noun = a.label.replace(/^(new|add|create|invite|log|book|schedule)\s*/i, '') || 'item';
+      const flds = Array.isArray(a.form) ? a.form : tableEl ? tableEl.dkColumns.filter((c) => c.type !== 'progress' && c.type !== 'delta').map((c) => ({
+        name: c.key, label: c.label, type: c.type === 'money' || c.type === 'number' || c.type === 'percent' ? 'number' : c.type === 'badge' ? 'select' : 'text',
+        options: c.type === 'badge' ? [...new Set((current.widgets.find((w) => w.type === 'table') || { rows: [] }).rows.map((r) => r[c.key]))] : undefined,
+        value: c.type === 'person' ? user.name : ''
+      })) : [{ name: 'title', label: 'Title', type: 'text', required: true }, { name: 'date', label: 'Date', type: 'date' }, { name: 'notes', label: 'Notes', type: 'textarea' }];
+      DK.sheet({
+        title: a.label, subtitle: current.title, body: DK.util.fields(flds),
+        footer: '<button type="button" class="dk-btn dk-btn-sec" data-close>Cancel</button><button class="dk-btn">' + I('check', 16) + ' Create</button>',
+        onSubmit: (vals) => { if (tableEl && !Array.isArray(a.form)) tableEl.dkAdd(vals); ctx.toast((a.toast || noun.charAt(0).toUpperCase() + noun.slice(1) + ' created')); }
+      });
     });
+
+    // click sounds + mute toggle
+    if (features.sound !== false && DK.sound) ctx.sound = DK.sound.attach(root, shell.querySelector('.dk-sound'), typeof features.sound === 'object' ? features.sound : {});
+
+    // customizer: palettes, light/dark, style, wallpaper, layout, density, fonts, sidebar collapse, fullscreen, shortcuts
+    const redraw = () => Object.values(built).forEach((sec) => sec.querySelectorAll('.dk-chart[data-draw]').forEach((el) => { const fn = reg[el.dataset.draw]; if (fn && el.clientWidth) fn(el); }));
+    const go = (id) => { if (history.replaceState) history.replaceState(null, '', '#' + id); show(id); };
+    ctx.customizer = DK.customizer({ root, shell, content, features, layout, redraw, go, toast: ctx.toast, sound: ctx.sound });
+
+    // live data: KPI numbers drift every few seconds, like a real feed
+    if (features.live) {
+      const every = (typeof features.live === 'object' && features.live.interval) || 6000;
+      setInterval(() => {
+        if (document.hidden || root.dataset.motion === 'off') return;
+        const sec = Object.values(built).find((x) => x.classList.contains('on')); if (!sec) return;
+        sec.querySelectorAll('.dk-w-kpi .dk-count, .dk-w-stats .dk-count').forEach((el) => {
+          if (Math.random() < 0.5) return;
+          const v = +el.dataset.v, nv = Number.isInteger(v) ? Math.max(0, Math.round(v * (1 + (Math.random() - 0.4) * 0.01)) + (v < 200 ? (Math.random() < 0.5 ? 1 : 0) : 0)) : +(v * (1 + (Math.random() - 0.4) * 0.008)).toFixed(2);
+          el.dataset.v = nv; DK.util.roll(el, v, nv);
+        });
+      }, every);
+    }
 
     // command palette
     if (features.commandPalette) DK.commandPalette(root, shell, pages, show);
@@ -933,10 +1406,20 @@ window.DashboardKit = window.DashboardKit || {
       pill.querySelectorAll('[data-draw]').forEach((el) => reg[el.dataset.draw](el));
     }
 
+    // cinematic intro: brand logo and title, then the dashboard (features.intro: true | { title, subtitle, duration })
+    if (features.intro && root.dataset.motion !== 'off' && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      const it = typeof features.intro === 'object' ? features.intro : {};
+      const ov = document.createElement('div'); ov.className = 'dk-intro'; ov.setAttribute('aria-hidden', 'true');
+      ov.innerHTML = '<div class="dk-intro-c">' + (brand.logo ? '<span class="dk-brand-img lg">' + logoImg(brand.logo, brand.logoDark, '') + '</span>' : '<span class="dk-logo lg">' + esc(brand.mark || initials(brand.name)) + '</span>') + '<h2>' + esc(it.title || brand.name) + '</h2><p>' + esc(it.subtitle || '') + '</p><i class="dk-intro-bar"></i></div>';
+      root.appendChild(ov);
+      const done = () => { ov.classList.add('out'); setTimeout(() => ov.remove(), 600); };
+      setTimeout(done, it.duration || 1800); ov.addEventListener('click', done);
+    }
+
     // sign-in screen
     if (features.signIn) {
       const s = features.signIn, ov = document.createElement('div'); ov.className = 'dk-signin';
-      ov.innerHTML = '<form class="dk-signin-c"><span class="dk-logo lg">' + esc(brand.mark || initials(brand.name)) + '</span><h2>' + esc(s.title || 'Welcome back') + '</h2><p>' + esc(s.subtitle || 'Sign in to continue') + '</p><label>Email<input type="email" value="' + esc(s.email || '') + '"></label><label>Password<input type="password" value="demo-pass"></label><button class="dk-btn" type="submit">' + I('lock', 16) + ' Sign in</button><small>' + esc(s.note || 'Demo screen: any input works.') + '</small></form>';
+      ov.innerHTML = '<form class="dk-signin-c">' + (brand.logo ? '<span class="dk-brand-img lg">' + logoImg(brand.logo, brand.logoDark, brand.name) + '</span>' : '<span class="dk-logo lg">' + esc(brand.mark || initials(brand.name)) + '</span>') + '<h2>' + esc(s.title || 'Welcome back') + '</h2><p>' + esc(s.subtitle || 'Sign in to continue') + '</p><label>Email<input type="email" value="' + esc(s.email || '') + '"></label><label>Password<input type="password" value="demo-pass"></label><button class="dk-btn" type="submit">' + I('lock', 16) + ' Sign in</button><small>' + esc(s.note || 'Demo screen: any input works.') + '</small></form>';
       root.appendChild(ov);
       ov.querySelector('form').addEventListener('submit', (e) => { e.preventDefault(); ov.classList.add('out'); setTimeout(() => { ov.remove(); show(currentId()); }, 450); });
     }

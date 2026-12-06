@@ -19,6 +19,6 @@ Inspired by: [AI Admin Dashboard](https://codexrui.com/components/ai-admin-dashb
 |---|---|
 | Theme | preset `midnight`, accent `#4c6ef5` |
 | Navigation | `sidebar` |
-| Features | `commandPalette` |
+| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo` |
 | Pages (4) | Home, Transfers, Reports, Settings |
 | Components | [bar](../../src/components/bar/), [chat](../../src/components/chat/), [donut](../../src/components/donut/), [heatmap](../../src/components/heatmap/), [kpi](../../src/components/kpi/), [line](../../src/components/line/), [note](../../src/components/note/), [profile](../../src/components/profile/), [settings](../../src/components/settings/), [table](../../src/components/table/) |

@@ -19,6 +19,6 @@ Inspired by: [Glassy Dashboard v4](https://codexrui.com/components/glassy-dashbo
 |---|---|
 | Theme | preset `glass-dark`, accent `#ff922b` |
 | Navigation | `sidebar` |
-| Features | `commandPalette` |
+| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo` |
 | Pages (6) | Revenue, Pipeline, Contacts, Tasks, Reports, Settings |
 | Components | [agenda](../../src/components/agenda/), [bar](../../src/components/bar/), [calendar](../../src/components/calendar/), [checklist](../../src/components/checklist/), [donut](../../src/components/donut/), [funnel](../../src/components/funnel/), [heatmap](../../src/components/heatmap/), [kanban](../../src/components/kanban/), [kpi](../../src/components/kpi/), [line](../../src/components/line/), [profile](../../src/components/profile/), [settings](../../src/components/settings/), [table](../../src/components/table/) |

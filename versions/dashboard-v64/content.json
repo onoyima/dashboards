@@ -21,10 +21,15 @@
     }
   ],
   "brand": {
-    "name": "Prism"
+    "name": "TechDSolution",
+    "logo": "../../assets/brand/techdsolution-logo.png",
+    "logoDark": "../../assets/brand/techdsolution-logo-dark.png",
+    "logoMark": "../../assets/brand/techdsolution-mark.png",
+    "logoMarkDark": "../../assets/brand/techdsolution-mark-dark.png",
+    "favicon": "../../assets/brand/techdsolution-icon.png"
   },
   "user": {
-    "name": "Ada Morgan",
+    "name": "Clinton Boniface",
     "role": "Founder"
   },
   "theme": {
@@ -44,6 +49,17 @@
   },
   "features": {
     "commandPalette": true,
+    "themeToggle": true,
+    "customizer": true,
+    "sidebarCollapse": true,
+    "fullscreen": true,
+    "shortcuts": true,
+    "exportCsv": true,
+    "rowDetails": true,
+    "forms": true,
+    "entrance": true,
+    "live": true,
+    "sound": true,
     "undo": true,
     "dateRange": [
       "7D",
@@ -395,7 +411,7 @@
           "label": "Operating account",
           "balance": 184310.42,
           "last4": "4821",
-          "holder": "PRISM LTD",
+          "holder": "TECHDSOLUTION LTD",
           "expiry": "09/29",
           "network": "VISA",
           "actions": [
@@ -419,7 +435,7 @@
           "label": "Reserve",
           "balance": 100000,
           "last4": "0917",
-          "holder": "PRISM LTD",
+          "holder": "TECHDSOLUTION LTD",
           "expiry": "02/28",
           "network": "MC",
           "color": "#0e9f6e"
@@ -1563,6 +1579,416 @@
           ]
         }
       ]
+    },
+    {
+      "id": "cards",
+      "title": "Cards",
+      "icon": "card",
+      "widgets": [
+        {
+          "type": "bankcard",
+          "span": 4,
+          "label": "Team card · Sales",
+          "balance": 12400,
+          "last4": "2210",
+          "holder": "CLINTON BONIFACE",
+          "expiry": "06/29",
+          "network": "VISA"
+        },
+        {
+          "type": "bankcard",
+          "span": 4,
+          "label": "Virtual · Software",
+          "balance": 3800,
+          "last4": "7730",
+          "holder": "TECHDSOLUTION LTD",
+          "expiry": "01/28",
+          "network": "MC",
+          "color": "#0e9f6e"
+        },
+        {
+          "type": "progress",
+          "span": 4,
+          "title": "Card limits",
+          "items": [
+            {
+              "label": "Sales team",
+              "value": 7600,
+              "max": 20000
+            },
+            {
+              "label": "Software",
+              "value": 4200,
+              "max": 6000
+            },
+            {
+              "label": "Travel",
+              "value": 5100,
+              "max": 5000,
+              "meta": "Over limit"
+            }
+          ],
+          "format": "currency"
+        },
+        {
+          "type": "table",
+          "span": 12,
+          "title": "Card transactions",
+          "columns": [
+            {
+              "key": "title",
+              "label": "Description",
+              "type": "strong"
+            },
+            {
+              "key": "subtitle",
+              "label": "Category"
+            },
+            {
+              "key": "meta",
+              "label": "Date"
+            },
+            {
+              "key": "value",
+              "label": "Amount",
+              "type": "money"
+            }
+          ],
+          "rows": [
+            {
+              "title": "Grocery market",
+              "subtitle": "Food · Card 4821",
+              "value": -84.2,
+              "meta": "Today",
+              "icon": "cart",
+              "format": "currency"
+            },
+            {
+              "title": "Salary",
+              "subtitle": "Income · Transfer",
+              "value": 5400,
+              "meta": "Dec 05",
+              "icon": "wallet",
+              "format": "currency"
+            },
+            {
+              "title": "Streaming plan",
+              "subtitle": "Subscriptions",
+              "value": -15.99,
+              "meta": "Dec 04",
+              "icon": "play",
+              "format": "currency"
+            },
+            {
+              "title": "Coffee corner",
+              "subtitle": "Food · Card 4821",
+              "value": -6.5,
+              "meta": "Dec 04",
+              "icon": "gift",
+              "format": "currency"
+            },
+            {
+              "title": "Electric bill",
+              "subtitle": "Utilities",
+              "value": -112.4,
+              "meta": "Dec 03",
+              "icon": "zap",
+              "format": "currency"
+            },
+            {
+              "title": "Freelance payout",
+              "subtitle": "Income · Transfer",
+              "value": 1250,
+              "meta": "Dec 02",
+              "icon": "briefcase",
+              "format": "currency"
+            },
+            {
+              "title": "Airline ticket",
+              "subtitle": "Travel",
+              "value": -389,
+              "meta": "Nov 30",
+              "icon": "globe",
+              "format": "currency"
+            },
+            {
+              "title": "Gym membership",
+              "subtitle": "Health",
+              "value": -45,
+              "meta": "Nov 29",
+              "icon": "heart",
+              "format": "currency"
+            }
+          ],
+          "searchable": true
+        }
+      ],
+      "subtitle": "Physical and virtual cards",
+      "actions": [
+        {
+          "label": "New card"
+        }
+      ]
+    },
+    {
+      "id": "transfers",
+      "title": "Transfers",
+      "icon": "transfer",
+      "widgets": [
+        {
+          "type": "actions",
+          "span": 4,
+          "title": "Send to",
+          "items": [
+            {
+              "label": "Maya",
+              "icon": "user",
+              "toast": "Transfer to Maya Okafor started"
+            },
+            {
+              "label": "Leo",
+              "icon": "user",
+              "toast": "Transfer to Leo Brandt started"
+            },
+            {
+              "label": "Priya",
+              "icon": "user",
+              "toast": "Transfer to Priya Raman started"
+            },
+            {
+              "label": "Tomás",
+              "icon": "user",
+              "toast": "Transfer to Tomás Ruiz started"
+            },
+            {
+              "label": "Hana",
+              "icon": "user",
+              "toast": "Transfer to Hana Sato started"
+            },
+            {
+              "label": "Noah",
+              "icon": "user",
+              "toast": "Transfer to Noah Fischer started"
+            }
+          ]
+        },
+        {
+          "type": "bar",
+          "span": 8,
+          "title": "Money in vs out",
+          "labels": [
+            "Jul",
+            "Aug",
+            "Sep",
+            "Oct",
+            "Nov",
+            "Dec"
+          ],
+          "series": [
+            {
+              "name": "In",
+              "data": [
+                62000,
+                71000,
+                66000,
+                80000,
+                84000,
+                96000
+              ]
+            },
+            {
+              "name": "Out",
+              "data": [
+                41000,
+                45000,
+                52000,
+                47000,
+                55000,
+                58000
+              ]
+            }
+          ],
+          "format": "currency"
+        },
+        {
+          "type": "table",
+          "span": 12,
+          "title": "Transfers",
+          "columns": [
+            {
+              "key": "to",
+              "label": "Recipient",
+              "type": "person"
+            },
+            {
+              "key": "ref",
+              "label": "Reference"
+            },
+            {
+              "key": "date",
+              "label": "Date"
+            },
+            {
+              "key": "status",
+              "label": "Status",
+              "type": "badge"
+            },
+            {
+              "key": "amount",
+              "label": "Amount",
+              "type": "money"
+            }
+          ],
+          "rows": [
+            {
+              "to": "Priya Raman",
+              "ref": "Invoice INV-2040",
+              "date": "Dec 07",
+              "status": "Completed",
+              "amount": 4200
+            },
+            {
+              "to": "Tomás Ruiz",
+              "ref": "Payroll Dec",
+              "date": "Dec 06",
+              "status": "Completed",
+              "amount": 18400
+            },
+            {
+              "to": "Hana Sato",
+              "ref": "Supplier",
+              "date": "Dec 05",
+              "status": "Pending",
+              "amount": 2150
+            },
+            {
+              "to": "Noah Fischer",
+              "ref": "Refund",
+              "date": "Dec 05",
+              "status": "Completed",
+              "amount": 89
+            },
+            {
+              "to": "Amara Diallo",
+              "ref": "Contractor",
+              "date": "Dec 03",
+              "status": "Scheduled",
+              "amount": 3200
+            },
+            {
+              "to": "Ivan Petrov",
+              "ref": "Rent",
+              "date": "Dec 01",
+              "status": "Completed",
+              "amount": 6500
+            },
+            {
+              "to": "Sofia Marin",
+              "ref": "Bonus",
+              "date": "Nov 29",
+              "status": "Completed",
+              "amount": 1000
+            }
+          ],
+          "searchable": true
+        }
+      ],
+      "subtitle": "Send and receive money",
+      "actions": [
+        {
+          "label": "New transfer",
+          "icon": "transfer"
+        }
+      ]
+    },
+    {
+      "id": "goals",
+      "title": "Goals",
+      "icon": "target",
+      "widgets": [
+        {
+          "type": "progress",
+          "span": 6,
+          "title": "Savings goals",
+          "items": [
+            {
+              "label": "Tax reserve",
+              "value": 38000,
+              "max": 50000
+            },
+            {
+              "label": "New office",
+              "value": 21000,
+              "max": 80000
+            },
+            {
+              "label": "Emergency fund",
+              "value": 42000,
+              "max": 45000
+            }
+          ],
+          "format": "currency",
+          "multicolor": true
+        },
+        {
+          "type": "gauge",
+          "span": 3,
+          "title": "Sales target",
+          "value": 78,
+          "max": 100,
+          "format": "percent",
+          "caption": "$468k of $600k"
+        },
+        {
+          "type": "gauge",
+          "span": 3,
+          "title": "Budget used",
+          "value": 64,
+          "max": 100,
+          "format": "percent",
+          "caption": "Q4 budget"
+        },
+        {
+          "type": "list",
+          "span": 12,
+          "title": "Leaderboard",
+          "items": [
+            {
+              "title": "Maya Okafor",
+              "subtitle": "132% of quota",
+              "value": 184200
+            },
+            {
+              "title": "Leo Brandt",
+              "subtitle": "118% of quota",
+              "value": 162900
+            },
+            {
+              "title": "Priya Raman",
+              "subtitle": "104% of quota",
+              "value": 143700
+            },
+            {
+              "title": "Tomás Ruiz",
+              "subtitle": "96% of quota",
+              "value": 132400
+            },
+            {
+              "title": "Hana Sato",
+              "subtitle": "88% of quota",
+              "value": 121000
+            },
+            {
+              "title": "Noah Fischer",
+              "subtitle": "81% of quota",
+              "value": 111800
+            }
+          ],
+          "format": "currency",
+          "ranked": true
+        }
+      ],
+      "subtitle": "Targets and progress"
     },
     {
       "id": "settings",

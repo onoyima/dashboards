@@ -19,6 +19,6 @@ Inspired by: [Dashboard v16](https://codexrui.com/components/dashboard-v16) (lay
 |---|---|
 | Theme | preset `clean`, accent `#1971c2` |
 | Navigation | `sidebar` |
-| Features | `commandPalette` |
+| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo` |
 | Pages (5) | Overview, Pipeline, Contacts, Reports, Settings |
 | Components | [bar](../../src/components/bar/), [donut](../../src/components/donut/), [heatmap](../../src/components/heatmap/), [kanban](../../src/components/kanban/), [kpi](../../src/components/kpi/), [profile](../../src/components/profile/), [progress](../../src/components/progress/), [settings](../../src/components/settings/), [stats](../../src/components/stats/), [table](../../src/components/table/) |

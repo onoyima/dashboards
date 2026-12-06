@@ -21,10 +21,15 @@
     }
   ],
   "brand": {
-    "name": "Console"
+    "name": "TechDSolution",
+    "logo": "../../assets/brand/techdsolution-logo.png",
+    "logoDark": "../../assets/brand/techdsolution-logo-dark.png",
+    "logoMark": "../../assets/brand/techdsolution-mark.png",
+    "logoMarkDark": "../../assets/brand/techdsolution-mark-dark.png",
+    "favicon": "../../assets/brand/techdsolution-icon.png"
   },
   "user": {
-    "name": "Dev Patel",
+    "name": "Clinton Boniface",
     "role": "Ops manager"
   },
   "theme": {
@@ -37,7 +42,19 @@
     "nav": "sidebar"
   },
   "features": {
-    "commandPalette": true
+    "commandPalette": true,
+    "themeToggle": true,
+    "customizer": true,
+    "sidebarCollapse": true,
+    "fullscreen": true,
+    "shortcuts": true,
+    "exportCsv": true,
+    "rowDetails": true,
+    "forms": true,
+    "entrance": true,
+    "live": true,
+    "sound": true,
+    "undo": true
   },
   "pages": [
     {
@@ -239,7 +256,46 @@
               "icon": "file"
             }
           ],
-          "variant": "feed"
+          "variant": "feed",
+          "live": [
+            {
+              "title": "Maya Okafor closed a deal",
+              "subtitle": "Brightline Labs · $48,200",
+              "meta": "5m",
+              "icon": "trophy"
+            },
+            {
+              "title": "Priya Raman commented on Q4 plan",
+              "subtitle": "“Let’s align on targets Friday”",
+              "meta": "22m",
+              "icon": "message"
+            },
+            {
+              "title": "New lead from website",
+              "subtitle": "Atlas Dental requested a demo",
+              "meta": "1h",
+              "icon": "zap"
+            },
+            {
+              "title": "Noah Fischer uploaded 3 files",
+              "subtitle": "Brand guidelines v2",
+              "meta": "3h",
+              "icon": "file"
+            },
+            {
+              "title": "Invoice INV-2043 is overdue",
+              "subtitle": "Reminder sent to Atlas Dental",
+              "meta": "5h",
+              "icon": "bell"
+            },
+            {
+              "title": "Sofia Marin joined the team",
+              "subtitle": "Welcome aboard",
+              "meta": "1d",
+              "icon": "users"
+            }
+          ],
+          "liveInterval": 4500
         }
       ]
     },
@@ -1084,6 +1140,287 @@
               "meta": "hours booked"
             }
           ]
+        }
+      ]
+    },
+    {
+      "id": "roles",
+      "title": "Roles",
+      "icon": "shield",
+      "widgets": [
+        {
+          "type": "table",
+          "span": 12,
+          "title": "Roles & permissions",
+          "columns": [
+            {
+              "key": "role",
+              "label": "Role",
+              "type": "strong"
+            },
+            {
+              "key": "members",
+              "label": "Members",
+              "type": "number"
+            },
+            {
+              "key": "orders",
+              "label": "Orders"
+            },
+            {
+              "key": "products",
+              "label": "Products"
+            },
+            {
+              "key": "refunds",
+              "label": "Refunds"
+            },
+            {
+              "key": "status",
+              "label": "Status",
+              "type": "badge"
+            }
+          ],
+          "rows": [
+            {
+              "role": "Owner",
+              "members": 1,
+              "orders": "Full",
+              "products": "Full",
+              "refunds": "Approve",
+              "status": "Active"
+            },
+            {
+              "role": "Admin",
+              "members": 3,
+              "orders": "Full",
+              "products": "Full",
+              "refunds": "Approve",
+              "status": "Active"
+            },
+            {
+              "role": "Fulfilment",
+              "members": 8,
+              "orders": "Edit",
+              "products": "View",
+              "refunds": "Request",
+              "status": "Active"
+            },
+            {
+              "role": "Support",
+              "members": 6,
+              "orders": "View",
+              "products": "View",
+              "refunds": "Request",
+              "status": "Active"
+            },
+            {
+              "role": "Finance",
+              "members": 2,
+              "orders": "View",
+              "products": "None",
+              "refunds": "Approve",
+              "status": "Active"
+            },
+            {
+              "role": "Contractor",
+              "members": 4,
+              "orders": "View",
+              "products": "None",
+              "refunds": "None",
+              "status": "Pending"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "span": 12,
+          "title": "Recent access changes",
+          "items": [
+            {
+              "title": "Invited Ivan Petrov as Support",
+              "meta": "1h",
+              "icon": "shield"
+            },
+            {
+              "title": "Tomás Ruiz moved to Admin",
+              "meta": "Yesterday",
+              "icon": "shield"
+            },
+            {
+              "title": "Contractor access expires in 5 days",
+              "meta": "Mon",
+              "icon": "shield"
+            }
+          ],
+          "variant": "feed"
+        }
+      ],
+      "subtitle": "Who can do what",
+      "actions": [
+        {
+          "label": "Invite member"
+        },
+        {
+          "label": "New role"
+        }
+      ]
+    },
+    {
+      "id": "support",
+      "title": "Support",
+      "icon": "message",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Open tickets",
+          "value": 34,
+          "icon": "inbox",
+          "delta": -8,
+          "invert": true
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "First reply",
+          "value": 42,
+          "unit": "min",
+          "icon": "clock",
+          "delta": -12,
+          "invert": true
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "CSAT",
+          "value": 94.2,
+          "format": "percent",
+          "icon": "heart",
+          "delta": 1.4
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Resolved today",
+          "value": 61,
+          "icon": "check",
+          "delta": 9
+        },
+        {
+          "type": "table",
+          "span": 12,
+          "title": "Tickets",
+          "columns": [
+            {
+              "key": "id",
+              "label": "Ticket",
+              "type": "mono"
+            },
+            {
+              "key": "customer",
+              "label": "Customer",
+              "type": "person"
+            },
+            {
+              "key": "subject",
+              "label": "Subject"
+            },
+            {
+              "key": "priority",
+              "label": "Priority",
+              "type": "badge"
+            },
+            {
+              "key": "status",
+              "label": "Status",
+              "type": "badge"
+            },
+            {
+              "key": "age",
+              "label": "Age"
+            }
+          ],
+          "rows": [
+            {
+              "id": "T-5520",
+              "customer": "Tomás Ruiz",
+              "subject": "Where is my order?",
+              "priority": "High",
+              "status": "Open",
+              "age": "12m"
+            },
+            {
+              "id": "T-5521",
+              "customer": "Hana Sato",
+              "subject": "Wrong size delivered",
+              "priority": "Medium",
+              "status": "Pending",
+              "age": "1h"
+            },
+            {
+              "id": "T-5522",
+              "customer": "Noah Fischer",
+              "subject": "Refund not received",
+              "priority": "High",
+              "status": "Open",
+              "age": "3h"
+            },
+            {
+              "id": "T-5523",
+              "customer": "Amara Diallo",
+              "subject": "Discount code fails",
+              "priority": "Low",
+              "status": "Resolved",
+              "age": "5h"
+            },
+            {
+              "id": "T-5524",
+              "customer": "Ivan Petrov",
+              "subject": "Change delivery address",
+              "priority": "Medium",
+              "status": "Open",
+              "age": "1d"
+            },
+            {
+              "id": "T-5525",
+              "customer": "Sofia Marin",
+              "subject": "Item arrived damaged",
+              "priority": "High",
+              "status": "Pending",
+              "age": "1d"
+            },
+            {
+              "id": "T-5526",
+              "customer": "Ethan Clarke",
+              "subject": "Invoice copy needed",
+              "priority": "Low",
+              "status": "Resolved",
+              "age": "2d"
+            },
+            {
+              "id": "T-5527",
+              "customer": "Zara Haddad",
+              "subject": "Account login issue",
+              "priority": "Medium",
+              "status": "Open",
+              "age": "3d"
+            }
+          ],
+          "searchable": true,
+          "badges": {
+            "High": "bad",
+            "Medium": "warn",
+            "Low": "good",
+            "Open": "warn",
+            "Resolved": "good"
+          }
+        }
+      ],
+      "subtitle": "Customer tickets",
+      "actions": [
+        {
+          "label": "New ticket"
         }
       ]
     },

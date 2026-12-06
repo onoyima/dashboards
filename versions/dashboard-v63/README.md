@@ -19,6 +19,6 @@ Inspired by: [Dashboard v63](https://codexrui.com/components/dashboard-v63) (lay
 |---|---|
 | Theme | preset `glass`, accent `#9d1f45` |
 | Navigation | `dock` |
-| Features | `commandPalette`, `undo`, `timer` |
-| Pages (10) | Analytics, Projects, Clients, Invoices, Team, Calendar, Inbox, Media, Activity, Settings |
-| Components | [agenda](../../src/components/agenda/), [calendar](../../src/components/calendar/), [chat](../../src/components/chat/), [donut](../../src/components/donut/), [gallery](../../src/components/gallery/), [kanban](../../src/components/kanban/), [kpi](../../src/components/kpi/), [line](../../src/components/line/), [list](../../src/components/list/), [profile](../../src/components/profile/), [progress](../../src/components/progress/), [settings](../../src/components/settings/), [table](../../src/components/table/), [timer](../../src/components/timer/) |
+| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo`, `timer`, `countUp`, `intro` |
+| Pages (11) | Analytics, Projects, Clients, Invoices, Team, Calendar, Inbox, Media, Activity, Time, Settings |
+| Components | [agenda](../../src/components/agenda/), [bar](../../src/components/bar/), [calendar](../../src/components/calendar/), [chat](../../src/components/chat/), [donut](../../src/components/donut/), [gallery](../../src/components/gallery/), [kanban](../../src/components/kanban/), [kpi](../../src/components/kpi/), [line](../../src/components/line/), [list](../../src/components/list/), [profile](../../src/components/profile/), [progress](../../src/components/progress/), [settings](../../src/components/settings/), [table](../../src/components/table/), [timer](../../src/components/timer/) |

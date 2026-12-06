@@ -19,6 +19,6 @@ Inspired by: [Dashboard v8](https://codexrui.com/components/dashboard-v8) (layou
 |---|---|
 | Theme | preset `soft`, accent `#e64980` |
 | Navigation | `sidebar` |
-| Features | defaults |
+| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo` |
 | Pages (3) | Today, Calendar, Settings |
 | Components | [agenda](../../src/components/agenda/), [bar](../../src/components/bar/), [calendar](../../src/components/calendar/), [heatmap](../../src/components/heatmap/), [kpi](../../src/components/kpi/), [line](../../src/components/line/), [list](../../src/components/list/), [profile](../../src/components/profile/), [settings](../../src/components/settings/) |

@@ -19,6 +19,6 @@ Inspired by: [Admin Dashboard v15](https://codexrui.com/components/admin-dashboa
 |---|---|
 | Theme | preset `midnight`, accent `#7c5cff`, mode `dark` |
 | Navigation | `sidebar` |
-| Features | `commandPalette` |
-| Pages (8) | Overview, Orders, Products, Customers, Reports, Invoices, Team, Settings |
+| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo` |
+| Pages (10) | Overview, Orders, Products, Customers, Reports, Invoices, Team, Roles, Support, Settings |
 | Components | [bar](../../src/components/bar/), [donut](../../src/components/donut/), [heatmap](../../src/components/heatmap/), [kpi](../../src/components/kpi/), [list](../../src/components/list/), [profile](../../src/components/profile/), [progress](../../src/components/progress/), [settings](../../src/components/settings/), [stats](../../src/components/stats/), [table](../../src/components/table/) |

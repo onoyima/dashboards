@@ -19,6 +19,6 @@ Inspired by: [Glassy Dashboard v2](https://codexrui.com/components/glassy-dashbo
 |---|---|
 | Theme | preset `glass-dark`, accent `#12b886` |
 | Navigation | `rail` |
-| Features | `commandPalette` |
+| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo` |
 | Pages (4) | Wallet, Transactions, Cards, Settings |
 | Components | [actions](../../src/components/actions/), [bankcard](../../src/components/bankcard/), [bar](../../src/components/bar/), [kpi](../../src/components/kpi/), [list](../../src/components/list/), [profile](../../src/components/profile/), [settings](../../src/components/settings/), [table](../../src/components/table/) |

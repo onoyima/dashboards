@@ -19,6 +19,6 @@ Inspired by: [Dashboard v12](https://codexrui.com/components/dashboard-v12) (lay
 |---|---|
 | Theme | preset `glass-dark`, accent `#7950f2` |
 | Navigation | `rail` |
-| Features | defaults |
+| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo` |
 | Pages (3) | Home, Transactions, Settings |
 | Components | [bankcard](../../src/components/bankcard/), [line](../../src/components/line/), [list](../../src/components/list/), [profile](../../src/components/profile/), [progress](../../src/components/progress/), [settings](../../src/components/settings/), [table](../../src/components/table/) |

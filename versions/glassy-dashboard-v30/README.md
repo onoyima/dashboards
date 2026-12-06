@@ -19,6 +19,6 @@ Inspired by: [Glassy Dashboard v30](https://codexrui.com/components/glassy-dashb
 |---|---|
 | Theme | preset `glass`, accent `#6741d9` |
 | Navigation | `sidebar` |
-| Features | `commandPalette`, `undo` |
-| Pages (11) | Dashboard, Orders, Products, Deals board, Customers, Inbox, Calendar, Invoices, Reports, Team, Settings |
+| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo` |
+| Pages (12) | Dashboard, Orders, Products, Deals board, Customers, Inbox, Calendar, Invoices, Reports, Team, Companies, Settings |
 | Components | [agenda](../../src/components/agenda/), [bar](../../src/components/bar/), [calendar](../../src/components/calendar/), [chat](../../src/components/chat/), [donut](../../src/components/donut/), [heatmap](../../src/components/heatmap/), [kanban](../../src/components/kanban/), [kpi](../../src/components/kpi/), [list](../../src/components/list/), [profile](../../src/components/profile/), [progress](../../src/components/progress/), [settings](../../src/components/settings/), [stats](../../src/components/stats/), [table](../../src/components/table/) |

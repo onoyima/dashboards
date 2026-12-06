@@ -19,6 +19,6 @@ Inspired by: [AI Dashboard v2](https://codexrui.com/components/ai-dashboard-v2) 
 |---|---|
 | Theme | preset `clay`, accent `#2f9e44` |
 | Navigation | `sidebar` |
-| Features | defaults |
+| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo` |
 | Pages (3) | Home, Transactions, Settings |
 | Components | [bar](../../src/components/bar/), [chat](../../src/components/chat/), [kpi](../../src/components/kpi/), [profile](../../src/components/profile/), [progress](../../src/components/progress/), [settings](../../src/components/settings/), [table](../../src/components/table/) |

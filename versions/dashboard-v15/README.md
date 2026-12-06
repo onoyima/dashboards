@@ -19,6 +19,6 @@ Inspired by: [Dashboard v15](https://codexrui.com/components/dashboard-v15) (lay
 |---|---|
 | Theme | preset `clay`, accent `#1c7ed6` |
 | Navigation | `sidebar` |
-| Features | defaults |
+| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo` |
 | Pages (3) | Learn, Calendar, Settings |
 | Components | [agenda](../../src/components/agenda/), [calendar](../../src/components/calendar/), [checklist](../../src/components/checklist/), [kpi](../../src/components/kpi/), [line](../../src/components/line/), [list](../../src/components/list/), [profile](../../src/components/profile/), [progress](../../src/components/progress/), [settings](../../src/components/settings/) |

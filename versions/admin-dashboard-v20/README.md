@@ -19,6 +19,6 @@ Inspired by: [Admin Dashboard v20](https://codexrui.com/components/admin-dashboa
 |---|---|
 | Theme | preset `sketch`, accent `#e8590c` |
 | Navigation | `sidebar` |
-| Features | `commandPalette` |
-| Pages (11) | Home, Orders, Products, Customers, Discounts, Reports, Inbox, Calendar, Team, Invoices, Settings |
+| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo` |
+| Pages (14) | Home, Orders, Products, Customers, Discounts, Reports, Inbox, Calendar, Team, Invoices, Reviews, Shipping, Marketing, Settings |
 | Components | [actions](../../src/components/actions/), [agenda](../../src/components/agenda/), [bar](../../src/components/bar/), [calendar](../../src/components/calendar/), [chat](../../src/components/chat/), [donut](../../src/components/donut/), [heatmap](../../src/components/heatmap/), [kpi](../../src/components/kpi/), [line](../../src/components/line/), [list](../../src/components/list/), [profile](../../src/components/profile/), [progress](../../src/components/progress/), [settings](../../src/components/settings/), [stats](../../src/components/stats/), [table](../../src/components/table/) |

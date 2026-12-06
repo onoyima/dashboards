@@ -19,6 +19,6 @@ Inspired by: [Dashboard v62](https://codexrui.com/components/dashboard-v62) (lay
 |---|---|
 | Theme | preset `clean`, accent `#e67700` |
 | Navigation | `sidebar` |
-| Features | `commandPalette`, `undo` |
+| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo`, `intro` |
 | Pages (9) | Overview, Maintenance, Orders, Products, Customers, Invoices, Calendar, Team, Settings |
 | Components | [agenda](../../src/components/agenda/), [bar](../../src/components/bar/), [calendar](../../src/components/calendar/), [donut](../../src/components/donut/), [kanban](../../src/components/kanban/), [kpi](../../src/components/kpi/), [list](../../src/components/list/), [profile](../../src/components/profile/), [progress](../../src/components/progress/), [settings](../../src/components/settings/), [stats](../../src/components/stats/), [table](../../src/components/table/) |

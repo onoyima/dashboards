@@ -19,6 +19,6 @@ Inspired by: [Dashboard v22](https://codexrui.com/components/dashboard-v22) (lay
 |---|---|
 | Theme | preset `clean`, accent `#f0643c` |
 | Navigation | `sidebar` |
-| Features | defaults |
+| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo` |
 | Pages (5) | Workspace, Team, Calendar, Tasks, Settings |
 | Components | [agenda](../../src/components/agenda/), [bar](../../src/components/bar/), [calendar](../../src/components/calendar/), [checklist](../../src/components/checklist/), [gallery](../../src/components/gallery/), [list](../../src/components/list/), [profile](../../src/components/profile/), [progress](../../src/components/progress/), [settings](../../src/components/settings/), [stats](../../src/components/stats/) |

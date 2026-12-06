@@ -19,6 +19,6 @@ Inspired by: [Admin Dashboard v2](https://codexrui.com/components/admin-dashboar
 |---|---|
 | Theme | preset `mono`, accent `#a9e34b`, mode `dark` |
 | Navigation | `topbar` |
-| Features | defaults |
+| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo`, `countUp` |
 | Pages (4) | Overview, Team, Reports, Settings |
 | Components | [bar](../../src/components/bar/), [donut](../../src/components/donut/), [gallery](../../src/components/gallery/), [heatmap](../../src/components/heatmap/), [kpi](../../src/components/kpi/), [list](../../src/components/list/), [profile](../../src/components/profile/), [progress](../../src/components/progress/), [settings](../../src/components/settings/) |

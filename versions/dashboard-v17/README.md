@@ -19,6 +19,6 @@ Inspired by: [Dashboard v17](https://codexrui.com/components/dashboard-v17) (lay
 |---|---|
 | Theme | preset `soft`, accent `#f76707` |
 | Navigation | `rail` |
-| Features | defaults |
+| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo` |
 | Pages (4) | Today, Calendar, Tasks, Settings |
 | Components | [agenda](../../src/components/agenda/), [calendar](../../src/components/calendar/), [checklist](../../src/components/checklist/), [heatmap](../../src/components/heatmap/), [hero](../../src/components/hero/), [profile](../../src/components/profile/), [settings](../../src/components/settings/), [timer](../../src/components/timer/) |

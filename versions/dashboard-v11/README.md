@@ -19,6 +19,6 @@ Inspired by: [Dashboard v11](https://codexrui.com/components/dashboard-v11) (lay
 |---|---|
 | Theme | preset `clean`, accent `#0ca678` |
 | Navigation | `sidebar` |
-| Features | defaults |
+| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo` |
 | Pages (3) | Overview, Transactions, Settings |
 | Components | [kpi](../../src/components/kpi/), [line](../../src/components/line/), [list](../../src/components/list/), [profile](../../src/components/profile/), [progress](../../src/components/progress/), [settings](../../src/components/settings/), [table](../../src/components/table/) |

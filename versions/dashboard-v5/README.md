@@ -19,6 +19,6 @@ Inspired by: [Dashboard v5](https://codexrui.com/components/dashboard-v5) (layou
 |---|---|
 | Theme | preset `clean`, accent `#f76707` |
 | Navigation | `sidebar` |
-| Features | defaults |
+| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo` |
 | Pages (3) | Home, Transactions, Settings |
 | Components | [actions](../../src/components/actions/), [donut](../../src/components/donut/), [list](../../src/components/list/), [note](../../src/components/note/), [profile](../../src/components/profile/), [progress](../../src/components/progress/), [settings](../../src/components/settings/), [table](../../src/components/table/) |

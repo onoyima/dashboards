@@ -27,6 +27,26 @@
         },
         "mark": {
           "type": "string"
+        },
+        "logo": {
+          "type": "string",
+          "description": "Full logo (path or URL)"
+        },
+        "logoDark": {
+          "type": "string",
+          "description": "Full logo for dark mode"
+        },
+        "logoMark": {
+          "type": "string",
+          "description": "Compact logo mark for navigation"
+        },
+        "logoMarkDark": {
+          "type": "string",
+          "description": "Compact mark for dark mode"
+        },
+        "favicon": {
+          "type": "string",
+          "description": "Browser tab icon"
         }
       },
       "required": [
@@ -149,7 +169,15 @@
           "type": "boolean"
         },
         "countUp": {
-          "type": "boolean"
+          "description": "true, false or \"odometer\"",
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "const": "odometer"
+            }
+          ]
         },
         "undo": {
           "type": "boolean"
@@ -164,13 +192,113 @@
           "type": "integer"
         },
         "palettes": {
-          "type": "array"
+          "description": "Header colour swatches; false hides them",
+          "anyOf": [
+            {
+              "const": false
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "name": {
+                    "type": "string"
+                  },
+                  "accent": {
+                    "type": "string"
+                  },
+                  "accent2": {
+                    "type": "string"
+                  },
+                  "preset": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "accent"
+                ]
+              }
+            }
+          ]
         },
         "timer": {
           "type": "object"
         },
         "signIn": {
           "type": "object"
+        },
+        "customizer": {
+          "description": "Customize panel; false hides it, or { sections: [...] }",
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "object"
+            }
+          ]
+        },
+        "sound": {
+          "description": "Click sounds; false, true or { volume, muted }",
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "object"
+            }
+          ]
+        },
+        "live": {
+          "description": "Live-updating numbers; true or { interval }",
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "object"
+            }
+          ]
+        },
+        "intro": {
+          "description": "Cinematic intro; true or { title, subtitle, duration }",
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "object"
+            }
+          ]
+        },
+        "sidebarCollapse": {
+          "type": "boolean",
+          "description": "Collapse sidebar to an icon rail"
+        },
+        "fullscreen": {
+          "type": "boolean",
+          "description": "Fullscreen button"
+        },
+        "shortcuts": {
+          "type": "boolean",
+          "description": "Keyboard shortcuts (? shows the list)"
+        },
+        "exportCsv": {
+          "type": "boolean",
+          "description": "Export CSV on tables"
+        },
+        "rowDetails": {
+          "type": "boolean",
+          "description": "Row click opens a details sheet"
+        },
+        "forms": {
+          "type": "boolean",
+          "description": "New/Add actions open a form sheet"
+        },
+        "entrance": {
+          "type": "boolean",
+          "description": "Staggered card entrance"
         }
       }
     },

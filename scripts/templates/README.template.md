@@ -2,7 +2,20 @@
 
 {{COUNT}} ready-made frontend dashboard **versions**, built from {{COMPONENTS}} reusable components and 11 themes. Every version is driven by a CMS-style `content.json`, so you pick a version per project and tell your coding agent to use it.
 
-The layouts are original recreations inspired by the dashboard catalogue at codexrui.com/components (one version per dashboard listed there as of December 2026). All code, names, copy and sample data are original and brand-neutral; no assets were copied.
+The layouts are original recreations inspired by the dashboard catalogue at codexrui.com/components (one version per dashboard listed there as of December 2026). All code, copy and sample data are original; no assets were copied. Every version is branded **TechDSolution** (logo files in `assets/brand/`) with **Clinton Boniface** as the signed-in demo user.
+
+## Built into every version
+
+- **Colour switching**: palette swatches in the header with a liquid colour reveal, plus a custom colour picker
+- **Light / dark / system mode** (button or `D`)
+- **Customize panel** (sliders button or `,`): style preset (11), wallpaper (5), navigation layout, density, corner radius, font, animations, click sounds; saved per version
+- **Collapsible sidebar** (`[`), **fullscreen** (`F`), **⌘K search**, **keyboard shortcuts** (`?`)
+- **Click sounds** with a volume button to mute or unmute (`M`)
+- **Tables**: sort, filter, **Export CSV**, click a row for a details side sheet
+- **Forms**: "New …" actions open a form in a side sheet and add the record
+- **Drag-and-drop boards with undo**, **live numbers and live feeds**, count-up or odometer numbers, staggered entrance
+
+All of it is switched on or off from `features` in `content.json` ([docs/SCHEMA.md](docs/SCHEMA.md)).
 
 ## Quick start
 

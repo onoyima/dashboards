@@ -19,6 +19,6 @@ Inspired by: [Dashboard v7](https://codexrui.com/components/dashboard-v7) (layou
 |---|---|
 | Theme | preset `neon`, accent `#94d82d` |
 | Navigation | `rail` |
-| Features | defaults |
+| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo` |
 | Pages (3) | Dashboard, Calendar, Settings |
 | Components | [agenda](../../src/components/agenda/), [calendar](../../src/components/calendar/), [gauge](../../src/components/gauge/), [kpi](../../src/components/kpi/), [line](../../src/components/line/), [list](../../src/components/list/), [profile](../../src/components/profile/), [progress](../../src/components/progress/), [settings](../../src/components/settings/) |

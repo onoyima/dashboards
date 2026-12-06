@@ -25,9 +25,9 @@ if (process.argv.includes('--seed')) {
 
 /* ------------------------------------------------------------ 2. bundle src → dist */
 const components = fs.readdirSync(path.join(SRC, 'components')).filter((d) => fs.statSync(path.join(SRC, 'components', d)).isDirectory()).sort();
-const jsOrder = ['core/registry.js', 'icons/icons.js', 'core/utils.js', 'core/tooltip.js', 'core/charts.js',
+const jsOrder = ['core/registry.js', 'icons/icons.js', 'core/utils.js', 'core/sheet.js', 'core/tooltip.js', 'core/charts.js',
   ...components.map((c) => `components/${c}/${c}.js`),
-  'shell/theme.js', 'shell/command-palette.js', 'shell/app-shell.js', 'shell/boot.js'];
+  'shell/theme.js', 'shell/command-palette.js', 'shell/sound.js', 'shell/customizer.js', 'shell/app-shell.js', 'shell/boot.js'];
 const themes = fs.readdirSync(path.join(SRC, 'styles/themes')).sort();
 const cssOrder = ['styles/tokens.css', 'styles/base.css', 'styles/layout.css', 'styles/ui.css', 'styles/charts.css',
   ...components.filter((c) => fs.existsSync(path.join(SRC, 'components', c, c + '.css'))).map((c) => `components/${c}/${c}.css`),
@@ -41,6 +41,7 @@ console.log(`dist: ${jsOrder.length} js files, ${cssOrder.length} css files, ${c
 
 /* ------------------------------------------------------------ 3. versions */
 const page = (title, head, body) => `<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n<title>${title}</title>\n${head}\n</head>\n<body>\n${body}\n</body>\n</html>\n`;
+const fav = (b) => (b && b.favicon ? `<link rel="icon" href="${b.favicon}">` : '');
 const metas = [];
 const usage = {}; // component -> [version ids]
 for (const id of fs.readdirSync(V).sort()) {
@@ -51,9 +52,18 @@ for (const id of fs.readdirSync(V).sort()) {
   metas.push(meta);
   const used = [...new Set(content.pages.flatMap((p) => p.widgets.map((w) => (w.type === 'area' ? 'line' : w.type))))].sort();
   used.forEach((t) => (usage[t] = usage[t] || []).push(id));
-  const title = `${meta.name} · ${id}`;
-  wr(dir + '/index.html', page(title, '<link rel="stylesheet" href="../../dist/dashboard-kit.css">', '<div data-dashboard="content.json"></div>\n<script src="../../dist/dashboard-kit.js"></script>'));
-  wr(dir + '/standalone.html', page(title, `<style>\n${css}\n</style>`, `<div data-dashboard></div>\n<script>window.DASHBOARD_CONTENT = ${safeJson(content)};</script>\n<script>\n${js}\n</script>`));
+  const title = `${(content.brand && content.brand.name) || meta.name} · ${meta.name} (${id})`;
+  wr(dir + '/index.html', page(title, fav(content.brand) + '\n<link rel="stylesheet" href="../../dist/dashboard-kit.css">', '<div data-dashboard="content.json"></div>\n<script src="../../dist/dashboard-kit.js"></script>'));
+  // standalone: inline brand images (relative asset paths) as data URIs so the single file works anywhere
+  const inlined = JSON.parse(JSON.stringify(content));
+  for (const k of Object.keys(inlined.brand || {})) {
+    const v = inlined.brand[k];
+    if (typeof v === 'string' && v.startsWith('../../assets/')) {
+      const file = path.join(ROOT, dir, v);
+      if (fs.existsSync(file)) inlined.brand[k] = 'data:image/' + (path.extname(file).slice(1) === 'svg' ? 'svg+xml' : path.extname(file).slice(1)) + ';base64,' + fs.readFileSync(file).toString('base64');
+    }
+  }
+  wr(dir + '/standalone.html', page(title, `${fav(inlined.brand)}\n<style>\n${css}\n</style>`, `<div data-dashboard></div>\n<script>window.DASHBOARD_CONTENT = ${safeJson(inlined)};</script>\n<script>\n${js}\n</script>`));
   const t = content.theme || {}, f = content.features || {};
   wr(dir + '/README.md', `# ${meta.name} · \`${id}\`
 

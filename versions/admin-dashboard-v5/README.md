@@ -19,6 +19,6 @@ Inspired by: [Admin Dashboard v5](https://codexrui.com/components/admin-dashboar
 |---|---|
 | Theme | preset `clean`, accent `#7048e8` |
 | Navigation | `sidebar` |
-| Features | defaults |
+| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo` |
 | Pages (5) | Home, Team, Clients, Reports, Settings |
 | Components | [bar](../../src/components/bar/), [donut](../../src/components/donut/), [gauge](../../src/components/gauge/), [heatmap](../../src/components/heatmap/), [line](../../src/components/line/), [list](../../src/components/list/), [profile](../../src/components/profile/), [progress](../../src/components/progress/), [settings](../../src/components/settings/), [stats](../../src/components/stats/), [table](../../src/components/table/) |

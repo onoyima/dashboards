@@ -21,10 +21,15 @@
     }
   ],
   "brand": {
-    "name": "Crew"
+    "name": "TechDSolution",
+    "logo": "../../assets/brand/techdsolution-logo.png",
+    "logoDark": "../../assets/brand/techdsolution-logo-dark.png",
+    "logoMark": "../../assets/brand/techdsolution-mark.png",
+    "logoMarkDark": "../../assets/brand/techdsolution-mark-dark.png",
+    "favicon": "../../assets/brand/techdsolution-icon.png"
   },
   "user": {
-    "name": "Jo Ellison",
+    "name": "Clinton Boniface",
     "role": "Team lead"
   },
   "theme": {
@@ -580,5 +585,20 @@
         }
       ]
     }
-  ]
+  ],
+  "features": {
+    "commandPalette": true,
+    "themeToggle": true,
+    "customizer": true,
+    "sidebarCollapse": true,
+    "fullscreen": true,
+    "shortcuts": true,
+    "exportCsv": true,
+    "rowDetails": true,
+    "forms": true,
+    "entrance": true,
+    "live": true,
+    "sound": true,
+    "undo": true
+  }
 }

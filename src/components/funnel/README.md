@@ -8,31 +8,35 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
 
 **Files:** `funnel.css`, `funnel.js`
 
-**Used in 2 versions:** [dashboard-v55](../../../versions/dashboard-v55/), [glassy-dashboard-v4](../../../versions/glassy-dashboard-v4/)
+**Used in 4 versions:** [admin-dashboard-v25](../../../versions/admin-dashboard-v25/), [dashboard-v40](../../../versions/dashboard-v40/), [dashboard-v55](../../../versions/dashboard-v55/), [glassy-dashboard-v4](../../../versions/glassy-dashboard-v4/)
 
-## Example (from `dashboard-v55`)
+## Example (from `admin-dashboard-v25`)
 
 ```json
 {
   "type": "funnel",
-  "span": 4,
-  "title": "Conversion",
+  "span": 6,
+  "title": "Conversion funnel",
   "stages": [
     {
       "label": "Visitors",
-      "value": 48200
+      "value": 18400
     },
     {
-      "label": "Sign-ups",
-      "value": 9800
+      "label": "Leads",
+      "value": 2310
     },
     {
-      "label": "Trials",
-      "value": 3100
+      "label": "Qualified",
+      "value": 840
     },
     {
-      "label": "Paid",
-      "value": 940
+      "label": "Proposals",
+      "value": 310
+    },
+    {
+      "label": "Won",
+      "value": 118
     }
   ]
 }

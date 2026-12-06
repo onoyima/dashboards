@@ -19,6 +19,6 @@ Inspired by: [3D Dashboard](https://codexrui.com/components/3d-dashboard) (layou
 |---|---|
 | Theme | preset `soft`, accent `#4c6ef5` |
 | Navigation | `rail` |
-| Features | defaults |
+| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo` |
 | Pages (4) | Office, Pipeline, Team, Settings |
 | Components | [agenda](../../src/components/agenda/), [chat](../../src/components/chat/), [iso](../../src/components/iso/), [kanban](../../src/components/kanban/), [kpi](../../src/components/kpi/), [list](../../src/components/list/), [profile](../../src/components/profile/), [progress](../../src/components/progress/), [settings](../../src/components/settings/) |

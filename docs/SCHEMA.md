@@ -11,7 +11,7 @@ A machine-readable version lives in [`content.schema.json`](content.schema.json)
 | `version` | string | The version id, for example `dashboard-v64`. Informational. |
 | `locale` | string | Number/date formatting locale. Default `en-US`. |
 | `currency` | string | ISO currency for `currency` formats. Default `USD`. |
-| `brand` | `{ name, mark? }` | App name; `mark` is the 1–3 letter logo text (defaults to initials). |
+| `brand` | `{ name, logo?, logoDark?, logoMark?, logoMarkDark?, favicon?, mark? }` | Company name and logo images (paths or URLs). `logo` is the full lockup (sign-in, intro); `logoMark` is the compact mark shown in the navigation; the `…Dark` variants show in dark mode. Without images, `mark` (1–3 letters, defaults to initials) is shown. Every version ships with the TechDSolution logo from `assets/brand/`. |
 | `user` | `{ name, role? }` | Signed-in person shown in the header and sidebar. |
 | `theme` | object | See **Theme**. |
 | `layout` | object | See **Layout**. |
@@ -53,6 +53,19 @@ A machine-readable version lives in [`content.schema.json`](content.schema.json)
 | `palettes: [{ name, accent, accent2, preset? }]` | Palette switcher with an animated colour wipe. |
 | `timer: { project, task, seconds }` | Floating time-tracker pill. |
 | `signIn: { title, subtitle, email, note }` | Shows a sign-in screen before the dashboard. |
+| `palettes` | Colour swatches in the header that switch the accent with a liquid reveal. Omit to get the version colour plus 5 standard palettes; `false` hides them. |
+| `customizer` | Customize panel (sliders button, or press `,`): mode light/dark/system, colour (palettes + custom picker), style preset, wallpaper (5), navigation layout, density, corner radius, font, animations, click sounds. Saved per version in the browser. `false` hides it; `{ sections: ["mode","color",…] }` picks sections. |
+| `sidebarCollapse` | Collapse button that turns the sidebar into an icon rail (press `[`). Default `true`. |
+| `fullscreen` | Fullscreen button (press `F`). Default `true`. |
+| `shortcuts` | Keyboard shortcuts; press `?` for the list (`D` dark mode, `M` mute, `1`–`9` pages). Default `true`. |
+| `sound` | Click sounds with a volume button to mute or unmute (press `M`). `false` turns them off, `{ volume: 0.5, muted: false }` sets defaults. The mute choice is remembered. |
+| `exportCsv` | "Export CSV" on every table (exports the filtered rows). Per table: `"export": false`. |
+| `rowDetails` | Clicking a table row opens its details in a side sheet. Per table: `"details": false`. |
+| `forms` | Page actions that start with New/Add/Create/Invite/Log/Book/Schedule open a form in a side sheet; the new record is added to the page's table. Give an action `"form": [{ name, label, type }]` for custom fields. |
+| `countUp` | `true` counts numbers up when a page opens; `"odometer"` rolls each digit like a reel. |
+| `live` | KPI numbers update every few seconds like a live feed (`{ interval: 6000 }`). A `list` widget with `"live": [items]` becomes a live feed. |
+| `entrance` | Cards animate in, staggered, when a page opens. Default `true`. |
+| `intro: { title, subtitle, duration }` | Short cinematic intro with the logo before the dashboard. |
 
 ## Page
 

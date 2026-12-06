@@ -94,6 +94,29 @@ export const P = {
   settings: () => page('settings', 'Settings', 'settings', [{ type: 'settings', span: 7, title: 'Workspace', fields: [{ label: 'Workspace name', type: 'text', value: 'My workspace' }, { label: 'Currency', type: 'select', options: ['USD', 'EUR', 'GBP', 'NGN'], value: 'USD' }, { label: 'Email digests', help: 'Weekly summary every Monday', type: 'toggle', value: true }, { label: 'Two-factor sign-in', type: 'toggle', value: true }, { label: 'Compact tables', type: 'toggle', value: false }], save: 'Save changes' }, { type: 'profile', span: 5, name: p(0), role: 'Owner', stats: [{ label: 'Projects', value: 12 }, { label: 'Clients', value: 48 }, { label: 'Years', value: 4 }] }])
 };
 
+// Company branding used by every version (Jane's company). Paths are relative to versions/<id>/; standalone builds inline them.
+export const BRAND = {
+  name: 'TechDSolution',
+  logo: '../../assets/brand/techdsolution-logo.png', logoDark: '../../assets/brand/techdsolution-logo-dark.png',
+  logoMark: '../../assets/brand/techdsolution-mark.png', logoMarkDark: '../../assets/brand/techdsolution-mark-dark.png',
+  favicon: '../../assets/brand/techdsolution-icon.png'
+};
+// Demo signed-in user shown in every version (keeps each version's role)
+export const USER_NAME = 'Clinton Boniface';
+// Interactive features every version gets (each version can override in its own features)
+export const FEATURES = { commandPalette: true, themeToggle: true, customizer: true, sidebarCollapse: true, fullscreen: true, shortcuts: true, exportCsv: true, rowDetails: true, forms: true, entrance: true, live: true, sound: true, undo: true };
+
 export function version(meta, content) {
-  return { meta, content: { $schema: '../../docs/content.schema.json', version: meta.id, locale: 'en-US', currency: 'USD', notifications, ...content } };
+  const user = { ...(content.user || {}), name: USER_NAME };
+  const features = { ...FEATURES, ...(content.features || {}) };
+  let out = { $schema: '../../docs/content.schema.json', version: meta.id, locale: 'en-US', currency: 'USD', notifications, ...content, brand: { ...BRAND }, user, features };
+  // carry the company and demo-user names into widget text (card holders, sign-in copy, greetings)
+  const oldUser = content.user && content.user.name, oldBrand = content.brand && content.brand.name;
+  let json = JSON.stringify(out);
+  const swap = (a, b) => { if (a) json = json.split(a).join(b); };
+  swap(oldUser, USER_NAME); swap(oldUser && oldUser.toUpperCase(), USER_NAME.toUpperCase());
+  if (oldUser) swap(oldUser.split(' ')[0] + '’s', USER_NAME.split(' ')[0] + '’s');
+  if (oldBrand) { swap(oldBrand.toUpperCase() + ' LTD', 'TECHDSOLUTION LTD'); swap('Sign in to ' + oldBrand, 'Sign in to TechDSolution'); swap('Welcome to ' + oldBrand, 'Welcome to TechDSolution'); }
+  out = JSON.parse(json);
+  return { meta, content: out };
 }

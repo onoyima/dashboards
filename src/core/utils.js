@@ -51,6 +51,26 @@
 
   const setLocale = (locale, currency) => { LOCALE = locale || 'en-US'; CURRENCY = currency || 'USD'; };
   const locale = () => LOCALE;
-  Object.assign(DK.util, { I, esc, nid, fmt, initials, hashTone, avatar, delta, count, badge, setLocale, locale });
+  // number animation: tween (count up) or odometer (each digit rolls like a reel), chosen by data-counter on .dk-root
+  function odometer(el, v, f) {
+    const txt = fmt(v, f);
+    el.classList.add('dk-odo-w'); el.setAttribute('aria-label', txt);
+    const old = el.querySelectorAll('.dk-odo');
+    if (old.length !== [...txt].filter((ch) => /\d/.test(ch)).length || !old.length) {
+      el.innerHTML = [...txt].map((ch) => (/\d/.test(ch) ? '<span class="dk-odo" aria-hidden="true"><span style="transform:translateY(0)">' + '0123456789'.split('').join('<br>') + '</span></span>' : '<span aria-hidden="true">' + esc(ch) + '</span>')).join('');
+      el.offsetWidth; // start every reel at 0 so it rolls in
+    }
+    let i = 0; const digits = [...txt].filter((ch) => /\d/.test(ch));
+    el.querySelectorAll('.dk-odo > span').forEach((col) => { col.style.transform = 'translateY(' + (-digits[i++] * 10) + '%)'; });
+  }
+  function roll(el, from, to, dur) {
+    const f = el.dataset.f || 'number', root = el.closest('.dk-root');
+    if (root && root.dataset.counter === 'odometer') { odometer(el, to, f); return; }
+    const t0 = performance.now(); dur = dur || 900;
+    const step = (t) => { const k = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - k, 3), x = from + (to - from) * e; el.textContent = fmt(k < 1 ? (Number.isInteger(to) ? Math.round(x) : +x.toFixed(2)) : to, f); if (k < 1) requestAnimationFrame(step); };
+    requestAnimationFrame(step);
+    el.classList.remove('dk-tick'); el.offsetWidth; if (from !== 0) el.classList.add('dk-tick');
+  }
+  Object.assign(DK.util, { I, esc, nid, fmt, initials, hashTone, avatar, delta, count, badge, setLocale, locale, roll, odometer });
   DK.format = fmt;
 })(window.DashboardKit);

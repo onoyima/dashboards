@@ -21,11 +21,15 @@
     }
   ],
   "brand": {
-    "name": "Merlot",
-    "mark": "M"
+    "name": "TechDSolution",
+    "logo": "../../assets/brand/techdsolution-logo.png",
+    "logoDark": "../../assets/brand/techdsolution-logo-dark.png",
+    "logoMark": "../../assets/brand/techdsolution-mark.png",
+    "logoMarkDark": "../../assets/brand/techdsolution-mark-dark.png",
+    "favicon": "../../assets/brand/techdsolution-icon.png"
   },
   "user": {
-    "name": "Jules Navarro",
+    "name": "Clinton Boniface",
     "role": "Studio lead"
   },
   "theme": {
@@ -39,11 +43,26 @@
   },
   "features": {
     "commandPalette": true,
+    "themeToggle": true,
+    "customizer": true,
+    "sidebarCollapse": true,
+    "fullscreen": true,
+    "shortcuts": true,
+    "exportCsv": true,
+    "rowDetails": true,
+    "forms": true,
+    "entrance": true,
+    "live": true,
+    "sound": true,
     "undo": true,
     "timer": {
       "project": "Brightline rebrand",
       "task": "Logo explorations",
       "seconds": 4012
+    },
+    "countUp": "odometer",
+    "intro": {
+      "subtitle": "Studio operations"
     }
   },
   "pages": [
@@ -1041,6 +1060,155 @@
             }
           ],
           "variant": "feed"
+        }
+      ]
+    },
+    {
+      "id": "time",
+      "title": "Time",
+      "icon": "clock",
+      "widgets": [
+        {
+          "type": "timer",
+          "span": 4,
+          "title": "Tracking now",
+          "project": "Brightline rebrand",
+          "task": "Logo explorations",
+          "seconds": 4012
+        },
+        {
+          "type": "bar",
+          "span": 8,
+          "title": "Hours this week",
+          "labels": [
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri",
+            "Sat",
+            "Sun"
+          ],
+          "series": [
+            {
+              "name": "Billable",
+              "data": [
+                6.5,
+                7.2,
+                5.8,
+                7.9,
+                6.1,
+                1.2,
+                0
+              ]
+            },
+            {
+              "name": "Internal",
+              "data": [
+                1.2,
+                0.8,
+                1.6,
+                0.5,
+                1.4,
+                0,
+                0
+              ]
+            }
+          ],
+          "stacked": true
+        },
+        {
+          "type": "table",
+          "span": 12,
+          "title": "Time entries",
+          "columns": [
+            {
+              "key": "task",
+              "label": "Task",
+              "type": "strong"
+            },
+            {
+              "key": "project",
+              "label": "Project"
+            },
+            {
+              "key": "person",
+              "label": "Person",
+              "type": "person"
+            },
+            {
+              "key": "date",
+              "label": "Date"
+            },
+            {
+              "key": "hours",
+              "label": "Hours",
+              "type": "number"
+            }
+          ],
+          "rows": [
+            {
+              "task": "Logo explorations",
+              "project": "Brightline Labs",
+              "person": "Maya Okafor",
+              "date": "Today",
+              "hours": 1.1
+            },
+            {
+              "task": "Client call",
+              "project": "Kestrel Foods",
+              "person": "Leo Brandt",
+              "date": "Today",
+              "hours": 0.5
+            },
+            {
+              "task": "Wireframes",
+              "project": "Halden Group",
+              "person": "Priya Raman",
+              "date": "Dec 06",
+              "hours": 3.2
+            },
+            {
+              "task": "Copy review",
+              "project": "Northpeak Media",
+              "person": "Tomás Ruiz",
+              "date": "Dec 06",
+              "hours": 1
+            },
+            {
+              "task": "Moodboard",
+              "project": "Verde Logistics",
+              "person": "Hana Sato",
+              "date": "Dec 05",
+              "hours": 2.4
+            },
+            {
+              "task": "Dev handoff",
+              "project": "Quillstone",
+              "person": "Noah Fischer",
+              "date": "Dec 04",
+              "hours": 1.5
+            },
+            {
+              "task": "Invoice prep",
+              "project": "Atlas Dental",
+              "person": "Amara Diallo",
+              "date": "Dec 04",
+              "hours": 0.7
+            }
+          ],
+          "searchable": true
+        }
+      ],
+      "subtitle": "Hours across projects",
+      "actions": [
+        {
+          "label": "Log time",
+          "icon": "clock"
+        },
+        {
+          "label": "Export CSV",
+          "icon": "download"
         }
       ]
     },

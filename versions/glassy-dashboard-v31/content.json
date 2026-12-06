@@ -21,10 +21,15 @@
     }
   ],
   "brand": {
-    "name": "Tide"
+    "name": "TechDSolution",
+    "logo": "../../assets/brand/techdsolution-logo.png",
+    "logoDark": "../../assets/brand/techdsolution-logo-dark.png",
+    "logoMark": "../../assets/brand/techdsolution-mark.png",
+    "logoMarkDark": "../../assets/brand/techdsolution-mark-dark.png",
+    "favicon": "../../assets/brand/techdsolution-icon.png"
   },
   "user": {
-    "name": "Ola Nwosu",
+    "name": "Clinton Boniface",
     "role": "Inside sales"
   },
   "theme": {
@@ -38,6 +43,17 @@
   },
   "features": {
     "commandPalette": true,
+    "themeToggle": true,
+    "customizer": true,
+    "sidebarCollapse": true,
+    "fullscreen": true,
+    "shortcuts": true,
+    "exportCsv": true,
+    "rowDetails": true,
+    "forms": true,
+    "entrance": true,
+    "live": true,
+    "sound": true,
     "undo": true
   },
   "pages": [
@@ -1128,6 +1144,154 @@
               "meta": "hours booked"
             }
           ]
+        }
+      ]
+    },
+    {
+      "id": "companies",
+      "title": "Companies",
+      "icon": "briefcase",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Accounts",
+          "value": 128,
+          "icon": "briefcase",
+          "delta": 4
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Active",
+          "value": 96,
+          "icon": "check",
+          "delta": 6
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "At risk",
+          "value": 7,
+          "icon": "bell",
+          "delta": -2,
+          "invert": true
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Avg ARR",
+          "value": 42800,
+          "format": "currency",
+          "icon": "wallet",
+          "delta": 3.4
+        },
+        {
+          "type": "table",
+          "span": 12,
+          "title": "Companies",
+          "columns": [
+            {
+              "key": "name",
+              "label": "Company",
+              "type": "strong"
+            },
+            {
+              "key": "industry",
+              "label": "Industry"
+            },
+            {
+              "key": "owner",
+              "label": "Owner",
+              "type": "person"
+            },
+            {
+              "key": "status",
+              "label": "Status",
+              "type": "badge"
+            },
+            {
+              "key": "arr",
+              "label": "ARR",
+              "type": "money"
+            }
+          ],
+          "rows": [
+            {
+              "name": "Brightline Labs",
+              "industry": "Software",
+              "owner": "Leo Brandt",
+              "status": "Active",
+              "arr": 86000
+            },
+            {
+              "name": "Kestrel Foods",
+              "industry": "Food",
+              "owner": "Priya Raman",
+              "status": "Active",
+              "arr": 24000
+            },
+            {
+              "name": "Halden Group",
+              "industry": "Holding",
+              "owner": "Tomás Ruiz",
+              "status": "Lead",
+              "arr": 0
+            },
+            {
+              "name": "Northpeak Media",
+              "industry": "Media",
+              "owner": "Hana Sato",
+              "status": "Active",
+              "arr": 51000
+            },
+            {
+              "name": "Verde Logistics",
+              "industry": "Logistics",
+              "owner": "Noah Fischer",
+              "status": "At risk",
+              "arr": 33000
+            },
+            {
+              "name": "Quillstone",
+              "industry": "Publishing",
+              "owner": "Amara Diallo",
+              "status": "Active",
+              "arr": 18000
+            },
+            {
+              "name": "Atlas Dental",
+              "industry": "Health",
+              "owner": "Ivan Petrov",
+              "status": "Lead",
+              "arr": 0
+            },
+            {
+              "name": "Bluefin Studio",
+              "industry": "Design",
+              "owner": "Sofia Marin",
+              "status": "Active",
+              "arr": 47000
+            },
+            {
+              "name": "Cobalt Energy",
+              "industry": "Energy",
+              "owner": "Ethan Clarke",
+              "status": "Churned",
+              "arr": 12000
+            }
+          ],
+          "searchable": true
+        }
+      ],
+      "subtitle": "Accounts and organisations",
+      "actions": [
+        {
+          "label": "Add company"
+        },
+        {
+          "label": "Export CSV",
+          "icon": "download"
         }
       ]
     },

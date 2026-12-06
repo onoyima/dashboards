@@ -19,6 +19,6 @@ Inspired by: [Glassy Dashboard v31](https://codexrui.com/components/glassy-dashb
 |---|---|
 | Theme | preset `glass`, accent `#0c8599` |
 | Navigation | `sidebar` |
-| Features | `commandPalette`, `undo` |
-| Pages (10) | Call desk, Pipeline, Leads, Quotes, Tasks, Calendar, Inbox, Reports, Team, Settings |
+| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo` |
+| Pages (11) | Call desk, Pipeline, Leads, Quotes, Tasks, Calendar, Inbox, Reports, Team, Companies, Settings |
 | Components | [agenda](../../src/components/agenda/), [bar](../../src/components/bar/), [calendar](../../src/components/calendar/), [chat](../../src/components/chat/), [checklist](../../src/components/checklist/), [dialer](../../src/components/dialer/), [donut](../../src/components/donut/), [heatmap](../../src/components/heatmap/), [kanban](../../src/components/kanban/), [kpi](../../src/components/kpi/), [list](../../src/components/list/), [profile](../../src/components/profile/), [progress](../../src/components/progress/), [settings](../../src/components/settings/), [table](../../src/components/table/) |

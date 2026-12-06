@@ -21,10 +21,15 @@
     }
   ],
   "brand": {
-    "name": "Nimbus"
+    "name": "TechDSolution",
+    "logo": "../../assets/brand/techdsolution-logo.png",
+    "logoDark": "../../assets/brand/techdsolution-logo-dark.png",
+    "logoMark": "../../assets/brand/techdsolution-mark.png",
+    "logoMarkDark": "../../assets/brand/techdsolution-mark-dark.png",
+    "favicon": "../../assets/brand/techdsolution-icon.png"
   },
   "user": {
-    "name": "Iris Kowal",
+    "name": "Clinton Boniface",
     "role": "Admin"
   },
   "theme": {
@@ -37,7 +42,19 @@
   },
   "features": {
     "commandPalette": true,
-    "undo": true
+    "themeToggle": true,
+    "customizer": true,
+    "sidebarCollapse": true,
+    "fullscreen": true,
+    "shortcuts": true,
+    "exportCsv": true,
+    "rowDetails": true,
+    "forms": true,
+    "entrance": true,
+    "live": true,
+    "sound": true,
+    "undo": true,
+    "countUp": "odometer"
   },
   "pages": [
     {
@@ -1617,6 +1634,244 @@
               "icon": "message"
             }
           ]
+        }
+      ]
+    },
+    {
+      "id": "quotes",
+      "title": "Quotes",
+      "icon": "file",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 4,
+          "label": "Open quotes",
+          "value": 23,
+          "icon": "file",
+          "delta": 5
+        },
+        {
+          "type": "kpi",
+          "span": 4,
+          "label": "Quoted value",
+          "value": 286400,
+          "format": "currency",
+          "icon": "wallet",
+          "delta": 9.1
+        },
+        {
+          "type": "kpi",
+          "span": 4,
+          "label": "Acceptance rate",
+          "value": 38.4,
+          "format": "percent",
+          "icon": "check",
+          "delta": 2.2
+        },
+        {
+          "type": "table",
+          "span": 12,
+          "title": "Quotes",
+          "columns": [
+            {
+              "key": "id",
+              "label": "Quote",
+              "type": "mono"
+            },
+            {
+              "key": "client",
+              "label": "Client"
+            },
+            {
+              "key": "owner",
+              "label": "Owner",
+              "type": "person"
+            },
+            {
+              "key": "expires",
+              "label": "Expires"
+            },
+            {
+              "key": "status",
+              "label": "Status",
+              "type": "badge"
+            },
+            {
+              "key": "amount",
+              "label": "Amount",
+              "type": "money"
+            }
+          ],
+          "rows": [
+            {
+              "id": "Q-1180",
+              "client": "Northpeak Media",
+              "owner": "Maya Okafor",
+              "expires": "Dec 12",
+              "status": "Sent",
+              "amount": 12400
+            },
+            {
+              "id": "Q-1181",
+              "client": "Verde Logistics",
+              "owner": "Leo Brandt",
+              "expires": "Dec 15",
+              "status": "Accepted",
+              "amount": 48200
+            },
+            {
+              "id": "Q-1182",
+              "client": "Quillstone",
+              "owner": "Priya Raman",
+              "expires": "Dec 18",
+              "status": "Draft",
+              "amount": 6900
+            },
+            {
+              "id": "Q-1183",
+              "client": "Atlas Dental",
+              "owner": "Tomás Ruiz",
+              "expires": "Dec 20",
+              "status": "Sent",
+              "amount": 22750
+            },
+            {
+              "id": "Q-1184",
+              "client": "Bluefin Studio",
+              "owner": "Hana Sato",
+              "expires": "Jan 05",
+              "status": "Declined",
+              "amount": 9800
+            },
+            {
+              "id": "Q-1185",
+              "client": "Cobalt Energy",
+              "owner": "Noah Fischer",
+              "expires": "Jan 09",
+              "status": "Accepted",
+              "amount": 61300
+            },
+            {
+              "id": "Q-1186",
+              "client": "Marigold Retail",
+              "owner": "Amara Diallo",
+              "expires": "Jan 14",
+              "status": "Sent",
+              "amount": 15500
+            }
+          ],
+          "searchable": true
+        }
+      ],
+      "subtitle": "Proposals sent to clients",
+      "actions": [
+        {
+          "label": "New quote"
+        },
+        {
+          "label": "Export CSV",
+          "icon": "download"
+        }
+      ]
+    },
+    {
+      "id": "automations",
+      "title": "Automations",
+      "icon": "zap",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 4,
+          "label": "Active workflows",
+          "value": 14,
+          "icon": "zap",
+          "delta": 2
+        },
+        {
+          "type": "kpi",
+          "span": 4,
+          "label": "Runs this week",
+          "value": 3120,
+          "icon": "chart",
+          "delta": 18
+        },
+        {
+          "type": "kpi",
+          "span": 4,
+          "label": "Hours saved",
+          "value": 46,
+          "icon": "clock",
+          "delta": 12
+        },
+        {
+          "type": "settings",
+          "span": 7,
+          "title": "Workflows",
+          "fields": [
+            {
+              "label": "New lead → assign owner by region",
+              "type": "toggle",
+              "value": true
+            },
+            {
+              "label": "Deal won → draft invoice",
+              "type": "toggle",
+              "value": true
+            },
+            {
+              "label": "No reply in 3 days → follow-up email",
+              "type": "toggle",
+              "value": true
+            },
+            {
+              "label": "Invoice overdue → Slack alert",
+              "type": "toggle",
+              "value": false
+            },
+            {
+              "label": "Weekly pipeline digest every Monday",
+              "type": "toggle",
+              "value": true
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "span": 5,
+          "title": "Recent runs",
+          "items": [
+            {
+              "title": "Lead assigned to Priya Raman",
+              "subtitle": "New lead → assign owner",
+              "meta": "2m",
+              "icon": "zap"
+            },
+            {
+              "title": "Invoice drafted for Verde Logistics",
+              "subtitle": "Deal won → draft invoice",
+              "meta": "18m",
+              "icon": "zap"
+            },
+            {
+              "title": "Follow-up sent to Amara Diallo",
+              "subtitle": "No reply → follow-up",
+              "meta": "1h",
+              "icon": "zap"
+            },
+            {
+              "title": "Digest sent to sales team",
+              "subtitle": "Weekly digest",
+              "meta": "Mon",
+              "icon": "zap"
+            }
+          ],
+          "variant": "feed"
+        }
+      ],
+      "subtitle": "Rules that run on their own",
+      "actions": [
+        {
+          "label": "New automation"
         }
       ]
     },

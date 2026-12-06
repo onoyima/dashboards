@@ -19,6 +19,6 @@ Inspired by: [Dashboard v55](https://codexrui.com/components/dashboard-v55) (lay
 |---|---|
 | Theme | preset `clean`, accent `#0f766e` |
 | Navigation | `topbar` |
-| Features | `commandPalette`, `dateRange`, `dateRangeDefault` |
+| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo`, `dateRange`, `dateRangeDefault` |
 | Pages (10) | Overview, Pipeline, Quotes, Calendar, Contacts, Team, Reports, Invoices, Inbox, Settings |
 | Components | [agenda](../../src/components/agenda/), [bar](../../src/components/bar/), [calendar](../../src/components/calendar/), [chat](../../src/components/chat/), [donut](../../src/components/donut/), [funnel](../../src/components/funnel/), [gauge](../../src/components/gauge/), [heatmap](../../src/components/heatmap/), [kanban](../../src/components/kanban/), [kpi](../../src/components/kpi/), [line](../../src/components/line/), [list](../../src/components/list/), [profile](../../src/components/profile/), [progress](../../src/components/progress/), [settings](../../src/components/settings/), [table](../../src/components/table/) |

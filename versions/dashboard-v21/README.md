@@ -19,6 +19,6 @@ Inspired by: [Dashboard v21](https://codexrui.com/components/dashboard-v21) (lay
 |---|---|
 | Theme | preset `mono`, accent `#0d0d0d` |
 | Navigation | `sidebar` |
-| Features | defaults |
+| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo` |
 | Pages (3) | Money, Transactions, Settings |
 | Components | [bar](../../src/components/bar/), [donut](../../src/components/donut/), [kpi](../../src/components/kpi/), [list](../../src/components/list/), [note](../../src/components/note/), [profile](../../src/components/profile/), [settings](../../src/components/settings/), [table](../../src/components/table/) |

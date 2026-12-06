@@ -19,6 +19,6 @@ Inspired by: [Glassy Dashboard v24](https://codexrui.com/components/glassy-dashb
 |---|---|
 | Theme | preset `glass-dark`, accent `#4dabf7` |
 | Navigation | `dock` |
-| Features | `commandPalette` |
+| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo`, `countUp` |
 | Pages (4) | Overview, Reports, Team, Settings |
 | Components | [bar](../../src/components/bar/), [donut](../../src/components/donut/), [heatmap](../../src/components/heatmap/), [kpi](../../src/components/kpi/), [line](../../src/components/line/), [list](../../src/components/list/), [profile](../../src/components/profile/), [progress](../../src/components/progress/), [settings](../../src/components/settings/) |

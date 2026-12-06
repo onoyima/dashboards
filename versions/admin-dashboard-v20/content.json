@@ -21,11 +21,15 @@
     }
   ],
   "brand": {
-    "name": "Doodle Shop",
-    "mark": "DS"
+    "name": "TechDSolution",
+    "logo": "../../assets/brand/techdsolution-logo.png",
+    "logoDark": "../../assets/brand/techdsolution-logo-dark.png",
+    "logoMark": "../../assets/brand/techdsolution-mark.png",
+    "logoMarkDark": "../../assets/brand/techdsolution-mark-dark.png",
+    "favicon": "../../assets/brand/techdsolution-icon.png"
   },
   "user": {
-    "name": "Pip Harlow",
+    "name": "Clinton Boniface",
     "role": "Shop owner"
   },
   "theme": {
@@ -37,7 +41,19 @@
     "nav": "sidebar"
   },
   "features": {
-    "commandPalette": true
+    "commandPalette": true,
+    "themeToggle": true,
+    "customizer": true,
+    "sidebarCollapse": true,
+    "fullscreen": true,
+    "shortcuts": true,
+    "exportCsv": true,
+    "rowDetails": true,
+    "forms": true,
+    "entrance": true,
+    "live": true,
+    "sound": true,
+    "undo": true
   },
   "pages": [
     {
@@ -167,7 +183,66 @@
               "badge": "Refunded"
             }
           ],
-          "format": "currency"
+          "format": "currency",
+          "live": [
+            {
+              "title": "Order #10540 · Wool beanie",
+              "subtitle": "Amara Diallo · Paid",
+              "value": 64,
+              "format": "currency",
+              "icon": "cart"
+            },
+            {
+              "title": "Order #10543 · Desk lamp mini",
+              "subtitle": "Ivan Petrov · Paid",
+              "value": 129,
+              "format": "currency",
+              "icon": "cart"
+            },
+            {
+              "title": "Order #10546 · Canvas tote",
+              "subtitle": "Sofia Marin · Pending",
+              "value": 42,
+              "format": "currency",
+              "icon": "cart"
+            },
+            {
+              "title": "Order #10549 · Bamboo cutlery set",
+              "subtitle": "Ethan Clarke · Paid",
+              "value": 188,
+              "format": "currency",
+              "icon": "cart"
+            },
+            {
+              "title": "Order #10552 · Weekender bag",
+              "subtitle": "Zara Haddad · Paid",
+              "value": 28,
+              "format": "currency",
+              "icon": "cart"
+            },
+            {
+              "title": "Order #10555 · Glass water bottle",
+              "subtitle": "Kenji Mori · Paid",
+              "value": 74,
+              "format": "currency",
+              "icon": "cart"
+            },
+            {
+              "title": "Order #10558 · Merino socks (3)",
+              "subtitle": "Lucia Romano · Pending",
+              "value": 240,
+              "format": "currency",
+              "icon": "cart"
+            },
+            {
+              "title": "Order #10561 · Linen overshirt",
+              "subtitle": "Omar Haidari · Paid",
+              "value": 16,
+              "format": "currency",
+              "icon": "cart"
+            }
+          ],
+          "liveInterval": 4500
         },
         {
           "type": "bar",
@@ -1279,6 +1354,357 @@
           "label": "Export CSV",
           "icon": "download",
           "toast": "invoices.csv exported"
+        }
+      ]
+    },
+    {
+      "id": "reviews",
+      "title": "Reviews",
+      "icon": "heart",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 4,
+          "label": "Average rating",
+          "value": 4.6,
+          "icon": "heart",
+          "delta": 2.1
+        },
+        {
+          "type": "kpi",
+          "span": 4,
+          "label": "New reviews",
+          "value": 128,
+          "icon": "message",
+          "delta": 14
+        },
+        {
+          "type": "kpi",
+          "span": 4,
+          "label": "Replied",
+          "value": 86,
+          "format": "percent",
+          "icon": "check",
+          "delta": 6
+        },
+        {
+          "type": "bar",
+          "span": 5,
+          "title": "Ratings",
+          "labels": [
+            "1★",
+            "2★",
+            "3★",
+            "4★",
+            "5★"
+          ],
+          "series": [
+            {
+              "name": "Reviews",
+              "data": [
+                6,
+                9,
+                31,
+                210,
+                486
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "span": 7,
+          "title": "Latest reviews",
+          "items": [
+            {
+              "title": "Linen overshirt",
+              "subtitle": "“Fits perfectly, great fabric.”",
+              "badge": "5★",
+              "meta": "Priya Raman"
+            },
+            {
+              "title": "Ceramic pour-over",
+              "subtitle": "“Makes the best coffee.”",
+              "badge": "5★",
+              "meta": "Tomás Ruiz"
+            },
+            {
+              "title": "Trail runner 2",
+              "subtitle": "“Comfy from day one.”",
+              "badge": "4★",
+              "meta": "Hana Sato"
+            },
+            {
+              "title": "Wool beanie",
+              "subtitle": "“A little thin but warm.”",
+              "badge": "3★",
+              "meta": "Noah Fischer"
+            },
+            {
+              "title": "Desk lamp mini",
+              "subtitle": "“Bright and compact.”",
+              "badge": "5★",
+              "meta": "Amara Diallo"
+            }
+          ]
+        }
+      ],
+      "subtitle": "What customers say"
+    },
+    {
+      "id": "shipping",
+      "title": "Shipping",
+      "icon": "truck",
+      "widgets": [
+        {
+          "type": "stats",
+          "span": 12,
+          "items": [
+            {
+              "label": "To pack",
+              "value": 23,
+              "icon": "box"
+            },
+            {
+              "label": "In transit",
+              "value": 112,
+              "icon": "truck"
+            },
+            {
+              "label": "Delivered today",
+              "value": 64,
+              "icon": "check"
+            },
+            {
+              "label": "Delayed",
+              "value": 4,
+              "icon": "bell"
+            }
+          ]
+        },
+        {
+          "type": "progress",
+          "span": 5,
+          "title": "Carrier on-time rate",
+          "items": [
+            {
+              "label": "Swift Post",
+              "value": 97
+            },
+            {
+              "label": "Northline",
+              "value": 92
+            },
+            {
+              "label": "Parcel Pro",
+              "value": 88
+            },
+            {
+              "label": "Local courier",
+              "value": 99
+            }
+          ],
+          "format": "percent"
+        },
+        {
+          "type": "table",
+          "span": 7,
+          "title": "Shipments",
+          "columns": [
+            {
+              "key": "id",
+              "label": "Order",
+              "type": "mono"
+            },
+            {
+              "key": "customer",
+              "label": "Customer",
+              "type": "person"
+            },
+            {
+              "key": "carrier",
+              "label": "Carrier"
+            },
+            {
+              "key": "eta",
+              "label": "ETA"
+            },
+            {
+              "key": "status",
+              "label": "Status",
+              "type": "badge"
+            }
+          ],
+          "rows": [
+            {
+              "id": "#10482",
+              "customer": "Hana Sato",
+              "carrier": "Swift Post",
+              "eta": "Today",
+              "status": "In transit"
+            },
+            {
+              "id": "#10489",
+              "customer": "Noah Fischer",
+              "carrier": "Northline",
+              "eta": "Tomorrow",
+              "status": "Packed"
+            },
+            {
+              "id": "#10496",
+              "customer": "Amara Diallo",
+              "carrier": "Parcel Pro",
+              "eta": "Dec 09",
+              "status": "In transit"
+            },
+            {
+              "id": "#10503",
+              "customer": "Ivan Petrov",
+              "carrier": "Local courier",
+              "eta": "Today",
+              "status": "Delivered"
+            },
+            {
+              "id": "#10510",
+              "customer": "Sofia Marin",
+              "carrier": "Swift Post",
+              "eta": "Dec 10",
+              "status": "Packed"
+            },
+            {
+              "id": "#10517",
+              "customer": "Ethan Clarke",
+              "carrier": "Northline",
+              "eta": "Delayed",
+              "status": "Delayed"
+            }
+          ],
+          "badges": {
+            "Delayed": "bad",
+            "Delivered": "good"
+          }
+        }
+      ],
+      "subtitle": "Fulfilment and carriers"
+    },
+    {
+      "id": "marketing",
+      "title": "Marketing",
+      "icon": "sparkle",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Store visits",
+          "value": 48210,
+          "icon": "globe",
+          "delta": 11
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Conversion",
+          "value": 3.4,
+          "format": "percent",
+          "icon": "target",
+          "delta": 0.4
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Email revenue",
+          "value": 12840,
+          "format": "currency",
+          "icon": "mail",
+          "delta": 7.5
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Active codes",
+          "value": 6,
+          "icon": "tag"
+        },
+        {
+          "type": "line",
+          "span": 8,
+          "title": "Traffic by source",
+          "labels": [
+            "Jul",
+            "Aug",
+            "Sep",
+            "Oct",
+            "Nov",
+            "Dec"
+          ],
+          "series": [
+            {
+              "name": "Organic",
+              "data": [
+                12000,
+                14000,
+                15000,
+                17000,
+                19000,
+                22000
+              ]
+            },
+            {
+              "name": "Social",
+              "data": [
+                6000,
+                7000,
+                9000,
+                8000,
+                11000,
+                13000
+              ]
+            },
+            {
+              "name": "Email",
+              "data": [
+                3000,
+                4000,
+                4000,
+                5000,
+                6000,
+                7000
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "span": 4,
+          "title": "Campaigns",
+          "items": [
+            {
+              "title": "Winter sale",
+              "subtitle": "Email · 12k sent",
+              "badge": "Active"
+            },
+            {
+              "title": "New arrivals",
+              "subtitle": "Social · 3 posts",
+              "badge": "Active"
+            },
+            {
+              "title": "Gift guide",
+              "subtitle": "Email · scheduled",
+              "badge": "Scheduled"
+            },
+            {
+              "title": "Loyalty points x2",
+              "subtitle": "Store banner",
+              "badge": "Draft"
+            }
+          ]
+        }
+      ],
+      "subtitle": "Campaigns and traffic",
+      "actions": [
+        {
+          "label": "New campaign"
         }
       ]
     },

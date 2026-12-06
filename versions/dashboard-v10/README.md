@@ -19,6 +19,6 @@ Inspired by: [Dashboard v10](https://codexrui.com/components/dashboard-v10) (lay
 |---|---|
 | Theme | preset `glass`, accent `#1098ad` |
 | Navigation | `sidebar` |
-| Features | `signIn`, `commandPalette` |
+| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo`, `signIn` |
 | Pages (4) | Home, Users, Reports, Settings |
 | Components | [bar](../../src/components/bar/), [donut](../../src/components/donut/), [heatmap](../../src/components/heatmap/), [kpi](../../src/components/kpi/), [line](../../src/components/line/), [list](../../src/components/list/), [profile](../../src/components/profile/), [settings](../../src/components/settings/), [table](../../src/components/table/) |

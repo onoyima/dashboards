@@ -21,11 +21,15 @@
     }
   ],
   "brand": {
-    "name": "Ledgerhouse",
-    "mark": "L"
+    "name": "TechDSolution",
+    "logo": "../../assets/brand/techdsolution-logo.png",
+    "logoDark": "../../assets/brand/techdsolution-logo-dark.png",
+    "logoMark": "../../assets/brand/techdsolution-mark.png",
+    "logoMarkDark": "../../assets/brand/techdsolution-mark-dark.png",
+    "favicon": "../../assets/brand/techdsolution-icon.png"
   },
   "user": {
-    "name": "Eleanor Voss",
+    "name": "Clinton Boniface",
     "role": "Partner"
   },
   "theme": {
@@ -38,6 +42,17 @@
   },
   "features": {
     "commandPalette": true,
+    "themeToggle": true,
+    "customizer": true,
+    "sidebarCollapse": true,
+    "fullscreen": true,
+    "shortcuts": true,
+    "exportCsv": true,
+    "rowDetails": true,
+    "forms": true,
+    "entrance": true,
+    "live": true,
+    "sound": true,
     "undo": true
   },
   "pages": [
@@ -779,45 +794,44 @@
       "badge": "2"
     },
     {
-      "id": "invoices",
-      "title": "Invoices",
-      "icon": "invoice",
+      "id": "quotes",
+      "title": "Quotes",
+      "icon": "file",
       "widgets": [
         {
           "type": "kpi",
           "span": 4,
-          "label": "Outstanding",
-          "value": 30425,
-          "format": "currency",
-          "icon": "clock"
+          "label": "Open quotes",
+          "value": 23,
+          "icon": "file",
+          "delta": 5
         },
         {
           "type": "kpi",
           "span": 4,
-          "label": "Paid this month",
-          "value": 42890,
+          "label": "Quoted value",
+          "value": 286400,
           "format": "currency",
+          "icon": "wallet",
+          "delta": 9.1
+        },
+        {
+          "type": "kpi",
+          "span": 4,
+          "label": "Acceptance rate",
+          "value": 38.4,
+          "format": "percent",
           "icon": "check",
-          "delta": 12
-        },
-        {
-          "type": "kpi",
-          "span": 4,
-          "label": "Overdue",
-          "value": 12750,
-          "format": "currency",
-          "icon": "bell",
-          "delta": 4,
-          "invert": true
+          "delta": 2.2
         },
         {
           "type": "table",
           "span": 12,
-          "title": "Recent invoices",
+          "title": "Quotes",
           "columns": [
             {
               "key": "id",
-              "label": "Invoice",
+              "label": "Quote",
               "type": "mono"
             },
             {
@@ -825,12 +839,13 @@
               "label": "Client"
             },
             {
-              "key": "issued",
-              "label": "Issued"
+              "key": "owner",
+              "label": "Owner",
+              "type": "person"
             },
             {
-              "key": "due",
-              "label": "Due"
+              "key": "expires",
+              "label": "Expires"
             },
             {
               "key": "status",
@@ -845,74 +860,73 @@
           ],
           "rows": [
             {
-              "id": "INV-2041",
-              "client": "Kestrel Foods",
-              "issued": "Nov 02",
-              "due": "Dec 02",
-              "amount": 4200,
-              "status": "Paid"
-            },
-            {
-              "id": "INV-2042",
-              "client": "Halden Group",
-              "issued": "Nov 09",
-              "due": "Dec 09",
-              "amount": 1890,
-              "status": "Paid"
-            },
-            {
-              "id": "INV-2043",
+              "id": "Q-1180",
               "client": "Northpeak Media",
-              "issued": "Nov 15",
-              "due": "Dec 15",
-              "amount": 12750,
-              "status": "Overdue"
+              "owner": "Maya Okafor",
+              "expires": "Dec 12",
+              "status": "Sent",
+              "amount": 12400
             },
             {
-              "id": "INV-2044",
+              "id": "Q-1181",
               "client": "Verde Logistics",
-              "issued": "Nov 21",
-              "due": "Dec 21",
-              "amount": 640,
-              "status": "Pending"
+              "owner": "Leo Brandt",
+              "expires": "Dec 15",
+              "status": "Accepted",
+              "amount": 48200
             },
             {
-              "id": "INV-2045",
+              "id": "Q-1182",
               "client": "Quillstone",
-              "issued": "Nov 28",
-              "due": "Dec 28",
-              "amount": 8300,
-              "status": "Paid"
+              "owner": "Priya Raman",
+              "expires": "Dec 18",
+              "status": "Draft",
+              "amount": 6900
             },
             {
-              "id": "INV-2046",
+              "id": "Q-1183",
               "client": "Atlas Dental",
-              "issued": "Dec 01",
-              "due": "Dec 31",
-              "amount": 2275,
-              "status": "Draft"
+              "owner": "Tomás Ruiz",
+              "expires": "Dec 20",
+              "status": "Sent",
+              "amount": 22750
             },
             {
-              "id": "INV-2047",
+              "id": "Q-1184",
               "client": "Bluefin Studio",
-              "issued": "Dec 04",
-              "due": "Jan 03",
-              "amount": 15400,
-              "status": "Pending"
+              "owner": "Hana Sato",
+              "expires": "Jan 05",
+              "status": "Declined",
+              "amount": 9800
+            },
+            {
+              "id": "Q-1185",
+              "client": "Cobalt Energy",
+              "owner": "Noah Fischer",
+              "expires": "Jan 09",
+              "status": "Accepted",
+              "amount": 61300
+            },
+            {
+              "id": "Q-1186",
+              "client": "Marigold Retail",
+              "owner": "Amara Diallo",
+              "expires": "Jan 14",
+              "status": "Sent",
+              "amount": 15500
             }
           ],
           "searchable": true
         }
       ],
-      "subtitle": "Billing and payments",
+      "subtitle": "Proposals sent to clients",
       "actions": [
         {
-          "label": "New invoice"
+          "label": "New quote"
         },
         {
           "label": "Export CSV",
-          "icon": "download",
-          "toast": "invoices.csv exported"
+          "icon": "download"
         }
       ]
     },
@@ -1108,98 +1122,150 @@
       ]
     },
     {
-      "id": "team",
-      "title": "Team",
-      "icon": "users",
+      "id": "companies",
+      "title": "Companies",
+      "icon": "briefcase",
       "widgets": [
         {
-          "type": "list",
-          "span": 6,
-          "title": "Members",
-          "items": [
-            {
-              "title": "Maya Okafor",
-              "subtitle": "Product designer",
-              "badge": "Online"
-            },
-            {
-              "title": "Leo Brandt",
-              "subtitle": "Frontend engineer",
-              "badge": "Away"
-            },
-            {
-              "title": "Priya Raman",
-              "subtitle": "Account executive",
-              "badge": "Online"
-            },
-            {
-              "title": "Tomás Ruiz",
-              "subtitle": "Data analyst",
-              "badge": "Online"
-            },
-            {
-              "title": "Hana Sato",
-              "subtitle": "Support lead",
-              "badge": "Away"
-            },
-            {
-              "title": "Noah Fischer",
-              "subtitle": "Project manager",
-              "badge": "Online"
-            },
-            {
-              "title": "Amara Diallo",
-              "subtitle": "Backend engineer",
-              "badge": "Online"
-            },
-            {
-              "title": "Ivan Petrov",
-              "subtitle": "Marketing lead",
-              "badge": "Away"
-            }
-          ]
+          "type": "kpi",
+          "span": 3,
+          "label": "Accounts",
+          "value": 128,
+          "icon": "briefcase",
+          "delta": 4
         },
         {
-          "type": "progress",
-          "span": 6,
-          "title": "Capacity this week",
-          "items": [
+          "type": "kpi",
+          "span": 3,
+          "label": "Active",
+          "value": 96,
+          "icon": "check",
+          "delta": 6
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "At risk",
+          "value": 7,
+          "icon": "bell",
+          "delta": -2,
+          "invert": true
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Avg ARR",
+          "value": 42800,
+          "format": "currency",
+          "icon": "wallet",
+          "delta": 3.4
+        },
+        {
+          "type": "table",
+          "span": 12,
+          "title": "Companies",
+          "columns": [
             {
-              "label": "Maya Okafor",
-              "value": 32,
-              "max": 40,
-              "format": "number",
-              "meta": "hours booked"
+              "key": "name",
+              "label": "Company",
+              "type": "strong"
             },
             {
-              "label": "Leo Brandt",
-              "value": 38,
-              "max": 40,
-              "format": "number",
-              "meta": "hours booked"
+              "key": "industry",
+              "label": "Industry"
             },
             {
-              "label": "Priya Raman",
-              "value": 24,
-              "max": 40,
-              "format": "number",
-              "meta": "hours booked"
+              "key": "owner",
+              "label": "Owner",
+              "type": "person"
             },
             {
-              "label": "Tomás Ruiz",
-              "value": 40,
-              "max": 40,
-              "format": "number",
-              "meta": "hours booked"
+              "key": "status",
+              "label": "Status",
+              "type": "badge"
             },
             {
-              "label": "Hana Sato",
-              "value": 29,
-              "max": 40,
-              "format": "number",
-              "meta": "hours booked"
+              "key": "arr",
+              "label": "ARR",
+              "type": "money"
             }
-          ]
+          ],
+          "rows": [
+            {
+              "name": "Brightline Labs",
+              "industry": "Software",
+              "owner": "Leo Brandt",
+              "status": "Active",
+              "arr": 86000
+            },
+            {
+              "name": "Kestrel Foods",
+              "industry": "Food",
+              "owner": "Priya Raman",
+              "status": "Active",
+              "arr": 24000
+            },
+            {
+              "name": "Halden Group",
+              "industry": "Holding",
+              "owner": "Tomás Ruiz",
+              "status": "Lead",
+              "arr": 0
+            },
+            {
+              "name": "Northpeak Media",
+              "industry": "Media",
+              "owner": "Hana Sato",
+              "status": "Active",
+              "arr": 51000
+            },
+            {
+              "name": "Verde Logistics",
+              "industry": "Logistics",
+              "owner": "Noah Fischer",
+              "status": "At risk",
+              "arr": 33000
+            },
+            {
+              "name": "Quillstone",
+              "industry": "Publishing",
+              "owner": "Amara Diallo",
+              "status": "Active",
+              "arr": 18000
+            },
+            {
+              "name": "Atlas Dental",
+              "industry": "Health",
+              "owner": "Ivan Petrov",
+              "status": "Lead",
+              "arr": 0
+            },
+            {
+              "name": "Bluefin Studio",
+              "industry": "Design",
+              "owner": "Sofia Marin",
+              "status": "Active",
+              "arr": 47000
+            },
+            {
+              "name": "Cobalt Energy",
+              "industry": "Energy",
+              "owner": "Ethan Clarke",
+              "status": "Churned",
+              "arr": 12000
+            }
+          ],
+          "searchable": true
+        }
+      ],
+      "subtitle": "Accounts and organisations",
+      "actions": [
+        {
+          "label": "Add company"
+        },
+        {
+          "label": "Export CSV",
+          "icon": "download"
         }
       ]
     },

@@ -19,6 +19,6 @@ Inspired by: [Glassy Analytics Dashboard](https://codexrui.com/components/glassy
 |---|---|
 | Theme | preset `neon`, accent `#be4bdb` |
 | Navigation | `sidebar` |
-| Features | `commandPalette` |
+| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo` |
 | Pages (4) | Channel, Reports, Team, Settings |
 | Components | [bar](../../src/components/bar/), [donut](../../src/components/donut/), [gallery](../../src/components/gallery/), [heatmap](../../src/components/heatmap/), [hero](../../src/components/hero/), [kpi](../../src/components/kpi/), [line](../../src/components/line/), [list](../../src/components/list/), [profile](../../src/components/profile/), [progress](../../src/components/progress/), [settings](../../src/components/settings/) |

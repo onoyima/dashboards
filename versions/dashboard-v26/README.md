@@ -19,6 +19,6 @@ Inspired by: [Dashboard v26](https://codexrui.com/components/dashboard-v26) (lay
 |---|---|
 | Theme | preset `clean`, accent `#7048e8` |
 | Navigation | `rail` |
-| Features | `commandPalette` |
+| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo` |
 | Pages (6) | Home, Contacts, Pipeline, Calendar, Inbox, Settings |
 | Components | [agenda](../../src/components/agenda/), [calendar](../../src/components/calendar/), [chat](../../src/components/chat/), [checklist](../../src/components/checklist/), [kanban](../../src/components/kanban/), [kpi](../../src/components/kpi/), [list](../../src/components/list/), [profile](../../src/components/profile/), [settings](../../src/components/settings/), [table](../../src/components/table/) |

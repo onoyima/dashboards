@@ -62,7 +62,14 @@
     pie: 'M21 12A9 9 0 1 1 12 3v9zM14 2.5A9 9 0 0 1 21.5 10H14z',
     briefcase: 'M3 8h18v12H3zM8 8V5a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v3M3 13h18',
     shield: 'M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z',
-    menu: 'M4 6h16M4 12h16M4 18h16'
+    menu: 'M4 6h16M4 12h16M4 18h16',
+    volume: 'M11 5L6 9H2v6h4l5 4zM15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13',
+    expand: 'M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7',
+    shrink: 'M4 14h6v6M20 10h-6V4M14 10l7-7M3 21l7-7',
+    sliders: 'M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0M16 4v4M10 10v4M18 16v4',
+    sidebar: 'M3 5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zM9 3v18M15 9l-3 3 3 3',
+    keyboard: 'M2 6h20v12H2zM6 10h0M10 10h0M14 10h0M18 10h0M7 14h10',
+    'volume-x': 'M11 5L6 9H2v6h4l5 4zM22 9l-6 6M16 9l6 6'
   };
   function icon(name, size) {
     const d = P[name] || P.grid;

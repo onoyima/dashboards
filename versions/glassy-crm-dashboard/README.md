@@ -19,6 +19,6 @@ Inspired by: [Glassy CRM Dashboard](https://codexrui.com/components/glassy-crm-d
 |---|---|
 | Theme | preset `glass-dark`, accent `#20c997` |
 | Navigation | `rail` |
-| Features | defaults |
+| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo` |
 | Pages (4) | Sales, Orders, Customers, Settings |
 | Components | [bar](../../src/components/bar/), [donut](../../src/components/donut/), [kpi](../../src/components/kpi/), [profile](../../src/components/profile/), [settings](../../src/components/settings/), [stats](../../src/components/stats/), [table](../../src/components/table/) |

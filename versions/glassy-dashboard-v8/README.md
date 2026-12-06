@@ -19,6 +19,6 @@ Inspired by: [Glassy Dashboard v8](https://codexrui.com/components/glassy-dashbo
 |---|---|
 | Theme | preset `spatial`, accent `#f783ac` |
 | Navigation | `rail` |
-| Features | `commandPalette` |
+| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo` |
 | Pages (5) | Home, Pipeline, Contacts, Inbox, Settings |
 | Components | [chat](../../src/components/chat/), [kanban](../../src/components/kanban/), [kpi](../../src/components/kpi/), [list](../../src/components/list/), [profile](../../src/components/profile/), [progress](../../src/components/progress/), [settings](../../src/components/settings/), [table](../../src/components/table/) |

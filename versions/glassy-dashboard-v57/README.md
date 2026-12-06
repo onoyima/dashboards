@@ -19,6 +19,6 @@ Inspired by: [Glassy Dashboard v57](https://codexrui.com/components/glassy-dashb
 |---|---|
 | Theme | preset `spatial`, accent `#5c7cfa` |
 | Navigation | `bottom` |
-| Features | `commandPalette` |
+| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo` |
 | Pages (5) | Home, Calendar, Inbox, Tasks, Settings |
 | Components | [agenda](../../src/components/agenda/), [calendar](../../src/components/calendar/), [chat](../../src/components/chat/), [checklist](../../src/components/checklist/), [list](../../src/components/list/), [profile](../../src/components/profile/), [progress](../../src/components/progress/), [settings](../../src/components/settings/) |

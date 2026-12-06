@@ -19,6 +19,6 @@ Inspired by: [Dashboard v40](https://codexrui.com/components/dashboard-v40) (lay
 |---|---|
 | Theme | preset `clean`, accent `#16a34a` |
 | Navigation | `sidebar` |
-| Features | `commandPalette`, `undo` |
-| Pages (11) | Dashboard, Pipeline, Contacts, Companies, Tasks, Calendar, Inbox, Invoices, Reports, Team, Settings |
-| Components | [agenda](../../src/components/agenda/), [bar](../../src/components/bar/), [calendar](../../src/components/calendar/), [chat](../../src/components/chat/), [checklist](../../src/components/checklist/), [donut](../../src/components/donut/), [heatmap](../../src/components/heatmap/), [kanban](../../src/components/kanban/), [kpi](../../src/components/kpi/), [list](../../src/components/list/), [profile](../../src/components/profile/), [progress](../../src/components/progress/), [settings](../../src/components/settings/), [table](../../src/components/table/) |
+| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo` |
+| Pages (14) | Dashboard, Pipeline, Contacts, Companies, Tasks, Calendar, Inbox, Invoices, Reports, Team, Quotes, Automations, Insights, Settings |
+| Components | [agenda](../../src/components/agenda/), [bar](../../src/components/bar/), [calendar](../../src/components/calendar/), [chat](../../src/components/chat/), [checklist](../../src/components/checklist/), [donut](../../src/components/donut/), [funnel](../../src/components/funnel/), [heatmap](../../src/components/heatmap/), [kanban](../../src/components/kanban/), [kpi](../../src/components/kpi/), [line](../../src/components/line/), [list](../../src/components/list/), [note](../../src/components/note/), [profile](../../src/components/profile/), [progress](../../src/components/progress/), [settings](../../src/components/settings/), [table](../../src/components/table/) |

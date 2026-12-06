@@ -19,7 +19,7 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
   "label": "Main card",
   "balance": 6240.18,
   "last4": "3318",
-  "holder": "RAE KIM",
+  "holder": "CLINTON BONIFACE",
   "expiry": "08/29",
   "network": "VISA",
   "actions": [
