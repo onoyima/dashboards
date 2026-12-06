@@ -16,6 +16,10 @@
       case 'progress': return '<span class="dk-mini-prog"><i style="width:' + Math.min(100, v) + '%"></i></span><small>' + Math.round(v) + '%</small>';
       case 'delta': return delta(v);
       case 'strong': return '<b>' + esc(v) + '</b>';
+      case 'people': return '<span class="dk-avs">' + (v || []).map((n) => avatar(n, 26)).join('') + '</span>';
+      case 'chip': return '<span class="dk-chip">' + esc(v) + '</span>';
+      case 'project': return '<span class="dk-proj">' + '<span class="dk-proj-i t' + DK.util.hashTone(v.name || v) + '">' + esc((v.name || v).slice(0, 1)) + '</span><span><b>' + esc(v.name || v) + '</b>' + (v.sub ? '<small>' + esc(v.sub) + (v.status ? ' <em class="dk-chip sm">' + esc(v.status) + '</em>' : '') + '</small>' : '') + '</span></span>';
+      case 'bar': return '<span class="dk-tbar"><span class="dk-mini-prog"><i style="width:' + Math.min(100, v.pct) + '%"></i></span><small>' + esc(v.label || Math.round(v.pct) + '%') + '</small></span>';
       case 'mono': return '<code>' + esc(v) + '</code>';
       default: return esc(v);
     }
@@ -30,7 +34,7 @@
       let rows = w.rows.slice(), sortKey = null, dir = 1, q = '', shown = rows;
       const body = el.querySelector('tbody');
       const paint = () => {
-        shown = rows.filter((r) => !q || Object.values(r).join(' ').toLowerCase().includes(q));
+        shown = rows.filter((r) => !q || Object.values(r).map((x) => (x && typeof x === 'object' ? Object.values(x).join(' ') : x)).join(' ').toLowerCase().includes(q));
         body.innerHTML = shown.map((r, i) => '<tr' + (details ? ' tabindex="0" data-i="' + i + '"' : '') + (r._new ? ' class="dk-new"' : '') + '>' + w.columns.map((c) => '<td class="' + (right(c) ? 'r' : '') + '">' + cell(c, r[c.key], w) + '</td>').join('') + '</tr>').join('') || '<tr><td colspan="' + w.columns.length + '" class="dk-empty">No matches</td></tr>';
         const n = card.querySelector('.dk-tcount'); if (n) n.textContent = shown.length + ' of ' + rows.length;
       };

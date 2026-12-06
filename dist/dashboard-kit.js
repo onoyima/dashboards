@@ -313,7 +313,7 @@ window.DashboardKit = window.DashboardKit || {
   const { I, esc } = DK.util;
   const W = DK.widgets;
 
-  W.actions = (w) => ({ html: '<div class="dk-qactions">' + w.items.map((a) => '<button class="dk-qa" data-toast="' + esc(a.toast || a.label) + '"><span>' + I(a.icon || 'plus') + '</span>' + esc(a.label) + '</button>').join('') + '</div>' });
+  W.actions = (w) => ({ bare: w.variant === 'tiles' && !w.title, html: '<div class="dk-qactions' + (w.variant ? ' v-' + esc(w.variant) : '') + '"' + (w.cols ? ' style="--cols:' + w.cols + '"' : '') + '>' + w.items.map((a) => '<button class="dk-qa" data-toast="' + esc(a.toast || a.label) + '"><span>' + I(a.icon || 'plus') + '</span>' + (a.subtitle ? '<div><b>' + esc(a.label) + '</b><small>' + esc(a.subtitle) + '</small></div>' : esc(a.label)) + '</button>').join('') + '</div>' });
 })(window.DashboardKit);
 
 /* ---- src/components/agenda/agenda.js ---- */
@@ -484,6 +484,24 @@ window.DashboardKit = window.DashboardKit || {
   };
 })(window.DashboardKit);
 
+/* ---- src/components/daystrip/daystrip.js ---- */
+/* Component: daystrip. Registered as widget type "daystrip".
+   Big day number with the weekday, a 7-day strip (click to select) and that day's schedule with a "Next" marker. */
+(function (DK) {
+  'use strict';
+  const { esc, sColor } = DK.util;
+  const W = DK.widgets;
+
+  W.daystrip = (w, ctx) => {
+    const id = ctx.reg((el) => el.querySelector('.dk-ds-days').addEventListener('click', (e) => { const b = e.target.closest('button'); if (!b) return; el.querySelectorAll('.dk-ds-days button').forEach((x) => x.classList.toggle('on', x === b)); }));
+    const d = new Date((w.today || '2026-12-06') + 'T12:00:00'), loc = DK.util.locale();
+    const days = Array.from({ length: 7 }, (_, i) => { const x = new Date(d); x.setDate(d.getDate() - 6 + i); return x; });
+    return { html: '<div class="dk-ds" data-draw="' + id + '"><div class="dk-ds-h"><b>' + String(d.getDate()).padStart(2, '0') + '</b><div><strong>' + d.toLocaleDateString(loc, { weekday: 'long' }) + '</strong><small>' + d.toLocaleDateString(loc, { month: 'long', year: 'numeric' }) + (w.note ? ' · ' + esc(w.note) : '') + '</small></div></div>' +
+      '<div class="dk-ds-days">' + days.map((x, i) => '<button type="button" class="' + (i === 6 ? 'on' : '') + '"><small>' + x.toLocaleDateString(loc, { weekday: 'narrow' }) + '</small>' + x.getDate() + '</button>').join('') + '</div>' +
+      '<div class="dk-ds-items">' + (w.items || []).map((it, i) => '<div class="dk-ds-i"><time>' + esc(it.time) + '</time><i style="background:' + (it.color || sColor(i, 8)) + '"></i><div><b>' + esc(it.title) + '</b><small>' + esc(it.place || '') + '</small></div>' + (it.next ? '<em>Next</em>' : '') + '</div>').join('') + '</div></div>' };
+  };
+})(window.DashboardKit);
+
 /* ---- src/components/dialer/dialer.js ---- */
 /* Component: dialer. Registered as widget type "dialer". */
 (function (DK) {
@@ -604,10 +622,17 @@ window.DashboardKit = window.DashboardKit || {
   const W = DK.widgets;
 
   W.hero = (w) => ({ bare: true, html:
-    '<div class="dk-hero-in"><div class="dk-hero-t">' + (w.eyebrow ? '<span class="dk-eyebrow">' + esc(w.eyebrow) + '</span>' : '') + '<h2>' + esc(w.title) + '</h2>' + (w.text ? '<p>' + esc(w.text) + '</p>' : '') +
+    '<div class="dk-hero-in"><div class="dk-hero-t">' + (w.eyebrow ? '<span class="dk-eyebrow">' + esc(w.eyebrow) + '</span>' : '') + '<h2>' + esc(w.title).replace(/\*([^*]+)\*/g, '<em>$1</em>') + '</h2>' + (w.text ? '<p>' + esc(w.text) + '</p>' : '') +
     (w.stats ? '<div class="dk-hero-stats">' + w.stats.map((s) => '<div><b>' + count(s.value, s.format) + '</b><span>' + esc(s.label) + '</span></div>').join('') + '</div>' : '') +
     '<div class="dk-hero-a">' + (w.cta ? '<button class="dk-btn dk-btn-inv" data-toast="' + esc(w.cta.toast || w.cta.label) + '">' + esc(w.cta.label) + '</button>' : '') + (w.secondary ? '<button class="dk-btn dk-btn-ghost-inv" data-toast="' + esc(w.secondary.label) + '">' + esc(w.secondary.label) + '</button>' : '') + '</div></div>' +
-    '<div class="dk-hero-art" aria-hidden="true"><span class="b1"></span><span class="b2"></span><span class="b3">' + I(w.icon || 'sparkle', 42) + '</span></div></div>' });
+    (w.ring ? ringArt(w) : '<div class="dk-hero-art" aria-hidden="true"><span class="b1"></span><span class="b2"></span><span class="b3">' + I(w.icon || 'sparkle', 42) + '</span></div>') + '</div>' });
+  // progress ring with avatars orbiting it (e.g. sprint shipped %)
+  function ringArt(w) {
+    const r = 70, C = 2 * Math.PI * r, v = Math.min(100, w.ring.value);
+    const av = (w.avatars || []).slice(0, 6);
+    return '<div class="dk-hero-ring"><svg viewBox="0 0 200 200" width="200" height="200"><circle cx="100" cy="100" r="' + r + '" fill="none" stroke="rgba(255,255,255,.22)" stroke-width="12"/><circle cx="100" cy="100" r="' + r + '" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-dasharray="' + (C * v / 100) + ' ' + C + '" transform="rotate(-90 100 100)"/></svg><div class="dk-hero-ring-v"><b>' + count(v, 'number') + '<small>%</small></b><span>' + esc(w.ring.label || '') + '</span></div>' +
+      av.map((n, i) => { const a = (i / av.length) * Math.PI * 2 - Math.PI / 2.6; return '<span class="dk-hero-av" style="left:' + (100 + Math.cos(a) * 96) + 'px;top:' + (100 + Math.sin(a) * 96) + 'px">' + DK.util.avatar(n, 34) + '</span>'; }).join('') + '</div>';
+  }
 })(window.DashboardKit);
 
 /* ---- src/components/iso/iso.js ---- */
@@ -809,6 +834,21 @@ window.DashboardKit = window.DashboardKit || {
   }).join('') + '</div>' });
 })(window.DashboardKit);
 
+/* ---- src/components/rings/rings.js ---- */
+/* Component: rings. Registered as widget type "rings".
+   A row of small ring gauges, each with a label and an optional change chip (e.g. studio health). */
+(function (DK) {
+  'use strict';
+  const { esc, count, sColor } = DK.util;
+  const W = DK.widgets;
+
+  W.rings = (w) => ({ html: '<div class="dk-rings">' + w.items.map((it, i) => {
+    const r = 30, C = 2 * Math.PI * r, v = Math.max(0, Math.min(100, it.value));
+    const col = it.color || (w.mono ? 'var(--accent)' : sColor(i, 8));
+    return '<div class="dk-ring"><div class="dk-ring-c"><svg viewBox="0 0 80 80" width="' + (w.size || 84) + '" height="' + (w.size || 84) + '"><circle cx="40" cy="40" r="' + r + '" fill="none" stroke="var(--track)" stroke-width="7"/><circle cx="40" cy="40" r="' + r + '" fill="none" stroke="' + col + '" stroke-width="7" stroke-linecap="round" stroke-dasharray="' + (C * v / 100) + ' ' + C + '" transform="rotate(-90 40 40)"/></svg><b>' + count(v, 'number') + '%</b></div><span>' + esc(it.label) + '</span>' + (it.delta != null ? '<em class="dk-ring-d ' + (it.delta >= 0 ? 'good' : 'bad') + '">' + (it.delta >= 0 ? '↗ ' : '↘ ') + Math.abs(it.delta) + ' pts</em>' : '') + '</div>';
+  }).join('') + '</div>' });
+})(window.DashboardKit);
+
 /* ---- src/components/segbar/segbar.js ---- */
 /* Component: segbar. Registered as widget type "segbar".
    One limit bar split into coloured segments by category, with the used amount, the limit and a legend. */
@@ -888,6 +928,10 @@ window.DashboardKit = window.DashboardKit || {
       case 'progress': return '<span class="dk-mini-prog"><i style="width:' + Math.min(100, v) + '%"></i></span><small>' + Math.round(v) + '%</small>';
       case 'delta': return delta(v);
       case 'strong': return '<b>' + esc(v) + '</b>';
+      case 'people': return '<span class="dk-avs">' + (v || []).map((n) => avatar(n, 26)).join('') + '</span>';
+      case 'chip': return '<span class="dk-chip">' + esc(v) + '</span>';
+      case 'project': return '<span class="dk-proj">' + '<span class="dk-proj-i t' + DK.util.hashTone(v.name || v) + '">' + esc((v.name || v).slice(0, 1)) + '</span><span><b>' + esc(v.name || v) + '</b>' + (v.sub ? '<small>' + esc(v.sub) + (v.status ? ' <em class="dk-chip sm">' + esc(v.status) + '</em>' : '') + '</small>' : '') + '</span></span>';
+      case 'bar': return '<span class="dk-tbar"><span class="dk-mini-prog"><i style="width:' + Math.min(100, v.pct) + '%"></i></span><small>' + esc(v.label || Math.round(v.pct) + '%') + '</small></span>';
       case 'mono': return '<code>' + esc(v) + '</code>';
       default: return esc(v);
     }
@@ -902,7 +946,7 @@ window.DashboardKit = window.DashboardKit || {
       let rows = w.rows.slice(), sortKey = null, dir = 1, q = '', shown = rows;
       const body = el.querySelector('tbody');
       const paint = () => {
-        shown = rows.filter((r) => !q || Object.values(r).join(' ').toLowerCase().includes(q));
+        shown = rows.filter((r) => !q || Object.values(r).map((x) => (x && typeof x === 'object' ? Object.values(x).join(' ') : x)).join(' ').toLowerCase().includes(q));
         body.innerHTML = shown.map((r, i) => '<tr' + (details ? ' tabindex="0" data-i="' + i + '"' : '') + (r._new ? ' class="dk-new"' : '') + '>' + w.columns.map((c) => '<td class="' + (right(c) ? 'r' : '') + '">' + cell(c, r[c.key], w) + '</td>').join('') + '</tr>').join('') || '<tr><td colspan="' + w.columns.length + '" class="dk-empty">No matches</td></tr>';
         const n = card.querySelector('.dk-tcount'); if (n) n.textContent = shown.length + ' of ' + rows.length;
       };
@@ -1541,7 +1585,7 @@ window.DashboardKit = window.DashboardKit || {
     if (features.intro && root.dataset.motion !== 'off' && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
       const it = typeof features.intro === 'object' ? features.intro : {};
       const ov = document.createElement('div'); ov.className = 'dk-intro'; ov.setAttribute('aria-hidden', 'true');
-      ov.innerHTML = '<div class="dk-intro-c">' + (brand.logo ? '<span class="dk-brand-img lg">' + logoImg(brand.logo, brand.logoDark, '') + '</span>' : '<span class="dk-logo lg">' + esc(brand.mark || initials(brand.name)) + '</span>') + '<h2>' + esc(it.title || brand.name) + '</h2><p>' + esc(it.subtitle || '') + '</p><i class="dk-intro-bar"></i></div>';
+      ov.innerHTML = '<div class="dk-intro-c">' + (brand.logo ? '<span class="dk-brand-img lg">' + logoImg(brand.logo, brand.logoDark, '') + '</span>' : '<span class="dk-logo lg">' + esc(brand.mark || initials(brand.name)) + '</span>') + (it.title || !brand.logo ? '<h2>' + esc(it.title || brand.name) + '</h2>' : '') + '<p>' + esc(it.subtitle || '') + '</p><i class="dk-intro-bar"></i></div>';
       root.appendChild(ov);
       const done = () => { ov.classList.add('out'); setTimeout(() => ov.remove(), 600); };
       setTimeout(done, it.duration || 1800); ov.addEventListener('click', done);

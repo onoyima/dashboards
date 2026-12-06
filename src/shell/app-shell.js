@@ -177,7 +177,7 @@
     if (features.intro && root.dataset.motion !== 'off' && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
       const it = typeof features.intro === 'object' ? features.intro : {};
       const ov = document.createElement('div'); ov.className = 'dk-intro'; ov.setAttribute('aria-hidden', 'true');
-      ov.innerHTML = '<div class="dk-intro-c">' + (brand.logo ? '<span class="dk-brand-img lg">' + logoImg(brand.logo, brand.logoDark, '') + '</span>' : '<span class="dk-logo lg">' + esc(brand.mark || initials(brand.name)) + '</span>') + '<h2>' + esc(it.title || brand.name) + '</h2><p>' + esc(it.subtitle || '') + '</p><i class="dk-intro-bar"></i></div>';
+      ov.innerHTML = '<div class="dk-intro-c">' + (brand.logo ? '<span class="dk-brand-img lg">' + logoImg(brand.logo, brand.logoDark, '') + '</span>' : '<span class="dk-logo lg">' + esc(brand.mark || initials(brand.name)) + '</span>') + (it.title || !brand.logo ? '<h2>' + esc(it.title || brand.name) + '</h2>' : '') + '<p>' + esc(it.subtitle || '') + '</p><i class="dk-intro-bar"></i></div>';
       root.appendChild(ov);
       const done = () => { ov.classList.add('out'); setTimeout(() => ov.remove(), 600); };
       setTimeout(done, it.duration || 1800); ov.addEventListener('click', done);

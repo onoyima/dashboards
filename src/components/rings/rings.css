@@ -1,0 +1,4 @@
+.dk-rings { display: flex; justify-content: space-around; gap: 12px; flex-wrap: wrap; padding-top: 6px; }
+.dk-ring { display: flex; flex-direction: column; align-items: center; gap: 6px; font-size: 12.5px; }
+.dk-ring-c { position: relative; display: grid; place-items: center; } .dk-ring-c b { position: absolute; font-size: 17px; }
+.dk-ring-d { font-style: normal; font-size: 11px; padding: 2px 8px; border-radius: 99px; } .dk-ring-d.good { color: var(--good, #16a34a); background: color-mix(in srgb, var(--good, #16a34a) 12%, transparent); } .dk-ring-d.bad { color: var(--bad, #dc2626); background: color-mix(in srgb, var(--bad, #dc2626) 12%, transparent); }

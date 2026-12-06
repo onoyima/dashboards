@@ -236,6 +236,11 @@ html, body { margin: 0; height: 100%; }
 .dk-qa { border: 0; background: var(--chip); border-radius: calc(var(--radius) * .7); padding: 12px 6px; display: flex; flex-direction: column; align-items: center; gap: 6px; font-size: 12px; font-weight: 500; }
 .dk-qa span { width: 36px; height: 36px; border-radius: 50%; background: var(--panel-solid); color: var(--accent); display: grid; place-items: center; }
 .dk-qa:hover { background: var(--accent-soft); }
+.dk-qactions.v-tiles { display: grid; grid-template-columns: repeat(var(--cols, 3), minmax(0, 1fr)); gap: 12px; }
+.dk-qactions.v-tiles .dk-qa { flex-direction: row; justify-content: flex-start; text-align: left; gap: 12px; padding: 14px 16px; border-radius: 18px; background: var(--panel); border: 1px solid var(--panel-border); backdrop-filter: var(--panel-blur); -webkit-backdrop-filter: var(--panel-blur); }
+.dk-qactions.v-tiles .dk-qa > span { width: 34px; height: 34px; border-radius: 10px; flex: none; }
+.dk-qactions.v-tiles .dk-qa b { display: block; font-size: 13.5px; } .dk-qactions.v-tiles .dk-qa small { color: var(--muted); font-size: 11.5px; }
+@media (max-width: 860px) { .dk-qactions.v-tiles { grid-template-columns: 1fr 1fr; } }
 
 /* ---- src/components/agenda/agenda.css ---- */
 /* Component: agenda. */
@@ -322,6 +327,17 @@ html, body { margin: 0; height: 100%; }
 .dk-check li.done .dk-ct { text-decoration: line-through; color: var(--muted); }
 .dk-check small { color: var(--muted); font-size: 12px; }
 
+/* ---- src/components/daystrip/daystrip.css ---- */
+.dk-ds-h { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; } .dk-ds-h > b { font-size: 44px; line-height: 1; color: var(--accent); font-weight: 600; letter-spacing: -.03em; }
+.dk-ds-h strong { display: block; font-size: 16px; } .dk-ds-h small { color: var(--muted); font-size: 12px; }
+.dk-ds-days { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; margin-bottom: 12px; }
+.dk-ds-days button { border: 0; background: none; color: var(--text); font: inherit; font-weight: 600; border-radius: 12px; padding: 6px 0; display: flex; flex-direction: column; align-items: center; gap: 2px; cursor: pointer; }
+.dk-ds-days button small { font-size: 10.5px; color: var(--muted); font-weight: 500; } .dk-ds-days button.on { background: var(--accent); color: #fff; } .dk-ds-days button.on small { color: rgba(255,255,255,.85); }
+.dk-ds-items { display: flex; flex-direction: column; gap: 8px; }
+.dk-ds-i { display: flex; align-items: center; gap: 10px; background: var(--tile, var(--chip)); border-radius: 14px; padding: 10px 12px; font-size: 13px; }
+.dk-ds-i time { font-weight: 600; width: 44px; } .dk-ds-i > i { width: 3px; align-self: stretch; border-radius: 3px; } .dk-ds-i small { display: block; color: var(--muted); font-size: 11.5px; }
+.dk-ds-i em { margin-left: auto; font-style: normal; font-size: 11px; font-weight: 600; background: color-mix(in srgb, var(--accent) 18%, transparent); color: var(--accent); padding: 2px 8px; border-radius: 8px; }
+
 /* ---- src/components/dialer/dialer.css ---- */
 /* Component: dialer. */
 .dk-dialer { display: flex; flex-direction: column; gap: 12px; align-items: stretch; }
@@ -399,6 +415,11 @@ html, body { margin: 0; height: 100%; }
 .dk-hero-art .b1 { width: 120px; height: 120px; background: rgba(255, 255, 255, .16); right: 0; top: 0; }
 .dk-hero-art .b2 { width: 70px; height: 70px; background: rgba(255, 255, 255, .22); left: 0; bottom: 0; }
 .dk-hero-art .b3 { width: 76px; height: 76px; background: rgba(255, 255, 255, .92); color: var(--accent); display: grid; place-items: center; right: 30px; top: 28px; border-radius: 24px; transform: rotate(-8deg); box-shadow: 0 12px 30px rgba(0, 0, 0, .18); }
+.dk-hero-in h2 em { font-family: "Iowan Old Style", Georgia, serif; font-style: italic; font-weight: 500; }
+.dk-hero-ring { position: relative; width: 200px; height: 200px; flex: none; margin: 0 26px; }
+.dk-hero-ring-v { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; } .dk-hero-ring-v b { font-size: 34px; font-weight: 600; } .dk-hero-ring-v small { font-size: 18px; } .dk-hero-ring-v span { font-size: 12px; opacity: .85; }
+.dk-hero-av { position: absolute; transform: translate(-50%, -50%); } .dk-hero-av .dk-avatar { border: 2px solid #fff; }
+@media (max-width: 860px) { .dk-hero-ring { display: none; } }
 
 /* ---- src/components/iso/iso.css ---- */
 /* Component: iso. */
@@ -490,6 +511,12 @@ html, body { margin: 0; height: 100%; }
 .dk-prog-h .dk-dot { width: 8px; height: 8px; border-radius: 50%; flex: none; }
 .dk-cnt { font-style: normal; font-size: 11px; background: var(--chip); border-radius: 6px; padding: 1px 6px; margin-left: 4px; color: var(--muted); }
 
+/* ---- src/components/rings/rings.css ---- */
+.dk-rings { display: flex; justify-content: space-around; gap: 12px; flex-wrap: wrap; padding-top: 6px; }
+.dk-ring { display: flex; flex-direction: column; align-items: center; gap: 6px; font-size: 12.5px; }
+.dk-ring-c { position: relative; display: grid; place-items: center; } .dk-ring-c b { position: absolute; font-size: 17px; }
+.dk-ring-d { font-style: normal; font-size: 11px; padding: 2px 8px; border-radius: 99px; } .dk-ring-d.good { color: var(--good, #16a34a); background: color-mix(in srgb, var(--good, #16a34a) 12%, transparent); } .dk-ring-d.bad { color: var(--bad, #dc2626); background: color-mix(in srgb, var(--bad, #dc2626) 12%, transparent); }
+
 /* ---- src/components/segbar/segbar.css ---- */
 .dk-seg-cap { color: var(--muted); font-size: 12.5px; margin: -8px 0 12px; }
 .dk-segbar { display: flex; gap: 3px; height: 12px; border-radius: 99px; overflow: hidden; background: repeating-linear-gradient(-45deg, var(--track) 0 3px, transparent 3px 6px); }
@@ -541,6 +568,12 @@ html, body { margin: 0; height: 100%; }
 .dk-person { display: inline-flex; align-items: center; gap: 8px; font-weight: 500; }
 .dk-tsearch-w { display: flex; align-items: center; gap: 8px; background: var(--chip); border-radius: 10px; padding: 0 10px; margin-bottom: 10px; color: var(--muted); }
 .dk-tsearch { border: 0; background: none; height: 34px; flex: 1; font: inherit; color: var(--text); outline: none; }
+.dk-avs { display: inline-flex; } .dk-avs .dk-avatar { margin-left: -8px; border: 2px solid var(--panel-solid); } .dk-avs .dk-avatar:first-child { margin-left: 0; }
+.dk-chip { display: inline-block; padding: 4px 10px; border-radius: 10px; background: var(--chip); font-size: 12px; font-weight: 600; white-space: nowrap; } .dk-chip.sm { padding: 1px 6px; font-size: 10.5px; font-style: normal; font-weight: 500; color: var(--accent); background: color-mix(in srgb, var(--accent) 14%, transparent); }
+.dk-proj { display: inline-flex; align-items: center; gap: 10px; } .dk-proj small { display: block; color: var(--muted); font-size: 11.5px; }
+.dk-proj-i { width: 34px; height: 34px; border-radius: 10px; display: grid; place-items: center; color: #fff; font-weight: 700; flex: none; } 
+.dk-proj-i.t0 { background: #2f9e8f; } .dk-proj-i.t1 { background: #7c6be0; } .dk-proj-i.t2 { background: #6d5bd0; } .dk-proj-i.t3 { background: #b0436a; } .dk-proj-i.t4 { background: #d3883f; } .dk-proj-i.t5 { background: #c2497c; } .dk-proj-i.t6 { background: #3f7fd0; } .dk-proj-i.t7 { background: #9a6b2f; }
+.dk-tbar { display: inline-flex; flex-direction: column; gap: 4px; min-width: 120px; } .dk-tbar .dk-mini-prog { width: 100%; } .dk-tbar small { color: var(--muted); font-size: 11px; }
 
 /* ---- src/components/timer/timer.css ---- */
 /* Component: timer. */
@@ -839,6 +872,65 @@ html, body { margin: 0; height: 100%; }
   --good: #0a8a3a; --good-bg: rgba(10,138,58,.1); --bad: #d43a3a; --bad-bg: rgba(212,58,58,.1); --warn: #b26b00; --warn-bg: rgba(242,166,0,.14);
   --s1: #257de0; --s2: #f47230; --s3: #00b894; --s4: #f2a600; --s5: #ee7fac; --s6: #008a17; --s7: #6a4ce2; --s8: #ec4647; }
 .dk-root[data-preset="spatial"] .dk-card { border-radius: var(--radius); }
+
+/* ---- src/skins/amber.css ---- */
+/* Skin "amber" (dashboard-v63): warm liquid glass. Caramel glass sidebar with white text and grouped links,
+   a large frosted main panel over a warm wallpaper, translucent cards, amber accents and black pill buttons. */
+.dk-root[data-skin="amber"] {
+  --bg: #6b4a2f; --bg-image: radial-gradient(at 12% 8%, #d9a36b 0, transparent 45%), radial-gradient(at 88% 12%, #f1d2a9 0, transparent 40%), radial-gradient(at 70% 95%, #8a5a33 0, transparent 50%), linear-gradient(160deg, #a7774c, #5a3c25);
+  --panel: rgba(255, 248, 238, .58); --panel-solid: #fbf3e8; --panel-border: rgba(255, 255, 255, .55); --panel-blur: blur(26px) saturate(150%);
+  --panel-shadow: 0 10px 30px rgba(60, 35, 10, .12), inset 0 1px 0 rgba(255, 255, 255, .6); --tile: rgba(255, 255, 255, .5); --chip: rgba(255, 255, 255, .55);
+  --text: #2a1d12; --muted: #7d6a58; --line: rgba(60, 35, 10, .1); --track: rgba(60, 35, 10, .1); --ink: #1b140e; --radius: 26px;
+  --accent: #e3892f; --accent-2: #f2b25c; --s1: #e3892f; --s2: #1b140e; --s3: #b5654a; --s4: #d9b48c; --s5: #7c6be0; --gap: 18px;
+  --nav-bg: linear-gradient(170deg, rgba(196, 143, 92, .82), rgba(150, 102, 62, .82)); --nav-text: rgba(255, 255, 255, .9); --nav-brand: #fff;
+  --nav-active-bg: rgba(255, 255, 255, .92); --nav-active-text: #2a1d12; --hero-bg: linear-gradient(135deg, #e7a25a, #c8742e 60%, #b5652a); --hero-ink: #fff;
+  --font: Inter, -apple-system, "SF Pro Display", system-ui, sans-serif;
+}
+.dk-root[data-skin="amber"][data-mode="dark"] {
+  --bg: #1d140d; --panel: rgba(40, 28, 18, .62); --panel-solid: #2a1e14; --panel-border: rgba(255, 255, 255, .1); --tile: rgba(255, 255, 255, .06); --chip: rgba(255, 255, 255, .08);
+  --text: #f6ead9; --muted: #b9a38c; --line: rgba(255, 255, 255, .1); --track: rgba(255, 255, 255, .12); --ink: #f6ead9; --s2: #f6ead9;
+  --nav-bg: linear-gradient(170deg, rgba(90, 60, 35, .85), rgba(50, 33, 20, .85));
+}
+.dk-root[data-skin="amber"] .dk-app { grid-template-columns: 250px minmax(0, 1fr); gap: 14px; padding: 14px; }
+.dk-root[data-skin="amber"] .dk-nav { border-radius: 26px; height: calc(100vh - 28px); top: 14px; border: 1px solid rgba(255, 255, 255, .25); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .3); padding: 16px 12px; }
+.dk-root[data-skin="amber"] .dk-nav-g { color: rgba(255, 255, 255, .7); font-size: 10.5px; padding: 12px 12px 4px; }
+.dk-root[data-skin="amber"] .dk-nav-i { padding: 8px 12px; border-radius: 12px; font-size: 14px; }
+.dk-root[data-skin="amber"] .dk-nav-i:hover { background: rgba(255, 255, 255, .16); color: #fff; }
+.dk-root[data-skin="amber"] .dk-nav-i.on { box-shadow: 0 4px 14px rgba(60, 35, 10, .18); }
+.dk-root[data-skin="amber"] .dk-nav-i em { background: #e0574f; color: #fff; }
+.dk-root[data-skin="amber"] .dk-brand b { color: #fff; } .dk-root[data-skin="amber"] .dk-nav-user b { color: #fff; } .dk-root[data-skin="amber"] .dk-nav-user div span { color: rgba(255,255,255,.75); }
+.dk-root[data-skin="amber"] .dk-brand .dk-brand-img { background: #fff; border-radius: 10px; padding: 6px 7px; }
+.dk-root[data-skin="amber"] .dk-brand .dk-brand-img .dk-logo-i { height: 16px; }
+.dk-root[data-skin="amber"] .dk-main { background: rgba(255, 246, 234, .38); backdrop-filter: blur(30px) saturate(140%); -webkit-backdrop-filter: blur(30px) saturate(140%); border: 1px solid rgba(255, 255, 255, .45); border-radius: 30px; padding: 26px 28px 48px; }
+.dk-root[data-skin="amber"][data-mode="dark"] .dk-main { background: rgba(30, 20, 12, .5); border-color: rgba(255, 255, 255, .08); }
+.dk-root[data-skin="amber"] .dk-head-t h1 { font-size: 36px; font-weight: 600; letter-spacing: -.025em; }
+.dk-root[data-skin="amber"] .dk-btn { border-radius: 999px; background: var(--ink); color: var(--panel-solid) !important; height: 42px; }
+.dk-root[data-skin="amber"] .dk-btn-sec { background: rgba(255, 255, 255, .5); color: var(--text) !important; border: 1px solid rgba(255, 255, 255, .6); }
+.dk-root[data-skin="amber"] .dk-icon-btn, .dk-root[data-skin="amber"] .dk-search, .dk-root[data-skin="amber"] .dk-palettes { background: rgba(255, 255, 255, .45); border-color: rgba(255, 255, 255, .6); }
+.dk-root[data-skin="amber"] .dk-card { border-radius: 26px; }
+.dk-root[data-skin="amber"] .dk-card-h h3 { font-size: 17px; }
+.dk-root[data-skin="amber"] .dk-w-hero { background: var(--hero-bg); border: 0; box-shadow: 0 18px 40px rgba(180, 100, 40, .35); }
+.dk-root[data-skin="amber"] .dk-w-hero h2 { font-size: 34px; line-height: 1.1; letter-spacing: -.02em; }
+.dk-root[data-skin="amber"] .dk-w-hero .dk-btn-inv { background: #fff; color: #2a1d12 !important; }
+.dk-root[data-skin="amber"] .dk-eyebrow { background: rgba(255, 255, 255, .22); border-radius: 99px; padding: 4px 10px; }
+.dk-root[data-skin="amber"] .dk-accent { background: linear-gradient(150deg, #e9a457, #c7742f); border: 0; }
+.dk-root[data-skin="amber"] .dk-seg { background: rgba(255, 255, 255, .45); border: 0; border-radius: 99px; }
+.dk-root[data-skin="amber"] .dk-seg button.on { background: var(--ink); color: var(--panel-solid); border-radius: 99px; }
+.dk-root[data-skin="amber"] .dk-table td { background: rgba(255, 255, 255, .35); border-top: 4px solid transparent; background-clip: padding-box; }
+.dk-root[data-skin="amber"] .dk-table tr td:first-child { border-radius: 16px 0 0 16px; } .dk-root[data-skin="amber"] .dk-table tr td:last-child { border-radius: 0 16px 16px 0; }
+.dk-root[data-skin="amber"] .dk-table th { background: none; }
+.dk-root[data-skin="amber"] .dk-chip { background: rgba(255, 255, 255, .7); }
+.dk-root[data-skin="amber"] .dk-mini-prog i, .dk-root[data-skin="amber"] .dk-bar-t i { background: linear-gradient(90deg, #f0b46a, #e3892f) !important; }
+.dk-root[data-skin="amber"] .dk-w-timer .dk-btn, .dk-root[data-skin="amber"] .dk-pill .dk-btn { background: var(--accent); color: #fff !important; }
+.dk-root[data-skin="amber"] .dk-heat i { border-radius: 6px; }
+.dk-root[data-skin="amber"] .dk-ds-i { background: rgba(255, 255, 255, .55); }
+@media (max-width: 860px) { .dk-root[data-skin="amber"] .dk-main { border-radius: 0; padding: 16px 14px 110px; } .dk-root[data-skin="amber"] .dk-app { padding: 0; } }
+.dk-root[data-skin="amber"] .dk-hero-stats b { font-size: 26px; color: #fff; font-weight: 600; }
+.dk-root[data-skin="amber"] .dk-hero-stats span { color: rgba(255, 255, 255, .85); }
+.dk-root[data-skin="amber"] .dk-hero-stats > div { border-left: 1px dashed rgba(255, 255, 255, .4); padding-left: 14px; } .dk-root[data-skin="amber"] .dk-hero-stats > div:first-child { border: 0; padding-left: 0; }
+.dk-root[data-skin="amber"] .dk-hero-ring-v { color: #fff; }
+.dk-root[data-skin="amber"] .dk-w-actions { background: none; border: 0; box-shadow: none; padding: 0; backdrop-filter: none; }
+.dk-root[data-skin="amber"] .dk-qactions.v-tiles .dk-qa { background: rgba(255, 250, 243, .6); }
 
 /* ---- src/skins/spectra.css ---- */
 /* Skin "spectra" (dashboard-v64): framed light-grey app on a grey page, white pill header (brand, tabs, icons, user),
@@ -1237,7 +1329,7 @@ window.DashboardKit = window.DashboardKit || {
   const { I, esc } = DK.util;
   const W = DK.widgets;
 
-  W.actions = (w) => ({ html: '<div class="dk-qactions">' + w.items.map((a) => '<button class="dk-qa" data-toast="' + esc(a.toast || a.label) + '"><span>' + I(a.icon || 'plus') + '</span>' + esc(a.label) + '</button>').join('') + '</div>' });
+  W.actions = (w) => ({ bare: w.variant === 'tiles' && !w.title, html: '<div class="dk-qactions' + (w.variant ? ' v-' + esc(w.variant) : '') + '"' + (w.cols ? ' style="--cols:' + w.cols + '"' : '') + '>' + w.items.map((a) => '<button class="dk-qa" data-toast="' + esc(a.toast || a.label) + '"><span>' + I(a.icon || 'plus') + '</span>' + (a.subtitle ? '<div><b>' + esc(a.label) + '</b><small>' + esc(a.subtitle) + '</small></div>' : esc(a.label)) + '</button>').join('') + '</div>' });
 })(window.DashboardKit);
 
 /* ---- src/components/agenda/agenda.js ---- */
@@ -1408,6 +1500,24 @@ window.DashboardKit = window.DashboardKit || {
   };
 })(window.DashboardKit);
 
+/* ---- src/components/daystrip/daystrip.js ---- */
+/* Component: daystrip. Registered as widget type "daystrip".
+   Big day number with the weekday, a 7-day strip (click to select) and that day's schedule with a "Next" marker. */
+(function (DK) {
+  'use strict';
+  const { esc, sColor } = DK.util;
+  const W = DK.widgets;
+
+  W.daystrip = (w, ctx) => {
+    const id = ctx.reg((el) => el.querySelector('.dk-ds-days').addEventListener('click', (e) => { const b = e.target.closest('button'); if (!b) return; el.querySelectorAll('.dk-ds-days button').forEach((x) => x.classList.toggle('on', x === b)); }));
+    const d = new Date((w.today || '2026-12-06') + 'T12:00:00'), loc = DK.util.locale();
+    const days = Array.from({ length: 7 }, (_, i) => { const x = new Date(d); x.setDate(d.getDate() - 6 + i); return x; });
+    return { html: '<div class="dk-ds" data-draw="' + id + '"><div class="dk-ds-h"><b>' + String(d.getDate()).padStart(2, '0') + '</b><div><strong>' + d.toLocaleDateString(loc, { weekday: 'long' }) + '</strong><small>' + d.toLocaleDateString(loc, { month: 'long', year: 'numeric' }) + (w.note ? ' · ' + esc(w.note) : '') + '</small></div></div>' +
+      '<div class="dk-ds-days">' + days.map((x, i) => '<button type="button" class="' + (i === 6 ? 'on' : '') + '"><small>' + x.toLocaleDateString(loc, { weekday: 'narrow' }) + '</small>' + x.getDate() + '</button>').join('') + '</div>' +
+      '<div class="dk-ds-items">' + (w.items || []).map((it, i) => '<div class="dk-ds-i"><time>' + esc(it.time) + '</time><i style="background:' + (it.color || sColor(i, 8)) + '"></i><div><b>' + esc(it.title) + '</b><small>' + esc(it.place || '') + '</small></div>' + (it.next ? '<em>Next</em>' : '') + '</div>').join('') + '</div></div>' };
+  };
+})(window.DashboardKit);
+
 /* ---- src/components/dialer/dialer.js ---- */
 /* Component: dialer. Registered as widget type "dialer". */
 (function (DK) {
@@ -1528,10 +1638,17 @@ window.DashboardKit = window.DashboardKit || {
   const W = DK.widgets;
 
   W.hero = (w) => ({ bare: true, html:
-    '<div class="dk-hero-in"><div class="dk-hero-t">' + (w.eyebrow ? '<span class="dk-eyebrow">' + esc(w.eyebrow) + '</span>' : '') + '<h2>' + esc(w.title) + '</h2>' + (w.text ? '<p>' + esc(w.text) + '</p>' : '') +
+    '<div class="dk-hero-in"><div class="dk-hero-t">' + (w.eyebrow ? '<span class="dk-eyebrow">' + esc(w.eyebrow) + '</span>' : '') + '<h2>' + esc(w.title).replace(/\*([^*]+)\*/g, '<em>$1</em>') + '</h2>' + (w.text ? '<p>' + esc(w.text) + '</p>' : '') +
     (w.stats ? '<div class="dk-hero-stats">' + w.stats.map((s) => '<div><b>' + count(s.value, s.format) + '</b><span>' + esc(s.label) + '</span></div>').join('') + '</div>' : '') +
     '<div class="dk-hero-a">' + (w.cta ? '<button class="dk-btn dk-btn-inv" data-toast="' + esc(w.cta.toast || w.cta.label) + '">' + esc(w.cta.label) + '</button>' : '') + (w.secondary ? '<button class="dk-btn dk-btn-ghost-inv" data-toast="' + esc(w.secondary.label) + '">' + esc(w.secondary.label) + '</button>' : '') + '</div></div>' +
-    '<div class="dk-hero-art" aria-hidden="true"><span class="b1"></span><span class="b2"></span><span class="b3">' + I(w.icon || 'sparkle', 42) + '</span></div></div>' });
+    (w.ring ? ringArt(w) : '<div class="dk-hero-art" aria-hidden="true"><span class="b1"></span><span class="b2"></span><span class="b3">' + I(w.icon || 'sparkle', 42) + '</span></div>') + '</div>' });
+  // progress ring with avatars orbiting it (e.g. sprint shipped %)
+  function ringArt(w) {
+    const r = 70, C = 2 * Math.PI * r, v = Math.min(100, w.ring.value);
+    const av = (w.avatars || []).slice(0, 6);
+    return '<div class="dk-hero-ring"><svg viewBox="0 0 200 200" width="200" height="200"><circle cx="100" cy="100" r="' + r + '" fill="none" stroke="rgba(255,255,255,.22)" stroke-width="12"/><circle cx="100" cy="100" r="' + r + '" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-dasharray="' + (C * v / 100) + ' ' + C + '" transform="rotate(-90 100 100)"/></svg><div class="dk-hero-ring-v"><b>' + count(v, 'number') + '<small>%</small></b><span>' + esc(w.ring.label || '') + '</span></div>' +
+      av.map((n, i) => { const a = (i / av.length) * Math.PI * 2 - Math.PI / 2.6; return '<span class="dk-hero-av" style="left:' + (100 + Math.cos(a) * 96) + 'px;top:' + (100 + Math.sin(a) * 96) + 'px">' + DK.util.avatar(n, 34) + '</span>'; }).join('') + '</div>';
+  }
 })(window.DashboardKit);
 
 /* ---- src/components/iso/iso.js ---- */
@@ -1733,6 +1850,21 @@ window.DashboardKit = window.DashboardKit || {
   }).join('') + '</div>' });
 })(window.DashboardKit);
 
+/* ---- src/components/rings/rings.js ---- */
+/* Component: rings. Registered as widget type "rings".
+   A row of small ring gauges, each with a label and an optional change chip (e.g. studio health). */
+(function (DK) {
+  'use strict';
+  const { esc, count, sColor } = DK.util;
+  const W = DK.widgets;
+
+  W.rings = (w) => ({ html: '<div class="dk-rings">' + w.items.map((it, i) => {
+    const r = 30, C = 2 * Math.PI * r, v = Math.max(0, Math.min(100, it.value));
+    const col = it.color || (w.mono ? 'var(--accent)' : sColor(i, 8));
+    return '<div class="dk-ring"><div class="dk-ring-c"><svg viewBox="0 0 80 80" width="' + (w.size || 84) + '" height="' + (w.size || 84) + '"><circle cx="40" cy="40" r="' + r + '" fill="none" stroke="var(--track)" stroke-width="7"/><circle cx="40" cy="40" r="' + r + '" fill="none" stroke="' + col + '" stroke-width="7" stroke-linecap="round" stroke-dasharray="' + (C * v / 100) + ' ' + C + '" transform="rotate(-90 40 40)"/></svg><b>' + count(v, 'number') + '%</b></div><span>' + esc(it.label) + '</span>' + (it.delta != null ? '<em class="dk-ring-d ' + (it.delta >= 0 ? 'good' : 'bad') + '">' + (it.delta >= 0 ? '↗ ' : '↘ ') + Math.abs(it.delta) + ' pts</em>' : '') + '</div>';
+  }).join('') + '</div>' });
+})(window.DashboardKit);
+
 /* ---- src/components/segbar/segbar.js ---- */
 /* Component: segbar. Registered as widget type "segbar".
    One limit bar split into coloured segments by category, with the used amount, the limit and a legend. */
@@ -1812,6 +1944,10 @@ window.DashboardKit = window.DashboardKit || {
       case 'progress': return '<span class="dk-mini-prog"><i style="width:' + Math.min(100, v) + '%"></i></span><small>' + Math.round(v) + '%</small>';
       case 'delta': return delta(v);
       case 'strong': return '<b>' + esc(v) + '</b>';
+      case 'people': return '<span class="dk-avs">' + (v || []).map((n) => avatar(n, 26)).join('') + '</span>';
+      case 'chip': return '<span class="dk-chip">' + esc(v) + '</span>';
+      case 'project': return '<span class="dk-proj">' + '<span class="dk-proj-i t' + DK.util.hashTone(v.name || v) + '">' + esc((v.name || v).slice(0, 1)) + '</span><span><b>' + esc(v.name || v) + '</b>' + (v.sub ? '<small>' + esc(v.sub) + (v.status ? ' <em class="dk-chip sm">' + esc(v.status) + '</em>' : '') + '</small>' : '') + '</span></span>';
+      case 'bar': return '<span class="dk-tbar"><span class="dk-mini-prog"><i style="width:' + Math.min(100, v.pct) + '%"></i></span><small>' + esc(v.label || Math.round(v.pct) + '%') + '</small></span>';
       case 'mono': return '<code>' + esc(v) + '</code>';
       default: return esc(v);
     }
@@ -1826,7 +1962,7 @@ window.DashboardKit = window.DashboardKit || {
       let rows = w.rows.slice(), sortKey = null, dir = 1, q = '', shown = rows;
       const body = el.querySelector('tbody');
       const paint = () => {
-        shown = rows.filter((r) => !q || Object.values(r).join(' ').toLowerCase().includes(q));
+        shown = rows.filter((r) => !q || Object.values(r).map((x) => (x && typeof x === 'object' ? Object.values(x).join(' ') : x)).join(' ').toLowerCase().includes(q));
         body.innerHTML = shown.map((r, i) => '<tr' + (details ? ' tabindex="0" data-i="' + i + '"' : '') + (r._new ? ' class="dk-new"' : '') + '>' + w.columns.map((c) => '<td class="' + (right(c) ? 'r' : '') + '">' + cell(c, r[c.key], w) + '</td>').join('') + '</tr>').join('') || '<tr><td colspan="' + w.columns.length + '" class="dk-empty">No matches</td></tr>';
         const n = card.querySelector('.dk-tcount'); if (n) n.textContent = shown.length + ' of ' + rows.length;
       };
@@ -2465,7 +2601,7 @@ window.DashboardKit = window.DashboardKit || {
     if (features.intro && root.dataset.motion !== 'off' && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
       const it = typeof features.intro === 'object' ? features.intro : {};
       const ov = document.createElement('div'); ov.className = 'dk-intro'; ov.setAttribute('aria-hidden', 'true');
-      ov.innerHTML = '<div class="dk-intro-c">' + (brand.logo ? '<span class="dk-brand-img lg">' + logoImg(brand.logo, brand.logoDark, '') + '</span>' : '<span class="dk-logo lg">' + esc(brand.mark || initials(brand.name)) + '</span>') + '<h2>' + esc(it.title || brand.name) + '</h2><p>' + esc(it.subtitle || '') + '</p><i class="dk-intro-bar"></i></div>';
+      ov.innerHTML = '<div class="dk-intro-c">' + (brand.logo ? '<span class="dk-brand-img lg">' + logoImg(brand.logo, brand.logoDark, '') + '</span>' : '<span class="dk-logo lg">' + esc(brand.mark || initials(brand.name)) + '</span>') + (it.title || !brand.logo ? '<h2>' + esc(it.title || brand.name) + '</h2>' : '') + '<p>' + esc(it.subtitle || '') + '</p><i class="dk-intro-bar"></i></div>';
       root.appendChild(ov);
       const done = () => { ov.classList.add('out'); setTimeout(() => ov.remove(), 600); };
       setTimeout(done, it.duration || 1800); ov.addEventListener('click', done);

@@ -8,7 +8,7 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
 
 **Files:** `note.css`, `note.js`
 
-**Used in 5 versions:** [admin-dashboard-v25](../../../versions/admin-dashboard-v25/), [ai-admin-dashboard](../../../versions/ai-admin-dashboard/), [dashboard-v21](../../../versions/dashboard-v21/), [dashboard-v40](../../../versions/dashboard-v40/), [dashboard-v5](../../../versions/dashboard-v5/)
+**Used in 6 versions:** [admin-dashboard-v25](../../../versions/admin-dashboard-v25/), [ai-admin-dashboard](../../../versions/ai-admin-dashboard/), [dashboard-v21](../../../versions/dashboard-v21/), [dashboard-v40](../../../versions/dashboard-v40/), [dashboard-v5](../../../versions/dashboard-v5/), [dashboard-v63](../../../versions/dashboard-v63/)
 
 ## Example (from `admin-dashboard-v25`)
 

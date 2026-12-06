@@ -1,0 +1,57 @@
+/* Skin "amber" (dashboard-v63): warm liquid glass. Caramel glass sidebar with white text and grouped links,
+   a large frosted main panel over a warm wallpaper, translucent cards, amber accents and black pill buttons. */
+.dk-root[data-skin="amber"] {
+  --bg: #6b4a2f; --bg-image: radial-gradient(at 12% 8%, #d9a36b 0, transparent 45%), radial-gradient(at 88% 12%, #f1d2a9 0, transparent 40%), radial-gradient(at 70% 95%, #8a5a33 0, transparent 50%), linear-gradient(160deg, #a7774c, #5a3c25);
+  --panel: rgba(255, 248, 238, .58); --panel-solid: #fbf3e8; --panel-border: rgba(255, 255, 255, .55); --panel-blur: blur(26px) saturate(150%);
+  --panel-shadow: 0 10px 30px rgba(60, 35, 10, .12), inset 0 1px 0 rgba(255, 255, 255, .6); --tile: rgba(255, 255, 255, .5); --chip: rgba(255, 255, 255, .55);
+  --text: #2a1d12; --muted: #7d6a58; --line: rgba(60, 35, 10, .1); --track: rgba(60, 35, 10, .1); --ink: #1b140e; --radius: 26px;
+  --accent: #e3892f; --accent-2: #f2b25c; --s1: #e3892f; --s2: #1b140e; --s3: #b5654a; --s4: #d9b48c; --s5: #7c6be0; --gap: 18px;
+  --nav-bg: linear-gradient(170deg, rgba(196, 143, 92, .82), rgba(150, 102, 62, .82)); --nav-text: rgba(255, 255, 255, .9); --nav-brand: #fff;
+  --nav-active-bg: rgba(255, 255, 255, .92); --nav-active-text: #2a1d12; --hero-bg: linear-gradient(135deg, #e7a25a, #c8742e 60%, #b5652a); --hero-ink: #fff;
+  --font: Inter, -apple-system, "SF Pro Display", system-ui, sans-serif;
+}
+.dk-root[data-skin="amber"][data-mode="dark"] {
+  --bg: #1d140d; --panel: rgba(40, 28, 18, .62); --panel-solid: #2a1e14; --panel-border: rgba(255, 255, 255, .1); --tile: rgba(255, 255, 255, .06); --chip: rgba(255, 255, 255, .08);
+  --text: #f6ead9; --muted: #b9a38c; --line: rgba(255, 255, 255, .1); --track: rgba(255, 255, 255, .12); --ink: #f6ead9; --s2: #f6ead9;
+  --nav-bg: linear-gradient(170deg, rgba(90, 60, 35, .85), rgba(50, 33, 20, .85));
+}
+.dk-root[data-skin="amber"] .dk-app { grid-template-columns: 250px minmax(0, 1fr); gap: 14px; padding: 14px; }
+.dk-root[data-skin="amber"] .dk-nav { border-radius: 26px; height: calc(100vh - 28px); top: 14px; border: 1px solid rgba(255, 255, 255, .25); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .3); padding: 16px 12px; }
+.dk-root[data-skin="amber"] .dk-nav-g { color: rgba(255, 255, 255, .7); font-size: 10.5px; padding: 12px 12px 4px; }
+.dk-root[data-skin="amber"] .dk-nav-i { padding: 8px 12px; border-radius: 12px; font-size: 14px; }
+.dk-root[data-skin="amber"] .dk-nav-i:hover { background: rgba(255, 255, 255, .16); color: #fff; }
+.dk-root[data-skin="amber"] .dk-nav-i.on { box-shadow: 0 4px 14px rgba(60, 35, 10, .18); }
+.dk-root[data-skin="amber"] .dk-nav-i em { background: #e0574f; color: #fff; }
+.dk-root[data-skin="amber"] .dk-brand b { color: #fff; } .dk-root[data-skin="amber"] .dk-nav-user b { color: #fff; } .dk-root[data-skin="amber"] .dk-nav-user div span { color: rgba(255,255,255,.75); }
+.dk-root[data-skin="amber"] .dk-brand .dk-brand-img { background: #fff; border-radius: 10px; padding: 6px 7px; }
+.dk-root[data-skin="amber"] .dk-brand .dk-brand-img .dk-logo-i { height: 16px; }
+.dk-root[data-skin="amber"] .dk-main { background: rgba(255, 246, 234, .38); backdrop-filter: blur(30px) saturate(140%); -webkit-backdrop-filter: blur(30px) saturate(140%); border: 1px solid rgba(255, 255, 255, .45); border-radius: 30px; padding: 26px 28px 48px; }
+.dk-root[data-skin="amber"][data-mode="dark"] .dk-main { background: rgba(30, 20, 12, .5); border-color: rgba(255, 255, 255, .08); }
+.dk-root[data-skin="amber"] .dk-head-t h1 { font-size: 36px; font-weight: 600; letter-spacing: -.025em; }
+.dk-root[data-skin="amber"] .dk-btn { border-radius: 999px; background: var(--ink); color: var(--panel-solid) !important; height: 42px; }
+.dk-root[data-skin="amber"] .dk-btn-sec { background: rgba(255, 255, 255, .5); color: var(--text) !important; border: 1px solid rgba(255, 255, 255, .6); }
+.dk-root[data-skin="amber"] .dk-icon-btn, .dk-root[data-skin="amber"] .dk-search, .dk-root[data-skin="amber"] .dk-palettes { background: rgba(255, 255, 255, .45); border-color: rgba(255, 255, 255, .6); }
+.dk-root[data-skin="amber"] .dk-card { border-radius: 26px; }
+.dk-root[data-skin="amber"] .dk-card-h h3 { font-size: 17px; }
+.dk-root[data-skin="amber"] .dk-w-hero { background: var(--hero-bg); border: 0; box-shadow: 0 18px 40px rgba(180, 100, 40, .35); }
+.dk-root[data-skin="amber"] .dk-w-hero h2 { font-size: 34px; line-height: 1.1; letter-spacing: -.02em; }
+.dk-root[data-skin="amber"] .dk-w-hero .dk-btn-inv { background: #fff; color: #2a1d12 !important; }
+.dk-root[data-skin="amber"] .dk-eyebrow { background: rgba(255, 255, 255, .22); border-radius: 99px; padding: 4px 10px; }
+.dk-root[data-skin="amber"] .dk-accent { background: linear-gradient(150deg, #e9a457, #c7742f); border: 0; }
+.dk-root[data-skin="amber"] .dk-seg { background: rgba(255, 255, 255, .45); border: 0; border-radius: 99px; }
+.dk-root[data-skin="amber"] .dk-seg button.on { background: var(--ink); color: var(--panel-solid); border-radius: 99px; }
+.dk-root[data-skin="amber"] .dk-table td { background: rgba(255, 255, 255, .35); border-top: 4px solid transparent; background-clip: padding-box; }
+.dk-root[data-skin="amber"] .dk-table tr td:first-child { border-radius: 16px 0 0 16px; } .dk-root[data-skin="amber"] .dk-table tr td:last-child { border-radius: 0 16px 16px 0; }
+.dk-root[data-skin="amber"] .dk-table th { background: none; }
+.dk-root[data-skin="amber"] .dk-chip { background: rgba(255, 255, 255, .7); }
+.dk-root[data-skin="amber"] .dk-mini-prog i, .dk-root[data-skin="amber"] .dk-bar-t i { background: linear-gradient(90deg, #f0b46a, #e3892f) !important; }
+.dk-root[data-skin="amber"] .dk-w-timer .dk-btn, .dk-root[data-skin="amber"] .dk-pill .dk-btn { background: var(--accent); color: #fff !important; }
+.dk-root[data-skin="amber"] .dk-heat i { border-radius: 6px; }
+.dk-root[data-skin="amber"] .dk-ds-i { background: rgba(255, 255, 255, .55); }
+@media (max-width: 860px) { .dk-root[data-skin="amber"] .dk-main { border-radius: 0; padding: 16px 14px 110px; } .dk-root[data-skin="amber"] .dk-app { padding: 0; } }
+.dk-root[data-skin="amber"] .dk-hero-stats b { font-size: 26px; color: #fff; font-weight: 600; }
+.dk-root[data-skin="amber"] .dk-hero-stats span { color: rgba(255, 255, 255, .85); }
+.dk-root[data-skin="amber"] .dk-hero-stats > div { border-left: 1px dashed rgba(255, 255, 255, .4); padding-left: 14px; } .dk-root[data-skin="amber"] .dk-hero-stats > div:first-child { border: 0; padding-left: 0; }
+.dk-root[data-skin="amber"] .dk-hero-ring-v { color: #fff; }
+.dk-root[data-skin="amber"] .dk-w-actions { background: none; border: 0; box-shadow: none; padding: 0; backdrop-filter: none; }
+.dk-root[data-skin="amber"] .dk-qactions.v-tiles .dk-qa { background: rgba(255, 250, 243, .6); }

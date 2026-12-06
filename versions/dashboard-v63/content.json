@@ -20,26 +20,19 @@
       "from": "Noah Fischer"
     }
   ],
-  "brand": {
-    "name": "TechDSolution",
-    "logo": "../../assets/brand/techdsolution-logo.png",
-    "logoDark": "../../assets/brand/techdsolution-logo-dark.png",
-    "logoMark": "../../assets/brand/techdsolution-mark.png",
-    "logoMarkDark": "../../assets/brand/techdsolution-mark-dark.png",
-    "favicon": "../../assets/brand/techdsolution-icon.png"
-  },
   "user": {
     "name": "Clinton Boniface",
-    "role": "Studio lead"
+    "role": "Studio workspace"
   },
   "theme": {
     "preset": "glass",
-    "accent": "#9d1f45",
-    "accent2": "#e0607e",
-    "background": "radial-gradient(at 10% 10%, #f6c9d4 0, transparent 45%), radial-gradient(at 90% 15%, #f3d9c8 0, transparent 40%), radial-gradient(at 50% 100%, #e6c2e8 0, transparent 50%), linear-gradient(160deg, #fbeef1, #f6eef4)"
+    "skin": "amber",
+    "accent": "#e3892f",
+    "accent2": "#f2b25c",
+    "radius": 26
   },
   "layout": {
-    "nav": "dock"
+    "nav": "sidebar"
   },
   "features": {
     "commandPalette": true,
@@ -55,21 +48,842 @@
     "live": true,
     "sound": true,
     "undo": true,
-    "timer": {
-      "project": "Brightline rebrand",
-      "task": "Logo explorations",
-      "seconds": 4012
-    },
     "countUp": "odometer",
     "intro": {
-      "subtitle": "Studio operations"
-    }
+      "subtitle": "Studio workspace"
+    },
+    "timer": {
+      "project": "Lumen dashboard redesign",
+      "task": "Dashboard polish",
+      "seconds": 4012
+    },
+    "palettes": [
+      {
+        "name": "Amber",
+        "accent": "#e3892f",
+        "accent2": "#f2b25c"
+      },
+      {
+        "name": "Rosewood",
+        "accent": "#b5465f",
+        "accent2": "#e08aa0"
+      },
+      {
+        "name": "Olive",
+        "accent": "#7c8a2e",
+        "accent2": "#c1cc6b"
+      },
+      {
+        "name": "Clay",
+        "accent": "#c0603a",
+        "accent2": "#e9a07a"
+      }
+    ]
   },
   "pages": [
     {
+      "id": "dashboard",
+      "title": "Dashboard",
+      "icon": "home",
+      "widgets": [
+        {
+          "type": "hero",
+          "span": 8,
+          "eyebrow": "Sprint 25 · 4 teammates online",
+          "title": "A *big* week ahead for the studio",
+          "text": "65% of the sprint is shipped and two launches are ready to go live.",
+          "stats": [
+            {
+              "label": "projects live",
+              "value": 6
+            },
+            {
+              "label": "due this week",
+              "value": 8
+            },
+            {
+              "label": "on time",
+              "value": 94,
+              "format": "percent"
+            }
+          ],
+          "cta": {
+            "label": "View sprint ↗"
+          },
+          "secondary": {
+            "label": "+ Add member"
+          },
+          "ring": {
+            "value": 65,
+            "label": "shipped"
+          },
+          "avatars": [
+            "Maya Okafor",
+            "Leo Brandt",
+            "Priya Raman",
+            "Tomás Ruiz",
+            "Hana Sato",
+            "Noah Fischer"
+          ]
+        },
+        {
+          "type": "daystrip",
+          "span": 4,
+          "today": "2026-12-06",
+          "note": "3 events",
+          "items": [
+            {
+              "time": "14:00",
+              "title": "Design sync with Lumen",
+              "place": "Zoom",
+              "next": true
+            },
+            {
+              "time": "15:30",
+              "title": "Client call · Globex",
+              "place": "Zoom"
+            },
+            {
+              "time": "17:15",
+              "title": "Weekly team retro",
+              "place": "Lounge"
+            }
+          ]
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Active projects",
+          "value": 6,
+          "icon": "box",
+          "delta": 0,
+          "deltaLabel": "2 in review · 3 queued",
+          "trend": [
+            19,
+            24,
+            23,
+            21,
+            24,
+            22,
+            24,
+            29,
+            29,
+            31
+          ]
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Tasks done · sprint",
+          "value": 7,
+          "icon": "check",
+          "delta": -36.4,
+          "deltaLabel": "65% of the sprint",
+          "trend": [
+            21,
+            21,
+            18,
+            19,
+            17,
+            21,
+            16,
+            23,
+            21,
+            17
+          ]
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Revenue · 30 days",
+          "value": 55950,
+          "format": "currency",
+          "icon": "wallet",
+          "delta": 63.8,
+          "deltaLabel": "vs $34.1K the 30 before",
+          "accent": true,
+          "trend": [
+            23,
+            25,
+            24,
+            27,
+            24,
+            29,
+            34,
+            39,
+            37,
+            38
+          ]
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Hours tracked",
+          "value": 161.5,
+          "unit": "h",
+          "icon": "clock",
+          "delta": -0.8,
+          "deltaLabel": "58% of team capacity",
+          "trend": [
+            18,
+            20,
+            21,
+            17,
+            17,
+            18,
+            19,
+            24,
+            21,
+            22
+          ]
+        },
+        {
+          "type": "actions",
+          "span": 12,
+          "variant": "tiles",
+          "cols": 3,
+          "items": [
+            {
+              "label": "New project",
+              "subtitle": "3 in the backlog",
+              "icon": "box"
+            },
+            {
+              "label": "Send an invoice",
+              "subtitle": "$62.5K still open",
+              "icon": "send"
+            },
+            {
+              "label": "Chase a payment",
+              "subtitle": "3 overdue",
+              "icon": "mail"
+            },
+            {
+              "label": "Start the timer",
+              "subtitle": "5.6h tracked today",
+              "icon": "clock"
+            },
+            {
+              "label": "Add a client",
+              "subtitle": "8 on the books",
+              "icon": "briefcase"
+            },
+            {
+              "label": "Export invoices",
+              "subtitle": "CSV for your accountant",
+              "icon": "download"
+            }
+          ]
+        },
+        {
+          "type": "bar",
+          "span": 8,
+          "title": "Revenue",
+          "labels": [
+            "Jul",
+            "Aug",
+            "Sep",
+            "Oct",
+            "Nov",
+            "Dec"
+          ],
+          "series": [
+            {
+              "name": "Profit",
+              "data": [
+                21000,
+                25000,
+                19000,
+                27000,
+                23000,
+                31000
+              ],
+              "hatch": true
+            },
+            {
+              "name": "Cost",
+              "data": [
+                14000,
+                16000,
+                12000,
+                18000,
+                15000,
+                17000
+              ],
+              "color": "var(--ink)"
+            }
+          ],
+          "subtitle": "$234K paid and $128K profit in the last 6 months",
+          "tabs": [
+            "3 months",
+            "6 months",
+            "12 months"
+          ],
+          "action": "+ New invoice",
+          "format": "compactCurrency",
+          "height": 240
+        },
+        {
+          "type": "donut",
+          "span": 4,
+          "title": "Revenue by client",
+          "items": [
+            {
+              "label": "Lumen Labs",
+              "value": 57600
+            },
+            {
+              "label": "Globex",
+              "value": 43000
+            },
+            {
+              "label": "Aurora Hotels",
+              "value": 42300
+            },
+            {
+              "label": "Kestrel Air",
+              "value": 33700
+            },
+            {
+              "label": "Everyone else",
+              "value": 57600
+            }
+          ],
+          "subtitle": "Paid in the last 6 months · point at a slice",
+          "format": "compactCurrency",
+          "center": {
+            "label": "paid",
+            "value": 234200
+          }
+        },
+        {
+          "type": "table",
+          "span": 8,
+          "title": "Projects in flight",
+          "columns": [
+            {
+              "key": "project",
+              "label": "Project",
+              "type": "project"
+            },
+            {
+              "key": "progress",
+              "label": "Progress",
+              "type": "bar"
+            },
+            {
+              "key": "team",
+              "label": "Team",
+              "type": "people"
+            },
+            {
+              "key": "due",
+              "label": "Due",
+              "type": "chip"
+            }
+          ],
+          "rows": [
+            {
+              "project": {
+                "name": "Initech design system",
+                "sub": "Initech",
+                "status": "In review"
+              },
+              "progress": {
+                "pct": 100,
+                "label": "7/7 tasks · 100%"
+              },
+              "team": [
+                "Maya Okafor",
+                "Tomás Ruiz"
+              ],
+              "due": "Tomorrow"
+            },
+            {
+              "project": {
+                "name": "Aurora Hotels website",
+                "sub": "Aurora Hotels",
+                "status": "In review"
+              },
+              "progress": {
+                "pct": 86,
+                "label": "6/7 tasks · 86%"
+              },
+              "team": [
+                "Leo Brandt",
+                "Hana Sato",
+                "Amara Diallo"
+              ],
+              "due": "in 2 days"
+            },
+            {
+              "project": {
+                "name": "Globex mobile onboarding",
+                "sub": "Globex",
+                "status": "In progress"
+              },
+              "progress": {
+                "pct": 89,
+                "label": "8/9 tasks · 89%"
+              },
+              "team": [
+                "Priya Raman",
+                "Noah Fischer"
+              ],
+              "due": "in 4 days"
+            },
+            {
+              "project": {
+                "name": "Lumen dashboard redesign",
+                "sub": "Lumen Labs",
+                "status": "In progress"
+              },
+              "progress": {
+                "pct": 50,
+                "label": "4/8 tasks · 50%"
+              },
+              "team": [
+                "Tomás Ruiz",
+                "Amara Diallo",
+                "Sofia Marin"
+              ],
+              "due": "in 9 days"
+            },
+            {
+              "project": {
+                "name": "Northwind spring campaign",
+                "sub": "Northwind Traders",
+                "status": "In progress"
+              },
+              "progress": {
+                "pct": 50,
+                "label": "4/8 tasks · 50%"
+              },
+              "team": [
+                "Hana Sato",
+                "Ivan Petrov"
+              ],
+              "due": "in 16 days"
+            },
+            {
+              "project": {
+                "name": "Kestrel booking flow",
+                "sub": "Kestrel Air",
+                "status": "In progress"
+              },
+              "progress": {
+                "pct": 29,
+                "label": "2/7 tasks · 29%"
+              },
+              "team": [
+                "Noah Fischer",
+                "Sofia Marin",
+                "Zara Haddad"
+              ],
+              "due": "in 23 days"
+            }
+          ],
+          "subtitle": "6 live · 67% of their tasks done · 8 due this week",
+          "tabs": [
+            "Due first",
+            "Furthest along"
+          ],
+          "export": false
+        },
+        {
+          "type": "timer",
+          "span": 4,
+          "title": "Time tracker",
+          "subtitle": "5.6h tracked by the team today",
+          "project": "Lumen dashboard redesign",
+          "task": "Dashboard polish",
+          "seconds": 0
+        },
+        {
+          "type": "list",
+          "span": 4,
+          "title": "Team pulse",
+          "items": [
+            {
+              "title": "Ava Mitchell",
+              "subtitle": "Customer success",
+              "badge": "Online"
+            },
+            {
+              "title": "Noah Parker",
+              "subtitle": "Data analyst",
+              "badge": "Away"
+            },
+            {
+              "title": "Mia Collins",
+              "subtitle": "Motion designer",
+              "badge": "Online"
+            },
+            {
+              "title": "Daniel Turner",
+              "subtitle": "Frontend engineer",
+              "badge": "Away"
+            }
+          ],
+          "subtitle": "4 of 6 online",
+          "action": "View all 6 members →",
+          "badges": {
+            "Online": "good"
+          }
+        },
+        {
+          "type": "gauge",
+          "span": 4,
+          "title": "Focus time",
+          "subtitle": "Today · the whole team",
+          "value": 5.6,
+          "max": 8,
+          "caption": "tracked",
+          "items": [
+            {
+              "label": "Deep work",
+              "value": "3h 28m"
+            },
+            {
+              "label": "Meetings",
+              "value": "2h 05m"
+            },
+            {
+              "label": "Admin",
+              "value": "0m"
+            }
+          ]
+        },
+        {
+          "type": "rings",
+          "span": 4,
+          "title": "Studio health",
+          "subtitle": "From your tasks, invoices and hours",
+          "mono": true,
+          "items": [
+            {
+              "label": "On time",
+              "value": 95,
+              "delta": -5
+            },
+            {
+              "label": "Collected",
+              "value": 82,
+              "delta": 0
+            },
+            {
+              "label": "Utilised",
+              "value": 58,
+              "delta": 0
+            }
+          ]
+        },
+        {
+          "type": "heatmap",
+          "span": 4,
+          "title": "Tasks",
+          "subtitle": "8 of 10 done this week",
+          "tabs": [
+            "Weekly",
+            "Monthly"
+          ],
+          "rows": [
+            "W1",
+            "W2",
+            "W3",
+            "W4",
+            "W5"
+          ],
+          "cols": [
+            "M",
+            "T",
+            "W",
+            "T",
+            "F",
+            "S",
+            "S"
+          ],
+          "values": [
+            [
+              2,
+              1,
+              3,
+              2,
+              1,
+              0,
+              0
+            ],
+            [
+              3,
+              2,
+              4,
+              3,
+              2,
+              1,
+              0
+            ],
+            [
+              1,
+              3,
+              2,
+              4,
+              3,
+              0,
+              1
+            ],
+            [
+              2,
+              2,
+              3,
+              1,
+              4,
+              1,
+              0
+            ],
+            [
+              3,
+              1,
+              2,
+              2,
+              1,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "span": 4,
+          "title": "Up next",
+          "text": "14:00 · Design sync with Lumen — in 33 min. Hana Okafor, Ben Ruiz.",
+          "icon": "video",
+          "cta": {
+            "label": "Join"
+          }
+        },
+        {
+          "type": "gauge",
+          "span": 4,
+          "title": "Monthly target",
+          "subtitle": "$5,550 paid against the $55,000 goal",
+          "value": 10,
+          "max": 100,
+          "format": "percent",
+          "caption": "of the goal",
+          "items": [
+            {
+              "label": "Still to go",
+              "value": "$49.5K"
+            },
+            {
+              "label": "Days left",
+              "value": "25"
+            },
+            {
+              "label": "Per day",
+              "value": "$1,902"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "span": 7,
+          "title": "Waiting on payment",
+          "columns": [
+            {
+              "key": "id",
+              "label": "Invoice",
+              "type": "mono"
+            },
+            {
+              "key": "client",
+              "label": "Client"
+            },
+            {
+              "key": "issued",
+              "label": "Issued"
+            },
+            {
+              "key": "due",
+              "label": "Due"
+            },
+            {
+              "key": "status",
+              "label": "Status",
+              "type": "badge"
+            },
+            {
+              "key": "amount",
+              "label": "Amount",
+              "type": "money"
+            }
+          ],
+          "rows": [
+            {
+              "id": "INV-2041",
+              "client": "Kestrel Foods",
+              "issued": "Nov 02",
+              "due": "Dec 02",
+              "amount": 4200,
+              "status": "Paid"
+            },
+            {
+              "id": "INV-2042",
+              "client": "Halden Group",
+              "issued": "Nov 09",
+              "due": "Dec 09",
+              "amount": 1890,
+              "status": "Paid"
+            },
+            {
+              "id": "INV-2043",
+              "client": "Northpeak Media",
+              "issued": "Nov 15",
+              "due": "Dec 15",
+              "amount": 12750,
+              "status": "Overdue"
+            },
+            {
+              "id": "INV-2044",
+              "client": "Verde Logistics",
+              "issued": "Nov 21",
+              "due": "Dec 21",
+              "amount": 640,
+              "status": "Pending"
+            },
+            {
+              "id": "INV-2045",
+              "client": "Quillstone",
+              "issued": "Nov 28",
+              "due": "Dec 28",
+              "amount": 8300,
+              "status": "Paid"
+            }
+          ],
+          "subtitle": "7 open invoices · 3 overdue"
+        },
+        {
+          "type": "list",
+          "span": 5,
+          "title": "Notifications",
+          "items": [
+            {
+              "title": "Daniel Turner commented on ‘Glass interfaces that breathe’",
+              "meta": "2m",
+              "unread": true
+            },
+            {
+              "title": "Jennifer Campbell invited you to a call",
+              "meta": "18m",
+              "unread": true
+            },
+            {
+              "title": "Sarah Thompson left a comment on your video",
+              "meta": "1h",
+              "unread": false
+            },
+            {
+              "title": "Alex Johnson shared ‘Q4 Brand Assets’",
+              "meta": "3h",
+              "unread": false
+            }
+          ],
+          "subtitle": "2 unread",
+          "tabs": [
+            "All",
+            "Mentions",
+            "Files"
+          ]
+        },
+        {
+          "type": "gallery",
+          "span": 7,
+          "title": "Latest media",
+          "cols": 4,
+          "items": [
+            {
+              "title": "Moodboard",
+              "subtitle": "12 files",
+              "tone": 2
+            },
+            {
+              "title": "Logo v3",
+              "subtitle": "Figma",
+              "tone": 3
+            },
+            {
+              "title": "Packaging",
+              "subtitle": "8 renders",
+              "tone": 4
+            },
+            {
+              "title": "Hero shot",
+              "subtitle": "4K",
+              "tone": 5
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "span": 5,
+          "title": "Live activity",
+          "items": [
+            {
+              "title": "Leo Brandt moved Aurora website to review",
+              "meta": "now",
+              "icon": "kanban"
+            },
+            {
+              "title": "Priya Raman logged 2h on Globex",
+              "meta": "4m",
+              "icon": "clock"
+            },
+            {
+              "title": "Invoice INV-2046 paid by Lumen Labs",
+              "meta": "12m",
+              "icon": "wallet"
+            },
+            {
+              "title": "Hana Sato uploaded 6 files",
+              "meta": "30m",
+              "icon": "file"
+            }
+          ],
+          "variant": "feed",
+          "live": [
+            {
+              "title": "Amara Diallo started the timer",
+              "icon": "clock"
+            },
+            {
+              "title": "New comment on Kestrel booking flow",
+              "icon": "message"
+            },
+            {
+              "title": "Globex approved 3 screens",
+              "icon": "check"
+            }
+          ]
+        }
+      ],
+      "greeting": "Good afternoon, {name}",
+      "subtitle": "Sunday, December 6 · 7 things need your attention",
+      "actions": [
+        {
+          "label": "Activity log",
+          "icon": "clock",
+          "toast": "Activity log"
+        },
+        {
+          "label": "Invite a member",
+          "icon": "plus"
+        }
+      ]
+    },
+    {
       "id": "analytics",
       "title": "Analytics",
-      "icon": "analytics",
+      "icon": "pie",
       "widgets": [
         {
           "type": "kpi",
@@ -77,19 +891,7 @@
           "label": "Billable hours",
           "value": 1284,
           "icon": "clock",
-          "delta": 7.5,
-          "trend": [
-            32,
-            35,
-            38,
-            25,
-            30,
-            32,
-            38,
-            36,
-            41,
-            44
-          ]
+          "delta": 7.5
         },
         {
           "type": "kpi",
@@ -98,41 +900,30 @@
           "value": 148900,
           "format": "currency",
           "icon": "wallet",
-          "delta": 11.2,
-          "trend": [
-            33,
-            33,
-            34,
-            39,
-            30,
-            30,
-            36,
-            40,
-            39,
-            41
-          ]
+          "delta": 11.2
         },
         {
           "type": "kpi",
           "span": 3,
-          "label": "Active projects",
-          "value": 18,
-          "icon": "folder",
-          "delta": 2
+          "label": "Margin",
+          "value": 41.2,
+          "format": "percent",
+          "icon": "chart",
+          "delta": 2.1
         },
         {
           "type": "kpi",
           "span": 3,
           "label": "Utilisation",
-          "value": 82.4,
+          "value": 78,
           "format": "percent",
-          "icon": "activity",
+          "icon": "users",
           "delta": -1.4
         },
         {
-          "type": "line",
+          "type": "bar",
           "span": 8,
-          "title": "Revenue trend",
+          "title": "Revenue",
           "labels": [
             "Jan",
             "Feb",
@@ -149,24 +940,43 @@
           ],
           "series": [
             {
-              "name": "Revenue",
+              "name": "Profit",
               "data": [
-                101000,
-                129000,
-                118000,
-                125000,
-                107000,
-                132000,
-                125000,
-                132000,
-                142000,
-                133000,
-                135000,
-                126000
-              ]
+                23000,
+                28000,
+                26000,
+                24000,
+                26000,
+                24000,
+                26000,
+                30000,
+                29000,
+                31000,
+                28000,
+                29000
+              ],
+              "hatch": true
+            },
+            {
+              "name": "Cost",
+              "data": [
+                16000,
+                16000,
+                14000,
+                15000,
+                14000,
+                17000,
+                14000,
+                19000,
+                18000,
+                16000,
+                18000,
+                17000
+              ],
+              "color": "var(--ink)"
             }
           ],
-          "format": "currency"
+          "format": "compactCurrency"
         },
         {
           "type": "donut",
@@ -174,15 +984,15 @@
           "title": "Time by client",
           "items": [
             {
-              "label": "Brightline Labs",
+              "label": "Lumen Labs",
               "value": 312
             },
             {
-              "label": "Northpeak Media",
+              "label": "Globex",
               "value": 266
             },
             {
-              "label": "Quillstone",
+              "label": "Aurora",
               "value": 190
             },
             {
@@ -194,56 +1004,9 @@
             "label": "Hours",
             "value": 888
           }
-        },
-        {
-          "type": "list",
-          "span": 6,
-          "title": "Activity",
-          "items": [
-            {
-              "title": "Maya Okafor closed a deal",
-              "subtitle": "Brightline Labs · $48,200",
-              "meta": "5m",
-              "icon": "trophy"
-            },
-            {
-              "title": "Priya Raman commented on Q4 plan",
-              "subtitle": "“Let’s align on targets Friday”",
-              "meta": "22m",
-              "icon": "message"
-            },
-            {
-              "title": "New lead from website",
-              "subtitle": "Atlas Dental requested a demo",
-              "meta": "1h",
-              "icon": "zap"
-            },
-            {
-              "title": "Noah Fischer uploaded 3 files",
-              "subtitle": "Brand guidelines v2",
-              "meta": "3h",
-              "icon": "file"
-            },
-            {
-              "title": "Invoice INV-2043 is overdue",
-              "subtitle": "Reminder sent to Atlas Dental",
-              "meta": "5h",
-              "icon": "bell"
-            }
-          ],
-          "variant": "feed"
-        },
-        {
-          "type": "timer",
-          "span": 6,
-          "title": "Time tracker",
-          "project": "Kestrel packaging",
-          "task": "Dieline review",
-          "seconds": 1834
         }
       ],
-      "greeting": "Welcome back, {name}",
-      "subtitle": "Studio performance at a glance"
+      "group": "Main"
     },
     {
       "id": "projects",
@@ -253,7 +1016,7 @@
         {
           "type": "kanban",
           "span": 12,
-          "title": "Projects board",
+          "title": "Project pipeline",
           "subtitle": "Drag cards between columns",
           "columns": [
             {
@@ -311,7 +1074,7 @@
               ]
             },
             {
-              "title": "Review",
+              "title": "In review",
               "cards": [
                 {
                   "title": "Brand refresh",
@@ -343,7 +1106,7 @@
               ]
             },
             {
-              "title": "Done",
+              "title": "Shipped",
               "cards": [
                 {
                   "title": "Solar install",
@@ -368,6 +1131,8 @@
           "format": "currency"
         }
       ],
+      "group": "Main",
+      "subtitle": "Drag projects between stages",
       "actions": [
         {
           "label": "New project"
@@ -377,7 +1142,7 @@
     {
       "id": "contacts",
       "title": "Clients",
-      "icon": "users",
+      "icon": "briefcase",
       "widgets": [
         {
           "type": "table",
@@ -506,7 +1271,8 @@
           "label": "Import CSV",
           "icon": "download"
         }
-      ]
+      ],
+      "group": "Business"
     },
     {
       "id": "invoices",
@@ -644,7 +1410,9 @@
           "icon": "download",
           "toast": "invoices.csv exported"
         }
-      ]
+      ],
+      "group": "Business",
+      "badge": "3"
     },
     {
       "id": "team",
@@ -740,11 +1508,12 @@
             }
           ]
         }
-      ]
+      ],
+      "group": "Team"
     },
     {
       "id": "calendar",
-      "title": "Calendar",
+      "title": "Schedule",
       "icon": "calendar",
       "widgets": [
         {
@@ -836,7 +1605,8 @@
             }
           ]
         }
-      ]
+      ],
+      "group": "Team"
     },
     {
       "id": "inbox",
@@ -923,7 +1693,8 @@
           ]
         }
       ],
-      "badge": "2"
+      "badge": "3",
+      "group": "Team"
     },
     {
       "id": "media",
@@ -933,58 +1704,56 @@
         {
           "type": "gallery",
           "span": 12,
-          "title": "Recent uploads",
+          "title": "Library",
           "cols": 4,
           "items": [
             {
               "title": "Moodboard",
-              "subtitle": "Brightline Labs",
-              "icon": "image",
-              "meta": "2 MB"
+              "subtitle": "12 files",
+              "tone": 0
             },
             {
               "title": "Logo v3",
-              "subtitle": "Kestrel Foods",
-              "icon": "image",
-              "meta": "4 MB"
+              "subtitle": "Figma",
+              "tone": 1
             },
             {
               "title": "Packaging",
-              "subtitle": "Halden Group",
-              "icon": "image",
-              "meta": "6 MB"
+              "subtitle": "8 renders",
+              "tone": 2
             },
             {
               "title": "Hero shot",
-              "subtitle": "Northpeak Media",
-              "icon": "image",
-              "meta": "8 MB"
+              "subtitle": "4K",
+              "tone": 3
             },
             {
               "title": "Social kit",
-              "subtitle": "Verde Logistics",
-              "icon": "image",
-              "meta": "10 MB"
+              "subtitle": "24 posts",
+              "tone": 4
             },
             {
               "title": "Icon set",
-              "subtitle": "Quillstone",
-              "icon": "image",
-              "meta": "12 MB"
+              "subtitle": "SVG",
+              "tone": 5
             },
             {
               "title": "Brochure",
-              "subtitle": "Atlas Dental",
-              "icon": "image",
-              "meta": "14 MB"
+              "subtitle": "PDF",
+              "tone": 6
             },
             {
-              "title": "Storyboard",
-              "subtitle": "Bluefin Studio",
-              "icon": "image",
-              "meta": "16 MB"
+              "title": "Showreel",
+              "subtitle": "MP4",
+              "tone": 7
             }
           ]
+        }
+      ],
+      "group": "Workspace",
+      "actions": [
+        {
+          "label": "Upload"
         }
       ]
     },
@@ -999,218 +1768,40 @@
           "title": "Everything that happened",
           "items": [
             {
-              "title": "Maya Okafor closed a deal",
-              "subtitle": "Brightline Labs · $48,200",
-              "meta": "5m",
-              "icon": "trophy"
+              "title": "Leo Brandt moved Aurora website to review",
+              "meta": "now",
+              "icon": "kanban"
             },
             {
-              "title": "Priya Raman commented on Q4 plan",
-              "subtitle": "“Let’s align on targets Friday”",
-              "meta": "22m",
-              "icon": "message"
+              "title": "Priya Raman logged 2h on Globex",
+              "meta": "4m",
+              "icon": "clock"
             },
             {
-              "title": "New lead from website",
-              "subtitle": "Atlas Dental requested a demo",
-              "meta": "1h",
-              "icon": "zap"
+              "title": "Invoice INV-2046 paid",
+              "meta": "12m",
+              "icon": "wallet"
             },
             {
-              "title": "Noah Fischer uploaded 3 files",
-              "subtitle": "Brand guidelines v2",
-              "meta": "3h",
+              "title": "Hana Sato uploaded 6 files",
+              "meta": "30m",
               "icon": "file"
             },
             {
-              "title": "Invoice INV-2043 is overdue",
-              "subtitle": "Reminder sent to Atlas Dental",
-              "meta": "5h",
-              "icon": "bell"
-            },
-            {
-              "title": "Sofia Marin joined the team",
-              "subtitle": "Welcome aboard",
-              "meta": "1d",
+              "title": "Noah Fischer joined the studio",
+              "meta": "1h",
               "icon": "users"
             },
             {
-              "title": "Maya Okafor closed a deal",
-              "subtitle": "Brightline Labs · $48,200",
-              "meta": "5m",
-              "icon": "trophy"
-            },
-            {
-              "title": "Priya Raman commented on Q4 plan",
-              "subtitle": "“Let’s align on targets Friday”",
-              "meta": "22m",
-              "icon": "message"
-            },
-            {
-              "title": "New lead from website",
-              "subtitle": "Atlas Dental requested a demo",
-              "meta": "1h",
-              "icon": "zap"
-            },
-            {
-              "title": "Noah Fischer uploaded 3 files",
-              "subtitle": "Brand guidelines v2",
-              "meta": "3h",
-              "icon": "file"
+              "title": "Kestrel booking flow due in 23 days",
+              "meta": "2h",
+              "icon": "calendar"
             }
           ],
           "variant": "feed"
         }
-      ]
-    },
-    {
-      "id": "time",
-      "title": "Time",
-      "icon": "clock",
-      "widgets": [
-        {
-          "type": "timer",
-          "span": 4,
-          "title": "Tracking now",
-          "project": "Brightline rebrand",
-          "task": "Logo explorations",
-          "seconds": 4012
-        },
-        {
-          "type": "bar",
-          "span": 8,
-          "title": "Hours this week",
-          "labels": [
-            "Mon",
-            "Tue",
-            "Wed",
-            "Thu",
-            "Fri",
-            "Sat",
-            "Sun"
-          ],
-          "series": [
-            {
-              "name": "Billable",
-              "data": [
-                6.5,
-                7.2,
-                5.8,
-                7.9,
-                6.1,
-                1.2,
-                0
-              ]
-            },
-            {
-              "name": "Internal",
-              "data": [
-                1.2,
-                0.8,
-                1.6,
-                0.5,
-                1.4,
-                0,
-                0
-              ]
-            }
-          ],
-          "stacked": true
-        },
-        {
-          "type": "table",
-          "span": 12,
-          "title": "Time entries",
-          "columns": [
-            {
-              "key": "task",
-              "label": "Task",
-              "type": "strong"
-            },
-            {
-              "key": "project",
-              "label": "Project"
-            },
-            {
-              "key": "person",
-              "label": "Person",
-              "type": "person"
-            },
-            {
-              "key": "date",
-              "label": "Date"
-            },
-            {
-              "key": "hours",
-              "label": "Hours",
-              "type": "number"
-            }
-          ],
-          "rows": [
-            {
-              "task": "Logo explorations",
-              "project": "Brightline Labs",
-              "person": "Maya Okafor",
-              "date": "Today",
-              "hours": 1.1
-            },
-            {
-              "task": "Client call",
-              "project": "Kestrel Foods",
-              "person": "Leo Brandt",
-              "date": "Today",
-              "hours": 0.5
-            },
-            {
-              "task": "Wireframes",
-              "project": "Halden Group",
-              "person": "Priya Raman",
-              "date": "Dec 06",
-              "hours": 3.2
-            },
-            {
-              "task": "Copy review",
-              "project": "Northpeak Media",
-              "person": "Tomás Ruiz",
-              "date": "Dec 06",
-              "hours": 1
-            },
-            {
-              "task": "Moodboard",
-              "project": "Verde Logistics",
-              "person": "Hana Sato",
-              "date": "Dec 05",
-              "hours": 2.4
-            },
-            {
-              "task": "Dev handoff",
-              "project": "Quillstone",
-              "person": "Noah Fischer",
-              "date": "Dec 04",
-              "hours": 1.5
-            },
-            {
-              "task": "Invoice prep",
-              "project": "Atlas Dental",
-              "person": "Amara Diallo",
-              "date": "Dec 04",
-              "hours": 0.7
-            }
-          ],
-          "searchable": true
-        }
       ],
-      "subtitle": "Hours across projects",
-      "actions": [
-        {
-          "label": "Log time",
-          "icon": "clock"
-        },
-        {
-          "label": "Export CSV",
-          "icon": "download"
-        }
-      ]
+      "group": "Workspace"
     },
     {
       "id": "settings",
@@ -1279,5 +1870,13 @@
         }
       ]
     }
-  ]
+  ],
+  "brand": {
+    "name": "TechDSolution",
+    "logo": "../../assets/brand/techdsolution-logo.png",
+    "logoDark": "../../assets/brand/techdsolution-logo-dark.png",
+    "logoMark": "../../assets/brand/techdsolution-mark.png",
+    "logoMarkDark": "../../assets/brand/techdsolution-mark-dark.png",
+    "favicon": "../../assets/brand/techdsolution-icon.png"
+  }
 }

@@ -166,10 +166,10 @@
   },
   {
     "id": "dashboard-v63",
-    "name": "Merlot",
+    "name": "Studio",
     "category": "Agency / project operations",
-    "style": "Burgundy glass, floating dock, rolling counters, timer pill",
-    "bestFor": "Studios and agencies tracking projects, clients, invoices and billable time in one place.",
+    "style": "Warm amber liquid glass, grouped caramel sidebar, hero with progress ring, odometer numbers, timer",
+    "bestFor": "Studios and agencies: projects, clients, invoices, time tracking and team in one workspace.",
     "source": {
       "name": "Dashboard v63",
       "url": "https://codexrui.com/components/dashboard-v63"

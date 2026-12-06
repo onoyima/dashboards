@@ -1,0 +1,9 @@
+.dk-ds-h { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; } .dk-ds-h > b { font-size: 44px; line-height: 1; color: var(--accent); font-weight: 600; letter-spacing: -.03em; }
+.dk-ds-h strong { display: block; font-size: 16px; } .dk-ds-h small { color: var(--muted); font-size: 12px; }
+.dk-ds-days { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; margin-bottom: 12px; }
+.dk-ds-days button { border: 0; background: none; color: var(--text); font: inherit; font-weight: 600; border-radius: 12px; padding: 6px 0; display: flex; flex-direction: column; align-items: center; gap: 2px; cursor: pointer; }
+.dk-ds-days button small { font-size: 10.5px; color: var(--muted); font-weight: 500; } .dk-ds-days button.on { background: var(--accent); color: #fff; } .dk-ds-days button.on small { color: rgba(255,255,255,.85); }
+.dk-ds-items { display: flex; flex-direction: column; gap: 8px; }
+.dk-ds-i { display: flex; align-items: center; gap: 10px; background: var(--tile, var(--chip)); border-radius: 14px; padding: 10px 12px; font-size: 13px; }
+.dk-ds-i time { font-weight: 600; width: 44px; } .dk-ds-i > i { width: 3px; align-self: stretch; border-radius: 3px; } .dk-ds-i small { display: block; color: var(--muted); font-size: 11.5px; }
+.dk-ds-i em { margin-left: auto; font-style: normal; font-size: 11px; font-weight: 600; background: color-mix(in srgb, var(--accent) 18%, transparent); color: var(--accent); padding: 2px 8px; border-radius: 8px; }

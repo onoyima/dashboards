@@ -114,8 +114,8 @@ export function version(meta, content) {
   const oldUser = content.user && content.user.name, oldBrand = content.brand && content.brand.name;
   let json = JSON.stringify(out);
   const swap = (a, b) => { if (a) json = json.split(a).join(b); };
-  swap(oldUser, USER_NAME); swap(oldUser && oldUser.toUpperCase(), USER_NAME.toUpperCase());
-  if (oldUser) swap(oldUser.split(' ')[0] + '’s', USER_NAME.split(' ')[0] + '’s');
+  if (oldUser && oldUser.length > 3) { swap(oldUser, USER_NAME); swap(oldUser.toUpperCase(), USER_NAME.toUpperCase()); }
+  if (oldUser && oldUser.length > 3) swap(oldUser.split(' ')[0] + '’s', USER_NAME.split(' ')[0] + '’s');
   if (oldBrand) { swap(oldBrand.toUpperCase() + ' LTD', 'TECHDSOLUTION LTD'); swap('Sign in to ' + oldBrand, 'Sign in to TechDSolution'); swap('Welcome to ' + oldBrand, 'Welcome to TechDSolution'); }
   out = JSON.parse(json);
   return { meta, content: out };

@@ -13,3 +13,8 @@
 .dk-hero-art .b1 { width: 120px; height: 120px; background: rgba(255, 255, 255, .16); right: 0; top: 0; }
 .dk-hero-art .b2 { width: 70px; height: 70px; background: rgba(255, 255, 255, .22); left: 0; bottom: 0; }
 .dk-hero-art .b3 { width: 76px; height: 76px; background: rgba(255, 255, 255, .92); color: var(--accent); display: grid; place-items: center; right: 30px; top: 28px; border-radius: 24px; transform: rotate(-8deg); box-shadow: 0 12px 30px rgba(0, 0, 0, .18); }
+.dk-hero-in h2 em { font-family: "Iowan Old Style", Georgia, serif; font-style: italic; font-weight: 500; }
+.dk-hero-ring { position: relative; width: 200px; height: 200px; flex: none; margin: 0 26px; }
+.dk-hero-ring-v { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; } .dk-hero-ring-v b { font-size: 34px; font-weight: 600; } .dk-hero-ring-v small { font-size: 18px; } .dk-hero-ring-v span { font-size: 12px; opacity: .85; }
+.dk-hero-av { position: absolute; transform: translate(-50%, -50%); } .dk-hero-av .dk-avatar { border: 2px solid #fff; }
+@media (max-width: 860px) { .dk-hero-ring { display: none; } }

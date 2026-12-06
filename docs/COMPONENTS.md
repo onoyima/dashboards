@@ -6,7 +6,7 @@ All widgets also accept: `title`, `subtitle`, `span` (1–12), `rowSpan`, `actio
 
 | Component | What it is | Used by |
 |---|---|---|
-| [`actions`](../src/components/actions/) | Grid of quick-action buttons. | 4 versions |
+| [`actions`](../src/components/actions/) | Grid of quick-action buttons. | 5 versions |
 | [`agenda`](../src/components/agenda/) | Timeline of the day with coloured blocks and attendees. | 31 versions |
 | [`balance`](../src/components/balance/) |  | 1 versions |
 | [`bankcard`](../src/components/bankcard/) | Payment card visual with balance and action buttons. | 2 versions |
@@ -15,22 +15,24 @@ All widgets also accept: `title`, `subtitle`, `span` (1–12), `rowSpan`, `actio
 | [`cardstack`](../src/components/cardstack/) |  | 1 versions |
 | [`chat`](../src/components/chat/) | Message thread with suggestions and an input (assistant or inbox). | 20 versions |
 | [`checklist`](../src/components/checklist/) | Tickable task list; updates the “x of y done” subtitle. | 19 versions |
+| [`daystrip`](../src/components/daystrip/) |  | 1 versions |
 | [`dialer`](../src/components/dialer/) | Phone keypad with contact header and call button. | 2 versions |
 | [`donut`](../src/components/donut/) | Donut chart with centre total and value/percent legend. | 30 versions |
 | [`funnel`](../src/components/funnel/) | Conversion funnel with step-to-step rates. | 4 versions |
 | [`gallery`](../src/components/gallery/) | Tiles with gradient artwork (releases, videos, files, team). | 6 versions |
-| [`gauge`](../src/components/gauge/) | Semicircle gauge; optional analog ticks and needle. | 8 versions |
-| [`heatmap`](../src/components/heatmap/) | Grid heatmap (habits, activity by hour). | 25 versions |
-| [`hero`](../src/components/hero/) | Gradient banner with headline, text, inline stats and buttons. | 6 versions |
+| [`gauge`](../src/components/gauge/) | Semicircle gauge; optional analog ticks and needle. | 9 versions |
+| [`heatmap`](../src/components/heatmap/) | Grid heatmap (habits, activity by hour). | 26 versions |
+| [`hero`](../src/components/hero/) | Gradient banner with headline, text, inline stats and buttons. | 7 versions |
 | [`iso`](../src/components/iso/) | Isometric CSS scene of labelled blocks (3D office). | 1 versions |
 | [`kanban`](../src/components/kanban/) | Drag-and-drop board with per-column counts and totals. | 20 versions |
 | [`kpi`](../src/components/kpi/) | KPI tile: label, big number, change badge and optional sparkline. | 44 versions |
 | [`kpigrid`](../src/components/kpigrid/) |  | 1 versions |
-| [`line`](../src/components/line/) | Line or area chart with hover crosshair and tooltip. Also registered as type "area". | 27 versions |
+| [`line`](../src/components/line/) | Line or area chart with hover crosshair and tooltip. Also registered as type "area". | 26 versions |
 | [`list`](../src/components/list/) | Rows with avatar or icon, title, subtitle, value, badge and meta. Variants for feeds, inboxes and leaderboards. | 42 versions |
-| [`note`](../src/components/note/) | Short insight or tip with optional button. | 5 versions |
+| [`note`](../src/components/note/) | Short insight or tip with optional button. | 6 versions |
 | [`profile`](../src/components/profile/) | Person card with avatar, about, tags and stats. | 51 versions |
 | [`progress`](../src/components/progress/) | Labelled progress bars (goals, limits, capacity). | 35 versions |
+| [`rings`](../src/components/rings/) |  | 1 versions |
 | [`segbar`](../src/components/segbar/) |  | 1 versions |
 | [`settings`](../src/components/settings/) | Settings form with text, select and toggle fields. | 51 versions |
 | [`stackcols`](../src/components/stackcols/) |  | 1 versions |
