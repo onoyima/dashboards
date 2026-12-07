@@ -5,40 +5,34 @@
   "currency": "USD",
   "notifications": [
     {
-      "title": "New deal assigned to you",
-      "time": "2 min ago",
-      "from": "Priya Raman"
+      "title": "Fernway Pay moved to negotiation",
+      "time": "12 min ago",
+      "from": "Pipeline"
     },
     {
-      "title": "Invoice INV-2043 is overdue",
-      "time": "1 h ago",
-      "from": "Billing"
+      "title": "4 tasks due today",
+      "time": "Today",
+      "from": "Tasks"
     },
     {
-      "title": "Noah Fischer mentioned you",
-      "time": "3 h ago",
-      "from": "Noah Fischer"
+      "title": "Payouts ready to release",
+      "time": "Yesterday",
+      "from": "Revenue"
     }
   ],
-  "brand": {
-    "name": "TechDSolution",
-    "logo": "../../assets/brand/techdsolution-logo.png",
-    "logoDark": "../../assets/brand/techdsolution-logo-dark.png",
-    "logoMark": "../../assets/brand/techdsolution-mark.png",
-    "logoMarkDark": "../../assets/brand/techdsolution-mark-dark.png",
-    "favicon": "../../assets/brand/techdsolution-icon.png"
-  },
   "user": {
     "name": "Clinton Boniface",
-    "role": "Account executive"
+    "role": "Head of Sales"
   },
   "theme": {
     "preset": "glass",
-    "accent": "#3b5bdb",
-    "accent2": "#7950f2"
+    "skin": "sand",
+    "accent": "#22211f",
+    "accent2": "#f8d353",
+    "radius": 28
   },
   "layout": {
-    "nav": "dock"
+    "nav": "sidebar"
   },
   "features": {
     "commandPalette": true,
@@ -53,199 +47,547 @@
     "entrance": true,
     "live": true,
     "sound": true,
-    "undo": true
+    "undo": true,
+    "searchPlaceholder": "Search leads, deals, accounts…",
+    "palettes": [
+      {
+        "name": "Butter",
+        "accent": "#22211f",
+        "accent2": "#f8d353"
+      },
+      {
+        "name": "Honey",
+        "accent": "#22211f",
+        "accent2": "#e9b949"
+      },
+      {
+        "name": "Lemon",
+        "accent": "#22211f",
+        "accent2": "#f3e36b"
+      },
+      {
+        "name": "Sand",
+        "accent": "#22211f",
+        "accent2": "#d9c29a"
+      }
+    ]
   },
   "pages": [
     {
-      "id": "home",
-      "title": "Home",
-      "icon": "home",
+      "id": "dashboard",
+      "title": "Dashboard",
+      "icon": "grid",
       "widgets": [
         {
-          "type": "kpi",
-          "span": 3,
-          "label": "Pipeline",
-          "value": 742000,
-          "format": "compactCurrency",
-          "icon": "briefcase",
-          "delta": 9.2,
-          "trend": [
-            28,
-            36,
-            27,
-            28,
-            27,
-            33,
-            41,
-            41,
-            44,
-            40
-          ]
+          "type": "segbar",
+          "span": 12,
+          "title": "Pipeline mix",
+          "items": [
+            {
+              "label": "New discovery 12%",
+              "value": 12
+            },
+            {
+              "label": "Deals won 47%",
+              "value": 47
+            },
+            {
+              "label": "Active pipeline 21%",
+              "value": 21
+            },
+            {
+              "label": "Expansion 20%",
+              "value": 20
+            }
+          ],
+          "max": 100,
+          "usedLabel": "% of pipeline",
+          "caption": "Closed won (30 days) $691k"
         },
         {
           "type": "kpi",
-          "span": 3,
-          "label": "Won (MTD)",
-          "value": 128400,
-          "format": "currency",
+          "span": 4,
+          "label": "Active leads",
+          "value": 1082,
+          "icon": "users",
+          "delta": 8.4
+        },
+        {
+          "type": "kpi",
+          "span": 4,
+          "label": "Deals won",
+          "value": 93,
           "icon": "trophy",
-          "delta": 14.1,
-          "trend": [
-            29,
-            38,
-            34,
-            25,
-            28,
-            33,
-            40,
-            38,
-            46,
-            47
+          "sub": "last 6 months"
+        },
+        {
+          "type": "kpi",
+          "span": 4,
+          "label": "Pipeline ARR",
+          "value": 769000,
+          "format": "currency",
+          "icon": "chart",
+          "delta": 11.2
+        },
+        {
+          "type": "funnel",
+          "span": 4,
+          "title": "Pipeline stages",
+          "stages": [
+            {
+              "label": "MQL",
+              "value": 1280
+            },
+            {
+              "label": "SQL",
+              "value": 742
+            },
+            {
+              "label": "Demo",
+              "value": 388
+            },
+            {
+              "label": "Proposal",
+              "value": 196
+            },
+            {
+              "label": "Closed won",
+              "value": 92
+            }
+          ],
+          "subtitle": "MQL → won · $769,200 · 33.5%"
+        },
+        {
+          "type": "cards",
+          "span": 8,
+          "cols": 2,
+          "title": "Hot deal proposals",
+          "items": [
+            {
+              "title": "Fernway Pay",
+              "tag": "Negotiation · $31,200",
+              "progress": 72,
+              "meta": "72% win probability",
+              "actions": [
+                "Deal room"
+              ]
+            },
+            {
+              "title": "Granite Bank",
+              "tag": "Proposal · $38,800",
+              "progress": 55,
+              "meta": "55% win probability",
+              "actions": [
+                "Deal room"
+              ]
+            }
           ]
         },
         {
-          "type": "kpi",
-          "span": 3,
-          "label": "Calls today",
-          "value": 26,
-          "icon": "phone",
-          "delta": 8
-        },
-        {
-          "type": "kpi",
-          "span": 3,
-          "label": "Tasks due",
-          "value": 7,
-          "icon": "check",
-          "delta": -12,
-          "invert": true
-        },
-        {
-          "type": "line",
-          "span": 8,
-          "title": "Bookings",
+          "type": "bar",
+          "span": 4,
+          "title": "Deal velocity",
           "labels": [
-            "Jan",
-            "Feb",
-            "Mar",
-            "Apr",
-            "May",
-            "Jun",
-            "Jul",
-            "Aug",
-            "Sep",
-            "Oct",
-            "Nov",
-            "Dec"
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri",
+            "Sat",
+            "Sun"
           ],
           "series": [
             {
-              "name": "Bookings",
+              "name": "Booked",
               "data": [
-                91000,
-                96000,
+                62000,
+                81000,
+                74000,
                 92000,
-                94000,
-                90000,
-                97000,
-                112000,
-                122000,
-                130000,
-                127000,
-                129000,
-                117000
+                118900,
+                64000,
+                57000
               ]
             }
           ],
-          "format": "currency"
+          "format": "currency",
+          "highlight": 4,
+          "subtitle": "$548.9k in 7 days"
         },
         {
-          "type": "dialer",
+          "type": "timer",
           "span": 4,
-          "title": "Live dialer",
-          "contact": {
-            "name": "Tomás Ruiz",
-            "company": "Northpeak Media",
-            "phone": "+1 415 555 0134"
-          }
+          "project": "Sales dialer · 5 of 12",
+          "task": "Next: Pixel Retail · Owen Hale",
+          "seconds": 155,
+          "running": false
         },
         {
-          "type": "list",
-          "span": 6,
-          "title": "Recent calls",
+          "type": "rings",
+          "span": 4,
+          "title": "Win conversion",
           "items": [
             {
-              "title": "Priya Raman",
-              "subtitle": "Discovery · Kestrel Foods",
-              "meta": "4:12",
-              "icon": "phone"
+              "label": "Win rate",
+              "value": 68
             },
             {
-              "title": "Tomás Ruiz",
-              "subtitle": "Follow-up · Verde Logistics",
-              "meta": "9:47",
-              "icon": "phone"
-            },
-            {
-              "title": "Hana Sato",
-              "subtitle": "Renewal · Atlas Dental",
-              "meta": "2:05",
-              "icon": "phone"
-            },
-            {
-              "title": "Noah Fischer",
-              "subtitle": "Missed · Cobalt Energy",
-              "meta": "—",
-              "icon": "x"
+              "label": "Demo → won",
+              "value": 48
             }
           ]
         },
         {
           "type": "checklist",
           "span": 6,
-          "title": "Tasks",
+          "title": "Today's deal tasks",
           "subtitle": "2 of 6 done",
+          "action": "Add deal task",
           "items": [
             {
-              "title": "Send proposal to Northpeak Media",
-              "done": false,
-              "tag": "Sales",
-              "due": "Today"
+              "title": "Send pricing to Fernway Pay",
+              "tag": "Proposal",
+              "due": "10:00",
+              "done": true
             },
             {
-              "title": "Prepare Q1 forecast",
-              "done": true,
-              "tag": "Finance",
-              "due": "Done"
+              "title": "Demo with Pixel Retail",
+              "tag": "Demo",
+              "due": "13:30",
+              "done": true
             },
             {
-              "title": "Follow up with Noah Fischer",
-              "done": false,
-              "tag": "Sales",
-              "due": "Tomorrow"
+              "title": "Legal review · Granite Bank",
+              "tag": "Negotiation",
+              "due": "15:00"
             },
             {
-              "title": "Review onboarding flow",
-              "done": false,
-              "tag": "Product",
-              "due": "Fri"
-            },
-            {
-              "title": "Update pricing page copy",
-              "done": true,
-              "tag": "Marketing",
-              "due": "Done"
-            },
-            {
-              "title": "Book venue for offsite",
-              "done": false,
-              "tag": "Ops",
-              "due": "Next wk"
+              "title": "Follow up Northwind Labs",
+              "tag": "Discovery",
+              "due": "17:00"
             }
           ]
+        },
+        {
+          "type": "weekgrid",
+          "span": 6,
+          "title": "This week",
+          "days": [
+            "Mon 7",
+            "Tue 8",
+            "Wed 9",
+            "Thu 10",
+            "Fri 11",
+            "Sat 12",
+            "Sun 13"
+          ],
+          "start": 9,
+          "end": 17,
+          "kinds": {
+            "Demo": "#e0b52f",
+            "Call": "#22211f"
+          },
+          "events": [
+            [
+              1,
+              10,
+              1,
+              "Pixel Retail demo",
+              "Demo"
+            ],
+            [
+              3,
+              14,
+              1,
+              "Granite Bank call",
+              "Call"
+            ]
+          ]
+        },
+        {
+          "type": "kpigrid",
+          "span": 12,
+          "title": "Revenue intelligence",
+          "tabs": [
+            "Month",
+            "Quarter",
+            "Year"
+          ],
+          "items": [
+            {
+              "label": "Booked revenue",
+              "value": 691000,
+              "format": "currency",
+              "delta": 14.2,
+              "deltaLabel": "vs last 90 days"
+            },
+            {
+              "label": "Average deal",
+              "value": 7430,
+              "format": "currency",
+              "delta": 3.8,
+              "deltaLabel": "vs last 90 days"
+            },
+            {
+              "label": "New pipeline",
+              "value": 412000,
+              "format": "currency",
+              "delta": 9.1,
+              "deltaLabel": "vs last 90 days"
+            },
+            {
+              "label": "New leads",
+              "value": 1082,
+              "format": "number",
+              "delta": 8.4,
+              "deltaLabel": "vs last 90 days"
+            }
+          ]
+        },
+        {
+          "type": "bar",
+          "span": 8,
+          "title": "Revenue & pipeline",
+          "labels": [
+            "Jun",
+            "Jul",
+            "Aug",
+            "Sep",
+            "Oct",
+            "Nov"
+          ],
+          "series": [
+            {
+              "name": "Closed won",
+              "data": [
+                120039,
+                144782,
+                135792,
+                128246,
+                120726,
+                123418
+              ]
+            },
+            {
+              "name": "Pipeline",
+              "data": [
+                185734,
+                205154,
+                199405,
+                184899,
+                184917,
+                190472
+              ]
+            }
+          ],
+          "format": "currency"
+        },
+        {
+          "type": "donut",
+          "span": 4,
+          "title": "Lead attribution",
+          "items": [
+            {
+              "label": "Inbound",
+              "value": 41
+            },
+            {
+              "label": "Outbound",
+              "value": 27
+            },
+            {
+              "label": "Partner",
+              "value": 19
+            },
+            {
+              "label": "Events",
+              "value": 13
+            }
+          ],
+          "format": "percent",
+          "center": {
+            "label": "Sourced",
+            "value": "$2.92M"
+          }
         }
       ],
-      "greeting": "Hey {name}"
+      "greeting": "Welcome in, *{name}*",
+      "subtitle": "Your pipeline at a glance",
+      "actions": [
+        {
+          "label": "New CRM deal"
+        }
+      ]
+    },
+    {
+      "id": "leads",
+      "title": "Leads",
+      "icon": "users",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 4,
+          "label": "New this week",
+          "value": 86,
+          "icon": "users",
+          "delta": 12
+        },
+        {
+          "type": "kpi",
+          "span": 4,
+          "label": "Average lead score",
+          "value": 71,
+          "icon": "target",
+          "sub": "hot 28 · warm 41 · cold 17"
+        },
+        {
+          "type": "kpi",
+          "span": 4,
+          "label": "Speed to lead",
+          "value": 4.2,
+          "icon": "zap",
+          "unit": " min",
+          "delta": -18,
+          "invert": true
+        },
+        {
+          "type": "table",
+          "span": 12,
+          "title": "Lead inbox & scoring",
+          "columns": [
+            {
+              "key": "l",
+              "label": "Lead",
+              "type": "person"
+            },
+            {
+              "key": "src",
+              "label": "Source"
+            },
+            {
+              "key": "sc",
+              "label": "Score",
+              "type": "progress"
+            },
+            {
+              "key": "heat",
+              "label": "Heat",
+              "type": "badge"
+            },
+            {
+              "key": "v",
+              "label": "Est. value",
+              "type": "money"
+            },
+            {
+              "key": "o",
+              "label": "Owner"
+            }
+          ],
+          "rows": [
+            {
+              "l": "Ella Svensson · VP Ops · Northwind Labs",
+              "src": "Inbound",
+              "sc": 92,
+              "heat": "Hot",
+              "v": 48000,
+              "o": "Nadia Brooks"
+            },
+            {
+              "l": "Marco Ruiz · CTO · Brightpath",
+              "src": "Outbound",
+              "sc": 81,
+              "heat": "Hot",
+              "v": 32000,
+              "o": "Owen Hale"
+            },
+            {
+              "l": "Aiko Tanaka · Head of Sales · Cobalt Health",
+              "src": "Partner",
+              "sc": 74,
+              "heat": "Warm",
+              "v": 21000,
+              "o": "Priya Das"
+            },
+            {
+              "l": "Chidi Obi · CFO · Fernway Pay",
+              "src": "Trial",
+              "sc": 66,
+              "heat": "Warm",
+              "v": 18500,
+              "o": "Tomás Vega"
+            },
+            {
+              "l": "Noor Haddad · Founder · Atlas Freight",
+              "src": "Inbound",
+              "sc": 58,
+              "heat": "Warm",
+              "v": 12000,
+              "o": "Kemi Adeyemi"
+            },
+            {
+              "l": "Grace Kim · Director IT · Pixel Retail",
+              "src": "Inbound",
+              "sc": 88,
+              "heat": "Hot",
+              "v": 41000,
+              "o": "Lars Holm"
+            },
+            {
+              "l": "Felix Braun · COO · Lumen Media",
+              "src": "Outbound",
+              "sc": 43,
+              "heat": "Cold",
+              "v": 9000,
+              "o": "Nadia Brooks"
+            },
+            {
+              "l": "Sofia Rossi · Buyer · Volta Energy",
+              "src": "Partner",
+              "sc": 37,
+              "heat": "Cold",
+              "v": 6500,
+              "o": "Owen Hale"
+            }
+          ],
+          "badges": {
+            "Hot": "bad",
+            "Warm": "warn",
+            "Cold": "info",
+            "Healthy": "good",
+            "Expanding": "info",
+            "Renewing soon": "warn",
+            "VIP": "good",
+            "Overdue": "bad",
+            "Today": "warn",
+            "Tomorrow": "info",
+            "Later": "muted",
+            "Champion": "good",
+            "Customer": "good",
+            "Prospect": "info",
+            "Lead": "muted"
+          },
+          "tabs": [
+            "Active",
+            "New",
+            "Working",
+            "Qualified",
+            "Disqualified",
+            "All"
+          ],
+          "searchable": true,
+          "action": "Qualify"
+        }
+      ],
+      "subtitle": "Lead inbox and scoring",
+      "actions": [
+        {
+          "label": "Add lead"
+        },
+        {
+          "label": "Export"
+        }
+      ]
     },
     {
       "id": "pipeline",
@@ -253,98 +595,106 @@
       "icon": "kanban",
       "widgets": [
         {
-          "type": "kpi",
-          "span": 3,
-          "label": "Open pipeline",
-          "value": 412800,
-          "format": "currency",
-          "icon": "briefcase",
-          "delta": 8.4
+          "type": "funnel",
+          "span": 6,
+          "title": "Stage conversion funnel",
+          "stages": [
+            {
+              "label": "MQL",
+              "value": 1280
+            },
+            {
+              "label": "SQL",
+              "value": 742
+            },
+            {
+              "label": "Demo",
+              "value": 388
+            },
+            {
+              "label": "Proposal",
+              "value": 196
+            },
+            {
+              "label": "Closed won",
+              "value": 92
+            }
+          ]
         },
         {
           "type": "kpi",
           "span": 3,
-          "label": "Weighted",
-          "value": 186300,
-          "format": "currency",
-          "icon": "target",
-          "delta": 5.1
+          "label": "Sales cycle velocity",
+          "value": 36.4,
+          "icon": "clock",
+          "unit": " days",
+          "delta": -6.2,
+          "invert": true
         },
         {
-          "type": "kpi",
+          "type": "stats",
           "span": 3,
-          "label": "Avg deal size",
-          "value": 18400,
-          "format": "currency",
-          "icon": "tag",
-          "delta": -2.3
-        },
-        {
-          "type": "kpi",
-          "span": 3,
-          "label": "Win rate",
-          "value": 31.5,
-          "format": "percent",
-          "icon": "trophy",
-          "delta": 3.2
+          "title": "Segments",
+          "items": [
+            {
+              "label": "Enterprise",
+              "value": 9
+            },
+            {
+              "label": "Mid-market",
+              "value": 14
+            },
+            {
+              "label": "SMB",
+              "value": 21
+            }
+          ]
         },
         {
           "type": "kanban",
           "span": 12,
-          "title": "Deal board",
-          "subtitle": "Drag cards between columns",
+          "title": "Deal pipeline",
+          "subtitle": "38 open · $769k · $412k weighted · drag a card to advance it",
+          "tabs": [
+            "All owners",
+            "Nadia",
+            "Owen",
+            "Priya"
+          ],
+          "format": "currency",
           "columns": [
             {
-              "title": "Lead",
+              "title": "Discovery",
               "cards": [
                 {
-                  "title": "Website revamp",
-                  "subtitle": "Halden Group",
-                  "value": 12000,
-                  "owner": "Tomás Ruiz",
-                  "due": "Dec 9",
+                  "title": "Northwind Labs",
+                  "subtitle": "Platform · 20% · closes Dec 8",
+                  "value": 18400,
+                  "owner": "Nadia Brooks",
+                  "due": "Deal room",
                   "tags": [
-                    "Hot"
+                    "Next: demo"
                   ]
                 },
                 {
-                  "title": "Fleet tracking",
-                  "subtitle": "Northpeak Media",
-                  "value": 8400,
-                  "owner": "Hana Sato",
-                  "due": "Dec 12",
+                  "title": "Brightpath",
+                  "subtitle": "Seats · 20% · closes Dec 9",
+                  "value": 42000,
+                  "owner": "Owen Hale",
+                  "due": "Deal room",
                   "tags": [
-                    "Renewal"
+                    "Next: demo"
                   ]
                 },
                 {
-                  "title": "POS hardware",
-                  "subtitle": "Verde Logistics",
-                  "value": 26500,
-                  "owner": "Noah Fischer",
-                  "due": "Dec 15"
-                }
-              ]
-            },
-            {
-              "title": "Qualified",
-              "cards": [
-                {
-                  "title": "Annual audit",
-                  "subtitle": "Quillstone",
-                  "value": 4200,
-                  "owner": "Amara Diallo",
-                  "due": "Dec 19",
+                  "title": "Cobalt Health",
+                  "subtitle": "Analytics add-on · 20% · closes Dec 10",
+                  "value": 9600,
+                  "owner": "Priya Das",
+                  "due": "Deal room",
                   "tags": [
-                    "Hot"
+                    "Next: demo"
                   ]
-                },
-                {
-                  "title": "Clinic software",
-                  "subtitle": "Atlas Dental",
-                  "value": 61000,
-                  "owner": "Ivan Petrov",
-                  "due": "Jan 4"
                 }
               ]
             },
@@ -352,31 +702,34 @@
               "title": "Proposal",
               "cards": [
                 {
-                  "title": "Brand refresh",
-                  "subtitle": "Bluefin Studio",
-                  "value": 17800,
-                  "owner": "Sofia Marin",
-                  "due": "Jan 9",
+                  "title": "Fernway Pay",
+                  "subtitle": "Seats · 40% · closes Dec 11",
+                  "value": 31200,
+                  "owner": "Owen Hale",
+                  "due": "Deal room",
                   "tags": [
-                    "Renewal"
+                    "Next: pricing"
                   ]
                 },
                 {
-                  "title": "Cloud backup",
-                  "subtitle": "Cobalt Energy",
-                  "value": 9300,
-                  "owner": "Ethan Clarke",
-                  "due": "Dec 9",
+                  "title": "Atlas Freight",
+                  "subtitle": "Analytics add-on · 40% · closes Dec 12",
+                  "value": 64800,
+                  "owner": "Priya Das",
+                  "due": "Deal room",
                   "tags": [
-                    "Hot"
+                    "Next: pricing"
                   ]
                 },
                 {
-                  "title": "Loyalty app",
-                  "subtitle": "Marigold Retail",
-                  "value": 33000,
-                  "owner": "Zara Haddad",
-                  "due": "Dec 12"
+                  "title": "Pixel Retail",
+                  "subtitle": "Enterprise · 40% · closes Dec 13",
+                  "value": 12500,
+                  "owner": "Tomás Vega",
+                  "due": "Deal room",
+                  "tags": [
+                    "Next: pricing"
+                  ]
                 }
               ]
             },
@@ -384,547 +737,316 @@
               "title": "Negotiation",
               "cards": [
                 {
-                  "title": "Solar install",
-                  "subtitle": "Pinewood Health",
-                  "value": 74000,
-                  "owner": "Kenji Mori",
-                  "due": "Dec 15"
+                  "title": "Lumen Media",
+                  "subtitle": "Analytics add-on · 65% · closes Dec 14",
+                  "value": 27300,
+                  "owner": "Priya Das",
+                  "due": "Deal room",
+                  "tags": [
+                    "Next: legal"
+                  ]
                 },
                 {
-                  "title": "Warehouse WMS",
-                  "subtitle": "Sable Motors",
-                  "value": 21000,
-                  "owner": "Lucia Romano",
-                  "due": "Dec 19",
+                  "title": "Volta Energy",
+                  "subtitle": "Enterprise · 65% · closes Dec 15",
+                  "value": 15900,
+                  "owner": "Tomás Vega",
+                  "due": "Deal room",
                   "tags": [
-                    "Hot"
+                    "Next: legal"
                   ]
                 }
               ]
             },
             {
-              "title": "Won",
+              "title": "Closed won",
               "cards": [
                 {
-                  "title": "Payroll setup",
-                  "subtitle": "Brightline Labs",
-                  "value": 6600,
-                  "owner": "Omar Haidari",
-                  "due": "Jan 4"
+                  "title": "Kite Logistics",
+                  "subtitle": "Enterprise · 100% · closes Dec 17",
+                  "value": 22100,
+                  "owner": "Tomás Vega",
+                  "due": "Deal room",
+                  "tags": [
+                    "Signed"
+                  ]
                 },
                 {
-                  "title": "Training program",
-                  "subtitle": "Kestrel Foods",
-                  "value": 14500,
-                  "owner": "Grace Lin",
-                  "due": "Jan 9"
+                  "title": "Northwind Labs",
+                  "subtitle": "Platform · 100% · closes Dec 8",
+                  "value": 18400,
+                  "owner": "Kemi Adeyemi",
+                  "due": "Deal room",
+                  "tags": [
+                    "Signed"
+                  ]
                 }
-              ]
+              ],
+              "onDrop": "🎉 {title} closed won!"
             }
           ]
         }
       ],
-      "subtitle": "Move deals through stages",
+      "subtitle": "Deal pipeline and stages",
       "actions": [
         {
           "label": "New deal"
-        }
-      ],
-      "badge": "42"
-    },
-    {
-      "id": "deal-room",
-      "title": "Deal room",
-      "icon": "briefcase",
-      "widgets": [
-        {
-          "type": "hero",
-          "span": 8,
-          "eyebrow": "Verde Logistics · Enterprise seats",
-          "title": "$132,000 · Negotiation",
-          "text": "Security review passed. Legal is reviewing the MSA; procurement needs final pricing by Friday.",
-          "stats": [
-            {
-              "label": "Probability",
-              "value": 70,
-              "format": "percent"
-            },
-            {
-              "label": "Stakeholders",
-              "value": 6
-            },
-            {
-              "label": "Days open",
-              "value": 41
-            }
-          ],
-          "cta": {
-            "label": "Send pricing"
-          },
-          "secondary": {
-            "label": "Log call"
-          },
-          "icon": "briefcase"
-        },
-        {
-          "type": "list",
-          "span": 4,
-          "title": "Stakeholders",
-          "items": [
-            {
-              "title": "Sofia Marin",
-              "subtitle": "Champion",
-              "badge": "Active"
-            },
-            {
-              "title": "Ethan Clarke",
-              "subtitle": "Economic buyer",
-              "badge": "Pending"
-            },
-            {
-              "title": "Zara Haddad",
-              "subtitle": "Legal",
-              "badge": "Review"
-            },
-            {
-              "title": "Kenji Mori",
-              "subtitle": "IT security",
-              "badge": "Approved"
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "span": 6,
-          "title": "Timeline",
-          "items": [
-            {
-              "title": "Maya Okafor closed a deal",
-              "subtitle": "Brightline Labs · $48,200",
-              "meta": "5m",
-              "icon": "trophy"
-            },
-            {
-              "title": "Priya Raman commented on Q4 plan",
-              "subtitle": "“Let’s align on targets Friday”",
-              "meta": "22m",
-              "icon": "message"
-            },
-            {
-              "title": "New lead from website",
-              "subtitle": "Atlas Dental requested a demo",
-              "meta": "1h",
-              "icon": "zap"
-            },
-            {
-              "title": "Noah Fischer uploaded 3 files",
-              "subtitle": "Brand guidelines v2",
-              "meta": "3h",
-              "icon": "file"
-            },
-            {
-              "title": "Invoice INV-2043 is overdue",
-              "subtitle": "Reminder sent to Atlas Dental",
-              "meta": "5h",
-              "icon": "bell"
-            }
-          ],
-          "variant": "feed"
-        },
-        {
-          "type": "chat",
-          "span": 6,
-          "title": "Deal notes",
-          "messages": [
-            {
-              "text": "Procurement wants a 3-year option."
-            },
-            {
-              "text": "I can offer 8% for a 3-year term.",
-              "me": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "calls",
-      "title": "Call desk",
-      "icon": "phone",
-      "widgets": [
-        {
-          "type": "dialer",
-          "span": 4,
-          "title": "Dialer",
-          "contact": {
-            "name": "Amara Diallo",
-            "company": "Atlas Dental",
-            "phone": "+1 212 555 0199"
-          }
-        },
-        {
-          "type": "list",
-          "span": 8,
-          "title": "Call queue",
-          "items": [
-            {
-              "title": "Priya Raman",
-              "subtitle": "Discovery · Kestrel Foods",
-              "meta": "4:12",
-              "icon": "phone"
-            },
-            {
-              "title": "Tomás Ruiz",
-              "subtitle": "Follow-up · Verde Logistics",
-              "meta": "9:47",
-              "icon": "phone"
-            },
-            {
-              "title": "Hana Sato",
-              "subtitle": "Renewal · Atlas Dental",
-              "meta": "2:05",
-              "icon": "phone"
-            },
-            {
-              "title": "Noah Fischer",
-              "subtitle": "Missed · Cobalt Energy",
-              "meta": "—",
-              "icon": "x"
-            },
-            {
-              "title": "Priya Raman",
-              "subtitle": "Discovery · Kestrel Foods",
-              "meta": "4:12",
-              "icon": "phone"
-            },
-            {
-              "title": "Tomás Ruiz",
-              "subtitle": "Follow-up · Verde Logistics",
-              "meta": "9:47",
-              "icon": "phone"
-            }
-          ]
         }
       ]
     },
     {
       "id": "contacts",
       "title": "Contacts",
-      "icon": "users",
+      "icon": "user",
       "widgets": [
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Champions",
+          "value": 18,
+          "icon": "star"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Customers",
+          "value": 64,
+          "icon": "users"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Going cold",
+          "value": 7,
+          "icon": "clock",
+          "sub": "no touch in 21+ days"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Touched this week",
+          "value": 112,
+          "icon": "phone"
+        },
         {
           "type": "table",
           "span": 12,
-          "title": "All contacts",
+          "title": "Contacts & relationships",
           "columns": [
             {
-              "key": "name",
+              "key": "n",
               "label": "Name",
               "type": "person"
             },
             {
-              "key": "company",
-              "label": "Company"
+              "key": "t",
+              "label": "Title · company"
             },
             {
-              "key": "email",
-              "label": "Email"
-            },
-            {
-              "key": "status",
-              "label": "Status",
+              "key": "st",
+              "label": "Stage",
               "type": "badge"
             },
             {
-              "key": "last",
+              "key": "lt",
               "label": "Last touch"
             },
             {
-              "key": "value",
-              "label": "Lifetime value",
-              "type": "money"
+              "key": "o",
+              "label": "Owner"
             }
           ],
           "rows": [
             {
-              "name": "Maya Okafor",
-              "company": "Brightline Labs",
-              "email": "maya.okafor@example.com",
-              "status": "Active",
-              "value": 24000,
-              "last": "2h ago"
+              "n": "Ella Svensson",
+              "t": "VP Ops · Northwind Labs",
+              "st": "Champion",
+              "lt": "2d ago",
+              "o": "Nadia Brooks"
             },
             {
-              "name": "Leo Brandt",
-              "company": "Kestrel Foods",
-              "email": "leo.brandt@example.com",
-              "status": "Lead",
-              "value": 8000,
-              "last": "Yesterday"
+              "n": "Marco Ruiz",
+              "t": "CTO · Brightpath",
+              "st": "Customer",
+              "lt": "28d ago",
+              "o": "Owen Hale"
             },
             {
-              "name": "Priya Raman",
-              "company": "Halden Group",
-              "email": "priya.raman@example.com",
-              "status": "Active",
-              "value": 52000,
-              "last": "3d ago"
+              "n": "Aiko Tanaka",
+              "t": "Head of Sales · Cobalt Health",
+              "st": "Prospect",
+              "lt": "5d ago",
+              "o": "Priya Das"
             },
             {
-              "name": "Tomás Ruiz",
-              "company": "Northpeak Media",
-              "email": "tom.s.ruiz@example.com",
-              "status": "Away",
-              "value": 3100,
-              "last": "Today"
+              "n": "Chidi Obi",
+              "t": "CFO · Fernway Pay",
+              "st": "Customer",
+              "lt": "1d ago",
+              "o": "Tomás Vega"
             },
             {
-              "name": "Hana Sato",
-              "company": "Verde Logistics",
-              "email": "hana.sato@example.com",
-              "status": "Lead",
-              "value": 12800,
-              "last": "1w ago"
+              "n": "Noor Haddad",
+              "t": "Founder · Atlas Freight",
+              "st": "Lead",
+              "lt": "34d ago",
+              "o": "Kemi Adeyemi"
             },
             {
-              "name": "Noah Fischer",
-              "company": "Quillstone",
-              "email": "noah.fischer@example.com",
-              "status": "Active",
-              "value": 41000,
-              "last": "Today"
+              "n": "Grace Kim",
+              "t": "Director IT · Pixel Retail",
+              "st": "Champion",
+              "lt": "3h ago",
+              "o": "Lars Holm"
             },
             {
-              "name": "Amara Diallo",
-              "company": "Atlas Dental",
-              "email": "amara.diallo@example.com",
-              "status": "Churned",
-              "value": 0,
-              "last": "2mo ago"
-            },
-            {
-              "name": "Ivan Petrov",
-              "company": "Bluefin Studio",
-              "email": "ivan.petrov@example.com",
-              "status": "Active",
-              "value": 18500,
-              "last": "4d ago"
-            },
-            {
-              "name": "Sofia Marin",
-              "company": "Cobalt Energy",
-              "email": "sofia.marin@example.com",
-              "status": "Active",
-              "value": 24000,
-              "last": "2h ago"
-            },
-            {
-              "name": "Ethan Clarke",
-              "company": "Marigold Retail",
-              "email": "ethan.clarke@example.com",
-              "status": "Lead",
-              "value": 8000,
-              "last": "Yesterday"
+              "n": "Felix Braun",
+              "t": "COO · Lumen Media",
+              "st": "Prospect",
+              "lt": "22d ago",
+              "o": "Nadia Brooks"
             }
+          ],
+          "badges": {
+            "Hot": "bad",
+            "Warm": "warn",
+            "Cold": "info",
+            "Healthy": "good",
+            "Expanding": "info",
+            "Renewing soon": "warn",
+            "VIP": "good",
+            "Overdue": "bad",
+            "Today": "warn",
+            "Tomorrow": "info",
+            "Later": "muted",
+            "Champion": "good",
+            "Customer": "good",
+            "Prospect": "info",
+            "Lead": "muted"
+          },
+          "tabs": [
+            "All",
+            "Champions",
+            "Customers",
+            "Prospects",
+            "Leads"
           ],
           "searchable": true
         }
       ],
-      "subtitle": "10 people · 8 companies",
+      "subtitle": "Sorted by longest since touch",
       "actions": [
         {
           "label": "Add contact"
-        },
-        {
-          "label": "Import CSV",
-          "icon": "download"
         }
       ]
     },
     {
-      "id": "tasks",
-      "title": "Tasks",
-      "icon": "check",
+      "id": "accounts",
+      "title": "Accounts",
+      "icon": "building",
       "widgets": [
         {
-          "type": "checklist",
-          "span": 7,
-          "title": "My tasks",
-          "subtitle": "2 of 6 done",
-          "items": [
-            {
-              "title": "Send proposal to Northpeak Media",
-              "done": false,
-              "tag": "Sales",
-              "due": "Today"
-            },
-            {
-              "title": "Prepare Q1 forecast",
-              "done": true,
-              "tag": "Finance",
-              "due": "Done"
-            },
-            {
-              "title": "Follow up with Noah Fischer",
-              "done": false,
-              "tag": "Sales",
-              "due": "Tomorrow"
-            },
-            {
-              "title": "Review onboarding flow",
-              "done": false,
-              "tag": "Product",
-              "due": "Fri"
-            },
-            {
-              "title": "Update pricing page copy",
-              "done": true,
-              "tag": "Marketing",
-              "due": "Done"
-            },
-            {
-              "title": "Book venue for offsite",
-              "done": false,
-              "tag": "Ops",
-              "due": "Next wk"
-            }
-          ]
+          "type": "kpi",
+          "span": 4,
+          "label": "Active logos",
+          "value": 212,
+          "icon": "building"
         },
         {
-          "type": "agenda",
-          "span": 5,
-          "title": "Today",
-          "items": [
-            {
-              "time": "09:00",
-              "title": "Stand-up",
-              "subtitle": "Daily sync · 15 min"
-            },
-            {
-              "time": "10:30",
-              "title": "Discovery call",
-              "subtitle": "Halden Group",
-              "people": [
-                "Priya Raman",
-                "Hana Sato"
-              ]
-            },
-            {
-              "time": "13:00",
-              "title": "Lunch & learn",
-              "subtitle": "Pricing strategy"
-            },
-            {
-              "time": "15:00",
-              "title": "Contract review",
-              "subtitle": "Verde Logistics",
-              "people": [
-                "Hana Sato",
-                "Amara Diallo"
-              ]
-            },
-            {
-              "time": "17:30",
-              "title": "Wrap-up notes",
-              "subtitle": "Personal"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "calendar",
-      "title": "Calendar",
-      "icon": "calendar",
-      "widgets": [
+          "type": "kpi",
+          "span": 4,
+          "label": "Average health",
+          "value": 92.6,
+          "format": "percent",
+          "icon": "heart"
+        },
         {
-          "type": "calendar",
-          "span": 5,
-          "title": "December",
-          "today": "2026-12-07",
-          "events": [
-            {
-              "date": "2026-12-03",
-              "title": "Team sync",
-              "time": "10:00"
-            },
-            {
-              "date": "2026-12-07",
-              "title": "Client demo",
-              "time": "14:30"
-            },
-            {
-              "date": "2026-12-09",
-              "title": "Design review",
-              "time": "11:00"
-            },
-            {
-              "date": "2026-12-12",
-              "title": "Quarterly review",
-              "time": "09:00"
-            },
-            {
-              "date": "2026-12-15",
-              "title": "Launch day",
-              "time": "All day"
-            },
-            {
-              "date": "2026-12-18",
-              "title": "Board meeting",
-              "time": "16:00"
-            },
-            {
-              "date": "2026-12-22",
-              "title": "Holiday party",
-              "time": "18:00"
-            },
-            {
-              "date": "2026-12-28",
-              "title": "Year-end close",
-              "time": "12:00"
-            }
+          "type": "kpi",
+          "span": 4,
+          "label": "Total contract value",
+          "value": 2140000,
+          "format": "currency",
+          "icon": "wallet"
+        },
+        {
+          "type": "cards",
+          "span": 12,
+          "cols": 3,
+          "filters": [
+            "Strategic",
+            "Enterprise",
+            "Growth",
+            "Starter"
           ],
-          "upcoming": 4
-        },
-        {
-          "type": "agenda",
-          "span": 7,
-          "title": "Today",
           "items": [
             {
-              "time": "09:00",
-              "title": "Stand-up",
-              "subtitle": "Daily sync · 15 min"
-            },
-            {
-              "time": "10:30",
-              "title": "Discovery call",
-              "subtitle": "Kestrel Foods",
-              "people": [
-                "Leo Brandt",
-                "Tomás Ruiz"
+              "title": "Northwind Labs",
+              "tag": "Enterprise · 400 seats · Logistics",
+              "status": "Healthy",
+              "progress": 96,
+              "meta": "ARR $184k · CSM Priya Das · renews in 44 days",
+              "actions": [
+                "Book QBR"
               ]
             },
             {
-              "time": "13:00",
-              "title": "Lunch & learn",
-              "subtitle": "Pricing strategy"
-            },
-            {
-              "time": "15:00",
-              "title": "Contract review",
-              "subtitle": "Northpeak Media",
-              "people": [
-                "Tomás Ruiz",
-                "Noah Fischer"
+              "title": "Brightpath",
+              "tag": "Growth · 80 seats · SaaS",
+              "status": "Expanding",
+              "progress": 88,
+              "meta": "ARR $42k · CSM Tomás Vega · renews in 120 days",
+              "actions": [
+                "Book QBR"
               ]
             },
             {
-              "time": "17:30",
-              "title": "Wrap-up notes",
-              "subtitle": "Personal"
+              "title": "Cobalt Health",
+              "tag": "Enterprise · 260 seats · Health",
+              "status": "Renewing soon",
+              "progress": 91,
+              "meta": "ARR $126k · CSM Kemi Adeyemi · renews in 18 days",
+              "actions": [
+                "Book QBR"
+              ]
+            },
+            {
+              "title": "Fernway Pay",
+              "tag": "Strategic · 900 seats · Fintech",
+              "status": "Healthy",
+              "progress": 99,
+              "meta": "ARR $410k · CSM Lars Holm · renews in 210 days",
+              "actions": [
+                "Book QBR"
+              ]
+            },
+            {
+              "title": "Atlas Freight",
+              "tag": "Starter · 20 seats · Retail",
+              "status": "Expanding",
+              "progress": 72,
+              "meta": "ARR $9k · CSM Nadia Brooks · renews in 60 days",
+              "actions": [
+                "Book QBR"
+              ]
+            },
+            {
+              "title": "Pixel Retail",
+              "tag": "Growth · 120 seats · Media",
+              "status": "Renewing soon",
+              "progress": 84,
+              "meta": "ARR $58k · CSM Owen Hale · renews in 90 days",
+              "actions": [
+                "Book QBR"
+              ]
             }
           ]
+        }
+      ],
+      "subtitle": "Enterprise accounts and subscriptions",
+      "actions": [
+        {
+          "label": "Onboard account"
         }
       ]
     },
@@ -936,411 +1058,267 @@
         {
           "type": "list",
           "span": 5,
-          "title": "Messages",
+          "title": "Deal inbox",
           "items": [
             {
-              "title": "Noah Fischer",
-              "subtitle": "Can we move our call to Thursday?",
-              "meta": "9:41",
+              "title": "Northwind Labs",
+              "subtitle": "Pricing question",
+              "meta": "2m",
               "unread": true
             },
             {
-              "title": "Amara Diallo",
-              "subtitle": "Signed contract attached",
-              "meta": "9:12",
+              "title": "Brightpath",
+              "subtitle": "Can we add 20 seats?",
+              "meta": "18m",
               "unread": true
             },
             {
-              "title": "Ivan Petrov",
-              "subtitle": "Quick question about the invoice",
+              "title": "Cobalt Health",
+              "subtitle": "Legal redlines attached",
+              "meta": "1h",
+              "unread": true
+            },
+            {
+              "title": "Fernway Pay",
+              "subtitle": "Demo recording",
+              "meta": "3h",
+              "unread": true
+            },
+            {
+              "title": "Atlas Freight",
+              "subtitle": "Renewal terms",
               "meta": "Yesterday",
               "unread": false
             },
             {
-              "title": "Sofia Marin",
-              "subtitle": "Thanks for the walkthrough today!",
-              "meta": "Yesterday",
-              "unread": false
-            },
-            {
-              "title": "Ethan Clarke",
-              "subtitle": "Updated the forecast sheet",
+              "title": "Pixel Retail",
+              "subtitle": "Security review done",
               "meta": "Mon",
               "unread": false
             },
             {
-              "title": "Zara Haddad",
-              "subtitle": "Are the new mockups ready?",
+              "title": "Lumen Media",
+              "subtitle": "Intro call?",
+              "meta": "Mon",
+              "unread": false
+            },
+            {
+              "title": "Volta Energy",
+              "subtitle": "Invoice copy",
               "meta": "Sun",
-              "unread": false
-            },
-            {
-              "title": "Kenji Mori",
-              "subtitle": "Can we move our call to Thursday?",
-              "meta": "9:41",
-              "unread": false
-            },
-            {
-              "title": "Lucia Romano",
-              "subtitle": "Signed contract attached",
-              "meta": "9:12",
               "unread": false
             }
           ],
-          "variant": "inbox"
+          "variant": "inbox",
+          "tabs": [
+            "Inbox",
+            "Unread",
+            "Starred",
+            "Deals",
+            "Support"
+          ]
         },
         {
           "type": "chat",
           "span": 7,
-          "title": "Noah Fischer",
-          "subtitle": "Online",
+          "title": "Northwind Labs · Pricing question",
+          "subtitle": "Linked deal: Platform · $18,400 · Proposal",
           "messages": [
             {
-              "text": "Hi! Can we move our call to Thursday?"
+              "text": "Hi! Is the analytics add-on included in the Growth plan?"
             },
             {
-              "text": "Sure, does 2pm work for you?",
+              "text": "It’s $8 per seat on Growth and included on Enterprise.",
               "me": true
-            },
-            {
-              "text": "Perfect. I’ll send the agenda."
             }
           ],
           "suggestions": [
-            "Sounds good",
-            "Send agenda",
-            "Reschedule"
-          ]
+            "Thanks!",
+            "Book a call",
+            "Send pricing"
+          ],
+          "placeholder": "Reply…",
+          "autoReply": "Great, let’s book a call."
         }
       ],
-      "badge": "2"
-    },
-    {
-      "id": "invoices",
-      "title": "Invoices",
-      "icon": "invoice",
-      "widgets": [
-        {
-          "type": "kpi",
-          "span": 4,
-          "label": "Outstanding",
-          "value": 30425,
-          "format": "currency",
-          "icon": "clock"
-        },
-        {
-          "type": "kpi",
-          "span": 4,
-          "label": "Paid this month",
-          "value": 42890,
-          "format": "currency",
-          "icon": "check",
-          "delta": 12
-        },
-        {
-          "type": "kpi",
-          "span": 4,
-          "label": "Overdue",
-          "value": 12750,
-          "format": "currency",
-          "icon": "bell",
-          "delta": 4,
-          "invert": true
-        },
-        {
-          "type": "table",
-          "span": 12,
-          "title": "Recent invoices",
-          "columns": [
-            {
-              "key": "id",
-              "label": "Invoice",
-              "type": "mono"
-            },
-            {
-              "key": "client",
-              "label": "Client"
-            },
-            {
-              "key": "issued",
-              "label": "Issued"
-            },
-            {
-              "key": "due",
-              "label": "Due"
-            },
-            {
-              "key": "status",
-              "label": "Status",
-              "type": "badge"
-            },
-            {
-              "key": "amount",
-              "label": "Amount",
-              "type": "money"
-            }
-          ],
-          "rows": [
-            {
-              "id": "INV-2041",
-              "client": "Kestrel Foods",
-              "issued": "Nov 02",
-              "due": "Dec 02",
-              "amount": 4200,
-              "status": "Paid"
-            },
-            {
-              "id": "INV-2042",
-              "client": "Halden Group",
-              "issued": "Nov 09",
-              "due": "Dec 09",
-              "amount": 1890,
-              "status": "Paid"
-            },
-            {
-              "id": "INV-2043",
-              "client": "Northpeak Media",
-              "issued": "Nov 15",
-              "due": "Dec 15",
-              "amount": 12750,
-              "status": "Overdue"
-            },
-            {
-              "id": "INV-2044",
-              "client": "Verde Logistics",
-              "issued": "Nov 21",
-              "due": "Dec 21",
-              "amount": 640,
-              "status": "Pending"
-            },
-            {
-              "id": "INV-2045",
-              "client": "Quillstone",
-              "issued": "Nov 28",
-              "due": "Dec 28",
-              "amount": 8300,
-              "status": "Paid"
-            },
-            {
-              "id": "INV-2046",
-              "client": "Atlas Dental",
-              "issued": "Dec 01",
-              "due": "Dec 31",
-              "amount": 2275,
-              "status": "Draft"
-            },
-            {
-              "id": "INV-2047",
-              "client": "Bluefin Studio",
-              "issued": "Dec 04",
-              "due": "Jan 03",
-              "amount": 15400,
-              "status": "Pending"
-            }
-          ],
-          "searchable": true
-        }
-      ],
-      "subtitle": "Billing and payments",
+      "subtitle": "Deal inbox",
+      "badge": "4",
       "actions": [
         {
-          "label": "New invoice"
-        },
-        {
-          "label": "Export CSV",
-          "icon": "download",
-          "toast": "invoices.csv exported"
+          "label": "Compose"
         }
       ]
     },
     {
-      "id": "reports",
-      "title": "Reports",
-      "icon": "chart",
+      "id": "calendar",
+      "title": "Calendar",
+      "icon": "calendar",
       "widgets": [
         {
-          "type": "bar",
+          "type": "weekgrid",
           "span": 8,
-          "title": "Revenue by quarter",
-          "labels": [
-            "Q1",
-            "Q2",
-            "Q3",
-            "Q4"
+          "days": [
+            "Mon 7",
+            "Tue 8",
+            "Wed 9",
+            "Thu 10",
+            "Fri 11",
+            "Sat 12"
           ],
-          "series": [
-            {
-              "name": "2025",
-              "data": [
-                182000,
-                204000,
-                221000,
-                248000
-              ]
-            },
-            {
-              "name": "2026",
-              "data": [
-                210000,
-                236000,
-                262000,
-                301000
-              ]
-            }
-          ],
-          "format": "currency"
-        },
-        {
-          "type": "donut",
-          "span": 4,
-          "title": "Revenue by region",
-          "items": [
-            {
-              "label": "North America",
-              "value": 48
-            },
-            {
-              "label": "Europe",
-              "value": 31
-            },
-            {
-              "label": "Asia Pacific",
-              "value": 15
-            },
-            {
-              "label": "Other",
-              "value": 6
-            }
-          ],
-          "format": "percent",
-          "center": {
-            "label": "Share",
-            "value": 100
-          }
-        },
-        {
-          "type": "heatmap",
-          "span": 12,
-          "title": "Activity by hour",
-          "rows": [
-            "Mon",
-            "Tue",
-            "Wed",
-            "Thu",
-            "Fri",
-            "Sat",
-            "Sun"
-          ],
-          "cols": [
-            "8",
-            "9",
-            "10",
-            "11",
-            "12",
-            "13",
-            "14",
-            "15",
-            "16",
-            "17",
-            "18"
-          ],
-          "values": [
+          "start": 8,
+          "end": 18,
+          "kinds": {
+            "Demo": "#e0b52f",
+            "Closing": "#22211f",
+            "Internal": "#b6a78d"
+          },
+          "events": [
             [
-              15,
-              21,
-              26,
-              27,
-              30,
-              22,
-              22,
-              15,
-              7,
-              11,
-              11
-            ],
-            [
-              20,
-              20,
-              30,
-              25,
-              28,
-              24,
-              17,
-              14,
-              11,
-              5,
-              8
-            ],
-            [
-              14,
-              20,
-              23,
-              32,
-              31,
-              22,
-              19,
-              13,
-              6,
-              5,
-              5
-            ],
-            [
-              18,
-              24,
-              24,
-              25,
-              31,
-              21,
-              22,
-              15,
-              13,
-              8,
-              7
-            ],
-            [
-              19,
-              24,
-              27,
-              29,
-              27,
-              21,
-              20,
-              17,
-              14,
-              5,
-              8
-            ],
-            [
-              7,
-              8,
-              14,
-              12,
-              14,
+              0,
               9,
+              1,
+              "Pipeline review",
+              "Internal"
+            ],
+            [
+              0,
               11,
+              1,
+              "Pixel Retail demo",
+              "Demo"
+            ],
+            [
+              1,
               10,
-              8,
+              2,
+              "Granite Bank closing",
+              "Closing"
+            ],
+            [
+              1,
+              15,
+              1,
+              "Cobalt Health demo",
+              "Demo"
+            ],
+            [
+              2,
+              13,
+              1,
+              "Northwind Labs demo",
+              "Demo"
+            ],
+            [
+              3,
               9,
-              6
+              1,
+              "Forecast call",
+              "Internal"
+            ],
+            [
+              3,
+              14,
+              2,
+              "Fernway Pay closing",
+              "Closing"
             ],
             [
               4,
+              11,
+              1,
+              "Lumen Media demo",
+              "Demo"
+            ],
+            [
+              5,
               10,
-              8,
-              14,
-              14,
-              7,
-              8,
-              9,
-              8,
-              8,
-              4
+              1,
+              "Team brunch",
+              "Internal"
             ]
-          ],
-          "legend": [
-            "Fewer",
-            "More"
           ]
+        },
+        {
+          "type": "list",
+          "span": 4,
+          "title": "Up next",
+          "items": [
+            {
+              "title": "Pixel Retail demo",
+              "subtitle": "Proposal · $12,500",
+              "icon": "video"
+            },
+            {
+              "title": "Granite Bank closing",
+              "subtitle": "Negotiation · $38,800",
+              "icon": "video"
+            },
+            {
+              "title": "Cobalt Health demo",
+              "subtitle": "Discovery · $9,600",
+              "icon": "video"
+            }
+          ]
+        }
+      ],
+      "subtitle": "Client demos and closing schedule",
+      "actions": [
+        {
+          "label": "Book demo"
+        }
+      ]
+    },
+    {
+      "id": "tasks",
+      "title": "Tasks",
+      "icon": "check",
+      "widgets": [
+        {
+          "type": "checklist",
+          "span": 12,
+          "title": "Tasks & follow-ups",
+          "tabs": [
+            "Open",
+            "Today",
+            "Overdue",
+            "Upcoming",
+            "Done",
+            "All"
+          ],
+          "items": [
+            {
+              "title": "Send MSA to Granite Bank",
+              "tag": "Overdue",
+              "due": "Yesterday"
+            },
+            {
+              "title": "Pricing call · Fernway Pay",
+              "tag": "Today",
+              "due": "14:00"
+            },
+            {
+              "title": "Prep demo deck · Pixel Retail",
+              "tag": "Today",
+              "due": "16:00"
+            },
+            {
+              "title": "QBR notes · Northwind Labs",
+              "tag": "Tomorrow",
+              "due": "10:00"
+            },
+            {
+              "title": "Intro email · Kite Logistics",
+              "tag": "Later",
+              "due": "Fri"
+            }
+          ]
+        }
+      ],
+      "subtitle": "4 open",
+      "badge": "4",
+      "actions": [
+        {
+          "label": "New task"
         }
       ]
     },
@@ -1350,95 +1328,519 @@
       "icon": "users",
       "widgets": [
         {
-          "type": "list",
-          "span": 6,
-          "title": "Members",
+          "type": "kpi",
+          "span": 4,
+          "label": "Active quota carriers",
+          "value": 76,
+          "icon": "users"
+        },
+        {
+          "type": "kpi",
+          "span": 4,
+          "label": "Team quota attainment",
+          "value": 118,
+          "format": "percent",
+          "icon": "target",
+          "sub": "avg 91.4%"
+        },
+        {
+          "type": "kpi",
+          "span": 4,
+          "label": "Net revenue retention",
+          "value": 116.7,
+          "format": "percent",
+          "icon": "refresh"
+        },
+        {
+          "type": "reps",
+          "span": 12,
+          "cols": 3,
           "items": [
             {
-              "title": "Maya Okafor",
-              "subtitle": "Product designer",
-              "badge": "Online"
+              "name": "Nadia Brooks",
+              "role": "Senior AE · Lagos",
+              "status": "Top closer",
+              "pct": 132,
+              "quota": "$180k",
+              "stats": [
+                {
+                  "label": "Win rate",
+                  "value": "41%"
+                },
+                {
+                  "label": "Open",
+                  "value": 9
+                }
+              ]
             },
             {
-              "title": "Leo Brandt",
-              "subtitle": "Frontend engineer",
-              "badge": "Away"
+              "name": "Owen Hale",
+              "role": "AE · London",
+              "status": "Active",
+              "pct": 118,
+              "quota": "$160k",
+              "stats": [
+                {
+                  "label": "Win rate",
+                  "value": "36%"
+                },
+                {
+                  "label": "Open",
+                  "value": 7
+                }
+              ]
             },
             {
-              "title": "Priya Raman",
-              "subtitle": "Account executive",
-              "badge": "Online"
+              "name": "Priya Das",
+              "role": "AE · Berlin",
+              "status": "In demo",
+              "pct": 104,
+              "quota": "$150k",
+              "stats": [
+                {
+                  "label": "Win rate",
+                  "value": "33%"
+                },
+                {
+                  "label": "Open",
+                  "value": 8
+                }
+              ]
             },
             {
-              "title": "Tomás Ruiz",
-              "subtitle": "Data analyst",
-              "badge": "Online"
+              "name": "Tomás Vega",
+              "role": "SDR · Lisbon",
+              "status": "Active",
+              "pct": 92,
+              "quota": "$120k",
+              "stats": [
+                {
+                  "label": "Win rate",
+                  "value": "29%"
+                },
+                {
+                  "label": "Open",
+                  "value": 12
+                }
+              ]
             },
             {
-              "title": "Hana Sato",
-              "subtitle": "Support lead",
-              "badge": "Away"
+              "name": "Kemi Adeyemi",
+              "role": "Account manager · Toronto",
+              "status": "Active",
+              "pct": 86,
+              "quota": "$140k",
+              "stats": [
+                {
+                  "label": "Win rate",
+                  "value": "31%"
+                },
+                {
+                  "label": "Open",
+                  "value": 6
+                }
+              ]
             },
             {
-              "title": "Noah Fischer",
-              "subtitle": "Project manager",
-              "badge": "Online"
-            },
-            {
-              "title": "Amara Diallo",
-              "subtitle": "Backend engineer",
-              "badge": "Online"
-            },
-            {
-              "title": "Ivan Petrov",
-              "subtitle": "Marketing lead",
-              "badge": "Away"
+              "name": "Lars Holm",
+              "role": "SDR · Remote",
+              "status": "In demo",
+              "pct": 71,
+              "quota": "$90k",
+              "stats": [
+                {
+                  "label": "Win rate",
+                  "value": "24%"
+                },
+                {
+                  "label": "Open",
+                  "value": 10
+                }
+              ]
             }
+          ]
+        }
+      ],
+      "subtitle": "Revenue team",
+      "actions": [
+        {
+          "label": "Add rep"
+        }
+      ]
+    },
+    {
+      "id": "revenue",
+      "title": "Revenue",
+      "icon": "coins",
+      "widgets": [
+        {
+          "type": "bar",
+          "span": 8,
+          "title": "Bookings by deal type",
+          "labels": [
+            "Jun",
+            "Jul",
+            "Aug",
+            "Sep",
+            "Oct",
+            "Nov"
+          ],
+          "series": [
+            {
+              "name": "New",
+              "data": [
+                64007,
+                70584,
+                70858,
+                69656,
+                68537,
+                72458
+              ]
+            },
+            {
+              "name": "Expansion",
+              "data": [
+                29635,
+                34765,
+                30214,
+                29975,
+                31282,
+                33509
+              ]
+            },
+            {
+              "name": "Renewal",
+              "data": [
+                19511,
+                20199,
+                21767,
+                20691,
+                20250,
+                19920
+              ]
+            }
+          ],
+          "stacked": true,
+          "format": "currency",
+          "subtitle": "Click a month to inspect"
+        },
+        {
+          "type": "spotlight",
+          "span": 4,
+          "eyebrow": "Top producer",
+          "title": "Nadia Brooks",
+          "subtitle": "Senior AE · Lagos",
+          "chip": "President's club 1.5×",
+          "facts": [
+            {
+              "label": "Booked",
+              "value": "$238k"
+            },
+            {
+              "label": "Rate",
+              "value": "12%"
+            },
+            {
+              "label": "Next payout",
+              "value": "Dec 15"
+            }
+          ],
+          "actions": [
+            "Send kudos"
+          ]
+        },
+        {
+          "type": "table",
+          "span": 12,
+          "title": "Commission ledger",
+          "columns": [
+            {
+              "key": "r",
+              "label": "Rep",
+              "type": "person"
+            },
+            {
+              "key": "d",
+              "label": "Deal"
+            },
+            {
+              "key": "b",
+              "label": "Booked",
+              "type": "money"
+            },
+            {
+              "key": "c",
+              "label": "Commission",
+              "type": "money"
+            },
+            {
+              "key": "x",
+              "label": "Note"
+            }
+          ],
+          "rows": [
+            {
+              "r": "Nadia Brooks",
+              "d": "Northwind Labs",
+              "b": 64800,
+              "c": 8276,
+              "x": "+$500 spiff"
+            },
+            {
+              "r": "Owen Hale",
+              "d": "Brightpath",
+              "b": 42000,
+              "c": 5040,
+              "x": "12%"
+            },
+            {
+              "r": "Priya Das",
+              "d": "Cobalt Health",
+              "b": 31200,
+              "c": 3744,
+              "x": "12%"
+            },
+            {
+              "r": "Tomás Vega",
+              "d": "Fernway Pay",
+              "b": 18400,
+              "c": 2208,
+              "x": "12%"
+            },
+            {
+              "r": "Kemi Adeyemi",
+              "d": "Atlas Freight",
+              "b": 9600,
+              "c": 1152,
+              "x": "12%"
+            }
+          ]
+        }
+      ],
+      "subtitle": "Commissions and payouts",
+      "actions": [
+        {
+          "label": "Release payouts"
+        },
+        {
+          "label": "Export ledger"
+        }
+      ]
+    },
+    {
+      "id": "reports",
+      "title": "Reports",
+      "icon": "pie",
+      "widgets": [
+        {
+          "type": "line",
+          "span": 8,
+          "title": "Closed won vs new pipeline",
+          "labels": [
+            "Jun",
+            "Jul",
+            "Aug",
+            "Sep",
+            "Oct",
+            "Nov"
+          ],
+          "series": [
+            {
+              "name": "Closed won",
+              "data": [
+                125435,
+                149314,
+                122321,
+                112928,
+                125041,
+                118345
+              ]
+            },
+            {
+              "name": "New pipeline",
+              "data": [
+                192209,
+                202374,
+                208289,
+                191355,
+                181299,
+                208697
+              ],
+              "dashed": true
+            }
+          ],
+          "format": "currency"
+        },
+        {
+          "type": "donut",
+          "span": 4,
+          "title": "Bookings by channel",
+          "items": [
+            {
+              "label": "Inbound",
+              "value": 44
+            },
+            {
+              "label": "Outbound",
+              "value": 31
+            },
+            {
+              "label": "Partner",
+              "value": 25
+            }
+          ],
+          "format": "percent"
+        },
+        {
+          "type": "line",
+          "span": 6,
+          "title": "Q4 forecast · what-if",
+          "labels": [
+            "Oct",
+            "Nov",
+            "Dec"
+          ],
+          "series": [
+            {
+              "name": "Commit",
+              "data": [
+                230700,
+                476780,
+                730550
+              ]
+            },
+            {
+              "name": "Best case",
+              "data": [
+                261460.00000000003,
+                553680,
+                861280.0000000001
+              ],
+              "dashed": true
+            },
+            {
+              "name": "Worst case",
+              "data": [
+                199940,
+                399880,
+                599820
+              ],
+              "dashed": true
+            }
+          ],
+          "format": "currency",
+          "tabs": [
+            "Commit",
+            "Best",
+            "Worst"
           ]
         },
         {
           "type": "progress",
           "span": 6,
-          "title": "Capacity this week",
+          "title": "Win / loss · 90 days",
           "items": [
             {
-              "label": "Maya Okafor",
-              "value": 32,
-              "max": 40,
-              "format": "number",
-              "meta": "hours booked"
+              "label": "Win rate · inbound",
+              "value": 38
             },
             {
-              "label": "Leo Brandt",
-              "value": 38,
-              "max": 40,
-              "format": "number",
-              "meta": "hours booked"
+              "label": "Win rate · outbound",
+              "value": 24
             },
             {
-              "label": "Priya Raman",
-              "value": 24,
-              "max": 40,
-              "format": "number",
-              "meta": "hours booked"
+              "label": "Lost to price",
+              "value": 41
             },
             {
-              "label": "Tomás Ruiz",
-              "value": 40,
-              "max": 40,
-              "format": "number",
-              "meta": "hours booked"
-            },
-            {
-              "label": "Hana Sato",
-              "value": 29,
-              "max": 40,
-              "format": "number",
-              "meta": "hours booked"
+              "label": "Lost to timing",
+              "value": 33
             }
           ]
         }
-      ]
+      ],
+      "subtitle": "Forecast, win/loss and leaderboard"
+    },
+    {
+      "id": "apps",
+      "title": "Apps",
+      "icon": "zap",
+      "widgets": [
+        {
+          "type": "cards",
+          "span": 12,
+          "cols": 3,
+          "items": [
+            {
+              "title": "CRM sync",
+              "progress": 82,
+              "text": "Licence usage 82% · $240/mo",
+              "meta": "Last sync 2 min ago",
+              "status": "On",
+              "actions": [
+                "Sync now",
+                "Turn off"
+              ]
+            },
+            {
+              "title": "Marketing automation",
+              "progress": 64,
+              "text": "Licence usage 64% · $420/mo",
+              "meta": "Last sync 1 h ago",
+              "status": "On",
+              "actions": [
+                "Sync now",
+                "Turn off"
+              ]
+            },
+            {
+              "title": "Chat alerts",
+              "progress": 40,
+              "text": "Licence usage 40% · $0/mo",
+              "meta": "Last sync 5 min ago",
+              "status": "On",
+              "actions": [
+                "Sync now",
+                "Turn off"
+              ]
+            },
+            {
+              "title": "Billing",
+              "progress": 91,
+              "text": "Licence usage 91% · $180/mo",
+              "meta": "Last sync Today",
+              "status": "On",
+              "actions": [
+                "Sync now",
+                "Turn off"
+              ]
+            },
+            {
+              "title": "Call intelligence",
+              "progress": 55,
+              "text": "Licence usage 55% · $360/mo",
+              "meta": "Last sync Yesterday",
+              "status": "Off",
+              "actions": [
+                "Sync now",
+                "Turn on"
+              ]
+            },
+            {
+              "title": "Enrichment",
+              "progress": 23,
+              "text": "Licence usage 23% · $120/mo",
+              "meta": "Last sync Dec 1",
+              "status": "Off",
+              "actions": [
+                "Sync now",
+                "Turn on"
+              ]
+            }
+          ]
+        }
+      ],
+      "subtitle": "Integrations"
     },
     {
       "id": "settings",
@@ -1447,65 +1849,71 @@
       "widgets": [
         {
           "type": "settings",
-          "span": 7,
-          "title": "Workspace",
+          "span": 6,
+          "title": "Appearance",
           "fields": [
             {
-              "label": "Workspace name",
-              "type": "text",
-              "value": "My workspace"
-            },
-            {
-              "label": "Currency",
+              "label": "Accent",
               "type": "select",
               "options": [
-                "USD",
-                "EUR",
-                "GBP",
-                "NGN"
+                "Butter",
+                "Honey",
+                "Lemon",
+                "Sand"
               ],
-              "value": "USD"
+              "value": "Butter"
             },
             {
-              "label": "Email digests",
-              "help": "Weekly summary every Monday",
-              "type": "toggle",
-              "value": true
+              "label": "Viewport zoom",
+              "type": "select",
+              "options": [
+                "76%",
+                "86%",
+                "100%"
+              ],
+              "value": "100%"
             },
             {
-              "label": "Two-factor sign-in",
-              "type": "toggle",
-              "value": true
-            },
-            {
-              "label": "Compact tables",
+              "label": "Reduced motion",
               "type": "toggle",
               "value": false
             }
           ],
-          "save": "Save changes"
+          "save": "Replay entrance"
         },
         {
-          "type": "profile",
-          "span": 5,
-          "name": "Maya Okafor",
-          "role": "Owner",
-          "stats": [
+          "type": "settings",
+          "span": 6,
+          "title": "CRM",
+          "fields": [
             {
-              "label": "Projects",
-              "value": 12
+              "label": "Auto-enrich leads",
+              "type": "toggle",
+              "value": true
             },
             {
-              "label": "Clients",
-              "value": 48
+              "label": "Closed-won celebration alert",
+              "type": "toggle",
+              "value": true
             },
             {
-              "label": "Years",
-              "value": 4
+              "label": "Lead round-robin",
+              "type": "toggle",
+              "value": true
             }
-          ]
+          ],
+          "save": "Save"
         }
-      ]
+      ],
+      "subtitle": "Workspace preferences"
     }
-  ]
+  ],
+  "brand": {
+    "name": "TechDSolution",
+    "logo": "../../assets/brand/techdsolution-logo.png",
+    "logoDark": "../../assets/brand/techdsolution-logo-dark.png",
+    "logoMark": "../../assets/brand/techdsolution-mark.png",
+    "logoMarkDark": "../../assets/brand/techdsolution-mark-dark.png",
+    "favicon": "../../assets/brand/techdsolution-icon.png"
+  }
 }

@@ -1,12 +1,13 @@
 {
   "id": "glassy-dashboard-v58",
   "order": 1,
-  "name": "Aurora CRM",
-  "category": "CRM (full app)",
-  "style": "Light frosted glass, floating dock, live dialer, ⌘K, undo",
-  "bestFor": "Full-featured CRMs where reps live in the app all day: pipeline, deal rooms, calling, tasks.",
+  "name": "Honeycomb CRM",
+  "category": "B2B sales CRM (warm glass)",
+  "style": "warm taupe page, frosted cream gradient r28 cards with an inset highlight and deep soft shadow, butter-yellow accent, dark pills, a frosted sidebar with numbered shortcuts; Plus Jakarta Sans",
+  "bestFor": "B2B sales teams: pipeline mix, leads with scoring, a drag-and-drop deal board, contacts, accounts with health, deal inbox, demo calendar, tasks, revenue team, commissions, reports with a forecast and integrations.",
   "source": {
     "name": "Glassy Dashboard v58",
     "url": "https://codexrui.com/components/glassy-dashboard-v58"
-  }
+  },
+  "rebuilt": true
 }

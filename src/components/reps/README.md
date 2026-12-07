@@ -8,7 +8,7 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
 
 **Files:** `reps.css`, `reps.js`
 
-**Used in 3 versions:** [3d-dashboard](../../../versions/3d-dashboard/), [admin-dashboard-v25](../../../versions/admin-dashboard-v25/), [ai-dashboard-v5](../../../versions/ai-dashboard-v5/)
+**Used in 5 versions:** [3d-dashboard](../../../versions/3d-dashboard/), [admin-dashboard-v25](../../../versions/admin-dashboard-v25/), [ai-dashboard-v5](../../../versions/ai-dashboard-v5/), [glassy-dashboard-v4](../../../versions/glassy-dashboard-v4/), [glassy-dashboard-v58](../../../versions/glassy-dashboard-v58/)
 
 ## Example (from `3d-dashboard`)
 

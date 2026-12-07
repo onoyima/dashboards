@@ -1,8 +1,8 @@
-# Aurora CRM · `glassy-dashboard-v58`
+# Honeycomb CRM · `glassy-dashboard-v58`
 
-**CRM (full app).** Light frosted glass, floating dock, live dialer, ⌘K, undo.
+**B2B sales CRM (warm glass).** warm taupe page, frosted cream gradient r28 cards with an inset highlight and deep soft shadow, butter-yellow accent, dark pills, a frosted sidebar with numbered shortcuts; Plus Jakarta Sans.
 
-**Best for:** Full-featured CRMs where reps live in the app all day: pipeline, deal rooms, calling, tasks.
+**Best for:** B2B sales teams: pipeline mix, leads with scoring, a drag-and-drop deal board, contacts, accounts with health, deal inbox, demo calendar, tasks, revenue team, commissions, reports with a forecast and integrations.
 
 Inspired by: [Glassy Dashboard v58](https://codexrui.com/components/glassy-dashboard-v58) (layout reference only; code, names and data are original).
 
@@ -17,8 +17,8 @@ Inspired by: [Glassy Dashboard v58](https://codexrui.com/components/glassy-dashb
 
 | | |
 |---|---|
-| Theme | preset `glass`, accent `#3b5bdb` |
-| Navigation | `dock` |
-| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo` |
-| Pages (12) | Home, Pipeline, Deal room, Call desk, Contacts, Tasks, Calendar, Inbox, Invoices, Reports, Team, Settings |
-| Components | [agenda](../../src/components/agenda/), [bar](../../src/components/bar/), [calendar](../../src/components/calendar/), [chat](../../src/components/chat/), [checklist](../../src/components/checklist/), [dialer](../../src/components/dialer/), [donut](../../src/components/donut/), [heatmap](../../src/components/heatmap/), [hero](../../src/components/hero/), [kanban](../../src/components/kanban/), [kpi](../../src/components/kpi/), [line](../../src/components/line/), [list](../../src/components/list/), [profile](../../src/components/profile/), [progress](../../src/components/progress/), [settings](../../src/components/settings/), [table](../../src/components/table/) |
+| Theme | preset `glass`, accent `#22211f` |
+| Navigation | `sidebar` |
+| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo`, `searchPlaceholder`, `palettes` |
+| Pages (13) | Dashboard, Leads, Pipeline, Contacts, Accounts, Inbox, Calendar, Tasks, Team, Revenue, Reports, Apps, Settings |
+| Components | [bar](../../src/components/bar/), [cards](../../src/components/cards/), [chat](../../src/components/chat/), [checklist](../../src/components/checklist/), [donut](../../src/components/donut/), [funnel](../../src/components/funnel/), [kanban](../../src/components/kanban/), [kpi](../../src/components/kpi/), [kpigrid](../../src/components/kpigrid/), [line](../../src/components/line/), [list](../../src/components/list/), [progress](../../src/components/progress/), [reps](../../src/components/reps/), [rings](../../src/components/rings/), [segbar](../../src/components/segbar/), [settings](../../src/components/settings/), [spotlight](../../src/components/spotlight/), [stats](../../src/components/stats/), [table](../../src/components/table/), [timer](../../src/components/timer/), [weekgrid](../../src/components/weekgrid/) |

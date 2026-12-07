@@ -1,12 +1,13 @@
 {
   "id": "glassy-dashboard-v4",
   "order": 11,
-  "name": "Velocity",
-  "category": "CRM + revenue",
-  "style": "Dark glass, funnel + deal velocity",
-  "bestFor": "Revenue operations views: deal velocity, funnel conversion, tasks and calendar.",
+  "name": "Goldleaf CRM",
+  "category": "B2B sales CRM (warm glass)",
+  "style": "golden-honey taupe page, frosted cream gradient r28 cards with an inset highlight, honey accent, dark pills, a wide frosted sidebar; Plus Jakarta Sans",
+  "bestFor": "B2B sales teams: pipeline mix, leads with scoring, a drag-and-drop deal board, contacts, accounts with health, deal inbox, demo calendar, tasks, revenue team, commissions, reports with a forecast and integrations.",
   "source": {
     "name": "Glassy Dashboard v4",
     "url": "https://codexrui.com/components/glassy-dashboard-v4"
-  }
+  },
+  "rebuilt": true
 }

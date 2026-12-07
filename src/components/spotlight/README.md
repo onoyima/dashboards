@@ -8,7 +8,7 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
 
 **Files:** `spotlight.css`, `spotlight.js`
 
-**Used in 5 versions:** [admin-dashboard-v5](../../../versions/admin-dashboard-v5/), [dashboard-v15](../../../versions/dashboard-v15/), [dashboard-v29](../../../versions/dashboard-v29/), [dashboard-v55](../../../versions/dashboard-v55/), [dashboard-v60](../../../versions/dashboard-v60/)
+**Used in 7 versions:** [admin-dashboard-v5](../../../versions/admin-dashboard-v5/), [dashboard-v15](../../../versions/dashboard-v15/), [dashboard-v29](../../../versions/dashboard-v29/), [dashboard-v55](../../../versions/dashboard-v55/), [dashboard-v60](../../../versions/dashboard-v60/), [glassy-dashboard-v4](../../../versions/glassy-dashboard-v4/), [glassy-dashboard-v58](../../../versions/glassy-dashboard-v58/)
 
 ## Example (from `admin-dashboard-v5`)
 

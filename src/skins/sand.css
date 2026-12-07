@@ -1,0 +1,28 @@
+/* Skin "sand" (glassy-dashboard-v58): warm taupe page under a soft sunlit wallpaper, frosted cream gradient r28 cards with an inset
+   highlight and deep soft shadow, butter-yellow accent, dark pills; Plus Jakarta Sans. Dark mode: espresso glass. */
+.dk-root.dk-root[data-skin="sand"] {
+  --bg: #d7cec0; --bg-image: radial-gradient(50% 50% at 85% 10%, rgba(255, 236, 180, .8), transparent 70%), radial-gradient(45% 50% at 5% 95%, rgba(190, 170, 140, .7), transparent 70%);
+  --panel: linear-gradient(155deg, rgba(255, 254, 250, .78), rgba(252, 244, 224, .64)); --panel-solid: #fbf6ea; --panel-border: rgba(255, 255, 255, .9); --tile: rgba(255, 255, 255, .55); --chip: rgba(34, 33, 31, .06); --nav-bg: rgba(255, 253, 248, .62);
+  --panel-blur: blur(22px) saturate(130%); --panel-shadow: inset 0 1px 0 #fff, 0 30px 60px -36px rgba(70, 55, 30, .45); --text: #22211f; --muted: #6f6a60; --line: rgba(34, 33, 31, .08); --track: rgba(34, 33, 31, .08); --ink: #22211f; --radius: 28px; --gap: 16px;
+  --accent: #22211f; --accent-2: #f8d353; --s1: #22211f; --s2: #f8d353; --s3: #b6a78d; --s4: #e8908f; --s5: #8fb6c9; --s6: #9dbb8a; --s7: #d8cfbf;
+  --hero-bg: #f8d353; --hero-ink: #22211f; --dark-card: #232220; --tab-active: #232220; --tab-active-ink: #fff; --font: "Plus Jakarta Sans", Inter, ui-sans-serif, system-ui, sans-serif;
+}
+.dk-root.dk-root[data-skin="sand"][data-mode="dark"] {
+  --bg: #15130f; --bg-image: radial-gradient(50% 50% at 85% 10%, rgba(248, 211, 83, .18), transparent 70%), radial-gradient(45% 50% at 5% 95%, rgba(120, 100, 70, .3), transparent 70%);
+  --panel: linear-gradient(155deg, rgba(48, 44, 38, .72), rgba(30, 28, 24, .6)); --panel-solid: #24211c; --panel-border: rgba(255, 255, 255, .08); --tile: rgba(255, 255, 255, .05); --chip: rgba(255, 255, 255, .07); --nav-bg: rgba(30, 28, 24, .6);
+  --panel-shadow: inset 0 1px 0 rgba(255, 255, 255, .06), 0 30px 60px -36px rgba(0, 0, 0, .7); --text: #f5efe3; --muted: #a9a294; --line: rgba(255, 255, 255, .07); --track: rgba(255, 255, 255, .08); --ink: #f5efe3;
+  --accent: #f8d353 !important; --s1: #f8d353; --s2: #b6a78d; --s3: #6f6550; --tab-active: #f8d353; --tab-active-ink: #15130f; color-scheme: dark;
+}
+.dk-root[data-skin="sand"] .dk-card { background: var(--panel); }
+.dk-root[data-skin="sand"] .dk-nav { background: var(--nav-bg); backdrop-filter: blur(22px); border-right: 1px solid var(--panel-border); }
+.dk-root[data-skin="sand"] .dk-nav-i { border-radius: 99px; }
+.dk-root[data-skin="sand"] .dk-nav-i.on { background: #232220; color: #fff; }
+.dk-root[data-skin="sand"][data-mode="dark"] .dk-nav-i.on { background: #f8d353; color: #15130f; }
+.dk-root[data-skin="sand"] .dk-nav-i > em { background: #f8d353; color: #22211f; }
+.dk-root[data-skin="sand"] .dk-head-t h1 { font-size: 32px; font-weight: 600; letter-spacing: -.03em; }
+.dk-root[data-skin="sand"] .dk-search, .dk-root[data-skin="sand"] .dk-icon-btn { background: var(--panel-solid); border: 1px solid var(--panel-border); border-radius: 99px; }
+.dk-root[data-skin="sand"] .dk-btn { border-radius: 99px; background: #232220; color: #fff !important; --accent-ink: #fff; }
+.dk-root[data-skin="sand"][data-mode="dark"] .dk-btn:not(.dk-btn-sec) { background: #f8d353; color: #15130f !important; }
+.dk-root[data-skin="sand"] .dk-btn-sec { background: var(--panel-solid); color: var(--text) !important; border: 1px solid var(--panel-border); }
+.dk-root[data-skin="sand"] .dk-ichip { background: #f8d353; color: #22211f; }
+.dk-root[data-skin="sand"] .dk-ktags > * { color: var(--text) !important; background: var(--chip) !important; }

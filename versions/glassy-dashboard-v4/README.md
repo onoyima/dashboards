@@ -1,8 +1,8 @@
-# Velocity · `glassy-dashboard-v4`
+# Goldleaf CRM · `glassy-dashboard-v4`
 
-**CRM + revenue.** Dark glass, funnel + deal velocity.
+**B2B sales CRM (warm glass).** golden-honey taupe page, frosted cream gradient r28 cards with an inset highlight, honey accent, dark pills, a wide frosted sidebar; Plus Jakarta Sans.
 
-**Best for:** Revenue operations views: deal velocity, funnel conversion, tasks and calendar.
+**Best for:** B2B sales teams: pipeline mix, leads with scoring, a drag-and-drop deal board, contacts, accounts with health, deal inbox, demo calendar, tasks, revenue team, commissions, reports with a forecast and integrations.
 
 Inspired by: [Glassy Dashboard v4](https://codexrui.com/components/glassy-dashboard-v4) (layout reference only; code, names and data are original).
 
@@ -17,8 +17,8 @@ Inspired by: [Glassy Dashboard v4](https://codexrui.com/components/glassy-dashbo
 
 | | |
 |---|---|
-| Theme | preset `glass-dark`, accent `#ff922b` |
+| Theme | preset `glass`, accent `#22211f` |
 | Navigation | `sidebar` |
-| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo` |
-| Pages (6) | Revenue, Pipeline, Contacts, Tasks, Reports, Settings |
-| Components | [agenda](../../src/components/agenda/), [bar](../../src/components/bar/), [calendar](../../src/components/calendar/), [checklist](../../src/components/checklist/), [donut](../../src/components/donut/), [funnel](../../src/components/funnel/), [heatmap](../../src/components/heatmap/), [kanban](../../src/components/kanban/), [kpi](../../src/components/kpi/), [line](../../src/components/line/), [profile](../../src/components/profile/), [settings](../../src/components/settings/), [table](../../src/components/table/) |
+| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo`, `searchPlaceholder`, `palettes` |
+| Pages (9) | Dashboard, People, Pipeline, Accounts, Apps, Payouts, Calendar, Reports, Settings |
+| Components | [bar](../../src/components/bar/), [cards](../../src/components/cards/), [checklist](../../src/components/checklist/), [donut](../../src/components/donut/), [funnel](../../src/components/funnel/), [kanban](../../src/components/kanban/), [kpi](../../src/components/kpi/), [kpigrid](../../src/components/kpigrid/), [line](../../src/components/line/), [list](../../src/components/list/), [progress](../../src/components/progress/), [reps](../../src/components/reps/), [rings](../../src/components/rings/), [segbar](../../src/components/segbar/), [settings](../../src/components/settings/), [spotlight](../../src/components/spotlight/), [stats](../../src/components/stats/), [table](../../src/components/table/), [timer](../../src/components/timer/), [weekgrid](../../src/components/weekgrid/) |
