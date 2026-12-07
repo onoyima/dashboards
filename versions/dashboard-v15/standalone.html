@@ -2599,6 +2599,38 @@ html, body { margin: 0; height: 100%; }
 .dk-root[data-skin="spectra"] .dk-kanban-col { padding: 14px; }
 .dk-root[data-skin="spectra"] .dk-kcard { background: var(--tile); border: 0; box-shadow: none; }
 
+/* ---- src/skins/stadium.css ---- */
+/* Skin "stadium" (dashboard-v7): full-bleed royal blue page, white r20 cards with soft shadows, a slim dark glass icon rail, orange
+   accent with a peach tint; system font. Dark mode turns the page deep navy with slate cards. */
+.dk-root.dk-root[data-skin="stadium"] {
+  --bg: #1e52db; --bg-image: radial-gradient(60% 60% at 85% 10%, rgba(255, 255, 255, .18), transparent 70%), radial-gradient(50% 50% at 0% 100%, rgba(10, 30, 120, .5), transparent 70%);
+  --panel: #fff; --panel-solid: #fff; --panel-border: #fff; --tile: #f8fafc; --chip: #fff3ec; --nav-bg: rgba(28, 30, 38, .72);
+  --panel-shadow: 0 4px 15px rgba(10, 20, 80, .18); --text: #0f172a; --muted: #64748b; --line: #eef2f7; --track: #eef2f7; --ink: #0f172a; --radius: 20px; --gap: 14px;
+  --accent: #ff701e; --accent-2: #1e52db; --s1: #ff701e; --s2: #1e52db; --s3: #0f172a; --s4: #22c55e; --s5: #f59e0b; --s6: #a855f7; --s7: #cbd5e1;
+  --hero-bg: linear-gradient(150deg, rgba(15, 23, 42, .94), rgba(18, 20, 26, .85)); --hero-ink: #fff; --dark-card: #0f172a; --tab-active: #ff701e; --tab-active-ink: #fff;
+  --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, ui-sans-serif, system-ui, sans-serif;
+}
+.dk-root.dk-root[data-skin="stadium"][data-mode="dark"] {
+  --bg: #0a1433; --panel: #131c38; --panel-solid: #131c38; --panel-border: rgba(255, 255, 255, .06); --tile: #19244a; --chip: #2a1d18; --text: #f1f5f9; --muted: #94a3b8; --line: rgba(255, 255, 255, .07); --track: #1e2a52; --ink: #f1f5f9; --s3: #e2e8f0;
+}
+.dk-root[data-skin="stadium"] .dk-app { grid-template-columns: 78px minmax(0, 1fr); padding: 14px; gap: 18px; }
+.dk-root[data-skin="stadium"] .dk-nav { width: 62px; margin: 0 auto; border-radius: 22px; background: var(--nav-bg); backdrop-filter: blur(18px); border: 1px solid rgba(255, 255, 255, .1); height: calc(100vh - 28px); top: 14px; }
+.dk-root[data-skin="stadium"] .dk-nav-i { color: rgba(255, 255, 255, .65); border-radius: 14px; width: 44px; height: 44px; }
+.dk-root[data-skin="stadium"] .dk-nav-i:hover { background: rgba(255, 255, 255, .1); color: #fff; }
+.dk-root[data-skin="stadium"] .dk-nav-i.on { background: #ff701e; color: #fff; }
+.dk-root[data-skin="stadium"] .dk-nav .dk-brand-img .dk-logo-d { display: block !important; } .dk-root[data-skin="stadium"] .dk-nav .dk-brand-img .dk-logo-i:not(.dk-logo-d) { display: none !important; }
+.dk-root[data-skin="stadium"] .dk-nav > .dk-brand b { display: none; } .dk-root[data-skin="stadium"] .dk-brand-img { width: 42px; }
+.dk-root[data-skin="stadium"] .dk-head, .dk-root[data-skin="stadium"] .dk-head-t h1, .dk-root[data-skin="stadium"] .dk-head-t p { color: #fff; }
+.dk-root[data-skin="stadium"] .dk-head-t h1 em { color: #ffd2b8; }
+.dk-root[data-skin="stadium"] .dk-head .dk-user b, .dk-root[data-skin="stadium"] .dk-head .dk-user small { color: #fff; }
+.dk-root[data-skin="stadium"] .dk-head-t h1 { font-size: 30px; font-weight: 700; letter-spacing: -.02em; }
+.dk-root[data-skin="stadium"] .dk-search, .dk-root[data-skin="stadium"] .dk-icon-btn { background: rgba(255, 255, 255, .95); color: #0f172a; border: 0; border-radius: 99px; }
+.dk-root[data-skin="stadium"] .dk-btn { border-radius: 99px; background: #ff701e; color: #fff !important; --accent-ink: #fff; }
+.dk-root[data-skin="stadium"] .dk-btn-sec { background: #fff; color: #0f172a !important; border: 0; }
+.dk-root[data-skin="stadium"] .dk-ichip { background: #fff3ec; color: #ff701e; }
+.dk-root[data-skin="stadium"][data-mode="dark"] .dk-ichip { background: #2a1d18; color: #ff9a5c; }
+.dk-root[data-skin="stadium"] .dk-head-user, .dk-root[data-skin="stadium"] .dk-head-user * { color: #fff !important; } .dk-root[data-skin="stadium"] .dk-head-user small, .dk-root[data-skin="stadium"] .dk-head-user span:not(.dk-av) { opacity: .8; }
+
 /* ---- src/skins/stone.css ---- */
 /* Skin "stone" (ai-admin-dashboard): warm stone page, slim white icon rail, flat white r24 cards, sage-green accent with mint
    tints, coral negatives, sand chips; DM Sans. */

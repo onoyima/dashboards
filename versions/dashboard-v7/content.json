@@ -5,357 +5,35 @@
   "currency": "USD",
   "notifications": [
     {
-      "title": "New deal assigned to you",
-      "time": "2 min ago",
-      "from": "Priya Raman"
+      "title": "New personal best · 5 km in 22:41",
+      "time": "Today",
+      "from": "Running"
     },
     {
-      "title": "Invoice INV-2043 is overdue",
+      "title": "Kwame Asante cheered you 👏",
       "time": "1 h ago",
-      "from": "Billing"
+      "from": "League"
     },
     {
-      "title": "Noah Fischer mentioned you",
-      "time": "3 h ago",
-      "from": "Noah Fischer"
+      "title": "Watch battery at 20%",
+      "time": "Yesterday",
+      "from": "Biometrics"
     }
   ],
-  "brand": {
-    "name": "TechDSolution",
-    "logo": "../../assets/brand/techdsolution-logo.png",
-    "logoDark": "../../assets/brand/techdsolution-logo-dark.png",
-    "logoMark": "../../assets/brand/techdsolution-mark.png",
-    "logoMarkDark": "../../assets/brand/techdsolution-mark-dark.png",
-    "favicon": "../../assets/brand/techdsolution-icon.png"
-  },
   "user": {
     "name": "Clinton Boniface",
     "role": "Athlete"
   },
   "theme": {
-    "preset": "neon",
-    "accent": "#94d82d",
-    "accent2": "#38d9a9"
+    "preset": "clean",
+    "skin": "stadium",
+    "accent": "#ff701e",
+    "accent2": "#1e52db",
+    "radius": 20
   },
   "layout": {
     "nav": "rail"
   },
-  "pages": [
-    {
-      "id": "dashboard",
-      "title": "Dashboard",
-      "icon": "activity",
-      "widgets": [
-        {
-          "type": "kpi",
-          "span": 3,
-          "label": "Calories",
-          "value": 2140,
-          "unit": "kcal",
-          "icon": "flame",
-          "delta": 6,
-          "trend": [
-            27,
-            35,
-            27,
-            27,
-            24,
-            30,
-            32,
-            40,
-            42,
-            40
-          ]
-        },
-        {
-          "type": "kpi",
-          "span": 3,
-          "label": "Steps",
-          "value": 11240,
-          "icon": "activity",
-          "delta": 14
-        },
-        {
-          "type": "kpi",
-          "span": 3,
-          "label": "Distance",
-          "value": 42.6,
-          "unit": "km",
-          "icon": "map",
-          "delta": 9
-        },
-        {
-          "type": "kpi",
-          "span": 3,
-          "label": "VO₂ max",
-          "value": 51,
-          "icon": "heart",
-          "delta": 2
-        },
-        {
-          "type": "line",
-          "span": 8,
-          "title": "Runs",
-          "labels": [
-            "W1",
-            "W2",
-            "W3",
-            "W4",
-            "W5",
-            "W6",
-            "W7",
-            "W8"
-          ],
-          "series": [
-            {
-              "name": "Km",
-              "data": [
-                18,
-                22,
-                19,
-                26,
-                24,
-                31,
-                28,
-                34
-              ]
-            }
-          ]
-        },
-        {
-          "type": "gauge",
-          "span": 4,
-          "title": "Daily goal",
-          "value": 78,
-          "format": "percent",
-          "caption": "of 14,000 steps"
-        },
-        {
-          "type": "progress",
-          "span": 6,
-          "title": "Diet plan",
-          "items": [
-            {
-              "label": "Protein",
-              "value": 128,
-              "max": 160
-            },
-            {
-              "label": "Carbs",
-              "value": 210,
-              "max": 260
-            },
-            {
-              "label": "Fat",
-              "value": 54,
-              "max": 70
-            },
-            {
-              "label": "Water (L)",
-              "value": 2.1,
-              "max": 3
-            }
-          ],
-          "format": "number",
-          "multicolor": true
-        },
-        {
-          "type": "list",
-          "span": 6,
-          "title": "Recent runs",
-          "items": [
-            {
-              "title": "Tempo run",
-              "subtitle": "8.2 km · 4:41/km",
-              "meta": "Today",
-              "icon": "activity"
-            },
-            {
-              "title": "Long run",
-              "subtitle": "21.1 km · 5:12/km",
-              "meta": "Sat",
-              "icon": "activity"
-            },
-            {
-              "title": "Intervals",
-              "subtitle": "6 × 800 m",
-              "meta": "Thu",
-              "icon": "activity"
-            },
-            {
-              "title": "Recovery",
-              "subtitle": "5 km · 6:05/km",
-              "meta": "Wed",
-              "icon": "activity"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "calendar",
-      "title": "Calendar",
-      "icon": "calendar",
-      "widgets": [
-        {
-          "type": "calendar",
-          "span": 5,
-          "title": "December",
-          "today": "2026-12-07",
-          "events": [
-            {
-              "date": "2026-12-03",
-              "title": "Team sync",
-              "time": "10:00"
-            },
-            {
-              "date": "2026-12-07",
-              "title": "Client demo",
-              "time": "14:30"
-            },
-            {
-              "date": "2026-12-09",
-              "title": "Design review",
-              "time": "11:00"
-            },
-            {
-              "date": "2026-12-12",
-              "title": "Quarterly review",
-              "time": "09:00"
-            },
-            {
-              "date": "2026-12-15",
-              "title": "Launch day",
-              "time": "All day"
-            },
-            {
-              "date": "2026-12-18",
-              "title": "Board meeting",
-              "time": "16:00"
-            },
-            {
-              "date": "2026-12-22",
-              "title": "Holiday party",
-              "time": "18:00"
-            },
-            {
-              "date": "2026-12-28",
-              "title": "Year-end close",
-              "time": "12:00"
-            }
-          ],
-          "upcoming": 4
-        },
-        {
-          "type": "agenda",
-          "span": 7,
-          "title": "Today",
-          "items": [
-            {
-              "time": "09:00",
-              "title": "Stand-up",
-              "subtitle": "Daily sync · 15 min"
-            },
-            {
-              "time": "10:30",
-              "title": "Discovery call",
-              "subtitle": "Kestrel Foods",
-              "people": [
-                "Leo Brandt",
-                "Tomás Ruiz"
-              ]
-            },
-            {
-              "time": "13:00",
-              "title": "Lunch & learn",
-              "subtitle": "Pricing strategy"
-            },
-            {
-              "time": "15:00",
-              "title": "Contract review",
-              "subtitle": "Northpeak Media",
-              "people": [
-                "Tomás Ruiz",
-                "Noah Fischer"
-              ]
-            },
-            {
-              "time": "17:30",
-              "title": "Wrap-up notes",
-              "subtitle": "Personal"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "settings",
-      "title": "Settings",
-      "icon": "settings",
-      "widgets": [
-        {
-          "type": "settings",
-          "span": 7,
-          "title": "Workspace",
-          "fields": [
-            {
-              "label": "Workspace name",
-              "type": "text",
-              "value": "My workspace"
-            },
-            {
-              "label": "Currency",
-              "type": "select",
-              "options": [
-                "USD",
-                "EUR",
-                "GBP",
-                "NGN"
-              ],
-              "value": "USD"
-            },
-            {
-              "label": "Email digests",
-              "help": "Weekly summary every Monday",
-              "type": "toggle",
-              "value": true
-            },
-            {
-              "label": "Two-factor sign-in",
-              "type": "toggle",
-              "value": true
-            },
-            {
-              "label": "Compact tables",
-              "type": "toggle",
-              "value": false
-            }
-          ],
-          "save": "Save changes"
-        },
-        {
-          "type": "profile",
-          "span": 5,
-          "name": "Maya Okafor",
-          "role": "Owner",
-          "stats": [
-            {
-              "label": "Projects",
-              "value": 12
-            },
-            {
-              "label": "Clients",
-              "value": 48
-            },
-            {
-              "label": "Years",
-              "value": 4
-            }
-          ]
-        }
-      ]
-    }
-  ],
   "features": {
     "commandPalette": true,
     "themeToggle": true,
@@ -369,6 +47,544 @@
     "entrance": true,
     "live": true,
     "sound": true,
-    "undo": true
+    "undo": true,
+    "searchPlaceholder": "Search something here…",
+    "timer": {
+      "project": "HIIT intervals",
+      "task": "Round 4 of 8 · work 45s / rest 15s",
+      "seconds": 2720
+    },
+    "palettes": [
+      {
+        "name": "Orange",
+        "accent": "#ff701e",
+        "accent2": "#1e52db"
+      },
+      {
+        "name": "Lime",
+        "accent": "#65a30d",
+        "accent2": "#1e52db"
+      },
+      {
+        "name": "Pink",
+        "accent": "#e11d74",
+        "accent2": "#1e52db"
+      },
+      {
+        "name": "Sky",
+        "accent": "#0284c7",
+        "accent2": "#1e52db"
+      }
+    ]
+  },
+  "pages": [
+    {
+      "id": "overview",
+      "title": "Overview",
+      "icon": "home",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Calories",
+          "value": 1428,
+          "icon": "flame",
+          "unit": " kcal",
+          "delta": 6
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Heart rate",
+          "value": 104,
+          "icon": "heart",
+          "unit": " bpm/day"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Steps",
+          "value": 9886,
+          "icon": "activity",
+          "delta": 4
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Sleep",
+          "value": 8.5,
+          "icon": "moonz",
+          "unit": " hrs/day"
+        },
+        {
+          "type": "bar",
+          "span": 8,
+          "title": "Activity tracking",
+          "labels": [
+            "Jan",
+            "Feb",
+            "Mar",
+            "Apr",
+            "May",
+            "Jun",
+            "Jul",
+            "Aug",
+            "Sep",
+            "Oct"
+          ],
+          "series": [
+            {
+              "name": "Activity",
+              "data": [
+                48,
+                62,
+                55,
+                71,
+                66,
+                84,
+                77,
+                69,
+                88,
+                74
+              ]
+            }
+          ],
+          "format": "percent",
+          "highlight": 8,
+          "tabs": [
+            "Weekly",
+            "Monthly"
+          ],
+          "subtitle": "Top speed 24 km/h in September"
+        },
+        {
+          "type": "hero",
+          "span": 4,
+          "eyebrow": "Current workout",
+          "title": "Running with a *resistance band*",
+          "text": "Keep a steady 5:30 pace and hold the band tension on every stride.",
+          "stats": [
+            {
+              "label": "Today",
+              "value": "12 km"
+            },
+            {
+              "label": "Total",
+              "value": "428 km"
+            }
+          ],
+          "cta": {
+            "label": "Continue"
+          },
+          "icon": "activity"
+        },
+        {
+          "type": "cards",
+          "span": 12,
+          "cols": 3,
+          "title": "Diet plan",
+          "action": "View all",
+          "items": [
+            {
+              "tag": "Day 1",
+              "title": "Fruits only",
+              "text": "Berries, citrus and melon · 1,600 kcal",
+              "actions": [
+                "See recipes"
+              ]
+            },
+            {
+              "tag": "Day 2",
+              "title": "Vegetables only",
+              "text": "Greens, roots and legumes · 1,500 kcal",
+              "actions": [
+                "See recipes"
+              ]
+            },
+            {
+              "tag": "Day 3",
+              "title": "Fruits and vegetables",
+              "text": "Balanced bowls · 1,800 kcal",
+              "actions": [
+                "See recipes"
+              ]
+            }
+          ]
+        }
+      ],
+      "greeting": "Good morning, *{name}* 👋",
+      "subtitle": "Let’s do some workout today",
+      "actions": [
+        {
+          "label": "Cardio workshop"
+        },
+        {
+          "label": "Log workout"
+        }
+      ]
+    },
+    {
+      "id": "analytics",
+      "title": "Analytics",
+      "icon": "analytics",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Weekly burn",
+          "value": 14280,
+          "icon": "flame",
+          "unit": " kcal",
+          "delta": 12
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Peak pulse",
+          "value": 178,
+          "icon": "heart",
+          "unit": " bpm"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Recovery",
+          "value": 94,
+          "format": "percent",
+          "icon": "refresh"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Strain index",
+          "value": 8.2,
+          "icon": "zap",
+          "sub": "out of 10"
+        },
+        {
+          "type": "bar",
+          "span": 8,
+          "title": "Muscle group load & training zones",
+          "labels": [
+            "Legs & glutes",
+            "Core",
+            "Upper body",
+            "Back & shoulders"
+          ],
+          "series": [
+            {
+              "name": "Load",
+              "data": [
+                42,
+                28,
+                18,
+                12
+              ]
+            }
+          ],
+          "format": "percent",
+          "highlight": 0
+        },
+        {
+          "type": "progress",
+          "span": 4,
+          "title": "Heart-rate zones",
+          "items": [
+            {
+              "label": "Zone 1 · easy",
+              "value": 18
+            },
+            {
+              "label": "Zone 2 · aerobic",
+              "value": 34
+            },
+            {
+              "label": "Zone 3 · tempo",
+              "value": 26
+            },
+            {
+              "label": "Zone 4 · threshold",
+              "value": 15
+            },
+            {
+              "label": "Zone 5 · max",
+              "value": 7
+            }
+          ]
+        }
+      ],
+      "subtitle": "How hard you trained this week"
+    },
+    {
+      "id": "schedule",
+      "title": "Schedule",
+      "icon": "calendar",
+      "widgets": [
+        {
+          "type": "table",
+          "span": 12,
+          "title": "Weekly elite training drills",
+          "columns": [
+            {
+              "key": "d",
+              "label": "Day",
+              "type": "strong"
+            },
+            {
+              "key": "w",
+              "label": "Drill"
+            },
+            {
+              "key": "m",
+              "label": "Duration"
+            },
+            {
+              "key": "st",
+              "label": "Status",
+              "type": "badge"
+            }
+          ],
+          "rows": [
+            {
+              "d": "Monday",
+              "w": "Sprint ladders + plyometrics",
+              "m": "50 min",
+              "st": "Completed ✓"
+            },
+            {
+              "d": "Tuesday",
+              "w": "Tempo run 8 km",
+              "m": "45 min",
+              "st": "Completed ✓"
+            },
+            {
+              "d": "Wednesday",
+              "w": "Strength · lower body",
+              "m": "60 min",
+              "st": "In progress ⚡"
+            },
+            {
+              "d": "Thursday",
+              "w": "Recovery swim",
+              "m": "30 min",
+              "st": "Scheduled"
+            },
+            {
+              "d": "Friday",
+              "w": "HIIT intervals 8×45s",
+              "m": "35 min",
+              "st": "Scheduled"
+            }
+          ],
+          "subtitle": "Periodized plan · week 3 of 8",
+          "action": "Add drill",
+          "badges": {
+            "Completed ✓": "good",
+            "In progress ⚡": "warn",
+            "Scheduled": "muted"
+          }
+        }
+      ],
+      "subtitle": "Periodized plan",
+      "actions": [
+        {
+          "label": "Add drill"
+        }
+      ]
+    },
+    {
+      "id": "stopwatch",
+      "title": "Stopwatch",
+      "icon": "clock",
+      "widgets": [
+        {
+          "type": "timer",
+          "span": 6,
+          "project": "HIIT interval timer",
+          "task": "Round 4 of 8 · work 45s / rest 15s",
+          "seconds": 2720,
+          "running": false
+        },
+        {
+          "type": "list",
+          "span": 6,
+          "title": "Recent interval laps",
+          "items": [
+            {
+              "title": "Lap 4",
+              "subtitle": "0:45 work · 0:15 rest",
+              "value": "1:00",
+              "icon": "clock"
+            },
+            {
+              "title": "Lap 3",
+              "subtitle": "0:45 work · 0:15 rest",
+              "value": "1:01",
+              "icon": "clock"
+            },
+            {
+              "title": "Lap 2",
+              "subtitle": "0:45 work · 0:15 rest",
+              "value": "0:59",
+              "icon": "clock"
+            },
+            {
+              "title": "Lap 1",
+              "subtitle": "0:45 work · 0:15 rest",
+              "value": "1:02",
+              "icon": "clock"
+            }
+          ]
+        }
+      ],
+      "subtitle": "Start, reset and split laps"
+    },
+    {
+      "id": "leaderboard",
+      "title": "Leaderboard",
+      "icon": "trophy",
+      "widgets": [
+        {
+          "type": "table",
+          "span": 12,
+          "title": "Global athlete league",
+          "columns": [
+            {
+              "key": "r",
+              "label": "#"
+            },
+            {
+              "key": "n",
+              "label": "Athlete",
+              "type": "person"
+            },
+            {
+              "key": "t",
+              "label": "Team"
+            },
+            {
+              "key": "p",
+              "label": "Points",
+              "type": "number"
+            },
+            {
+              "key": "c",
+              "label": "Consistency",
+              "type": "progress"
+            }
+          ],
+          "rows": [
+            {
+              "r": "🥇",
+              "n": "Marco Valli",
+              "t": "Striker · Milan FC",
+              "p": 4820,
+              "c": 98
+            },
+            {
+              "r": "🥈",
+              "n": "Jonas Ekberg",
+              "t": "Midfield · Nordhavn",
+              "p": 4610,
+              "c": 96
+            },
+            {
+              "r": "🥉",
+              "n": "Kwame Asante",
+              "t": "Winger · Accra Stars",
+              "p": 4475,
+              "c": 94
+            },
+            {
+              "r": "4",
+              "n": "Clinton Boniface",
+              "t": "Amateur · TechDSolution",
+              "p": 4210,
+              "c": 91
+            },
+            {
+              "r": "5",
+              "n": "Rafael Duarte",
+              "t": "Defender · Porto Azul",
+              "p": 3990,
+              "c": 89
+            },
+            {
+              "r": "6",
+              "n": "Liam O’Shea",
+              "t": "Keeper · Dublin Rovers",
+              "p": 3820,
+              "c": 87
+            }
+          ],
+          "subtitle": "Ranked by volume, consistency and HR zones",
+          "action": "👏 Cheer"
+        }
+      ],
+      "subtitle": "This season"
+    },
+    {
+      "id": "biometrics",
+      "title": "Biometrics",
+      "icon": "heart",
+      "widgets": [
+        {
+          "type": "cards",
+          "span": 6,
+          "cols": 2,
+          "title": "Connected devices",
+          "items": [
+            {
+              "title": "Sport watch",
+              "text": "Battery 20% · synced 2h ago",
+              "status": "Connected",
+              "actions": [
+                "Sync now"
+              ]
+            },
+            {
+              "title": "Recovery strap",
+              "text": "Battery 76% · synced 5m ago",
+              "status": "Connected",
+              "actions": [
+                "Sync now"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "progress",
+          "span": 6,
+          "title": "Daily health targets",
+          "items": [
+            {
+              "label": "Calories · 1,428 of 2,200",
+              "value": 65
+            },
+            {
+              "label": "Steps · 9,886 of 10,000",
+              "value": 99
+            },
+            {
+              "label": "Sleep · 8.5 of 8 h",
+              "value": 100
+            },
+            {
+              "label": "Water · 2.1 of 3.5 L",
+              "value": 60
+            }
+          ]
+        }
+      ],
+      "subtitle": "Wearables and daily targets"
+    }
+  ],
+  "brand": {
+    "name": "TechDSolution",
+    "logo": "../../assets/brand/techdsolution-logo.png",
+    "logoDark": "../../assets/brand/techdsolution-logo-dark.png",
+    "logoMark": "../../assets/brand/techdsolution-mark.png",
+    "logoMarkDark": "../../assets/brand/techdsolution-mark-dark.png",
+    "favicon": "../../assets/brand/techdsolution-icon.png"
   }
 }

@@ -8,7 +8,7 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
 
 **Files:** `timer.css`, `timer.js`
 
-**Used in 2 versions:** [ai-dashboard-v5](../../../versions/ai-dashboard-v5/), [dashboard-v63](../../../versions/dashboard-v63/)
+**Used in 3 versions:** [ai-dashboard-v5](../../../versions/ai-dashboard-v5/), [dashboard-v63](../../../versions/dashboard-v63/), [dashboard-v7](../../../versions/dashboard-v7/)
 
 ## Example (from `ai-dashboard-v5`)
 

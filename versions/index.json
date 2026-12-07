@@ -517,17 +517,6 @@
     }
   },
   {
-    "id": "dashboard-v7",
-    "name": "Stride",
-    "category": "Fitness",
-    "style": "Neon dark, lime accent, diet plan",
-    "bestFor": "Fitness and training apps: calories, steps, runs, diet plans.",
-    "source": {
-      "name": "Dashboard v7",
-      "url": "https://codexrui.com/components/dashboard-v7"
-    }
-  },
-  {
     "id": "dashboard-v8",
     "name": "Pulse Home",
     "category": "Health and smart home (dark)",
@@ -547,6 +536,17 @@
     "source": {
       "name": "Dashboard v5",
       "url": "https://codexrui.com/components/dashboard-v5"
+    }
+  },
+  {
+    "id": "dashboard-v7",
+    "name": "Stride",
+    "category": "Athlete fitness tracker",
+    "style": "Full-bleed royal blue page, white r20 cards with soft shadows, a slim dark glass icon rail, orange accent with a peach tint; system font",
+    "bestFor": "Fitness and training apps: calories, heart rate, steps and sleep, activity tracking, current workout, diet plan, analytics by muscle group, a drills schedule, an interval stopwatch, a league leaderboard and wearables.",
+    "source": {
+      "name": "Dashboard v7",
+      "url": "https://codexrui.com/components/dashboard-v7"
     }
   },
   {
