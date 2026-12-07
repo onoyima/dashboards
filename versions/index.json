@@ -133,10 +133,10 @@
   },
   {
     "id": "glassy-analytics-dashboard",
-    "name": "Arcade Analytics",
-    "category": "Creator / gaming analytics",
-    "style": "Neon dark, banner tiles, release gallery",
-    "bestFor": "Content and channel analytics: game studios, streamers, creators, media catalogs.",
+    "name": "Wineglass Arcade",
+    "category": "Game hub / launcher (wine glass)",
+    "style": "near-black room, deep wine glass panes (r26) with a fine rim and soft shadow, crimson accent, a 68px rail, big gradient cover tiles; Plus Jakarta Sans",
+    "bestFor": "Game launchers, creator hubs and media libraries: popular hero, new releases, play-time stats, downloads, a library with filters, a season pass, messages, discover, a store with cart, activity and a squad party.",
     "source": {
       "name": "Glassy Analytics Dashboard",
       "url": "https://codexrui.com/components/glassy-analytics-dashboard"

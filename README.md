@@ -134,12 +134,6 @@ Each version id matches the dashboard name on the inspiration site, so "Glassy D
 | [`admin-dashboard-v15`](versions/admin-dashboard-v15/) | Iris | Pale lavender frame with a floating indigo rail, white cards with deep soft shadows, dark indigo radial hero, dark segmented pills and a lime send key | Store admin consoles and marketplaces: users, orders, products, analytics, roles & permissions and a support inbox. |
 | [`admin-dashboard-v7`](versions/admin-dashboard-v7/) | Shopfront | Liquid glass: frosted white cards with a sheen and inset highlight over a deep pine wallpaper, transparent sidebar, green / red tinted change chips, warm sand chips; Plus Jakarta Sans | Shops that sell digital products and subscriptions: orders, products, customers, analytics, plans, coupons, reviews, goals, a roadmap and a launch calendar. |
 
-### Analytics (1)
-
-| Version | Name | Look | Best for |
-|---|---|---|---|
-| [`glassy-analytics-dashboard`](versions/glassy-analytics-dashboard/) | Arcade Analytics | Neon dark, banner tiles, release gallery | Content and channel analytics: game studios, streamers, creators, media catalogs. |
-
 ### Teams, agencies & operations (13)
 
 | Version | Name | Look | Best for |
@@ -158,13 +152,14 @@ Each version id matches the dashboard name on the inspiration site, so "Glassy D
 | [`dashboard-v10`](versions/dashboard-v10/) | Sentinel | Near-black page with faint glass panels and hairline borders, green / amber / sky / violet status tints, a grouped admin sidebar and a range switcher; Inter | Security and auth teams: payments verified by 2FA, OTP success, verification methods, live security log, edge telemetry, an OTP simulator, user credentials, a transaction audit log and keys; includes a sign-in screen. |
 | [`dashboard-v3`](versions/dashboard-v3/) | Studio Desk | Mint-sage page, white cards with pastel cream / sky / pink / grey tiles, a dark glass application dock and a built-in second planner board; Plus Jakarta Sans | Freelancers and studios: revenue and projects, profile and availability, ongoing projects, calendar, invoices, messages, file vault, bookmarks, team hubs, favourites, plus a planner board. |
 
-### Health, learning & lifestyle (9)
+### Health, learning & lifestyle (10)
 
 | Version | Name | Look | Best for |
 |---|---|---|---|
 | [`glassy-dashboard-v57`](versions/glassy-dashboard-v57/) | Smoke Studio | Dark glass panels with white rims and heavy blur over a full-bleed wallpaper, a transparent 156px sidebar, Coral-led accents; Poppins | Design studios and freelancers: overview, profile and projects, calendar, invoices with a preview, mail, messages, schedule, downloads, saved links, office locations and favourites. |
 | [`glassy-dashboard-v8`](versions/glassy-dashboard-v8/) | Textflow | three curved smoked-glass windows floating in a warm room (side windows turned toward you), radius 40, mint and blue accents, a persistent stats window on the right; Inter | Teams that sell over text: delivery rate, campaigns, top contacts, messages by type and month, a texting inbox, leads, deals, contacts with bulk send, companies with health, tasks, calendar, reports and integrations. |
 | [`glassy-dashboard-v5`](versions/glassy-dashboard-v5/) | Dusk Studio | Dark glass panels with white rims and heavy blur over a full-bleed wallpaper, a transparent 156px sidebar, Sky-led accents; Poppins | Design studios and freelancers: overview, profile and projects, calendar, invoices with a preview, mail, messages, schedule, downloads, saved links, office locations and favourites. |
+| [`glassy-analytics-dashboard`](versions/glassy-analytics-dashboard/) | Wineglass Arcade | near-black room, deep wine glass panes (r26) with a fine rim and soft shadow, crimson accent, a 68px rail, big gradient cover tiles; Plus Jakarta Sans | Game launchers, creator hubs and media libraries: popular hero, new releases, play-time stats, downloads, a library with filters, a season pass, messages, discover, a store with cart, activity and a squad party. |
 | [`dashboard-v62`](versions/dashboard-v62/) | Haven | Greige framed app, white pill icon rail, green accent, hatched highlight bars, slightly tilted cards, code-drawn house art | Property managers and agencies: listings, portfolio, clients, viewings and a maintenance board. |
 | [`ai-admin-dashboard`](versions/ai-admin-dashboard/) | Staylane | Warm stone page, slim white icon rail, flat white r24 cards, sage-green accent with mint tints, coral for alerts and sand chips; a friendly AI assistant called Wren; DM Sans | Short-stay and holiday-rental businesses: earnings, a wallet with cards and transfers, analytics by channel and property, occupancy, clients, a daily schedule and an AI helper that answers from the numbers. |
 | [`dashboard-v15`](versions/dashboard-v15/) | Speakwell | Periwinkle page with frosted glass panels and a glass sidebar, white r28 cards with an inset highlight and indigo shadow, pastel sky / pink / lilac / mint course cards; Outfit | Language-learning apps: course picker, performance by skill, homework, friends leaderboard, speaking practice with scores, progress and streaks, tutor schedule, flashcard word library and inbox. |

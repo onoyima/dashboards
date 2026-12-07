@@ -12,9 +12,9 @@ All widgets also accept: `title`, `subtitle`, `span` (1–12), `rowSpan`, `actio
 | [`bankcard`](../src/components/bankcard/) | Payment card visual with balance and action buttons. | 3 versions |
 | [`bar`](../src/components/bar/) | Grouped or stacked bar chart with per-bar tooltips. | 52 versions |
 | [`calendar`](../src/components/calendar/) | Month grid with event dots and an upcoming list. | 9 versions |
-| [`cards`](../src/components/cards/) |  | 38 versions |
+| [`cards`](../src/components/cards/) |  | 39 versions |
 | [`cardstack`](../src/components/cardstack/) |  | 9 versions |
-| [`chat`](../src/components/chat/) | Message thread with suggestions and an input (assistant or inbox). | 33 versions |
+| [`chat`](../src/components/chat/) | Message thread with suggestions and an input (assistant or inbox). | 34 versions |
 | [`checklist`](../src/components/checklist/) | Tickable task list; updates the “x of y done” subtitle. | 20 versions |
 | [`daystrip`](../src/components/daystrip/) |  | 8 versions |
 | [`dialer`](../src/components/dialer/) | Phone keypad with contact header and call button. | 2 versions |
@@ -24,7 +24,7 @@ All widgets also accept: `title`, `subtitle`, `span` (1–12), `rowSpan`, `actio
 | [`funnel`](../src/components/funnel/) | Conversion funnel with step-to-step rates. | 19 versions |
 | [`gallery`](../src/components/gallery/) | Tiles with gradient artwork (releases, videos, files, team). | 9 versions |
 | [`gauge`](../src/components/gauge/) | Semicircle gauge; optional analog ticks and needle. | 23 versions |
-| [`heatmap`](../src/components/heatmap/) | Grid heatmap (habits, activity by hour). | 15 versions |
+| [`heatmap`](../src/components/heatmap/) | Grid heatmap (habits, activity by hour). | 14 versions |
 | [`hero`](../src/components/hero/) | Gradient banner with headline, text, inline stats and buttons. | 23 versions |
 | [`homes`](../src/components/homes/) |  | 1 versions |
 | [`invoicedoc`](../src/components/invoicedoc/) |  | 6 versions |
@@ -40,7 +40,7 @@ All widgets also accept: `title`, `subtitle`, `span` (1–12), `rowSpan`, `actio
 | [`nowplaying`](../src/components/nowplaying/) |  | 1 versions |
 | [`player`](../src/components/player/) |  | 4 versions |
 | [`products`](../src/components/products/) |  | 3 versions |
-| [`profile`](../src/components/profile/) | Person card with avatar, about, tags and stats. | 15 versions |
+| [`profile`](../src/components/profile/) | Person card with avatar, about, tags and stats. | 14 versions |
 | [`progress`](../src/components/progress/) | Labelled progress bars (goals, limits, capacity). | 36 versions |
 | [`projector`](../src/components/projector/) |  | 1 versions |
 | [`quicksend`](../src/components/quicksend/) |  | 6 versions |
@@ -50,13 +50,13 @@ All widgets also accept: `title`, `subtitle`, `span` (1–12), `rowSpan`, `actio
 | [`segbar`](../src/components/segbar/) |  | 21 versions |
 | [`settings`](../src/components/settings/) | Settings form with text, select and toggle fields. | 49 versions |
 | [`slots`](../src/components/slots/) |  | 1 versions |
-| [`spotlight`](../src/components/spotlight/) |  | 12 versions |
+| [`spotlight`](../src/components/spotlight/) |  | 13 versions |
 | [`stackcols`](../src/components/stackcols/) |  | 1 versions |
 | [`stats`](../src/components/stats/) | A strip of small stat blocks inside one card. | 20 versions |
 | [`sticky`](../src/components/sticky/) |  | 1 versions |
 | [`switchtile`](../src/components/switchtile/) |  | 2 versions |
 | [`table`](../src/components/table/) | Sortable table with optional filter box and typed cells. | 50 versions |
-| [`targetbar`](../src/components/targetbar/) |  | 7 versions |
+| [`targetbar`](../src/components/targetbar/) |  | 8 versions |
 | [`timer`](../src/components/timer/) | Start/pause time tracker. Also used by the floating timer pill. | 5 versions |
 | [`weekgrid`](../src/components/weekgrid/) |  | 16 versions |
 

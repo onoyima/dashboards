@@ -2,7 +2,7 @@
 .dk-gallery { display: grid; grid-template-columns: repeat(var(--cols), minmax(0, 1fr)); gap: 12px; }
 .dk-tile { display: flex; flex-direction: column; gap: 2px; font-size: 13px; }
 .dk-tile-art { aspect-ratio: 16/10; border-radius: calc(var(--radius) * .75); display: grid; place-items: center; color: rgba(255, 255, 255, .92); margin-bottom: 8px; position: relative; overflow: hidden; }
-.dk-tile-b { position: absolute; top: 8px; left: 8px; background: rgba(0, 0, 0, .45); color: #fff; font-size: 11px; padding: 2px 8px; border-radius: 99px; }
+.dk-tile-b { position: absolute; top: 8px; left: 8px; background: rgba(0, 0, 0, .5) !important; color: #fff !important; font-size: 11px; font-weight: 600; padding: 2px 8px; border-radius: 99px; }
 .dk-tile span, .dk-tile small { color: var(--muted); font-size: 12px; }
 .dk-tile.t0 .dk-tile-art { background: linear-gradient(135deg, #3b5bdb, #7048e8); } .dk-tile.t1 .dk-tile-art { background: linear-gradient(135deg, #f76707, #e8590c 40%, #c2255c); }
 .dk-tile.t2 .dk-tile-art { background: linear-gradient(135deg, #0ca678, #1098ad); } .dk-tile.t3 .dk-tile-art { background: linear-gradient(135deg, #f59f00, #e67700); }

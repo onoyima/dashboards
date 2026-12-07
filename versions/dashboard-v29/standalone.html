@@ -451,7 +451,7 @@ html, body { margin: 0; height: 100%; }
 .dk-gallery { display: grid; grid-template-columns: repeat(var(--cols), minmax(0, 1fr)); gap: 12px; }
 .dk-tile { display: flex; flex-direction: column; gap: 2px; font-size: 13px; }
 .dk-tile-art { aspect-ratio: 16/10; border-radius: calc(var(--radius) * .75); display: grid; place-items: center; color: rgba(255, 255, 255, .92); margin-bottom: 8px; position: relative; overflow: hidden; }
-.dk-tile-b { position: absolute; top: 8px; left: 8px; background: rgba(0, 0, 0, .45); color: #fff; font-size: 11px; padding: 2px 8px; border-radius: 99px; }
+.dk-tile-b { position: absolute; top: 8px; left: 8px; background: rgba(0, 0, 0, .5) !important; color: #fff !important; font-size: 11px; font-weight: 600; padding: 2px 8px; border-radius: 99px; }
 .dk-tile span, .dk-tile small { color: var(--muted); font-size: 12px; }
 .dk-tile.t0 .dk-tile-art { background: linear-gradient(135deg, #3b5bdb, #7048e8); } .dk-tile.t1 .dk-tile-art { background: linear-gradient(135deg, #f76707, #e8590c 40%, #c2255c); }
 .dk-tile.t2 .dk-tile-art { background: linear-gradient(135deg, #0ca678, #1098ad); } .dk-tile.t3 .dk-tile-art { background: linear-gradient(135deg, #f59f00, #e67700); }
@@ -3212,6 +3212,38 @@ html, body { margin: 0; height: 100%; }
 .dk-root[data-skin="violet"] .dk-btn-sec { background: var(--panel-solid); color: var(--text) !important; border: 1px solid var(--panel-border); }
 .dk-root[data-skin="violet"] .dk-ichip { background: #f6f5fe; color: #7064f7; }
 .dk-root[data-skin="violet"][data-mode="dark"] .dk-ichip { background: #24234a; color: #c4befd; }
+
+/* ---- src/skins/wine.css ---- */
+/* Skin "wine" (glassy-analytics-dashboard): near-black room, deep wine glass panes (135deg wine gradient, r26) with a fine white rim and soft
+   shadow, crimson accent, a 68px wine rail; Plus Jakarta Sans. Light mode: rosé frost. */
+.dk-root.dk-root[data-skin="wine"] {
+  --bg: #0c0b10; --bg-image: radial-gradient(40% 45% at 80% 10%, rgba(214, 60, 70, .25), transparent 70%), radial-gradient(40% 45% at 10% 90%, rgba(120, 40, 70, .3), transparent 70%);
+  --panel: linear-gradient(135deg, rgba(62, 33, 43, .88), rgba(38, 20, 27, .94)); --panel-solid: #2a161e; --panel-border: rgba(255, 255, 255, .09); --tile: rgba(255, 255, 255, .05); --chip: rgba(255, 255, 255, .08); --nav-bg: rgba(45, 26, 33, .85);
+  --panel-blur: blur(20px); --panel-shadow: 0 16px 36px rgba(0, 0, 0, .4); --text: #fbf2f3; --muted: rgba(251, 242, 243, .58); --line: rgba(255, 255, 255, .07); --track: rgba(255, 255, 255, .1); --ink: #fbf2f3; --radius: 26px; --gap: 16px;
+  --accent: #d63c46 !important; --accent-2: #f59e8b; --s1: #d63c46; --s2: #f59e8b; --s3: #c084fc; --s4: #fbbf24; --s5: #60a5fa; --s6: #34d399; --s7: #b8a1a8;
+  --hero-bg: linear-gradient(135deg, #7a1f2b, #2a0f17); --hero-ink: #fff; --dark-card: rgba(0, 0, 0, .45); --tab-active: #d63c46; --tab-active-ink: #fff;
+  --font: "Plus Jakarta Sans", Inter, ui-sans-serif, system-ui, sans-serif; color-scheme: dark;
+}
+.dk-root.dk-root[data-skin="wine"][data-mode="light"] {
+  --bg: #f4eaec; --bg-image: radial-gradient(40% 45% at 80% 10%, rgba(214, 60, 70, .2), transparent 70%), radial-gradient(40% 45% at 10% 90%, rgba(190, 120, 150, .25), transparent 70%);
+  --panel: linear-gradient(135deg, rgba(255, 255, 255, .8), rgba(255, 240, 243, .65)); --panel-solid: #fff; --panel-border: rgba(255, 255, 255, .9); --tile: rgba(255, 255, 255, .6); --chip: rgba(60, 20, 30, .06); --nav-bg: rgba(255, 255, 255, .6);
+  --panel-shadow: 0 16px 36px -24px rgba(90, 30, 45, .35); --text: #2a1219; --muted: rgba(42, 18, 25, .58); --line: rgba(42, 18, 25, .08); --track: rgba(42, 18, 25, .08); --ink: #2a1219; --s7: #8a6b74; color-scheme: light;
+}
+.dk-root[data-skin="wine"] .dk-app { grid-template-columns: 68px minmax(0, 1fr); }
+.dk-root[data-skin="wine"] .dk-nav { background: var(--nav-bg); border-right: 1px solid var(--line); }
+.dk-root[data-skin="wine"] .dk-nav > .dk-brand b { display: none; }
+.dk-root[data-skin="wine"] .dk-nav-i { border-radius: 14px; color: var(--muted); }
+.dk-root[data-skin="wine"] .dk-nav-i.on { background: rgba(214, 60, 70, .16); color: #ff7a83; box-shadow: inset 3px 0 0 #d63c46; }
+.dk-root[data-skin="wine"][data-mode="light"] .dk-nav-i.on { color: #b52a34; }
+.dk-root[data-skin="wine"] .dk-head-t h1 { font-size: 30px; font-weight: 700; letter-spacing: -.03em; }
+.dk-root[data-skin="wine"] .dk-search, .dk-root[data-skin="wine"] .dk-icon-btn { background: var(--chip); border: 1px solid var(--panel-border); border-radius: 14px; }
+.dk-root[data-skin="wine"] .dk-btn { border-radius: 14px; background: #d63c46; color: #fff !important; --accent-ink: #fff; }
+.dk-root[data-skin="wine"] .dk-btn-sec { background: var(--chip); color: var(--text) !important; border: 1px solid var(--panel-border); }
+.dk-root[data-skin="wine"] .dk-w-hero .dk-btn-inv { background: #fff; color: #7a1f2b !important; }
+.dk-root[data-skin="wine"] .dk-w-hero .dk-btn-ghost-inv { color: #fff !important; border-color: rgba(255, 255, 255, .35); }
+.dk-root[data-skin="wine"] .dk-ichip { background: rgba(214, 60, 70, .12); color: #ff7a83; }
+.dk-root[data-skin="wine"][data-mode="light"] .dk-ichip { color: #b52a34; }
+.dk-root[data-skin="wine"] .dk-ktags > * { color: var(--text) !important; background: var(--chip) !important; }
 
 </style>
 </head>

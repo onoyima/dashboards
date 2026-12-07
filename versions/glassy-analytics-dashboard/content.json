@@ -5,40 +5,35 @@
   "currency": "USD",
   "notifications": [
     {
-      "title": "New deal assigned to you",
-      "time": "2 min ago",
-      "from": "Priya Raman"
+      "title": "Ember Rift update 1.4 is ready",
+      "time": "10 min ago",
+      "from": "Downloads"
     },
     {
-      "title": "Invoice INV-2043 is overdue",
-      "time": "1 h ago",
-      "from": "Billing"
+      "title": "Nova_K invited you to a squad",
+      "time": "22 min ago",
+      "from": "Squad"
     },
     {
-      "title": "Noah Fischer mentioned you",
-      "time": "3 h ago",
-      "from": "Noah Fischer"
+      "title": "Season 4 pass tier 30 unlocked",
+      "time": "Yesterday",
+      "from": "Rewards"
     }
   ],
-  "brand": {
-    "name": "TechDSolution",
-    "logo": "../../assets/brand/techdsolution-logo.png",
-    "logoDark": "../../assets/brand/techdsolution-logo-dark.png",
-    "logoMark": "../../assets/brand/techdsolution-mark.png",
-    "logoMarkDark": "../../assets/brand/techdsolution-mark-dark.png",
-    "favicon": "../../assets/brand/techdsolution-icon.png"
-  },
   "user": {
     "name": "Clinton Boniface",
-    "role": "Channel owner"
+    "role": "Level 42 · Gold pass"
   },
   "theme": {
-    "preset": "neon",
-    "accent": "#be4bdb",
-    "accent2": "#4c6ef5"
+    "preset": "glass-dark",
+    "skin": "wine",
+    "accent": "#d63c46",
+    "accent2": "#f59e8b",
+    "radius": 26,
+    "mode": "dark"
   },
   "layout": {
-    "nav": "sidebar"
+    "nav": "rail"
   },
   "features": {
     "commandPalette": true,
@@ -53,209 +48,535 @@
     "entrance": true,
     "live": true,
     "sound": true,
-    "undo": true
+    "undo": true,
+    "searchPlaceholder": "Search games, squads, friends…",
+    "palettes": [
+      {
+        "name": "Crimson",
+        "accent": "#d63c46",
+        "accent2": "#f59e8b"
+      },
+      {
+        "name": "Violet",
+        "accent": "#8b5cf6",
+        "accent2": "#f0abfc"
+      },
+      {
+        "name": "Teal",
+        "accent": "#14b8a6",
+        "accent2": "#99f6e4"
+      },
+      {
+        "name": "Gold",
+        "accent": "#f59e0b",
+        "accent2": "#fde68a"
+      }
+    ],
+    "messages": [
+      {
+        "from": "Nova_K",
+        "text": "Raid at 9?",
+        "unread": true
+      },
+      {
+        "from": "Riven",
+        "text": "gg!",
+        "unread": false
+      }
+    ]
   },
   "pages": [
     {
-      "id": "channel",
-      "title": "Channel",
-      "icon": "play",
+      "id": "home",
+      "title": "Home",
+      "icon": "home",
       "widgets": [
         {
           "type": "hero",
           "span": 8,
-          "eyebrow": "Featured release",
-          "title": "Starfall: Season 3",
-          "text": "Launched 4 days ago · 182k downloads · 4.7 rating",
+          "eyebrow": "🔥 Popular",
+          "title": "*Ember Rift* · Deluxe edition",
+          "text": "Forge a pact with the last dragon and fight across a burning sky. +53 reviews from your friends.",
+          "stats": [
+            {
+              "label": "Rating",
+              "value": "4.8"
+            },
+            {
+              "label": "Playing now",
+              "value": "128k"
+            },
+            {
+              "label": "Friends",
+              "value": "6"
+            }
+          ],
           "cta": {
-            "label": "View stats"
+            "label": "Play now"
           },
           "secondary": {
-            "label": "Share"
-          },
-          "icon": "play"
+            "label": "Add to wishlist"
+          }
         },
         {
-          "type": "kpi",
+          "type": "list",
           "span": 4,
-          "label": "Downloads",
-          "value": 1842000,
-          "format": "compact",
-          "icon": "download",
-          "delta": 22,
-          "trend": [
-            30,
-            37,
-            39,
-            35,
-            36,
-            39,
-            41,
-            46,
-            48,
-            49
+          "title": "Also popular",
+          "items": [
+            {
+              "title": "Paper Kites 2",
+              "subtitle": "Puzzle adventure · Standard",
+              "icon": "play",
+              "meta": "Play"
+            },
+            {
+              "title": "Skyline Dash",
+              "subtitle": "Racing · Season 4",
+              "icon": "play",
+              "meta": "Play"
+            },
+            {
+              "title": "Dust & Iron",
+              "subtitle": "Strategy · Complete",
+              "icon": "play",
+              "meta": "Play"
+            }
           ]
         },
         {
           "type": "gallery",
-          "span": 12,
-          "title": "New releases",
-          "cols": 4,
+          "span": 8,
+          "cols": 3,
+          "title": "New games",
+          "action": "See more",
           "items": [
             {
-              "title": "Starfall S3",
-              "subtitle": "Action",
-              "meta": "182k downloads",
-              "badge": "New",
-              "icon": "play"
+              "title": "Moonwell",
+              "subtitle": "Cozy sim · Early access",
+              "icon": "play",
+              "tone": 4,
+              "badge": "New"
             },
             {
-              "title": "Neon Drift",
-              "subtitle": "Racing",
-              "meta": "96k downloads",
-              "icon": "play"
+              "title": "Hollow Signal",
+              "subtitle": "Horror · Standard",
+              "icon": "play",
+              "tone": 5,
+              "badge": "New"
             },
             {
-              "title": "Quiet Woods",
-              "subtitle": "Adventure",
-              "meta": "41k downloads",
-              "icon": "play"
-            },
-            {
-              "title": "Pixel Forge",
-              "subtitle": "Builder",
-              "meta": "23k downloads",
-              "icon": "play"
+              "title": "Tidebreakers",
+              "subtitle": "Co-op shooter · Gold",
+              "icon": "play",
+              "tone": 6,
+              "badge": "Pre-order"
             }
           ]
         },
         {
-          "type": "line",
-          "span": 8,
-          "title": "Daily players",
+          "type": "bar",
+          "span": 4,
+          "title": "Your statistic",
           "labels": [
-            "W1",
-            "W2",
-            "W3",
-            "W4",
-            "W5",
-            "W6",
-            "W7",
-            "W8"
+            "Ember Rift",
+            "Skyline Dash",
+            "Dust & Iron"
           ],
           "series": [
             {
-              "name": "Players",
+              "name": "Hours",
               "data": [
-                49000,
-                57000,
-                56000,
-                61000,
-                56000,
-                62000,
-                76000,
-                68000
+                2340,
+                5420,
+                4580
               ]
             }
           ],
-          "format": "compact"
+          "subtitle": "Hours played, all time"
         },
         {
-          "type": "donut",
-          "span": 4,
-          "title": "Platforms",
+          "type": "progress",
+          "span": 6,
+          "title": "Last downloads",
+          "action": "See more",
           "items": [
             {
-              "label": "PC",
-              "value": 48
+              "label": "Ember Rift · update 1.4",
+              "value": 68,
+              "meta": "Northlight Studio · Action RPG · 4 min left · 2.7 of 4 GB"
             },
             {
-              "label": "Console",
-              "value": 33
+              "label": "Moonwell",
+              "value": 100,
+              "meta": "Cozy sim · installed"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "span": 6,
+          "title": "Friends online",
+          "items": [
+            {
+              "title": "Nova_K",
+              "subtitle": "Playing Ember Rift",
+              "icon": "user",
+              "badge": "Online"
             },
             {
-              "label": "Mobile",
-              "value": 19
+              "title": "tobi.plays",
+              "subtitle": "In menus",
+              "icon": "user",
+              "badge": "Online"
+            },
+            {
+              "title": "Riven",
+              "subtitle": "Playing Skyline Dash",
+              "icon": "user",
+              "badge": "Online"
+            },
+            {
+              "title": "mags",
+              "subtitle": "Away",
+              "icon": "user",
+              "badge": "Away"
             }
           ],
-          "format": "percent",
-          "center": {
-            "label": "Share",
-            "value": 100
-          }
+          "action": "Squad party"
+        }
+      ],
+      "greeting": "Good evening, *{name}*",
+      "subtitle": "3 friends are playing right now",
+      "actions": [
+        {
+          "label": "Cart"
+        },
+        {
+          "label": "Squad party"
         }
       ]
     },
     {
-      "id": "reports",
-      "title": "Reports",
-      "icon": "chart",
+      "id": "library",
+      "title": "Games library",
+      "icon": "grid",
       "widgets": [
         {
-          "type": "bar",
-          "span": 8,
-          "title": "Revenue by quarter",
-          "labels": [
-            "Q1",
-            "Q2",
-            "Q3",
-            "Q4"
+          "type": "kpi",
+          "span": 3,
+          "label": "Games owned",
+          "value": 86,
+          "icon": "grid"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Installed",
+          "value": 14,
+          "icon": "download",
+          "sub": "412 GB used"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Hours this month",
+          "value": 46,
+          "icon": "clock",
+          "delta": 12
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Achievements",
+          "value": 1284,
+          "icon": "trophy"
+        },
+        {
+          "type": "gallery",
+          "span": 12,
+          "cols": 4,
+          "tabs": [
+            "All",
+            "Installed",
+            "Favourites",
+            "Recently played"
           ],
-          "series": [
+          "items": [
             {
-              "name": "2025",
-              "data": [
-                182000,
-                204000,
-                221000,
-                248000
-              ]
+              "title": "Ember Rift",
+              "subtitle": "Action RPG · Deluxe edition",
+              "icon": "play",
+              "tone": 0,
+              "meta": "62 h"
             },
             {
-              "name": "2026",
-              "data": [
-                210000,
-                236000,
-                262000,
-                301000
-              ]
+              "title": "Paper Kites 2",
+              "subtitle": "Puzzle adventure · Standard",
+              "icon": "play",
+              "tone": 1,
+              "meta": "18 h"
+            },
+            {
+              "title": "Skyline Dash",
+              "subtitle": "Racing · Season 4",
+              "icon": "play",
+              "tone": 2,
+              "meta": "140 h"
+            },
+            {
+              "title": "Dust & Iron",
+              "subtitle": "Strategy · Complete",
+              "icon": "play",
+              "tone": 3,
+              "meta": "96 h"
+            },
+            {
+              "title": "Moonwell",
+              "subtitle": "Cozy sim · Early access",
+              "icon": "play",
+              "tone": 4,
+              "meta": "9 h"
+            },
+            {
+              "title": "Hollow Signal",
+              "subtitle": "Horror · Standard",
+              "icon": "play",
+              "tone": 5,
+              "meta": "4 h"
+            },
+            {
+              "title": "Tidebreakers",
+              "subtitle": "Co-op shooter · Gold",
+              "icon": "play",
+              "tone": 6,
+              "meta": "31 h"
+            },
+            {
+              "title": "Lanternfall",
+              "subtitle": "Platformer · Standard",
+              "icon": "play",
+              "tone": 7,
+              "meta": "12 h"
+            }
+          ]
+        }
+      ],
+      "subtitle": "86 games",
+      "actions": [
+        {
+          "label": "Add game"
+        }
+      ]
+    },
+    {
+      "id": "rewards",
+      "title": "Rewards & pass",
+      "icon": "gift",
+      "widgets": [
+        {
+          "type": "targetbar",
+          "span": 8,
+          "label": "Season 4 pass",
+          "value": 30,
+          "target": 50,
+          "headline": "Tier 30 of 50",
+          "chip": "18 days left"
+        },
+        {
+          "type": "spotlight",
+          "span": 4,
+          "eyebrow": "Next reward · tier 31",
+          "title": "Crimson glider skin",
+          "subtitle": "1,200 XP to go",
+          "chip": "Gold pass",
+          "facts": [
+            {
+              "label": "XP today",
+              "value": "840"
+            },
+            {
+              "label": "Streak",
+              "value": "6 d"
+            },
+            {
+              "label": "Coins",
+              "value": "2,450"
             }
           ],
-          "format": "currency"
+          "actions": [
+            "Claim all"
+          ]
+        },
+        {
+          "type": "cards",
+          "span": 12,
+          "cols": 3,
+          "title": "Tiers",
+          "filters": [
+            "Free",
+            "Gold",
+            "Platinum"
+          ],
+          "items": [
+            {
+              "title": "Free",
+              "text": "Weekly crates · 1 skin per season"
+            },
+            {
+              "title": "Gold",
+              "text": "All pass skins · 10% store discount · early access",
+              "status": "Active"
+            },
+            {
+              "title": "Platinum",
+              "text": "Everything in Gold · 2× XP · exclusive emotes"
+            }
+          ]
+        }
+      ],
+      "subtitle": "Season 4"
+    },
+    {
+      "id": "messages",
+      "title": "Messages",
+      "icon": "chat",
+      "widgets": [
+        {
+          "type": "list",
+          "span": 4,
+          "title": "Direct messages",
+          "items": [
+            {
+              "title": "Nova_K",
+              "subtitle": "Raid at 9?",
+              "meta": "2m",
+              "unread": true
+            },
+            {
+              "title": "tobi.plays",
+              "subtitle": "lol that boss",
+              "meta": "14m",
+              "unread": true
+            },
+            {
+              "title": "Riven",
+              "subtitle": "gg!",
+              "meta": "1h",
+              "unread": false
+            },
+            {
+              "title": "mags",
+              "subtitle": "sending the clip",
+              "meta": "3h",
+              "unread": false
+            },
+            {
+              "title": "Sol",
+              "subtitle": "brb",
+              "meta": "Yesterday",
+              "unread": false
+            },
+            {
+              "title": "Jinx",
+              "subtitle": "new map is wild",
+              "meta": "Mon",
+              "unread": false
+            }
+          ],
+          "variant": "inbox"
+        },
+        {
+          "type": "chat",
+          "span": 8,
+          "title": "Nova_K",
+          "subtitle": "Playing Ember Rift",
+          "messages": [
+            {
+              "text": "Raid at 9? We need a healer 👀"
+            },
+            {
+              "text": "I’m in. Bringing the new staff.",
+              "me": true
+            }
+          ],
+          "suggestions": [
+            "See you at 9",
+            "Invite to squad",
+            "Can’t tonight"
+          ],
+          "placeholder": "Message Nova_K…",
+          "autoReply": "Let’s go!"
+        }
+      ],
+      "subtitle": "2 unread",
+      "badge": "2"
+    },
+    {
+      "id": "discover",
+      "title": "Discover",
+      "icon": "sparkle",
+      "widgets": [
+        {
+          "type": "gallery",
+          "span": 12,
+          "cols": 4,
+          "title": "Because you played Ember Rift",
+          "items": [
+            {
+              "title": "Dust & Iron",
+              "subtitle": "Strategy · Complete",
+              "icon": "play",
+              "tone": 3
+            },
+            {
+              "title": "Moonwell",
+              "subtitle": "Cozy sim · Early access",
+              "icon": "play",
+              "tone": 4
+            },
+            {
+              "title": "Hollow Signal",
+              "subtitle": "Horror · Standard",
+              "icon": "play",
+              "tone": 5
+            },
+            {
+              "title": "Tidebreakers",
+              "subtitle": "Co-op shooter · Gold",
+              "icon": "play",
+              "tone": 6
+            }
+          ]
         },
         {
           "type": "donut",
           "span": 4,
-          "title": "Revenue by region",
+          "title": "What you play",
           "items": [
             {
-              "label": "North America",
-              "value": 48
+              "label": "RPG",
+              "value": 38
             },
             {
-              "label": "Europe",
-              "value": 31
+              "label": "Racing",
+              "value": 24
             },
             {
-              "label": "Asia Pacific",
-              "value": 15
+              "label": "Strategy",
+              "value": 20
             },
             {
-              "label": "Other",
-              "value": 6
+              "label": "Puzzle",
+              "value": 18
             }
           ],
-          "format": "percent",
-          "center": {
-            "label": "Share",
-            "value": 100
-          }
+          "format": "percent"
         },
         {
-          "type": "heatmap",
-          "span": 12,
-          "title": "Activity by hour",
-          "rows": [
+          "type": "line",
+          "span": 8,
+          "title": "Trending this week",
+          "labels": [
             "Mon",
             "Tue",
             "Wed",
@@ -264,212 +585,282 @@
             "Sat",
             "Sun"
           ],
-          "cols": [
-            "8",
-            "9",
-            "10",
-            "11",
-            "12",
-            "13",
-            "14",
-            "15",
-            "16",
-            "17",
-            "18"
+          "series": [
+            {
+              "name": "Moonwell",
+              "data": [
+                12,
+                18,
+                24,
+                31,
+                42,
+                58,
+                64
+              ]
+            },
+            {
+              "name": "Tidebreakers",
+              "data": [
+                30,
+                32,
+                29,
+                35,
+                40,
+                44,
+                41
+              ]
+            }
           ],
-          "values": [
-            [
-              18,
-              21,
-              30,
-              28,
-              30,
-              21,
-              18,
-              11,
-              11,
-              9,
-              11
-            ],
-            [
-              18,
-              23,
-              27,
-              29,
-              24,
-              21,
-              17,
-              15,
-              10,
-              11,
-              5
-            ],
-            [
-              18,
-              26,
-              26,
-              32,
-              25,
-              25,
-              16,
-              15,
-              12,
-              6,
-              12
-            ],
-            [
-              15,
-              25,
-              24,
-              31,
-              25,
-              26,
-              21,
-              16,
-              10,
-              7,
-              8
-            ],
-            [
-              19,
-              25,
-              29,
-              31,
-              29,
-              28,
-              22,
-              15,
-              7,
-              10,
-              5
-            ],
-            [
-              5,
-              11,
-              8,
-              8,
-              14,
-              13,
-              10,
-              11,
-              6,
-              4,
-              6
-            ],
-            [
-              10,
-              9,
-              9,
-              9,
-              12,
-              12,
-              12,
-              10,
-              3,
-              7,
-              4
-            ]
-          ],
-          "legend": [
-            "Fewer",
-            "More"
-          ]
+          "smooth": true,
+          "subtitle": "Players (k)"
         }
-      ]
+      ],
+      "subtitle": "Picked for you"
     },
     {
-      "id": "team",
-      "title": "Team",
-      "icon": "users",
+      "id": "store",
+      "title": "Store",
+      "icon": "cart",
       "widgets": [
         {
-          "type": "list",
-          "span": 6,
-          "title": "Members",
+          "type": "gallery",
+          "span": 8,
+          "cols": 3,
+          "tabs": [
+            "Games",
+            "DLC",
+            "Coins"
+          ],
           "items": [
             {
-              "title": "Maya Okafor",
-              "subtitle": "Product designer",
-              "badge": "Online"
+              "title": "Tidebreakers · Gold",
+              "subtitle": "Co-op shooter",
+              "meta": "$59",
+              "icon": "cart",
+              "tone": 2,
+              "badge": "−10%"
             },
             {
-              "title": "Leo Brandt",
-              "subtitle": "Frontend engineer",
-              "badge": "Away"
+              "title": "Hollow Signal",
+              "subtitle": "Horror",
+              "meta": "$29",
+              "icon": "cart",
+              "tone": 3,
+              "badge": "−10%"
             },
             {
-              "title": "Priya Raman",
-              "subtitle": "Account executive",
-              "badge": "Online"
+              "title": "Ember Rift · Dragon pack",
+              "subtitle": "DLC",
+              "meta": "$14",
+              "icon": "cart",
+              "tone": 4
             },
             {
-              "title": "Tomás Ruiz",
-              "subtitle": "Data analyst",
-              "badge": "Online"
+              "title": "Skyline Dash · Season 5",
+              "subtitle": "DLC",
+              "meta": "$19",
+              "icon": "cart",
+              "tone": 5
             },
             {
-              "title": "Hana Sato",
-              "subtitle": "Support lead",
-              "badge": "Away"
+              "title": "2,800 coins",
+              "subtitle": "Coins",
+              "meta": "$20",
+              "icon": "cart",
+              "tone": 6
             },
             {
-              "title": "Noah Fischer",
-              "subtitle": "Project manager",
-              "badge": "Online"
-            },
-            {
-              "title": "Amara Diallo",
-              "subtitle": "Backend engineer",
-              "badge": "Online"
-            },
-            {
-              "title": "Ivan Petrov",
-              "subtitle": "Marketing lead",
-              "badge": "Away"
+              "title": "Lanternfall",
+              "subtitle": "Platformer",
+              "meta": "$24",
+              "icon": "cart",
+              "tone": 7
             }
           ]
         },
         {
-          "type": "progress",
-          "span": 6,
-          "title": "Capacity this week",
+          "type": "list",
+          "span": 4,
+          "title": "Cart",
           "items": [
             {
-              "label": "Maya Okafor",
-              "value": 32,
-              "max": 40,
-              "format": "number",
-              "meta": "hours booked"
+              "title": "Tidebreakers · Gold",
+              "subtitle": "Co-op shooter",
+              "value": 53.1,
+              "format": "currency",
+              "icon": "cart"
             },
             {
-              "label": "Leo Brandt",
-              "value": 38,
-              "max": 40,
-              "format": "number",
-              "meta": "hours booked"
+              "title": "Ember Rift · Dragon pack",
+              "subtitle": "DLC",
+              "value": 12.6,
+              "format": "currency",
+              "icon": "cart"
+            }
+          ],
+          "subtitle": "Total $65.70 with Gold discount",
+          "action": "Checkout"
+        }
+      ],
+      "subtitle": "Gold members save 10%",
+      "actions": [
+        {
+          "label": "Checkout"
+        }
+      ]
+    },
+    {
+      "id": "activity",
+      "title": "Activity feed",
+      "icon": "activity",
+      "widgets": [
+        {
+          "type": "list",
+          "span": 8,
+          "title": "Activity",
+          "items": [
+            {
+              "title": "Nova_K unlocked “Skybreaker”",
+              "subtitle": "Ember Rift · 5m",
+              "icon": "trophy"
             },
             {
-              "label": "Priya Raman",
-              "value": 24,
-              "max": 40,
-              "format": "number",
-              "meta": "hours booked"
+              "title": "tobi.plays started Moonwell",
+              "subtitle": "Cozy sim · 20m",
+              "icon": "play"
             },
             {
-              "label": "Tomás Ruiz",
-              "value": 40,
-              "max": 40,
-              "format": "number",
-              "meta": "hours booked"
+              "title": "Riven set a lap record",
+              "subtitle": "Skyline Dash · 1:02.4 · 1h",
+              "icon": "flame"
             },
             {
-              "label": "Hana Sato",
-              "value": 29,
-              "max": 40,
-              "format": "number",
-              "meta": "hours booked"
+              "title": "You reached tier 30",
+              "subtitle": "Season 4 pass · yesterday",
+              "icon": "gift"
+            },
+            {
+              "title": "mags shared a clip",
+              "subtitle": "Dust & Iron · yesterday",
+              "icon": "video"
+            }
+          ],
+          "variant": "feed",
+          "live": true
+        },
+        {
+          "type": "bar",
+          "span": 4,
+          "title": "Your week",
+          "labels": [
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri",
+            "Sat",
+            "Sun"
+          ],
+          "series": [
+            {
+              "name": "Hours",
+              "data": [
+                1.5,
+                0.5,
+                2,
+                1,
+                3.5,
+                5,
+                4
+              ]
             }
           ]
+        }
+      ],
+      "subtitle": "Friends and you"
+    },
+    {
+      "id": "squad",
+      "title": "Squad party",
+      "icon": "users",
+      "widgets": [
+        {
+          "type": "cards",
+          "span": 12,
+          "cols": 3,
+          "title": "Friends",
+          "filters": [
+            "Online",
+            "All"
+          ],
+          "items": [
+            {
+              "title": "Nova_K",
+              "tag": "Level 58",
+              "status": "Online",
+              "meta": "Playing Ember Rift",
+              "actions": [
+                "Invite",
+                "Message"
+              ]
+            },
+            {
+              "title": "tobi.plays",
+              "tag": "Level 31",
+              "status": "Online",
+              "meta": "In menus",
+              "actions": [
+                "Invite",
+                "Message"
+              ]
+            },
+            {
+              "title": "Riven",
+              "tag": "Level 77",
+              "status": "Online",
+              "meta": "Playing Skyline Dash",
+              "actions": [
+                "Invite",
+                "Message"
+              ]
+            },
+            {
+              "title": "mags",
+              "tag": "Level 12",
+              "status": "Online",
+              "meta": "Away",
+              "actions": [
+                "Invite",
+                "Message"
+              ]
+            },
+            {
+              "title": "Sol",
+              "tag": "Level 44",
+              "status": "Offline",
+              "meta": "Last seen 2h",
+              "actions": [
+                "Invite",
+                "Message"
+              ]
+            },
+            {
+              "title": "Jinx",
+              "tag": "Level 66",
+              "status": "Offline",
+              "meta": "Last seen yesterday",
+              "actions": [
+                "Invite",
+                "Message"
+              ]
+            }
+          ]
+        }
+      ],
+      "subtitle": "4 friends online",
+      "actions": [
+        {
+          "label": "Start party"
         }
       ]
     },
@@ -480,65 +871,69 @@
       "widgets": [
         {
           "type": "settings",
-          "span": 7,
-          "title": "Workspace",
+          "span": 6,
+          "title": "Downloads",
           "fields": [
             {
-              "label": "Workspace name",
-              "type": "text",
-              "value": "My workspace"
+              "label": "Auto-update games",
+              "type": "toggle",
+              "value": true
             },
             {
-              "label": "Currency",
+              "label": "Download limit",
               "type": "select",
               "options": [
-                "USD",
-                "EUR",
-                "GBP",
-                "NGN"
+                "None",
+                "50 MB/s",
+                "20 MB/s"
               ],
-              "value": "USD"
+              "value": "None"
             },
             {
-              "label": "Email digests",
-              "help": "Weekly summary every Monday",
+              "label": "Library folder",
+              "value": "D:/Games"
+            }
+          ],
+          "save": "Save"
+        },
+        {
+          "type": "settings",
+          "span": 6,
+          "title": "Privacy",
+          "fields": [
+            {
+              "label": "Show what I’m playing",
               "type": "toggle",
               "value": true
             },
             {
-              "label": "Two-factor sign-in",
-              "type": "toggle",
-              "value": true
+              "label": "Friend requests",
+              "type": "select",
+              "options": [
+                "Everyone",
+                "Friends of friends",
+                "Nobody"
+              ],
+              "value": "Friends of friends"
             },
             {
-              "label": "Compact tables",
+              "label": "Reduce motion",
               "type": "toggle",
               "value": false
             }
           ],
-          "save": "Save changes"
-        },
-        {
-          "type": "profile",
-          "span": 5,
-          "name": "Maya Okafor",
-          "role": "Owner",
-          "stats": [
-            {
-              "label": "Projects",
-              "value": 12
-            },
-            {
-              "label": "Clients",
-              "value": 48
-            },
-            {
-              "label": "Years",
-              "value": 4
-            }
-          ]
+          "save": "Save"
         }
-      ]
+      ],
+      "subtitle": "Downloads and privacy"
     }
-  ]
+  ],
+  "brand": {
+    "name": "TechDSolution",
+    "logo": "../../assets/brand/techdsolution-logo.png",
+    "logoDark": "../../assets/brand/techdsolution-logo-dark.png",
+    "logoMark": "../../assets/brand/techdsolution-mark.png",
+    "logoMarkDark": "../../assets/brand/techdsolution-mark-dark.png",
+    "favicon": "../../assets/brand/techdsolution-icon.png"
+  }
 }
