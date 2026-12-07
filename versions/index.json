@@ -144,10 +144,10 @@
   },
   {
     "id": "glassy-dashboard",
-    "name": "Neon Study",
-    "category": "Student / education",
-    "style": "Dark neon glass, schedule + assignments",
-    "bestFor": "Student portals and course platforms: schedules, assignments, upgrade prompts.",
+    "name": "Midnight Planner",
+    "category": "Planner workspace (dark glass)",
+    "style": "near-black room, gradient glass cards (r16) with layered shadows and a white rim, indigo and emerald accents, a 68px icon rail; Plus Jakarta Sans",
+    "bestFor": "Personal or small-team planning: today tasks, assignments, a week strip, performance KPIs, calendar with an agenda, messages, a notes composer, workflow automations and integrations.",
     "source": {
       "name": "Glassy Dashboard",
       "url": "https://codexrui.com/components/glassy-dashboard"

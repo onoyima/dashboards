@@ -141,11 +141,12 @@ Each version id matches the dashboard name on the inspiration site, so "Glassy D
 | [`glassy-dashboard-v24`](versions/glassy-dashboard-v24/) | Lens | Dock sidebar, rolling counters, glass panels over a deep blurred scene | Showcase analytics for any product: landing-page demos, investor dashboards, status overviews. |
 | [`glassy-analytics-dashboard`](versions/glassy-analytics-dashboard/) | Arcade Analytics | Neon dark, banner tiles, release gallery | Content and channel analytics: game studios, streamers, creators, media catalogs. |
 
-### Teams, agencies & operations (12)
+### Teams, agencies & operations (13)
 
 | Version | Name | Look | Best for |
 |---|---|---|---|
 | [`glassy-dashboard-v30`](versions/glassy-dashboard-v30/) | Halo Admin | Glass, sidebar with groups, 12 screens | Business admins that blend store and sales: orders, products, deals, inbox, invoices. |
+| [`glassy-dashboard`](versions/glassy-dashboard/) | Midnight Planner | near-black room, gradient glass cards (r16) with layered shadows and a white rim, indigo and emerald accents, a 68px icon rail; Plus Jakarta Sans | Personal or small-team planning: today tasks, assignments, a week strip, performance KPIs, calendar with an agenda, messages, a notes composer, workflow automations and integrations. |
 | [`dashboard-v63`](versions/dashboard-v63/) | Studio | Warm amber liquid glass, grouped caramel sidebar, hero with progress ring, odometer numbers, timer | Studios and agencies: projects, clients, invoices, time tracking and team in one workspace. |
 | [`dashboard-v22`](versions/dashboard-v22/) | Crew | Mint-to-sand gradient frame, deep-green pill icon rail with a mint active circle, dark-green radial hero cards, white r24 cards, mint keys and odometer numbers; Geist type | Teams that share a video library and meet on calls: members, focus hours, a video player, saved items, cloud storage, chat, calls and settings. |
 | [`3d-dashboard`](versions/3d-dashboard/) | Isometric Office | Light grey page, slim transparent icon rail, a full-width isometric sales floor drawn in CSS 3D with rep tokens, live speech bubbles and +$ floaters, frosted white glass cards, near-black buttons, orange and green accents; Inter | Sales teams that like a playful live view: an office floor of AI reps, pipeline board, contacts, team coaching, reports and workspace settings. |
@@ -158,13 +159,12 @@ Each version id matches the dashboard name on the inspiration site, so "Glassy D
 | [`dashboard-v10`](versions/dashboard-v10/) | Sentinel | Near-black page with faint glass panels and hairline borders, green / amber / sky / violet status tints, a grouped admin sidebar and a range switcher; Inter | Security and auth teams: payments verified by 2FA, OTP success, verification methods, live security log, edge telemetry, an OTP simulator, user credentials, a transaction audit log and keys; includes a sign-in screen. |
 | [`dashboard-v3`](versions/dashboard-v3/) | Studio Desk | Mint-sage page, white cards with pastel cream / sky / pink / grey tiles, a dark glass application dock and a built-in second planner board; Plus Jakarta Sans | Freelancers and studios: revenue and projects, profile and availability, ongoing projects, calendar, invoices, messages, file vault, bookmarks, team hubs, favourites, plus a planner board. |
 
-### Health, learning & lifestyle (9)
+### Health, learning & lifestyle (8)
 
 | Version | Name | Look | Best for |
 |---|---|---|---|
 | [`glassy-dashboard-v57`](versions/glassy-dashboard-v57/) | Smoke Studio | Dark glass panels with white rims and heavy blur over a full-bleed wallpaper, a transparent 156px sidebar, Coral-led accents; Poppins | Design studios and freelancers: overview, profile and projects, calendar, invoices with a preview, mail, messages, schedule, downloads, saved links, office locations and favourites. |
 | [`glassy-dashboard-v5`](versions/glassy-dashboard-v5/) | Dusk Studio | Dark glass panels with white rims and heavy blur over a full-bleed wallpaper, a transparent 156px sidebar, Sky-led accents; Poppins | Design studios and freelancers: overview, profile and projects, calendar, invoices with a preview, mail, messages, schedule, downloads, saved links, office locations and favourites. |
-| [`glassy-dashboard`](versions/glassy-dashboard/) | Neon Study | Dark neon glass, schedule + assignments | Student portals and course platforms: schedules, assignments, upgrade prompts. |
 | [`dashboard-v62`](versions/dashboard-v62/) | Haven | Greige framed app, white pill icon rail, green accent, hatched highlight bars, slightly tilted cards, code-drawn house art | Property managers and agencies: listings, portfolio, clients, viewings and a maintenance board. |
 | [`ai-admin-dashboard`](versions/ai-admin-dashboard/) | Staylane | Warm stone page, slim white icon rail, flat white r24 cards, sage-green accent with mint tints, coral for alerts and sand chips; a friendly AI assistant called Wren; DM Sans | Short-stay and holiday-rental businesses: earnings, a wallet with cards and transfers, analytics by channel and property, occupancy, clients, a daily schedule and an AI helper that answers from the numbers. |
 | [`dashboard-v15`](versions/dashboard-v15/) | Speakwell | Periwinkle page with frosted glass panels and a glass sidebar, white r28 cards with an inset highlight and indigo shadow, pastel sky / pink / lilac / mint course cards; Outfit | Language-learning apps: course picker, performance by skill, homework, friends leaderboard, speaking practice with scores, progress and streaks, tutor schedule, flashcard word library and inbox. |

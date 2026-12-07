@@ -2269,6 +2269,39 @@ html, body { margin: 0; height: 100%; }
 .dk-root[data-skin="lime"] .dk-w-hero .dk-btn-ghost-inv { background: transparent !important; }
 .dk-root[data-skin="lime"][data-mode="dark"] .dk-ichip { background: rgba(212, 247, 92, .14); color: #d4f75c; }
 
+/* ---- src/skins/midnight.css ---- */
+/* Skin "midnight" (glassy-dashboard): near-black room under a dim indigo/emerald wallpaper, gradient glass cards (white .06 → ink .42, r16)
+   with layered shadows and a white rim, indigo + emerald accents, a 68px icon rail; Plus Jakarta Sans. Light mode: frosted white. */
+.dk-root.dk-root[data-skin="midnight"] {
+  --bg: #08080a; --bg-image: radial-gradient(40% 45% at 82% 10%, rgba(99, 102, 241, .3), transparent 70%), radial-gradient(38% 45% at 6% 90%, rgba(16, 185, 129, .18), transparent 70%), radial-gradient(70% 70% at 50% 50%, #121218, #08080a);
+  --panel: linear-gradient(135deg, rgba(255, 255, 255, .06), rgba(22, 22, 30, .42)); --panel-solid: #14141b; --panel-border: rgba(255, 255, 255, .14); --tile: rgba(255, 255, 255, .05); --chip: rgba(255, 255, 255, .08); --nav-bg: rgba(14, 14, 20, .5);
+  --panel-blur: blur(22px) saturate(140%); --panel-shadow: 0 8px 24px -4px rgba(0, 0, 0, .55), 0 4px 10px -2px rgba(0, 0, 0, .35), inset 0 1px 0 rgba(255, 255, 255, .08); --text: #f4f4f7; --muted: rgba(244, 244, 247, .58); --line: rgba(255, 255, 255, .08); --track: rgba(255, 255, 255, .1); --ink: #f4f4f7; --radius: 16px; --gap: 16px;
+  --accent: #818cf8 !important; --accent-2: #4ade80; --s1: #818cf8; --s2: #4ade80; --s3: #f472b6; --s4: #fbbf24; --s5: #38bdf8; --s6: #c084fc; --s7: #94a3b8;
+  --hero-bg: linear-gradient(135deg, rgba(99, 102, 241, .32), rgba(16, 185, 129, .16)); --hero-ink: #fff; --dark-card: rgba(0, 0, 0, .4); --tab-active: rgba(99, 102, 241, .85); --tab-active-ink: #fff;
+  --font: "Plus Jakarta Sans", Inter, ui-sans-serif, system-ui, sans-serif; color-scheme: dark;
+}
+.dk-root.dk-root[data-skin="midnight"][data-mode="light"] {
+  --bg: #eef0f6; --bg-image: radial-gradient(40% 45% at 82% 10%, rgba(129, 140, 248, .35), transparent 70%), radial-gradient(38% 45% at 6% 90%, rgba(52, 211, 153, .25), transparent 70%);
+  --panel: linear-gradient(135deg, rgba(255, 255, 255, .85), rgba(255, 255, 255, .6)); --panel-solid: #fff; --panel-border: rgba(255, 255, 255, .95); --tile: rgba(255, 255, 255, .6); --chip: rgba(15, 23, 42, .06); --nav-bg: rgba(255, 255, 255, .6);
+  --panel-shadow: 0 8px 24px -10px rgba(30, 41, 59, .18), inset 0 1px 0 #fff; --text: #111827; --muted: rgba(17, 24, 39, .58); --line: rgba(17, 24, 39, .08); --track: rgba(17, 24, 39, .08); --ink: #111827;
+  --accent: #4f46e5 !important; --s1: #4f46e5; --s2: #059669; --s7: #64748b; --hero-bg: linear-gradient(135deg, #6366f1, #4338ca); --tab-active: #4f46e5; color-scheme: light;
+}
+.dk-root[data-skin="midnight"] .dk-app { grid-template-columns: 68px minmax(0, 1fr); }
+.dk-root[data-skin="midnight"] .dk-nav { background: var(--nav-bg); border-right: 1px solid var(--line); backdrop-filter: blur(22px); }
+.dk-root[data-skin="midnight"] .dk-nav > .dk-brand b { display: none; }
+.dk-root[data-skin="midnight"] .dk-nav-i { border-radius: 12px; color: var(--muted); }
+.dk-root[data-skin="midnight"] .dk-nav-i.on { background: rgba(99, 102, 241, .2); color: #a5b4fc; box-shadow: inset 0 0 0 1px rgba(129, 140, 248, .4); }
+.dk-root[data-skin="midnight"][data-mode="light"] .dk-nav-i.on { background: #4f46e5; color: #fff; }
+.dk-root[data-skin="midnight"] .dk-head-t h1 { font-size: 28px; font-weight: 700; letter-spacing: -.03em; }
+.dk-root[data-skin="midnight"] .dk-search, .dk-root[data-skin="midnight"] .dk-icon-btn { background: var(--tile); border: 1px solid var(--panel-border); border-radius: 12px; }
+.dk-root[data-skin="midnight"] .dk-btn { border-radius: 12px; background: #6366f1; color: #fff !important; --accent-ink: #fff; }
+.dk-root[data-skin="midnight"] .dk-btn-sec { background: var(--tile); color: var(--text) !important; border: 1px solid var(--panel-border); }
+.dk-root[data-skin="midnight"] .dk-w-hero .dk-btn-inv { background: #fff; color: #312e81 !important; }
+.dk-root[data-skin="midnight"] .dk-w-hero .dk-btn-ghost-inv { color: #fff !important; border-color: rgba(255, 255, 255, .4); }
+.dk-root[data-skin="midnight"] .dk-ichip { background: rgba(99, 102, 241, .18); color: #a5b4fc; }
+.dk-root[data-skin="midnight"][data-mode="light"] .dk-ichip { color: #4f46e5; }
+.dk-root[data-skin="midnight"] .dk-ktags > * { color: var(--text) !important; background: var(--chip) !important; }
+
 /* ---- src/skins/noir.css ---- */
 /* Skin "noir" (dashboard-v14): light grey page, white sidebar with two nav groups, near-flat white r22 cards with hairlines, black
    balance and payment-card surfaces with translucent white overlays, mint positive chips; Inter. */
