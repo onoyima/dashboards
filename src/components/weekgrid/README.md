@@ -8,7 +8,7 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
 
 **Files:** `weekgrid.css`, `weekgrid.js`
 
-**Used in 3 versions:** [admin-dashboard-v25](../../../versions/admin-dashboard-v25/), [dashboard-v29](../../../versions/dashboard-v29/), [dashboard-v60](../../../versions/dashboard-v60/)
+**Used in 4 versions:** [admin-dashboard-v25](../../../versions/admin-dashboard-v25/), [dashboard-v17](../../../versions/dashboard-v17/), [dashboard-v29](../../../versions/dashboard-v29/), [dashboard-v60](../../../versions/dashboard-v60/)
 
 ## Example (from `admin-dashboard-v25`)
 

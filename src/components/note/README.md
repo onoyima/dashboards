@@ -8,7 +8,7 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
 
 **Files:** `note.css`, `note.js`
 
-**Used in 8 versions:** [admin-dashboard-v15](../../../versions/admin-dashboard-v15/), [crm-dashboard-v2](../../../versions/crm-dashboard-v2/), [dashboard-v26](../../../versions/dashboard-v26/), [dashboard-v29](../../../versions/dashboard-v29/), [dashboard-v5](../../../versions/dashboard-v5/), [dashboard-v60](../../../versions/dashboard-v60/), [dashboard-v62](../../../versions/dashboard-v62/), [dashboard-v63](../../../versions/dashboard-v63/)
+**Used in 9 versions:** [admin-dashboard-v15](../../../versions/admin-dashboard-v15/), [crm-dashboard-v2](../../../versions/crm-dashboard-v2/), [dashboard-v17](../../../versions/dashboard-v17/), [dashboard-v26](../../../versions/dashboard-v26/), [dashboard-v29](../../../versions/dashboard-v29/), [dashboard-v5](../../../versions/dashboard-v5/), [dashboard-v60](../../../versions/dashboard-v60/), [dashboard-v62](../../../versions/dashboard-v62/), [dashboard-v63](../../../versions/dashboard-v63/)
 
 ## Example (from `admin-dashboard-v15`)
 

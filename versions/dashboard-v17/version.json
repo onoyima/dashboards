@@ -1,12 +1,13 @@
 {
   "id": "dashboard-v17",
   "order": 40,
-  "name": "Sunrise",
-  "category": "Productivity / daily planner",
-  "style": "Soft warm, greeting hero, day planning",
-  "bestFor": "Personal productivity apps: greeting, focus timer, daily plan, habits.",
+  "name": "Jotwell",
+  "category": "Notes and productivity workspace",
+  "style": "Lavender-grey page, a transparent icon-and-label column, white r22 cards with deep indigo-tinted shadows, indigo / violet accent with mint and coral, a greeting hero with three feature tiles; Urbanist",
+  "bestFor": "Notes and productivity apps: plan the day, assignments, week timeline, today tasks with progress, notifications, calendar, messages, activity streaks, workflows and integrations.",
   "source": {
     "name": "Dashboard v17",
     "url": "https://codexrui.com/components/dashboard-v17"
-  }
+  },
+  "rebuilt": true
 }

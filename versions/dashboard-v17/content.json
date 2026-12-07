@@ -5,464 +5,35 @@
   "currency": "USD",
   "notifications": [
     {
-      "title": "New deal assigned to you",
-      "time": "2 min ago",
-      "from": "Priya Raman"
+      "title": "Landing design meeting in 5 min",
+      "time": "Now",
+      "from": "Calendar"
     },
     {
-      "title": "Invoice INV-2043 is overdue",
-      "time": "1 h ago",
-      "from": "Billing"
+      "title": "Jonah Pike sent a message",
+      "time": "4 min ago",
+      "from": "Messages"
     },
     {
-      "title": "Noah Fischer mentioned you",
-      "time": "3 h ago",
-      "from": "Noah Fischer"
+      "title": "Sara Lind mentioned you",
+      "time": "18 min ago",
+      "from": "Notes"
     }
   ],
-  "brand": {
-    "name": "TechDSolution",
-    "logo": "../../assets/brand/techdsolution-logo.png",
-    "logoDark": "../../assets/brand/techdsolution-logo-dark.png",
-    "logoMark": "../../assets/brand/techdsolution-mark.png",
-    "logoMarkDark": "../../assets/brand/techdsolution-mark-dark.png",
-    "favicon": "../../assets/brand/techdsolution-icon.png"
-  },
   "user": {
     "name": "Clinton Boniface",
-    "role": "Personal"
+    "role": "Product designer"
   },
   "theme": {
-    "preset": "soft",
-    "accent": "#f76707",
-    "accent2": "#fab005"
+    "preset": "clean",
+    "skin": "lavender",
+    "accent": "#6c63ec",
+    "accent2": "#4cc9a6",
+    "radius": 22
   },
   "layout": {
-    "nav": "rail"
+    "nav": "sidebar"
   },
-  "pages": [
-    {
-      "id": "today",
-      "title": "Today",
-      "icon": "sun",
-      "widgets": [
-        {
-          "type": "hero",
-          "span": 8,
-          "eyebrow": "Sunday, December 6",
-          "title": "Plan a calm, focused day",
-          "text": "3 meetings, 4 tasks and a 2-hour focus block before lunch.",
-          "cta": {
-            "label": "Start focus"
-          },
-          "secondary": {
-            "label": "Add task"
-          },
-          "icon": "sun"
-        },
-        {
-          "type": "timer",
-          "span": 4,
-          "title": "Focus",
-          "project": "Deep work",
-          "task": "Write Q1 plan",
-          "seconds": 1500
-        },
-        {
-          "type": "checklist",
-          "span": 5,
-          "title": "Daily plan",
-          "subtitle": "2 of 6 done",
-          "items": [
-            {
-              "title": "Send proposal to Cobalt Energy",
-              "done": false,
-              "tag": "Sales",
-              "due": "Today"
-            },
-            {
-              "title": "Prepare Q1 forecast",
-              "done": true,
-              "tag": "Finance",
-              "due": "Done"
-            },
-            {
-              "title": "Follow up with Zara Haddad",
-              "done": false,
-              "tag": "Sales",
-              "due": "Tomorrow"
-            },
-            {
-              "title": "Review onboarding flow",
-              "done": false,
-              "tag": "Product",
-              "due": "Fri"
-            },
-            {
-              "title": "Update pricing page copy",
-              "done": true,
-              "tag": "Marketing",
-              "due": "Done"
-            },
-            {
-              "title": "Book venue for offsite",
-              "done": false,
-              "tag": "Ops",
-              "due": "Next wk"
-            }
-          ]
-        },
-        {
-          "type": "agenda",
-          "span": 4,
-          "title": "Schedule",
-          "items": [
-            {
-              "time": "09:00",
-              "title": "Stand-up",
-              "subtitle": "Daily sync · 15 min"
-            },
-            {
-              "time": "10:30",
-              "title": "Discovery call",
-              "subtitle": "Bluefin Studio",
-              "people": [
-                "Ivan Petrov",
-                "Ethan Clarke"
-              ]
-            },
-            {
-              "time": "13:00",
-              "title": "Lunch & learn",
-              "subtitle": "Pricing strategy"
-            },
-            {
-              "time": "15:00",
-              "title": "Contract review",
-              "subtitle": "Marigold Retail",
-              "people": [
-                "Ethan Clarke",
-                "Kenji Mori"
-              ]
-            }
-          ]
-        },
-        {
-          "type": "heatmap",
-          "span": 3,
-          "title": "Habits",
-          "rows": [
-            "Read",
-            "Walk",
-            "Water",
-            "Sleep"
-          ],
-          "cols": [
-            "M",
-            "T",
-            "W",
-            "T",
-            "F",
-            "S",
-            "S"
-          ],
-          "values": [
-            [
-              1,
-              1,
-              0,
-              1,
-              1,
-              1,
-              0
-            ],
-            [
-              1,
-              0,
-              1,
-              1,
-              0,
-              1,
-              1
-            ],
-            [
-              1,
-              1,
-              1,
-              1,
-              1,
-              0,
-              1
-            ],
-            [
-              0,
-              1,
-              1,
-              0,
-              1,
-              1,
-              1
-            ]
-          ]
-        }
-      ],
-      "greeting": "Good morning, {name}"
-    },
-    {
-      "id": "calendar",
-      "title": "Calendar",
-      "icon": "calendar",
-      "widgets": [
-        {
-          "type": "calendar",
-          "span": 5,
-          "title": "December",
-          "today": "2026-12-07",
-          "events": [
-            {
-              "date": "2026-12-03",
-              "title": "Team sync",
-              "time": "10:00"
-            },
-            {
-              "date": "2026-12-07",
-              "title": "Client demo",
-              "time": "14:30"
-            },
-            {
-              "date": "2026-12-09",
-              "title": "Design review",
-              "time": "11:00"
-            },
-            {
-              "date": "2026-12-12",
-              "title": "Quarterly review",
-              "time": "09:00"
-            },
-            {
-              "date": "2026-12-15",
-              "title": "Launch day",
-              "time": "All day"
-            },
-            {
-              "date": "2026-12-18",
-              "title": "Board meeting",
-              "time": "16:00"
-            },
-            {
-              "date": "2026-12-22",
-              "title": "Holiday party",
-              "time": "18:00"
-            },
-            {
-              "date": "2026-12-28",
-              "title": "Year-end close",
-              "time": "12:00"
-            }
-          ],
-          "upcoming": 4
-        },
-        {
-          "type": "agenda",
-          "span": 7,
-          "title": "Today",
-          "items": [
-            {
-              "time": "09:00",
-              "title": "Stand-up",
-              "subtitle": "Daily sync · 15 min"
-            },
-            {
-              "time": "10:30",
-              "title": "Discovery call",
-              "subtitle": "Kestrel Foods",
-              "people": [
-                "Leo Brandt",
-                "Tomás Ruiz"
-              ]
-            },
-            {
-              "time": "13:00",
-              "title": "Lunch & learn",
-              "subtitle": "Pricing strategy"
-            },
-            {
-              "time": "15:00",
-              "title": "Contract review",
-              "subtitle": "Northpeak Media",
-              "people": [
-                "Tomás Ruiz",
-                "Noah Fischer"
-              ]
-            },
-            {
-              "time": "17:30",
-              "title": "Wrap-up notes",
-              "subtitle": "Personal"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "tasks",
-      "title": "Tasks",
-      "icon": "check",
-      "widgets": [
-        {
-          "type": "checklist",
-          "span": 7,
-          "title": "My tasks",
-          "subtitle": "2 of 6 done",
-          "items": [
-            {
-              "title": "Send proposal to Cobalt Energy",
-              "done": false,
-              "tag": "Sales",
-              "due": "Today"
-            },
-            {
-              "title": "Prepare Q1 forecast",
-              "done": true,
-              "tag": "Finance",
-              "due": "Done"
-            },
-            {
-              "title": "Follow up with Zara Haddad",
-              "done": false,
-              "tag": "Sales",
-              "due": "Tomorrow"
-            },
-            {
-              "title": "Review onboarding flow",
-              "done": false,
-              "tag": "Product",
-              "due": "Fri"
-            },
-            {
-              "title": "Update pricing page copy",
-              "done": true,
-              "tag": "Marketing",
-              "due": "Done"
-            },
-            {
-              "title": "Book venue for offsite",
-              "done": false,
-              "tag": "Ops",
-              "due": "Next wk"
-            }
-          ]
-        },
-        {
-          "type": "agenda",
-          "span": 5,
-          "title": "Today",
-          "items": [
-            {
-              "time": "09:00",
-              "title": "Stand-up",
-              "subtitle": "Daily sync · 15 min"
-            },
-            {
-              "time": "10:30",
-              "title": "Discovery call",
-              "subtitle": "Bluefin Studio",
-              "people": [
-                "Ivan Petrov",
-                "Ethan Clarke"
-              ]
-            },
-            {
-              "time": "13:00",
-              "title": "Lunch & learn",
-              "subtitle": "Pricing strategy"
-            },
-            {
-              "time": "15:00",
-              "title": "Contract review",
-              "subtitle": "Marigold Retail",
-              "people": [
-                "Ethan Clarke",
-                "Kenji Mori"
-              ]
-            },
-            {
-              "time": "17:30",
-              "title": "Wrap-up notes",
-              "subtitle": "Personal"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "settings",
-      "title": "Settings",
-      "icon": "settings",
-      "widgets": [
-        {
-          "type": "settings",
-          "span": 7,
-          "title": "Workspace",
-          "fields": [
-            {
-              "label": "Workspace name",
-              "type": "text",
-              "value": "My workspace"
-            },
-            {
-              "label": "Currency",
-              "type": "select",
-              "options": [
-                "USD",
-                "EUR",
-                "GBP",
-                "NGN"
-              ],
-              "value": "USD"
-            },
-            {
-              "label": "Email digests",
-              "help": "Weekly summary every Monday",
-              "type": "toggle",
-              "value": true
-            },
-            {
-              "label": "Two-factor sign-in",
-              "type": "toggle",
-              "value": true
-            },
-            {
-              "label": "Compact tables",
-              "type": "toggle",
-              "value": false
-            }
-          ],
-          "save": "Save changes"
-        },
-        {
-          "type": "profile",
-          "span": 5,
-          "name": "Maya Okafor",
-          "role": "Owner",
-          "stats": [
-            {
-              "label": "Projects",
-              "value": 12
-            },
-            {
-              "label": "Clients",
-              "value": 48
-            },
-            {
-              "label": "Years",
-              "value": 4
-            }
-          ]
-        }
-      ]
-    }
-  ],
   "features": {
     "commandPalette": true,
     "themeToggle": true,
@@ -476,6 +47,1385 @@
     "entrance": true,
     "live": true,
     "sound": true,
-    "undo": true
+    "undo": true,
+    "searchPlaceholder": "Search or type command",
+    "palettes": [
+      {
+        "name": "Indigo",
+        "accent": "#6c63ec",
+        "accent2": "#4cc9a6"
+      },
+      {
+        "name": "Coral",
+        "accent": "#ff6b81",
+        "accent2": "#6c63ec"
+      },
+      {
+        "name": "Mint",
+        "accent": "#2fb48d",
+        "accent2": "#6c63ec"
+      },
+      {
+        "name": "Sky",
+        "accent": "#3b8cf6",
+        "accent2": "#4cc9a6"
+      }
+    ]
+  },
+  "pages": [
+    {
+      "id": "dashboard",
+      "title": "Dashboard",
+      "icon": "grid",
+      "widgets": [
+        {
+          "type": "hero",
+          "span": 8,
+          "eyebrow": "Monday, December 7",
+          "title": "Hi, Clinton! What are your *plans* for today?",
+          "text": "Stay organized, sync your notes and collaborate with your team in one place.",
+          "stats": [
+            {
+              "label": "Stay organized",
+              "value": "12 notes"
+            },
+            {
+              "label": "Sync your notes",
+              "value": "3 devices"
+            },
+            {
+              "label": "Collaborate and share",
+              "value": "6 people"
+            }
+          ],
+          "cta": {
+            "label": "New note"
+          },
+          "secondary": {
+            "label": "Plan my day"
+          },
+          "icon": "book"
+        },
+        {
+          "type": "list",
+          "span": 4,
+          "title": "Notifications",
+          "items": [
+            {
+              "title": "Upcoming event",
+              "subtitle": "Landing design meeting · in 05 min",
+              "meta": "Now",
+              "icon": "calendar",
+              "unread": true
+            },
+            {
+              "title": "Message from Jonah Pike",
+              "subtitle": "“Can you check the new logo directions?”",
+              "meta": "4m",
+              "icon": "message",
+              "unread": true
+            },
+            {
+              "title": "Sara Lind mentioned you",
+              "subtitle": "in Research notes → summary",
+              "meta": "18m",
+              "icon": "user",
+              "unread": true
+            }
+          ],
+          "action": "Clear",
+          "variant": "feed"
+        },
+        {
+          "type": "table",
+          "span": 8,
+          "title": "Assignments",
+          "columns": [
+            {
+              "key": "t",
+              "label": "Assignment",
+              "type": "strong"
+            },
+            {
+              "key": "tag",
+              "label": "Category",
+              "type": "badge"
+            },
+            {
+              "key": "p",
+              "label": "Priority",
+              "type": "badge"
+            },
+            {
+              "key": "who",
+              "label": "Assignee",
+              "type": "person"
+            }
+          ],
+          "rows": [
+            {
+              "t": "Onboarding micro-interactions",
+              "tag": "Motion design",
+              "p": "High",
+              "who": "Ava Moreno"
+            },
+            {
+              "t": "Brand mark refresh",
+              "tag": "Logo",
+              "p": "Medium",
+              "who": "Jonah Pike"
+            },
+            {
+              "t": "Note-taking habits survey",
+              "tag": "Data research",
+              "p": "High",
+              "who": "Sara Lind"
+            },
+            {
+              "t": "Editor type scale",
+              "tag": "Typography",
+              "p": "Low",
+              "who": "Mia Torres"
+            }
+          ],
+          "action": "Add new assignment",
+          "badges": {
+            "High": "bad",
+            "Medium": "warn",
+            "Low": "good"
+          }
+        },
+        {
+          "type": "rings",
+          "span": 4,
+          "title": "Progress",
+          "items": [
+            {
+              "label": "Data research · Marketing",
+              "value": 90
+            },
+            {
+              "label": "UX/UI design · Typography",
+              "value": 65
+            }
+          ]
+        },
+        {
+          "type": "weekgrid",
+          "span": 8,
+          "title": "This week",
+          "subtitle": "Fri 14 – Thu 20",
+          "days": [
+            "Fri 14",
+            "Sat 15",
+            "Sun 16",
+            "Mon 17",
+            "Tue 18",
+            "Wed 19",
+            "Thu 20"
+          ],
+          "start": 9,
+          "end": 17,
+          "kinds": {
+            "Meeting": "#6c63ec",
+            "Design": "#4cc9a6",
+            "Interview": "#ff6b81",
+            "Focus": "#f2b64c"
+          },
+          "events": [
+            [
+              0,
+              10,
+              1,
+              "Team meeting · +6",
+              "Meeting"
+            ],
+            [
+              0,
+              13,
+              2,
+              "UI design",
+              "Design"
+            ],
+            [
+              1,
+              11,
+              1,
+              "Focus block",
+              "Focus"
+            ],
+            [
+              3,
+              9,
+              1,
+              "Meeting with new client · +4",
+              "Meeting"
+            ],
+            [
+              3,
+              14,
+              1,
+              "Interview",
+              "Interview"
+            ],
+            [
+              4,
+              10,
+              2,
+              "Landing design",
+              "Design"
+            ],
+            [
+              5,
+              15,
+              1,
+              "Board meeting",
+              "Meeting"
+            ],
+            [
+              6,
+              12,
+              2,
+              "Writing sprint",
+              "Focus"
+            ]
+          ]
+        },
+        {
+          "type": "checklist",
+          "span": 4,
+          "title": "Today tasks",
+          "subtitle": "+2 · Duration 02 h 45 m",
+          "action": "Share",
+          "items": [
+            {
+              "title": "Landing page wireframes",
+              "tag": "UX/UI design",
+              "due": "Dec 9",
+              "done": false
+            },
+            {
+              "title": "Logo refresh · 3 directions",
+              "tag": "Logo",
+              "due": "Dec 10",
+              "done": false
+            },
+            {
+              "title": "Motion study for onboarding",
+              "tag": "Motion design",
+              "due": "Dec 11",
+              "done": true
+            },
+            {
+              "title": "Research notes → summary",
+              "tag": "Data research",
+              "due": "Dec 12",
+              "done": false
+            }
+          ]
+        },
+        {
+          "type": "progress",
+          "span": 8,
+          "title": "Task progress",
+          "subtitle": "Started Dec 1 · comments and files on each task",
+          "items": [
+            {
+              "label": "Landing page wireframes",
+              "value": 64,
+              "meta": "3 comments · 2 files · due Dec 9"
+            },
+            {
+              "label": "Logo refresh · 3 directions",
+              "value": 40,
+              "meta": "1 comments · 4 files · due Dec 10"
+            },
+            {
+              "label": "Motion study for onboarding",
+              "value": 100,
+              "meta": "5 comments · 1 files · due Dec 11"
+            },
+            {
+              "label": "Research notes → summary",
+              "value": 82,
+              "meta": "2 comments · 3 files · due Dec 12"
+            },
+            {
+              "label": "Typography scale review",
+              "value": 25,
+              "meta": "0 comments · 1 files · due Dec 14"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "span": 4,
+          "title": "Go premium!",
+          "text": "Unlimited notes, version history and shared workspaces for your whole team.",
+          "icon": "sparkle",
+          "cta": {
+            "label": "Find out more"
+          }
+        },
+        {
+          "type": "agenda",
+          "span": 6,
+          "title": "Board meeting",
+          "subtitle": "Thu 20 Dec · 15:00 – 16:00 · Room 4",
+          "items": [
+            {
+              "time": "15:00",
+              "title": "Q4 product review",
+              "subtitle": "Reschedule or accept invite",
+              "people": [
+                "Ava Moreno",
+                "Jonah Pike",
+                "Sara Lind",
+                "Kofi Mensah"
+              ]
+            },
+            {
+              "time": "15:40",
+              "title": "Roadmap Q1",
+              "subtitle": "Owner Sara Lind",
+              "people": [
+                "Sara Lind",
+                "Kofi Mensah",
+                "Mia Torres"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "actions",
+          "span": 6,
+          "title": "Quick actions",
+          "cols": 2,
+          "items": [
+            {
+              "label": "New note",
+              "subtitle": "Blank or template",
+              "icon": "edit"
+            },
+            {
+              "label": "New task",
+              "subtitle": "Add to today",
+              "icon": "check"
+            },
+            {
+              "label": "Schedule event",
+              "subtitle": "Calendar",
+              "icon": "calendar"
+            },
+            {
+              "label": "Share board",
+              "subtitle": "Invite people",
+              "icon": "users"
+            }
+          ]
+        }
+      ],
+      "subtitle": "Your day at a glance",
+      "actions": [
+        {
+          "label": "Share"
+        },
+        {
+          "label": "Export data"
+        }
+      ],
+      "tabs": [
+        "Grid",
+        "List",
+        "Board"
+      ]
+    },
+    {
+      "id": "analytics",
+      "title": "Analytics",
+      "icon": "analytics",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Notes created",
+          "value": 87,
+          "icon": "edit",
+          "delta": 12
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Tasks completed",
+          "value": 34,
+          "icon": "check",
+          "delta": 8
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Focus hours",
+          "value": 26,
+          "icon": "clock",
+          "delta": 5
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Meetings",
+          "value": 11,
+          "icon": "calendar",
+          "delta": -9,
+          "invert": true
+        },
+        {
+          "type": "bar",
+          "span": 8,
+          "title": "Notes created",
+          "labels": [
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri",
+            "Sat",
+            "Sun"
+          ],
+          "series": [
+            {
+              "name": "Notes",
+              "data": [
+                14,
+                18,
+                11,
+                16,
+                19,
+                5,
+                4
+              ]
+            }
+          ],
+          "highlight": 4,
+          "tabs": [
+            "Week",
+            "Month",
+            "Year"
+          ]
+        },
+        {
+          "type": "donut",
+          "span": 4,
+          "title": "Time by category",
+          "items": [
+            {
+              "label": "Design",
+              "value": 38
+            },
+            {
+              "label": "Research",
+              "value": 24
+            },
+            {
+              "label": "Meetings",
+              "value": 22
+            },
+            {
+              "label": "Writing",
+              "value": 16
+            }
+          ],
+          "format": "percent",
+          "center": {
+            "label": "Total",
+            "value": "42h"
+          }
+        },
+        {
+          "type": "list",
+          "span": 6,
+          "title": "Top collaborators",
+          "items": [
+            {
+              "title": "Ava Moreno",
+              "subtitle": "24 shared notes",
+              "value": "42 edits"
+            },
+            {
+              "title": "Jonah Pike",
+              "subtitle": "19 shared notes",
+              "value": "35 edits"
+            },
+            {
+              "title": "Sara Lind",
+              "subtitle": "15 shared notes",
+              "value": "28 edits"
+            },
+            {
+              "title": "Kofi Mensah",
+              "subtitle": "11 shared notes",
+              "value": "20 edits"
+            },
+            {
+              "title": "Mia Torres",
+              "subtitle": "8 shared notes",
+              "value": "14 edits"
+            }
+          ],
+          "ranked": true
+        },
+        {
+          "type": "rings",
+          "span": 6,
+          "title": "Progress",
+          "items": [
+            {
+              "label": "Data research · Marketing",
+              "value": 90
+            },
+            {
+              "label": "UX/UI design · Typography",
+              "value": 65
+            }
+          ]
+        }
+      ],
+      "subtitle": "How you spent this week",
+      "badge": "new",
+      "actions": [
+        {
+          "label": "Export"
+        }
+      ]
+    },
+    {
+      "id": "notifications",
+      "title": "Notifications",
+      "icon": "bell",
+      "widgets": [
+        {
+          "type": "list",
+          "span": 8,
+          "title": "Notifications",
+          "items": [
+            {
+              "title": "Upcoming event",
+              "subtitle": "Landing design meeting · in 05 min",
+              "meta": "Now",
+              "icon": "calendar",
+              "unread": true
+            },
+            {
+              "title": "Message from Jonah Pike",
+              "subtitle": "“Can you check the new logo directions?”",
+              "meta": "4m",
+              "icon": "message",
+              "unread": true
+            },
+            {
+              "title": "Sara Lind mentioned you",
+              "subtitle": "in Research notes → summary",
+              "meta": "18m",
+              "icon": "user",
+              "unread": true
+            },
+            {
+              "title": "Sync complete",
+              "subtitle": "87 notes synced across 3 devices",
+              "meta": "1h",
+              "icon": "refresh",
+              "unread": false
+            },
+            {
+              "title": "Board meeting invite",
+              "subtitle": "Thu 20 · 15:00 · Room 4",
+              "meta": "2h",
+              "icon": "calendar",
+              "unread": false
+            },
+            {
+              "title": "Ava Moreno replied",
+              "subtitle": "“Motion study looks great!”",
+              "meta": "3h",
+              "icon": "message",
+              "unread": false
+            },
+            {
+              "title": "Kofi Mensah mentioned you",
+              "subtitle": "in Typography scale review",
+              "meta": "Yesterday",
+              "icon": "user",
+              "unread": false
+            }
+          ],
+          "action": "Mark all as read",
+          "variant": "feed",
+          "tabs": [
+            "All 7",
+            "Unread 3",
+            "Events 2",
+            "Messages 2",
+            "Mentions 2"
+          ],
+          "subtitle": "You have 3 unread"
+        },
+        {
+          "type": "settings",
+          "span": 4,
+          "title": "Preferences",
+          "fields": [
+            {
+              "label": "Mentions & replies",
+              "type": "toggle",
+              "value": true
+            },
+            {
+              "label": "Meeting reminders",
+              "type": "toggle",
+              "value": true
+            },
+            {
+              "label": "Daily email digest",
+              "type": "toggle",
+              "value": false
+            },
+            {
+              "label": "Sync alerts",
+              "type": "toggle",
+              "value": true
+            }
+          ]
+        }
+      ],
+      "subtitle": "You have 3 unread",
+      "badge": "3",
+      "actions": [
+        {
+          "label": "Mark all as read"
+        },
+        {
+          "label": "Clear"
+        }
+      ]
+    },
+    {
+      "id": "calendar",
+      "title": "Calendar",
+      "icon": "calendar",
+      "widgets": [
+        {
+          "type": "calendar",
+          "span": 8,
+          "month": "2026-12",
+          "today": "2026-12-07",
+          "events": [
+            {
+              "date": "2026-12-07",
+              "time": "10:00",
+              "title": "Landing design meeting"
+            },
+            {
+              "date": "2026-12-09",
+              "time": "14:00",
+              "title": "Interview"
+            },
+            {
+              "date": "2026-12-11",
+              "time": "09:30",
+              "title": "Client kickoff"
+            },
+            {
+              "date": "2026-12-14",
+              "time": "10:00",
+              "title": "Team meeting"
+            },
+            {
+              "date": "2026-12-17",
+              "time": "09:00",
+              "title": "Meeting with new client"
+            },
+            {
+              "date": "2026-12-20",
+              "time": "15:00",
+              "title": "Board meeting"
+            }
+          ],
+          "upcoming": 4
+        },
+        {
+          "type": "agenda",
+          "span": 4,
+          "title": "Monday, Dec 7",
+          "subtitle": "Add an event… then press Add",
+          "items": [
+            {
+              "time": "09:00",
+              "title": "Free slot",
+              "subtitle": "Click to add an event"
+            },
+            {
+              "time": "10:00",
+              "title": "Landing design meeting",
+              "subtitle": "Video call · 30 min",
+              "people": [
+                "Ava Moreno",
+                "Jonah Pike",
+                "Sara Lind"
+              ]
+            },
+            {
+              "time": "12:00",
+              "title": "Free slot",
+              "subtitle": "Click to add an event"
+            },
+            {
+              "time": "14:30",
+              "title": "Writing sprint",
+              "subtitle": "Focus · 90 min"
+            },
+            {
+              "time": "17:00",
+              "title": "Weekly review",
+              "subtitle": "Notes · 20 min"
+            }
+          ]
+        }
+      ],
+      "subtitle": "December 2026",
+      "actions": [
+        {
+          "label": "Today"
+        },
+        {
+          "label": "Add event"
+        }
+      ]
+    },
+    {
+      "id": "messages",
+      "title": "Messages",
+      "icon": "message",
+      "widgets": [
+        {
+          "type": "list",
+          "span": 4,
+          "title": "Conversations",
+          "items": [
+            {
+              "title": "Design team",
+              "subtitle": "Ava: pushed the new motion study",
+              "meta": "now",
+              "unread": true,
+              "badge": "3"
+            },
+            {
+              "title": "Jonah Pike",
+              "subtitle": "Can you check the new logo directions?",
+              "meta": "4m",
+              "unread": true,
+              "badge": "1"
+            },
+            {
+              "title": "Sara Lind",
+              "subtitle": "Survey results are in 🎉",
+              "meta": "1h",
+              "unread": false
+            },
+            {
+              "title": "Kofi Mensah",
+              "subtitle": "Thanks for the notes!",
+              "meta": "Yesterday",
+              "unread": false
+            },
+            {
+              "title": "Mia Torres",
+              "subtitle": "Type scale v2 attached",
+              "meta": "Mon",
+              "unread": false
+            }
+          ],
+          "variant": "inbox",
+          "action": "New"
+        },
+        {
+          "type": "chat",
+          "span": 8,
+          "title": "Jonah Pike",
+          "subtitle": "Online · Brand designer",
+          "messages": [
+            {
+              "text": "Morning! I uploaded three logo directions to the board."
+            },
+            {
+              "text": "Nice, opening them now.",
+              "me": true
+            },
+            {
+              "text": "Can you check the new logo directions before the 3pm sync?"
+            },
+            {
+              "text": "Direction B feels the most like us. Let’s refine the spacing.",
+              "me": true
+            }
+          ],
+          "suggestions": [
+            "Looks great!",
+            "Let’s discuss at 3pm",
+            "Share with the team"
+          ],
+          "placeholder": "Write a message…",
+          "autoReply": "Perfect, I’ll tighten B and send v2 in an hour."
+        }
+      ],
+      "subtitle": "2 unread conversations",
+      "badge": "2"
+    },
+    {
+      "id": "tasks",
+      "title": "Tasks",
+      "icon": "check",
+      "widgets": [
+        {
+          "type": "checklist",
+          "span": 8,
+          "title": "All tasks",
+          "subtitle": "Type and press Enter to add a task",
+          "tabs": [
+            "All",
+            "Active",
+            "Done"
+          ],
+          "items": [
+            {
+              "title": "Landing page wireframes",
+              "tag": "UX/UI design",
+              "due": "Dec 9",
+              "done": false
+            },
+            {
+              "title": "Logo refresh · 3 directions",
+              "tag": "Logo",
+              "due": "Dec 10",
+              "done": false
+            },
+            {
+              "title": "Motion study for onboarding",
+              "tag": "Motion design",
+              "due": "Dec 11",
+              "done": true
+            },
+            {
+              "title": "Research notes → summary",
+              "tag": "Data research",
+              "due": "Dec 12",
+              "done": false
+            },
+            {
+              "title": "Typography scale review",
+              "tag": "Typography",
+              "due": "Dec 14",
+              "done": false
+            }
+          ]
+        },
+        {
+          "type": "rings",
+          "span": 4,
+          "title": "Overall progress",
+          "items": [
+            {
+              "label": "Done",
+              "value": 62
+            },
+            {
+              "label": "On schedule",
+              "value": 80
+            }
+          ]
+        },
+        {
+          "type": "progress",
+          "span": 12,
+          "title": "Duration",
+          "subtitle": "Click a bar to update its progress · 30m / 1h / 2h / 4h",
+          "items": [
+            {
+              "label": "Landing page wireframes · 2h",
+              "value": 64
+            },
+            {
+              "label": "Logo refresh · 3 directions · 1h",
+              "value": 40
+            },
+            {
+              "label": "Motion study for onboarding · 30m",
+              "value": 100
+            },
+            {
+              "label": "Research notes → summary · 4h",
+              "value": 82
+            },
+            {
+              "label": "Typography scale review · 1h",
+              "value": 25
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "span": 8,
+          "title": "Assignments",
+          "columns": [
+            {
+              "key": "t",
+              "label": "Assignment",
+              "type": "strong"
+            },
+            {
+              "key": "tag",
+              "label": "Category",
+              "type": "badge"
+            },
+            {
+              "key": "p",
+              "label": "Priority",
+              "type": "badge"
+            },
+            {
+              "key": "who",
+              "label": "Assignee",
+              "type": "person"
+            }
+          ],
+          "rows": [
+            {
+              "t": "Onboarding micro-interactions",
+              "tag": "Motion design",
+              "p": "High",
+              "who": "Ava Moreno"
+            },
+            {
+              "t": "Brand mark refresh",
+              "tag": "Logo",
+              "p": "Medium",
+              "who": "Jonah Pike"
+            },
+            {
+              "t": "Note-taking habits survey",
+              "tag": "Data research",
+              "p": "High",
+              "who": "Sara Lind"
+            },
+            {
+              "t": "Editor type scale",
+              "tag": "Typography",
+              "p": "Low",
+              "who": "Mia Torres"
+            }
+          ],
+          "action": "Add new assignment",
+          "badges": {
+            "High": "bad",
+            "Medium": "warn",
+            "Low": "good"
+          }
+        }
+      ],
+      "subtitle": "1 of 5 tasks done",
+      "actions": [
+        {
+          "label": "Add task"
+        }
+      ]
+    },
+    {
+      "id": "activity",
+      "title": "Activity",
+      "icon": "activity",
+      "widgets": [
+        {
+          "type": "list",
+          "span": 8,
+          "title": "Activity log",
+          "items": [
+            {
+              "title": "Completed task",
+              "subtitle": "Motion study for onboarding · tracked 1h 20m",
+              "meta": "Today 11:02",
+              "icon": "check"
+            },
+            {
+              "title": "Joined meeting",
+              "subtitle": "Landing design meeting · 30 min",
+              "meta": "Today 10:00",
+              "icon": "video"
+            },
+            {
+              "title": "Created note",
+              "subtitle": "Q1 roadmap ideas",
+              "meta": "Today 09:14",
+              "icon": "edit"
+            },
+            {
+              "title": "Shared board",
+              "subtitle": "Brand refresh with Design team",
+              "meta": "Yesterday 16:40",
+              "icon": "users"
+            },
+            {
+              "title": "Exported CSV",
+              "subtitle": "Tasks · December",
+              "meta": "Yesterday 15:05",
+              "icon": "download"
+            },
+            {
+              "title": "Created note",
+              "subtitle": "Interview questions",
+              "meta": "Dec 5",
+              "icon": "edit"
+            }
+          ],
+          "variant": "feed",
+          "tabs": [
+            "All",
+            "Today",
+            "Earlier"
+          ]
+        },
+        {
+          "type": "note",
+          "span": 4,
+          "title": "36 day streak",
+          "text": "You’ve written a note every day for 36 days. Keep it going!",
+          "icon": "flame"
+        },
+        {
+          "type": "heatmap",
+          "span": 12,
+          "title": "Writing streak",
+          "cols": [
+            "W1",
+            "W2",
+            "W3",
+            "W4",
+            "W5",
+            "W6",
+            "W7",
+            "W8",
+            "W9",
+            "W10",
+            "W11",
+            "W12"
+          ],
+          "rows": [
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri",
+            "Sat",
+            "Sun"
+          ],
+          "values": [
+            [
+              0,
+              7,
+              6,
+              5,
+              4,
+              3,
+              2,
+              1,
+              0,
+              7,
+              6,
+              5
+            ],
+            [
+              5,
+              4,
+              3,
+              2,
+              1,
+              0,
+              7,
+              6,
+              5,
+              4,
+              3,
+              2
+            ],
+            [
+              2,
+              1,
+              0,
+              7,
+              6,
+              5,
+              4,
+              3,
+              2,
+              1,
+              0,
+              7
+            ],
+            [
+              7,
+              6,
+              5,
+              4,
+              3,
+              2,
+              1,
+              0,
+              7,
+              6,
+              5,
+              4
+            ],
+            [
+              4,
+              3,
+              2,
+              1,
+              0,
+              7,
+              6,
+              5,
+              4,
+              3,
+              2,
+              1
+            ],
+            [
+              1,
+              0,
+              7,
+              6,
+              5,
+              4,
+              3,
+              2,
+              1,
+              0,
+              7,
+              6
+            ],
+            [
+              6,
+              5,
+              4,
+              3,
+              2,
+              1,
+              0,
+              7,
+              6,
+              5,
+              4,
+              3
+            ]
+          ],
+          "legend": [
+            "Less",
+            "More"
+          ]
+        }
+      ],
+      "subtitle": "Everything you did, by day"
+    },
+    {
+      "id": "workflows",
+      "title": "Workflows",
+      "icon": "zap",
+      "widgets": [
+        {
+          "type": "flows",
+          "span": 12,
+          "title": "Automations",
+          "subtitle": "3 of 4 automations are running",
+          "cols": 2,
+          "items": [
+            {
+              "name": "Share new notes",
+              "when": "A new note is created in Team",
+              "then": "Notify the team",
+              "runs": 42,
+              "last": "2 min ago",
+              "icon": "bell",
+              "on": true
+            },
+            {
+              "name": "Meeting summary",
+              "when": "A meeting ends",
+              "then": "Draft a summary note",
+              "runs": 18,
+              "last": "1h ago",
+              "icon": "edit",
+              "on": true
+            },
+            {
+              "name": "Overdue nudge",
+              "when": "A task is overdue",
+              "then": "Remind the owner",
+              "runs": 9,
+              "last": "Yesterday",
+              "icon": "clock",
+              "on": true
+            },
+            {
+              "name": "Weekly archive",
+              "when": "Every Friday 18:00",
+              "then": "Export notes to the archive",
+              "runs": 4,
+              "last": "Dec 4",
+              "icon": "download",
+              "on": false
+            }
+          ]
+        }
+      ],
+      "subtitle": "3 of 4 automations are running",
+      "actions": [
+        {
+          "label": "New workflow"
+        }
+      ]
+    },
+    {
+      "id": "integrations",
+      "title": "Integrations",
+      "icon": "grid",
+      "widgets": [
+        {
+          "type": "cards",
+          "span": 12,
+          "cols": 3,
+          "items": [
+            {
+              "title": "Calendar",
+              "text": "Show events next to your notes",
+              "status": "Connected",
+              "actions": [
+                "Manage"
+              ]
+            },
+            {
+              "title": "Mail",
+              "text": "Turn emails into tasks",
+              "status": "Connected",
+              "actions": [
+                "Manage"
+              ]
+            },
+            {
+              "title": "Video calls",
+              "text": "Join and record meetings",
+              "status": "Connected",
+              "actions": [
+                "Manage"
+              ]
+            },
+            {
+              "title": "Team chat",
+              "text": "Share notes into channels",
+              "status": "Not connected",
+              "actions": [
+                "Connect"
+              ]
+            },
+            {
+              "title": "Cloud files",
+              "text": "Attach files from your drive",
+              "status": "Not connected",
+              "actions": [
+                "Connect"
+              ]
+            },
+            {
+              "title": "Automations",
+              "text": "Connect to 2,000 apps",
+              "status": "Not connected",
+              "actions": [
+                "Connect"
+              ]
+            }
+          ]
+        }
+      ],
+      "subtitle": "3 apps are connected"
+    },
+    {
+      "id": "settings",
+      "title": "Settings",
+      "icon": "settings",
+      "widgets": [
+        {
+          "type": "settings",
+          "span": 6,
+          "title": "Profile",
+          "fields": [
+            {
+              "label": "Name",
+              "value": "Clinton Boniface"
+            },
+            {
+              "label": "Role",
+              "value": "Product designer"
+            },
+            {
+              "label": "Email",
+              "value": "clinton@techdsolution.com"
+            }
+          ],
+          "save": "Save"
+        },
+        {
+          "type": "settings",
+          "span": 6,
+          "title": "Workspace",
+          "fields": [
+            {
+              "label": "Default view",
+              "type": "select",
+              "options": [
+                "Grid",
+                "List",
+                "Board"
+              ],
+              "value": "Grid"
+            },
+            {
+              "label": "Week starts on",
+              "type": "select",
+              "options": [
+                "Monday",
+                "Sunday"
+              ],
+              "value": "Monday"
+            },
+            {
+              "label": "Sync across devices",
+              "type": "toggle",
+              "value": true
+            },
+            {
+              "label": "Spell check",
+              "type": "toggle",
+              "value": true
+            }
+          ],
+          "save": "Save"
+        }
+      ],
+      "subtitle": "Profile and workspace"
+    }
+  ],
+  "brand": {
+    "name": "TechDSolution",
+    "logo": "../../assets/brand/techdsolution-logo.png",
+    "logoDark": "../../assets/brand/techdsolution-logo-dark.png",
+    "logoMark": "../../assets/brand/techdsolution-mark.png",
+    "logoMarkDark": "../../assets/brand/techdsolution-mark-dark.png",
+    "favicon": "../../assets/brand/techdsolution-icon.png"
   }
 }

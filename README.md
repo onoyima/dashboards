@@ -142,7 +142,7 @@ Each version id matches the dashboard name on the inspiration site, so "Glassy D
 | [`glassy-crm-dashboard`](versions/glassy-crm-dashboard/) | Obsidian Sales | Dark glass, monthly bars, category donut | Compact dark sales overviews: revenue, orders, customers, category split. |
 | [`glassy-analytics-dashboard`](versions/glassy-analytics-dashboard/) | Arcade Analytics | Neon dark, banner tiles, release gallery | Content and channel analytics: game studios, streamers, creators, media catalogs. |
 
-### Teams, agencies & operations (13)
+### Teams, agencies & operations (14)
 
 | Version | Name | Look | Best for |
 |---|---|---|---|
@@ -156,18 +156,18 @@ Each version id matches the dashboard name on the inspiration site, so "Glassy D
 | [`admin-dashboard-v2`](versions/admin-dashboard-v2/) | Commission | Deep navy liquid glass over a blue aurora wallpaper, transparent sidebar with the full nav, frosted white cards with green / amber / red status tints; Inter | The same agency control centre as Studio Desk in a calm ocean look: commission, offices, people, listings review, payouts, support and system health. |
 | [`ai-dashboard-v5`](versions/ai-dashboard-v5/) | Buddy Projects | Light grey page, pale sidebar, white r28 cards with a soft green shadow, deep forest-green hero cards with hatched bars, mint accents and pill buttons; an AI orb called Mint; Plus Jakarta Sans | Teams that plan projects and tasks: project KPIs, weekly analytics, reminders, team status, a progress gauge, a time tracker, task list, calendar, analytics and team pages. |
 | [`dashboard-v18`](versions/dashboard-v18/) | Huddle | White page, slim black-gradient icon rail with a white active pill, soft lavender highlight cards (r24, no shadow) and pastel peach / salmon / steel-blue accents; Inter | The same team video workspace as Crew in a calmer pastel look: members, focus hours, videos, saved items, cloud, chat, calls and settings. |
+| [`dashboard-v17`](versions/dashboard-v17/) | Jotwell | Lavender-grey page, a transparent icon-and-label column, white r22 cards with deep indigo-tinted shadows, indigo / violet accent with mint and coral, a greeting hero with three feature tiles; Urbanist | Notes and productivity apps: plan the day, assignments, week timeline, today tasks with progress, notifications, calendar, messages, activity streaks, workflows and integrations. |
 | [`dashboard-v13`](versions/dashboard-v13/) | Campus Control | Clean light green, approvals queue | Course and school administration: approvals, admin desk, learner progress. |
 | [`dashboard-v10`](versions/dashboard-v10/) | Gateway | Glass light, opens on a sign-in screen | Any admin that needs a matching login screen out of the box; client portals. |
 | [`dashboard-v3`](versions/dashboard-v3/) | Homebase | Clean light with pink accent | Simple personal dashboards: projects, details, calendar, inbox. |
 
-### Health, learning & lifestyle (7)
+### Health, learning & lifestyle (6)
 
 | Version | Name | Look | Best for |
 |---|---|---|---|
 | [`glassy-dashboard`](versions/glassy-dashboard/) | Neon Study | Dark neon glass, schedule + assignments | Student portals and course platforms: schedules, assignments, upgrade prompts. |
 | [`dashboard-v62`](versions/dashboard-v62/) | Haven | Greige framed app, white pill icon rail, green accent, hatched highlight bars, slightly tilted cards, code-drawn house art | Property managers and agencies: listings, portfolio, clients, viewings and a maintenance board. |
 | [`ai-admin-dashboard`](versions/ai-admin-dashboard/) | Staylane | Warm stone page, slim white icon rail, flat white r24 cards, sage-green accent with mint tints, coral for alerts and sand chips; a friendly AI assistant called Wren; DM Sans | Short-stay and holiday-rental businesses: earnings, a wallet with cards and transfers, analytics by channel and property, occupancy, clients, a daily schedule and an AI helper that answers from the numbers. |
-| [`dashboard-v17`](versions/dashboard-v17/) | Sunrise | Soft warm, greeting hero, day planning | Personal productivity apps: greeting, focus timer, daily plan, habits. |
 | [`dashboard-v15`](versions/dashboard-v15/) | Lingo | Clay pastel, playful, streaks and friends | Learning apps: courses, homework, performance chart, friends leaderboard, streaks. |
 | [`dashboard-v8`](versions/dashboard-v8/) | Pulse Health | Soft warm, rose accent, habit grid | Health trackers: activity, steps, sleep, habits; wellness and care apps. |
 | [`dashboard-v7`](versions/dashboard-v7/) | Stride | Neon dark, lime accent, diet plan | Fitness and training apps: calories, steps, runs, diet plans. |

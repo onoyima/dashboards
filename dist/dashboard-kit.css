@@ -1891,6 +1891,48 @@ html, body { margin: 0; height: 100%; }
 .dk-root[data-skin="iris"] .dk-accent p { color: inherit; opacity: .85; }
 .dk-root[data-skin="iris"] .dk-accent .dk-btn { background: #c7f25a; --accent-ink: #16122f; }
 
+/* ---- src/skins/lavender.css ---- */
+/* Skin "lavender" (dashboard-v17): lavender-grey page, a transparent 100px icon-and-label column, white r22 cards with a deep
+   indigo-tinted shadow, indigo / violet accent with mint and coral; Urbanist. */
+.dk-root.dk-root[data-skin="lavender"] {
+  --bg: #e4e4ee; --panel: #fff; --panel-solid: #fff; --panel-border: transparent; --tile: #f3f3f9; --chip: #eeedfd;
+  --panel-shadow: 0 22px 44px -22px rgba(42, 38, 120, .28); --text: #15142b; --muted: #6e6d86; --line: #ebebf5; --track: #ebebf5; --ink: #15142b; --radius: 22px; --gap: 16px;
+  --accent: #6c63ec; --accent-2: #4cc9a6; --s1: #6c63ec; --s2: #4cc9a6; --s3: #ff6b81; --s4: #f2b64c; --s5: #a59ff5; --s6: #3b8cf6; --s7: #b9b8cc;
+  --hero-bg: linear-gradient(135deg, #6c63ec 0%, #8b84f3 60%, #a59ff5 100%); --hero-ink: #fff; --dark-card: #15142b; --tab-active: #6c63ec; --tab-active-ink: #fff;
+  --font: Urbanist, "DM Sans", Inter, ui-sans-serif, system-ui, sans-serif;
+}
+.dk-root.dk-root[data-skin="lavender"][data-mode="dark"] {
+  --bg: #111120; --panel: #1b1a2e; --panel-solid: #1b1a2e; --tile: #232239; --chip: #2a2850; --text: #ecebfa; --muted: #a09fbc; --line: rgba(255, 255, 255, .07); --track: #2a2944; --ink: #ecebfa;
+  --panel-shadow: 0 22px 44px -22px rgba(0, 0, 0, .6); --accent: #8b84f3; --s1: #8b84f3; --tab-active: #8b84f3; --dark-card: #0b0b16;
+}
+.dk-root[data-skin="lavender"] .dk-app { grid-template-columns: 100px minmax(0, 1fr); gap: 18px; padding: 16px 24px 28px 10px; }
+.dk-root[data-skin="lavender"] .dk-nav { background: transparent; border: 0; box-shadow: none; align-items: center; padding: 8px 0; gap: 6px; position: sticky; top: 16px; height: calc(100vh - 32px); }
+.dk-root[data-skin="lavender"] .dk-nav > .dk-brand { flex-direction: column; justify-content: center; padding: 0 0 12px; gap: 4px; }
+.dk-root[data-skin="lavender"] .dk-nav > .dk-brand b { font-size: 11px; }
+.dk-root[data-skin="lavender"] .dk-brand-img { width: 52px; height: 52px; border-radius: 16px; background: #fff; display: grid; place-items: center; box-shadow: var(--panel-shadow); }
+.dk-root[data-skin="lavender"] .dk-brand-img .dk-logo-i { width: 40px; height: auto; }
+.dk-root[data-skin="lavender"] .dk-nav-g, .dk-root[data-skin="lavender"] .dk-collapse, .dk-root[data-skin="lavender"] .dk-nav-user div, .dk-root[data-skin="lavender"] .dk-promo { display: none; }
+.dk-root[data-skin="lavender"] .dk-nav-list, .dk-root[data-skin="lavender"] .dk-nav-end { align-items: center; gap: 4px; }
+.dk-root[data-skin="lavender"] .dk-nav-i { width: 84px; flex-direction: column; gap: 4px; padding: 9px 4px; justify-content: center; border-radius: 18px; color: var(--muted); font-size: 11.5px; font-weight: 600; position: relative; text-align: center; }
+.dk-root[data-skin="lavender"] .dk-nav-i > span { white-space: nowrap; }
+.dk-root[data-skin="lavender"] .dk-nav-i > em { position: absolute; top: 2px; right: 6px; font-size: 9.5px; padding: 1px 6px; background: #ff6b81; color: #fff; border-radius: 99px; font-style: normal; margin: 0; }
+.dk-root[data-skin="lavender"] .dk-nav-i:hover { background: rgba(255, 255, 255, .6); color: var(--text); }
+.dk-root[data-skin="lavender"] .dk-nav-i.on { background: #fff; color: #6c63ec; box-shadow: var(--panel-shadow); }
+.dk-root[data-skin="lavender"][data-mode="dark"] .dk-nav-i:hover { background: rgba(255, 255, 255, .05); }
+.dk-root[data-skin="lavender"][data-mode="dark"] .dk-nav-i.on { background: #232239; color: #b8b3fb; }
+.dk-root[data-skin="lavender"][data-mode="dark"] .dk-brand-img { background: #fff; }
+.dk-root[data-skin="lavender"] .dk-nav .dk-brand-img .dk-logo-i:not(.dk-logo-d) { display: block !important; } .dk-root[data-skin="lavender"] .dk-nav .dk-brand-img .dk-logo-d { display: none !important; }
+.dk-root[data-skin="lavender"] .dk-head-t h1 { font-size: 30px; font-weight: 700; letter-spacing: -.025em; }
+.dk-root[data-skin="lavender"] .dk-search, .dk-root[data-skin="lavender"] .dk-icon-btn { background: #f6f6fb; border: 0; border-radius: 14px; }
+.dk-root[data-skin="lavender"][data-mode="dark"] .dk-search, .dk-root[data-skin="lavender"][data-mode="dark"] .dk-icon-btn { background: #1b1a2e; }
+.dk-root[data-skin="lavender"] .dk-btn { border-radius: 14px; background: #6c63ec; color: #fff; --accent-ink: #fff; }
+.dk-root[data-skin="lavender"] .dk-btn-sec { background: var(--panel-solid); color: var(--text); border: 0; box-shadow: var(--panel-shadow); }
+.dk-root[data-skin="lavender"] .dk-w-hero .dk-btn-inv { background: #fff !important; color: #6c63ec !important; }
+.dk-root[data-skin="lavender"] .dk-w-hero .dk-btn-ghost-inv { color: #fff !important; border-color: rgba(255, 255, 255, .5); background: transparent !important; }
+.dk-root[data-skin="lavender"] .dk-card-h h3 { font-weight: 700; }
+.dk-root[data-skin="lavender"] .dk-ichip { background: #eeedfd; color: #6c63ec; }
+.dk-root[data-skin="lavender"][data-mode="dark"] .dk-ichip { background: #2a2850; color: #b8b3fb; }
+
 /* ---- src/skins/lilac.css ---- */
 /* Skin "lilac" (dashboard-v18): white page, grey content tiles, slim black-gradient icon rail with a white active pill, soft
    lavender highlight cards (no shadow), pastel peach / salmon / steel-blue series; Inter. */
