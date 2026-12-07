@@ -1,0 +1,26 @@
+/* Skin "hq" (3d-dashboard): light grey page, slim transparent icon rail, frosted white glass cards over the isometric floor,
+   near-black buttons, orange brand and green win accents; Inter. */
+.dk-root.dk-root[data-skin="hq"] {
+  --bg: #f3f3f4; --panel: rgba(255, 255, 255, .9); --panel-solid: #fff; --panel-border: rgba(0, 0, 0, .04); --tile: #f6f6f7; --chip: #fdeee8;
+  --panel-shadow: 0 18px 40px -30px rgba(20, 20, 30, .35); --text: #151515; --muted: #75757d; --line: #ececee; --track: #f0f0f2; --ink: #151515; --radius: 22px; --gap: 14px;
+  --accent: #f26b3a; --accent-2: #1f9d55; --s1: #f26b3a; --s2: #1f9d55; --s3: #2a2a2e; --s4: #f6a06f; --s5: #6aa8f0; --s6: #a37cf0; --s7: #9aa0a8;
+  --hero-bg: #151515; --hero-ink: #fff; --dark-card: #151515; --tab-active: #151515; --tab-active-ink: #fff; --font: Inter, ui-sans-serif, system-ui, sans-serif;
+}
+.dk-root.dk-root[data-skin="hq"][data-mode="dark"] {
+  --bg: #0d0d0f; --panel: rgba(24, 24, 28, .9); --panel-solid: #18181c; --tile: #1e1e23; --chip: #2a1d17; --text: #f2f2f3; --muted: #9a9aa3; --line: rgba(255, 255, 255, .07); --track: #26262c; --ink: #f2f2f3;
+  --s3: #d4d4d8; --tab-active: #f26b3a;
+}
+.dk-root[data-skin="hq"] .dk-app { grid-template-columns: 84px minmax(0, 1fr); gap: 10px; padding: 14px 22px 28px 6px; }
+.dk-root[data-skin="hq"] .dk-nav { background: transparent; border: 0; box-shadow: none; align-items: center; padding: 8px 0; gap: 6px; }
+.dk-root[data-skin="hq"] .dk-nav > .dk-brand { justify-content: center; padding: 0 0 10px; } .dk-root[data-skin="hq"] .dk-nav > .dk-brand b, .dk-root[data-skin="hq"] .dk-nav-i > span, .dk-root[data-skin="hq"] .dk-nav-g, .dk-root[data-skin="hq"] .dk-collapse, .dk-root[data-skin="hq"] .dk-nav-user div { display: none; }
+.dk-root[data-skin="hq"] .dk-brand-img { width: 48px; height: 48px; border-radius: 16px; background: #fff; display: grid; place-items: center; box-shadow: 0 8px 18px -12px rgba(0, 0, 0, .4); } .dk-root[data-skin="hq"] .dk-brand-img .dk-logo-i { width: 38px; height: auto; }
+.dk-root[data-skin="hq"][data-mode="dark"] .dk-nav .dk-brand-img .dk-logo-i:not(.dk-logo-d) { display: block !important; } .dk-root[data-skin="hq"] .dk-nav .dk-brand-img .dk-logo-d { display: none !important; }
+.dk-root[data-skin="hq"] .dk-nav-list, .dk-root[data-skin="hq"] .dk-nav-end { align-items: center; gap: 6px; }
+.dk-root[data-skin="hq"] .dk-nav-i { width: 48px; height: 48px; padding: 0; justify-content: center; border-radius: 16px; color: var(--muted); background: var(--panel-solid); box-shadow: 0 6px 14px -10px rgba(0, 0, 0, .3); }
+.dk-root[data-skin="hq"] .dk-nav-i.on { background: #151515; color: #fff; } .dk-root[data-skin="hq"][data-mode="dark"] .dk-nav-i.on { background: #f26b3a; }
+.dk-root[data-skin="hq"] .dk-head-t h1 { font-size: 28px; font-weight: 650; letter-spacing: -.03em; }
+.dk-root[data-skin="hq"] .dk-search, .dk-root[data-skin="hq"] .dk-icon-btn { background: var(--panel-solid); border: 0; border-radius: 14px; }
+.dk-root[data-skin="hq"] .dk-btn { border-radius: 12px; background: #151515; color: #fff; --accent-ink: #fff; } .dk-root[data-skin="hq"][data-mode="dark"] .dk-btn:not(.dk-btn-sec) { background: #f26b3a; }
+.dk-root[data-skin="hq"] .dk-btn-sec { background: var(--panel-solid); color: var(--text); }
+.dk-root[data-skin="hq"] .dk-card { backdrop-filter: blur(14px); }
+.dk-root[data-skin="hq"] .dk-w-floor { padding: 8px; }

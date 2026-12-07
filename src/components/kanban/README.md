@@ -16,38 +16,49 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
 {
   "type": "kanban",
   "span": 12,
-  "title": "Deal board",
-  "subtitle": "Drag cards between columns",
+  "title": "Deals",
+  "subtitle": "14 open deals worth $65,780 · drag a card",
+  "tabs": [
+    "All reps",
+    "Ava",
+    "Bilal",
+    "Chloe",
+    "Dev"
+  ],
+  "format": "currency",
   "columns": [
     {
       "title": "Lead",
       "cards": [
         {
-          "title": "Website revamp",
-          "subtitle": "Halden Group",
-          "value": 12000,
-          "owner": "Tomás Ruiz",
-          "due": "Dec 9",
+          "title": "Lumen Labs",
+          "subtitle": "CRM seats · DL-4120",
+          "value": 2400,
+          "owner": "Ava Morgan",
+          "due": "2 h ago",
           "tags": [
-            "Hot"
+            "“Asked for a case study”"
           ]
         },
         {
-          "title": "Fleet tracking",
-          "subtitle": "Northpeak Media",
-          "value": 8400,
-          "owner": "Hana Sato",
-          "due": "Dec 12",
+          "title": "Orbit Foods",
+          "subtitle": "Analytics add-on · DL-4121",
+          "value": 3900,
+          "owner": "Bilal Khan",
+          "due": "Today",
           "tags": [
-            "Renewal"
+            "“Asked for a case study”"
           ]
         },
         {
-          "title": "POS hardware",
-          "subtitle": "Verde Logistics",
-          "value": 26500,
-          "owner": "Noah Fischer",
-          "due": "Dec 15"
+          "title": "Kite Studio",
+          "subtitle": "Onboarding pack · DL-4122",
+          "value": 5600,
+          "owner": "Chloe Dubois",
+          "due": "Yesterday",
+          "tags": [
+            "“Asked for a case study”"
+          ]
         }
       ]
     },
@@ -55,21 +66,34 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
       "title": "Qualified",
       "cards": [
         {
-          "title": "Annual audit",
-          "subtitle": "Quillstone",
-          "value": 4200,
-          "owner": "Amara Diallo",
-          "due": "Dec 19",
+          "title": "Fernway Bank",
+          "subtitle": "Analytics add-on · DL-4123",
+          "value": 4800,
+          "owner": "Dev Patel",
+          "due": "2 h ago",
           "tags": [
-            "Hot"
+            "“Budget confirmed”"
           ]
         },
         {
-          "title": "Clinic software",
-          "subtitle": "Atlas Dental",
-          "value": 61000,
-          "owner": "Ivan Petrov",
-          "due": "Jan 4"
+          "title": "Atlas Freight",
+          "subtitle": "Onboarding pack · DL-4124",
+          "value": 7200,
+          "owner": "Emeka Obi",
+          "due": "Today",
+          "tags": [
+            "“Budget confirmed”"
+          ]
+        },
+        {
+          "title": "Saffron Hotels",
+          "subtitle": "Annual plan · DL-4125",
+          "value": 3100,
+          "owner": "Freya Lund",
+          "due": "Yesterday",
+          "tags": [
+            "“Budget confirmed”"
+          ]
         }
       ]
     },
@@ -77,31 +101,34 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
       "title": "Proposal",
       "cards": [
         {
-          "title": "Brand refresh",
-          "subtitle": "Bluefin Studio",
-          "value": 17800,
-          "owner": "Sofia Marin",
-          "due": "Jan 9",
+          "title": "Granite Works",
+          "subtitle": "Onboarding pack · DL-4126",
+          "value": 2600,
+          "owner": "Gabe Torres",
+          "due": "2 h ago",
           "tags": [
-            "Renewal"
+            "“Wants annual billing”"
           ]
         },
         {
-          "title": "Cloud backup",
-          "subtitle": "Cobalt Energy",
-          "value": 9300,
-          "owner": "Ethan Clarke",
-          "due": "Dec 9",
+          "title": "Pixel Forge",
+          "subtitle": "Annual plan · DL-4127",
+          "value": 6100,
+          "owner": "Hira Malik",
+          "due": "Today",
           "tags": [
-            "Hot"
+            "“Wants annual billing”"
           ]
         },
         {
-          "title": "Loyalty app",
-          "subtitle": "Marigold Retail",
-          "value": 33000,
-          "owner": "Zara Haddad",
-          "due": "Dec 12"
+          "title": "Bloom & Co",
+          "subtitle": "Support upgrade · DL-4128",
+          "value": 4400,
+          "owner": "Ivo Novak",
+          "due": "Yesterday",
+          "tags": [
+            "“Wants annual billing”"
+          ]
         }
       ]
     },
@@ -109,20 +136,33 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
       "title": "Negotiation",
       "cards": [
         {
-          "title": "Solar install",
-          "subtitle": "Pinewood Health",
-          "value": 74000,
-          "owner": "Kenji Mori",
-          "due": "Dec 15"
+          "title": "Northgate",
+          "subtitle": "Annual plan · DL-4129",
+          "value": 5300,
+          "owner": "Ava Morgan",
+          "due": "2 h ago",
+          "tags": [
+            "“Legal reviewing”"
+          ]
         },
         {
-          "title": "Warehouse WMS",
-          "subtitle": "Sable Motors",
-          "value": 21000,
-          "owner": "Lucia Romano",
-          "due": "Dec 19",
+          "title": "Harbor Dental",
+          "subtitle": "Support upgrade · DL-4130",
+          "value": 8000,
+          "owner": "Bilal Khan",
+          "due": "Today",
           "tags": [
-            "Hot"
+            "“Legal reviewing”"
+          ]
+        },
+        {
+          "title": "Marble Cafe",
+          "subtitle": "CRM seats · DL-4131",
+          "value": 3700,
+          "owner": "Chloe Dubois",
+          "due": "Yesterday",
+          "tags": [
+            "“Legal reviewing”"
           ]
         }
       ]
@@ -131,20 +171,27 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
       "title": "Won",
       "cards": [
         {
-          "title": "Payroll setup",
-          "subtitle": "Brightline Labs",
-          "value": 6600,
-          "owner": "Omar Haidari",
-          "due": "Jan 4"
+          "title": "Lumen Labs",
+          "subtitle": "Support upgrade · DL-4132",
+          "value": 2900,
+          "owner": "Dev Patel",
+          "due": "2 h ago",
+          "tags": [
+            "“Signed!”"
+          ]
         },
         {
-          "title": "Training program",
-          "subtitle": "Kestrel Foods",
-          "value": 14500,
-          "owner": "Grace Lin",
-          "due": "Jan 9"
+          "title": "Orbit Foods",
+          "subtitle": "CRM seats · DL-4133",
+          "value": 6600,
+          "owner": "Emeka Obi",
+          "due": "Today",
+          "tags": [
+            "“Signed!”"
+          ]
         }
-      ]
+      ],
+      "onDrop": "🎉 {title} won! The rep is celebrating on the floor"
     }
   ]
 }

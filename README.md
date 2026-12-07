@@ -1,6 +1,6 @@
 # Dashboard Kit
 
-53 ready-made frontend dashboard **versions**, built from 52 reusable components and 11 themes. Every version is driven by a CMS-style `content.json`, so you pick a version per project and tell your coding agent to use it.
+53 ready-made frontend dashboard **versions**, built from 53 reusable components and 11 themes. Every version is driven by a CMS-style `content.json`, so you pick a version per project and tell your coding agent to use it.
 
 The layouts are original recreations inspired by the dashboard catalogue at codexrui.com/components (one version per dashboard listed there as of December 2026). All code, copy and sample data are original; no assets were copied. Every version is branded **TechDSolution** (logo files in `assets/brand/`) with **Clinton Boniface** as the signed-in demo user.
 
@@ -47,7 +47,7 @@ dashboard-kit/
 │   ├── components/               one folder per reusable widget
 │   │   ├── kpi/                  kpi.js · kpi.css · README.md
 │   │   ├── kanban/               kanban.js · kanban.css · README.md
-│   │   └── …                     52 in total (see docs/COMPONENTS.md)
+│   │   └── …                     53 in total (see docs/COMPONENTS.md)
 │   └── styles/
 │       ├── tokens.css            all design tokens (CSS variables)
 │       ├── base.css · layout.css · ui.css · charts.css · overlays.css · responsive.css
@@ -153,7 +153,7 @@ Each version id matches the dashboard name on the inspiration site, so "Glassy D
 | [`glassy-dashboard-v5`](versions/glassy-dashboard-v5/) | Pane | Classic light glass, sidebar, profile + projects + calendar + inbox | Simple personal admin pages, freelancer portals, team member home screens. |
 | [`dashboard-v63`](versions/dashboard-v63/) | Studio | Warm amber liquid glass, grouped caramel sidebar, hero with progress ring, odometer numbers, timer | Studios and agencies: projects, clients, invoices, time tracking and team in one workspace. |
 | [`dashboard-v22`](versions/dashboard-v22/) | Crew | Mint-to-sand gradient frame, deep-green pill icon rail with a mint active circle, dark-green radial hero cards, white r24 cards, mint keys and odometer numbers; Geist type | Teams that share a video library and meet on calls: members, focus hours, a video player, saved items, cloud storage, chat, calls and settings. |
-| [`3d-dashboard`](versions/3d-dashboard/) | Isometric Office | CSS isometric office scene + dashboard panels | Gamified or showcase dashboards: virtual offices, team presence, demo-day wow factor. |
+| [`3d-dashboard`](versions/3d-dashboard/) | Isometric Office | Light grey page, slim transparent icon rail, a full-width isometric sales floor drawn in CSS 3D with rep tokens, live speech bubbles and +$ floaters, frosted white glass cards, near-black buttons, orange and green accents; Inter | Sales teams that like a playful live view: an office floor of AI reps, pipeline board, contacts, team coaching, reports and workspace settings. |
 | [`admin-dashboard-v5`](versions/admin-dashboard-v5/) | Studio Desk | Clean with violet accent, team spotlight + performance gauge | Agency and studio admins: team spotlight, performance, reports, analytics. |
 | [`ai-dashboard-v5`](versions/ai-dashboard-v5/) | Buddy Projects | Soft warm, mascot assistant, time tracker | Project and productivity apps: reminders, collaboration, progress and time tracking with an AI buddy. |
 | [`dashboard-v18`](versions/dashboard-v18/) | Huddle | White page, slim black-gradient icon rail with a white active pill, soft lavender highlight cards (r24, no shadow) and pastel peach / salmon / steel-blue accents; Inter | The same team video workspace as Crew in a calmer pastel look: members, focus hours, videos, saved items, cloud, chat, calls and settings. |

@@ -16,33 +16,40 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
 {
   "type": "list",
   "span": 4,
-  "title": "Who’s in",
+  "title": "Top performers",
   "items": [
     {
-      "title": "Maya Okafor",
-      "subtitle": "Product designer",
-      "badge": "Online"
+      "title": "Ava Morgan",
+      "subtitle": "112% of target",
+      "value": 41200,
+      "format": "currency"
     },
     {
-      "title": "Leo Brandt",
-      "subtitle": "Frontend engineer",
-      "badge": "Away"
+      "title": "Bilal Khan",
+      "subtitle": "104% of target",
+      "value": 38400,
+      "format": "currency"
     },
     {
-      "title": "Priya Raman",
-      "subtitle": "Account executive",
-      "badge": "Online"
+      "title": "Chloe Dubois",
+      "subtitle": "97% of target",
+      "value": 35900,
+      "format": "currency"
     },
     {
-      "title": "Tomás Ruiz",
-      "subtitle": "Data analyst",
-      "badge": "Online"
+      "title": "Dev Patel",
+      "subtitle": "91% of target",
+      "value": 33100,
+      "format": "currency"
     },
     {
-      "title": "Hana Sato",
-      "subtitle": "Support lead",
-      "badge": "Away"
+      "title": "Emeka Obi",
+      "subtitle": "86% of target",
+      "value": 30800,
+      "format": "currency"
     }
-  ]
+  ],
+  "ranked": true,
+  "action": "View all"
 }
 ```

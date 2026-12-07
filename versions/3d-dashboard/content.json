@@ -5,531 +5,35 @@
   "currency": "USD",
   "notifications": [
     {
-      "title": "New deal assigned to you",
-      "time": "2 min ago",
-      "from": "Priya Raman"
+      "title": "Gabe won Granite Works · +$2,600",
+      "time": "Just now",
+      "from": "Floor"
     },
     {
-      "title": "Invoice INV-2043 is overdue",
-      "time": "1 h ago",
-      "from": "Billing"
+      "title": "Iris finished coaching Emeka",
+      "time": "6 min ago",
+      "from": "Iris (coach)"
     },
     {
-      "title": "Noah Fischer mentioned you",
-      "time": "3 h ago",
-      "from": "Noah Fischer"
+      "title": "Stand-up minutes are ready",
+      "time": "09:15",
+      "from": "Atlas (AI head)"
     }
   ],
-  "brand": {
-    "name": "TechDSolution",
-    "logo": "../../assets/brand/techdsolution-logo.png",
-    "logoDark": "../../assets/brand/techdsolution-logo-dark.png",
-    "logoMark": "../../assets/brand/techdsolution-mark.png",
-    "logoMarkDark": "../../assets/brand/techdsolution-mark-dark.png",
-    "favicon": "../../assets/brand/techdsolution-icon.png"
-  },
   "user": {
     "name": "Clinton Boniface",
-    "role": "Founder"
+    "role": "Admin"
   },
   "theme": {
-    "preset": "soft",
-    "accent": "#4c6ef5",
-    "accent2": "#15aabf"
+    "preset": "clean",
+    "skin": "hq",
+    "accent": "#f26b3a",
+    "accent2": "#1f9d55",
+    "radius": 22
   },
   "layout": {
     "nav": "rail"
   },
-  "pages": [
-    {
-      "id": "office",
-      "title": "Office",
-      "icon": "home",
-      "widgets": [
-        {
-          "type": "iso",
-          "span": 8,
-          "title": "Office",
-          "blocks": [
-            {
-              "x": 30,
-              "y": 30,
-              "w": 90,
-              "d": 60,
-              "h": 26,
-              "label": "Deals desk"
-            },
-            {
-              "x": 200,
-              "y": 40,
-              "w": 110,
-              "d": 70,
-              "h": 18,
-              "label": "Stand-up"
-            },
-            {
-              "x": 40,
-              "y": 200,
-              "w": 70,
-              "d": 90,
-              "h": 40,
-              "label": "Assistant"
-            },
-            {
-              "x": 190,
-              "y": 210,
-              "w": 120,
-              "d": 60,
-              "h": 30,
-              "label": "Design pod"
-            },
-            {
-              "x": 140,
-              "y": 130,
-              "w": 40,
-              "d": 40,
-              "h": 60,
-              "label": "Coffee"
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "span": 4,
-          "title": "Who’s in",
-          "items": [
-            {
-              "title": "Maya Okafor",
-              "subtitle": "Product designer",
-              "badge": "Online"
-            },
-            {
-              "title": "Leo Brandt",
-              "subtitle": "Frontend engineer",
-              "badge": "Away"
-            },
-            {
-              "title": "Priya Raman",
-              "subtitle": "Account executive",
-              "badge": "Online"
-            },
-            {
-              "title": "Tomás Ruiz",
-              "subtitle": "Data analyst",
-              "badge": "Online"
-            },
-            {
-              "title": "Hana Sato",
-              "subtitle": "Support lead",
-              "badge": "Away"
-            }
-          ]
-        },
-        {
-          "type": "kpi",
-          "span": 4,
-          "label": "Deals this week",
-          "value": 12,
-          "icon": "briefcase",
-          "delta": 20
-        },
-        {
-          "type": "agenda",
-          "span": 4,
-          "title": "Stand-up",
-          "items": [
-            {
-              "time": "09:00",
-              "title": "Stand-up",
-              "subtitle": "Daily sync · 15 min"
-            },
-            {
-              "time": "10:30",
-              "title": "Discovery call",
-              "subtitle": "Verde Logistics",
-              "people": [
-                "Hana Sato",
-                "Amara Diallo"
-              ]
-            },
-            {
-              "time": "13:00",
-              "title": "Lunch & learn",
-              "subtitle": "Pricing strategy"
-            }
-          ]
-        },
-        {
-          "type": "chat",
-          "span": 5,
-          "title": "Assistant",
-          "subtitle": "Ask anything about your data",
-          "messages": [
-            {
-              "text": "What should I focus on today?",
-              "me": true
-            },
-            {
-              "text": "Two deals are stalled in Proposal. A quick check-in with Halden Group could unblock $86k."
-            }
-          ],
-          "suggestions": [
-            "Summarise this week",
-            "Where can I save?",
-            "Forecast next month"
-          ],
-          "autoReply": "Based on your data, spending on subscriptions is up 12% this month. Cancelling two unused plans would save about $34."
-        }
-      ]
-    },
-    {
-      "id": "pipeline",
-      "title": "Pipeline",
-      "icon": "kanban",
-      "widgets": [
-        {
-          "type": "kpi",
-          "span": 3,
-          "label": "Open pipeline",
-          "value": 412800,
-          "format": "currency",
-          "icon": "briefcase",
-          "delta": 8.4
-        },
-        {
-          "type": "kpi",
-          "span": 3,
-          "label": "Weighted",
-          "value": 186300,
-          "format": "currency",
-          "icon": "target",
-          "delta": 5.1
-        },
-        {
-          "type": "kpi",
-          "span": 3,
-          "label": "Avg deal size",
-          "value": 18400,
-          "format": "currency",
-          "icon": "tag",
-          "delta": -2.3
-        },
-        {
-          "type": "kpi",
-          "span": 3,
-          "label": "Win rate",
-          "value": 31.5,
-          "format": "percent",
-          "icon": "trophy",
-          "delta": 3.2
-        },
-        {
-          "type": "kanban",
-          "span": 12,
-          "title": "Deal board",
-          "subtitle": "Drag cards between columns",
-          "columns": [
-            {
-              "title": "Lead",
-              "cards": [
-                {
-                  "title": "Website revamp",
-                  "subtitle": "Halden Group",
-                  "value": 12000,
-                  "owner": "Tomás Ruiz",
-                  "due": "Dec 9",
-                  "tags": [
-                    "Hot"
-                  ]
-                },
-                {
-                  "title": "Fleet tracking",
-                  "subtitle": "Northpeak Media",
-                  "value": 8400,
-                  "owner": "Hana Sato",
-                  "due": "Dec 12",
-                  "tags": [
-                    "Renewal"
-                  ]
-                },
-                {
-                  "title": "POS hardware",
-                  "subtitle": "Verde Logistics",
-                  "value": 26500,
-                  "owner": "Noah Fischer",
-                  "due": "Dec 15"
-                }
-              ]
-            },
-            {
-              "title": "Qualified",
-              "cards": [
-                {
-                  "title": "Annual audit",
-                  "subtitle": "Quillstone",
-                  "value": 4200,
-                  "owner": "Amara Diallo",
-                  "due": "Dec 19",
-                  "tags": [
-                    "Hot"
-                  ]
-                },
-                {
-                  "title": "Clinic software",
-                  "subtitle": "Atlas Dental",
-                  "value": 61000,
-                  "owner": "Ivan Petrov",
-                  "due": "Jan 4"
-                }
-              ]
-            },
-            {
-              "title": "Proposal",
-              "cards": [
-                {
-                  "title": "Brand refresh",
-                  "subtitle": "Bluefin Studio",
-                  "value": 17800,
-                  "owner": "Sofia Marin",
-                  "due": "Jan 9",
-                  "tags": [
-                    "Renewal"
-                  ]
-                },
-                {
-                  "title": "Cloud backup",
-                  "subtitle": "Cobalt Energy",
-                  "value": 9300,
-                  "owner": "Ethan Clarke",
-                  "due": "Dec 9",
-                  "tags": [
-                    "Hot"
-                  ]
-                },
-                {
-                  "title": "Loyalty app",
-                  "subtitle": "Marigold Retail",
-                  "value": 33000,
-                  "owner": "Zara Haddad",
-                  "due": "Dec 12"
-                }
-              ]
-            },
-            {
-              "title": "Negotiation",
-              "cards": [
-                {
-                  "title": "Solar install",
-                  "subtitle": "Pinewood Health",
-                  "value": 74000,
-                  "owner": "Kenji Mori",
-                  "due": "Dec 15"
-                },
-                {
-                  "title": "Warehouse WMS",
-                  "subtitle": "Sable Motors",
-                  "value": 21000,
-                  "owner": "Lucia Romano",
-                  "due": "Dec 19",
-                  "tags": [
-                    "Hot"
-                  ]
-                }
-              ]
-            },
-            {
-              "title": "Won",
-              "cards": [
-                {
-                  "title": "Payroll setup",
-                  "subtitle": "Brightline Labs",
-                  "value": 6600,
-                  "owner": "Omar Haidari",
-                  "due": "Jan 4"
-                },
-                {
-                  "title": "Training program",
-                  "subtitle": "Kestrel Foods",
-                  "value": 14500,
-                  "owner": "Grace Lin",
-                  "due": "Jan 9"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "subtitle": "Move deals through stages",
-      "actions": [
-        {
-          "label": "New deal"
-        }
-      ]
-    },
-    {
-      "id": "team",
-      "title": "Team",
-      "icon": "users",
-      "widgets": [
-        {
-          "type": "list",
-          "span": 6,
-          "title": "Members",
-          "items": [
-            {
-              "title": "Maya Okafor",
-              "subtitle": "Product designer",
-              "badge": "Online"
-            },
-            {
-              "title": "Leo Brandt",
-              "subtitle": "Frontend engineer",
-              "badge": "Away"
-            },
-            {
-              "title": "Priya Raman",
-              "subtitle": "Account executive",
-              "badge": "Online"
-            },
-            {
-              "title": "Tomás Ruiz",
-              "subtitle": "Data analyst",
-              "badge": "Online"
-            },
-            {
-              "title": "Hana Sato",
-              "subtitle": "Support lead",
-              "badge": "Away"
-            },
-            {
-              "title": "Noah Fischer",
-              "subtitle": "Project manager",
-              "badge": "Online"
-            },
-            {
-              "title": "Amara Diallo",
-              "subtitle": "Backend engineer",
-              "badge": "Online"
-            },
-            {
-              "title": "Ivan Petrov",
-              "subtitle": "Marketing lead",
-              "badge": "Away"
-            }
-          ]
-        },
-        {
-          "type": "progress",
-          "span": 6,
-          "title": "Capacity this week",
-          "items": [
-            {
-              "label": "Maya Okafor",
-              "value": 32,
-              "max": 40,
-              "format": "number",
-              "meta": "hours booked"
-            },
-            {
-              "label": "Leo Brandt",
-              "value": 38,
-              "max": 40,
-              "format": "number",
-              "meta": "hours booked"
-            },
-            {
-              "label": "Priya Raman",
-              "value": 24,
-              "max": 40,
-              "format": "number",
-              "meta": "hours booked"
-            },
-            {
-              "label": "Tomás Ruiz",
-              "value": 40,
-              "max": 40,
-              "format": "number",
-              "meta": "hours booked"
-            },
-            {
-              "label": "Hana Sato",
-              "value": 29,
-              "max": 40,
-              "format": "number",
-              "meta": "hours booked"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "settings",
-      "title": "Settings",
-      "icon": "settings",
-      "widgets": [
-        {
-          "type": "settings",
-          "span": 7,
-          "title": "Workspace",
-          "fields": [
-            {
-              "label": "Workspace name",
-              "type": "text",
-              "value": "My workspace"
-            },
-            {
-              "label": "Currency",
-              "type": "select",
-              "options": [
-                "USD",
-                "EUR",
-                "GBP",
-                "NGN"
-              ],
-              "value": "USD"
-            },
-            {
-              "label": "Email digests",
-              "help": "Weekly summary every Monday",
-              "type": "toggle",
-              "value": true
-            },
-            {
-              "label": "Two-factor sign-in",
-              "type": "toggle",
-              "value": true
-            },
-            {
-              "label": "Compact tables",
-              "type": "toggle",
-              "value": false
-            }
-          ],
-          "save": "Save changes"
-        },
-        {
-          "type": "profile",
-          "span": 5,
-          "name": "Maya Okafor",
-          "role": "Owner",
-          "stats": [
-            {
-              "label": "Projects",
-              "value": 12
-            },
-            {
-              "label": "Clients",
-              "value": 48
-            },
-            {
-              "label": "Years",
-              "value": 4
-            }
-          ]
-        }
-      ]
-    }
-  ],
   "features": {
     "commandPalette": true,
     "themeToggle": true,
@@ -543,6 +47,1414 @@
     "entrance": true,
     "live": true,
     "sound": true,
-    "undo": true
+    "undo": true,
+    "searchPlaceholder": "Search deals, reps, contacts",
+    "palettes": [
+      {
+        "name": "Ember",
+        "accent": "#f26b3a",
+        "accent2": "#1f9d55"
+      },
+      {
+        "name": "Ocean",
+        "accent": "#2563eb",
+        "accent2": "#16a34a"
+      },
+      {
+        "name": "Violet",
+        "accent": "#7c3aed",
+        "accent2": "#f59e0b"
+      },
+      {
+        "name": "Teal",
+        "accent": "#0d9488",
+        "accent2": "#e11d48"
+      }
+    ]
+  },
+  "pages": [
+    {
+      "id": "overview",
+      "title": "Overview",
+      "icon": "home",
+      "widgets": [
+        {
+          "type": "floor",
+          "span": 12,
+          "cols": 3,
+          "reps": [
+            {
+              "name": "Ava Morgan",
+              "tone": 0,
+              "actions": [
+                "Drafting a proposal for Lumen Labs",
+                "Proposal sent · $4.2k",
+                "Following up with Orbit Foods"
+              ]
+            },
+            {
+              "name": "Bilal Khan",
+              "tone": 1,
+              "actions": [
+                "On a call with Kite Studio",
+                "Booked a demo for Thu",
+                "Logging call notes"
+              ]
+            },
+            {
+              "name": "Chloe Dubois",
+              "tone": 2,
+              "actions": [
+                "Negotiating with Fernway Bank",
+                "Sent revised pricing",
+                "Closing! +$3.1k"
+              ]
+            },
+            {
+              "name": "Dev Patel",
+              "tone": 3,
+              "actions": [
+                "Qualifying a new lead",
+                "Lead → Qualified",
+                "Researching Atlas Freight"
+              ]
+            },
+            {
+              "name": "Emeka Obi",
+              "tone": 4,
+              "actions": [
+                "Writing a follow-up email",
+                "Coached by Iris",
+                "Boosted by Iris ⚡"
+              ]
+            },
+            {
+              "name": "Freya Lund",
+              "tone": 5,
+              "actions": [
+                "Prospecting in retail",
+                "Added 3 leads",
+                "Calling Saffron Hotels"
+              ]
+            },
+            {
+              "name": "Gabe Torres",
+              "tone": 0,
+              "actions": [
+                "Preparing a quote",
+                "Quote approved",
+                "Won Granite Works 🎉"
+              ]
+            },
+            {
+              "name": "Hira Malik",
+              "tone": 1,
+              "actions": [
+                "Renewal call with Pixel Forge",
+                "Upsell idea logged",
+                "Proposal → Negotiation"
+              ]
+            },
+            {
+              "name": "Ivo Novak",
+              "tone": 2,
+              "actions": [
+                "Cleaning up the pipeline",
+                "Moved 2 deals to Lost",
+                "Scheduling stand-up"
+              ]
+            }
+          ],
+          "lead": {
+            "name": "Atlas",
+            "label": "Walking the floor"
+          },
+          "hint": "Click a rep to see what they are doing · rotate and zoom with the buttons",
+          "command": "Give Atlas an order…",
+          "wins": [
+            2600,
+            3100,
+            4200,
+            1800
+          ]
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Total revenue · December",
+          "value": 295600,
+          "format": "currency",
+          "icon": "wallet",
+          "delta": 26.2,
+          "deltaLabel": "vs last month"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Deals won",
+          "value": 92,
+          "icon": "trophy",
+          "sub": "+6 today"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Open pipeline",
+          "value": 60500,
+          "format": "currency",
+          "icon": "briefcase",
+          "sub": "13 deals"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Win rate",
+          "value": 70,
+          "format": "percent",
+          "icon": "target",
+          "sub": "14 won · 6 lost"
+        },
+        {
+          "type": "stats",
+          "span": 4,
+          "title": "Pipeline",
+          "items": [
+            {
+              "label": "Proposal · 4 awaiting reply",
+              "value": 19300,
+              "format": "currency",
+              "icon": "file"
+            },
+            {
+              "label": "Negotiation · 3 closing soon",
+              "value": 17600,
+              "format": "currency",
+              "icon": "chat"
+            },
+            {
+              "label": "Won · 14 closed",
+              "value": 80200,
+              "format": "currency",
+              "icon": "check"
+            }
+          ]
+        },
+        {
+          "type": "bar",
+          "span": 8,
+          "title": "Revenue overview",
+          "labels": [
+            "May",
+            "Jun",
+            "Jul",
+            "Aug",
+            "Sep",
+            "Oct",
+            "Nov",
+            "Dec"
+          ],
+          "series": [
+            {
+              "name": "Revenue",
+              "data": [
+                168000,
+                182000,
+                201000,
+                214000,
+                226000,
+                241000,
+                234000,
+                296000
+              ]
+            },
+            {
+              "name": "Target",
+              "data": [
+                180000,
+                190000,
+                200000,
+                210000,
+                230000,
+                250000,
+                260000,
+                300000
+              ]
+            }
+          ],
+          "format": "currency"
+        },
+        {
+          "type": "list",
+          "span": 4,
+          "title": "Top performers",
+          "items": [
+            {
+              "title": "Ava Morgan",
+              "subtitle": "112% of target",
+              "value": 41200,
+              "format": "currency"
+            },
+            {
+              "title": "Bilal Khan",
+              "subtitle": "104% of target",
+              "value": 38400,
+              "format": "currency"
+            },
+            {
+              "title": "Chloe Dubois",
+              "subtitle": "97% of target",
+              "value": 35900,
+              "format": "currency"
+            },
+            {
+              "title": "Dev Patel",
+              "subtitle": "91% of target",
+              "value": 33100,
+              "format": "currency"
+            },
+            {
+              "title": "Emeka Obi",
+              "subtitle": "86% of target",
+              "value": 30800,
+              "format": "currency"
+            }
+          ],
+          "ranked": true,
+          "action": "View all"
+        },
+        {
+          "type": "gauge",
+          "span": 4,
+          "title": "Monthly target",
+          "value": 85,
+          "max": 100,
+          "format": "percent",
+          "caption": "$300,910 of $353,000",
+          "stroke": 16
+        },
+        {
+          "type": "list",
+          "span": 4,
+          "title": "AI workforce",
+          "items": [
+            {
+              "title": "Chloe · Proposal → Negotiation",
+              "subtitle": "“Sent revised pricing to Fernway Bank”",
+              "icon": "sparkle"
+            },
+            {
+              "title": "Dev · Lead → Qualified",
+              "subtitle": "“Atlas Freight has budget for Q1”",
+              "icon": "sparkle"
+            },
+            {
+              "title": "Gabe · Negotiation → Won",
+              "subtitle": "“Signed! Granite Works, $2.6k”",
+              "icon": "sparkle"
+            },
+            {
+              "title": "Emeka · coached by Iris",
+              "subtitle": "“Shorter subject lines, ask one question”",
+              "icon": "sparkle"
+            }
+          ],
+          "tabs": [
+            "Auto",
+            "Approve",
+            "Off"
+          ]
+        },
+        {
+          "type": "table",
+          "span": 12,
+          "title": "Recent activities",
+          "columns": [
+            {
+              "key": "id",
+              "label": "Deal ID",
+              "type": "mono"
+            },
+            {
+              "key": "act",
+              "label": "Activity",
+              "type": "strong"
+            },
+            {
+              "key": "value",
+              "label": "Value",
+              "type": "money"
+            },
+            {
+              "key": "status",
+              "label": "Status",
+              "type": "badge"
+            },
+            {
+              "key": "owner",
+              "label": "Owner",
+              "type": "person"
+            },
+            {
+              "key": "date",
+              "label": "Date"
+            }
+          ],
+          "rows": [
+            {
+              "id": "DL-4141",
+              "act": "Proposal · Lumen Labs",
+              "value": 4200,
+              "status": "In progress",
+              "owner": "Ava Morgan",
+              "date": "Today"
+            },
+            {
+              "id": "DL-4140",
+              "act": "Demo booked · Kite Studio",
+              "value": 3900,
+              "status": "Qualified",
+              "owner": "Bilal Khan",
+              "date": "Today"
+            },
+            {
+              "id": "DL-4139",
+              "act": "Signed · Granite Works",
+              "value": 2600,
+              "status": "Completed",
+              "owner": "Chloe Dubois",
+              "date": "Today"
+            },
+            {
+              "id": "DL-4138",
+              "act": "Pricing sent · Fernway Bank",
+              "value": 5600,
+              "status": "In progress",
+              "owner": "Dev Patel",
+              "date": "Yesterday"
+            },
+            {
+              "id": "DL-4137",
+              "act": "New lead · Atlas Freight",
+              "value": 4800,
+              "status": "Qualified",
+              "owner": "Emeka Obi",
+              "date": "Yesterday"
+            },
+            {
+              "id": "DL-4136",
+              "act": "Renewal · Pixel Forge",
+              "value": 7200,
+              "status": "In progress",
+              "owner": "Freya Lund",
+              "date": "Dec 5"
+            },
+            {
+              "id": "DL-4135",
+              "act": "Upsell · Orbit Foods",
+              "value": 3100,
+              "status": "Completed",
+              "owner": "Gabe Torres",
+              "date": "Dec 4"
+            }
+          ],
+          "search": true
+        },
+        {
+          "type": "list",
+          "span": 12,
+          "title": "Email drafts",
+          "items": [
+            {
+              "title": "Ava → Maya Chen · Lumen Labs",
+              "subtitle": "Proposal follow-up",
+              "meta": "2 min",
+              "badge": "Draft",
+              "icon": "mail"
+            },
+            {
+              "title": "Bilal → Owen Price · Kite Studio",
+              "subtitle": "Demo confirmation",
+              "meta": "14 min",
+              "badge": "Draft",
+              "icon": "mail"
+            },
+            {
+              "title": "Freya → Ines Duarte · Saffron Hotels",
+              "subtitle": "Intro + case study",
+              "meta": "1 h",
+              "badge": "Draft",
+              "icon": "mail"
+            }
+          ],
+          "action": "Open drafts"
+        }
+      ],
+      "subtitle": "Good morning, Clinton · 9 AI reps · 6 working on deals",
+      "actions": [
+        {
+          "label": "Stand-up"
+        },
+        {
+          "label": "New deal"
+        },
+        {
+          "label": "Ask Atlas"
+        }
+      ]
+    },
+    {
+      "id": "pipeline",
+      "title": "Pipeline",
+      "icon": "kanban",
+      "widgets": [
+        {
+          "type": "kanban",
+          "span": 12,
+          "title": "Deals",
+          "subtitle": "14 open deals worth $65,780 · drag a card",
+          "tabs": [
+            "All reps",
+            "Ava",
+            "Bilal",
+            "Chloe",
+            "Dev"
+          ],
+          "format": "currency",
+          "columns": [
+            {
+              "title": "Lead",
+              "cards": [
+                {
+                  "title": "Lumen Labs",
+                  "subtitle": "CRM seats · DL-4120",
+                  "value": 2400,
+                  "owner": "Ava Morgan",
+                  "due": "2 h ago",
+                  "tags": [
+                    "“Asked for a case study”"
+                  ]
+                },
+                {
+                  "title": "Orbit Foods",
+                  "subtitle": "Analytics add-on · DL-4121",
+                  "value": 3900,
+                  "owner": "Bilal Khan",
+                  "due": "Today",
+                  "tags": [
+                    "“Asked for a case study”"
+                  ]
+                },
+                {
+                  "title": "Kite Studio",
+                  "subtitle": "Onboarding pack · DL-4122",
+                  "value": 5600,
+                  "owner": "Chloe Dubois",
+                  "due": "Yesterday",
+                  "tags": [
+                    "“Asked for a case study”"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Qualified",
+              "cards": [
+                {
+                  "title": "Fernway Bank",
+                  "subtitle": "Analytics add-on · DL-4123",
+                  "value": 4800,
+                  "owner": "Dev Patel",
+                  "due": "2 h ago",
+                  "tags": [
+                    "“Budget confirmed”"
+                  ]
+                },
+                {
+                  "title": "Atlas Freight",
+                  "subtitle": "Onboarding pack · DL-4124",
+                  "value": 7200,
+                  "owner": "Emeka Obi",
+                  "due": "Today",
+                  "tags": [
+                    "“Budget confirmed”"
+                  ]
+                },
+                {
+                  "title": "Saffron Hotels",
+                  "subtitle": "Annual plan · DL-4125",
+                  "value": 3100,
+                  "owner": "Freya Lund",
+                  "due": "Yesterday",
+                  "tags": [
+                    "“Budget confirmed”"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Proposal",
+              "cards": [
+                {
+                  "title": "Granite Works",
+                  "subtitle": "Onboarding pack · DL-4126",
+                  "value": 2600,
+                  "owner": "Gabe Torres",
+                  "due": "2 h ago",
+                  "tags": [
+                    "“Wants annual billing”"
+                  ]
+                },
+                {
+                  "title": "Pixel Forge",
+                  "subtitle": "Annual plan · DL-4127",
+                  "value": 6100,
+                  "owner": "Hira Malik",
+                  "due": "Today",
+                  "tags": [
+                    "“Wants annual billing”"
+                  ]
+                },
+                {
+                  "title": "Bloom & Co",
+                  "subtitle": "Support upgrade · DL-4128",
+                  "value": 4400,
+                  "owner": "Ivo Novak",
+                  "due": "Yesterday",
+                  "tags": [
+                    "“Wants annual billing”"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Negotiation",
+              "cards": [
+                {
+                  "title": "Northgate",
+                  "subtitle": "Annual plan · DL-4129",
+                  "value": 5300,
+                  "owner": "Ava Morgan",
+                  "due": "2 h ago",
+                  "tags": [
+                    "“Legal reviewing”"
+                  ]
+                },
+                {
+                  "title": "Harbor Dental",
+                  "subtitle": "Support upgrade · DL-4130",
+                  "value": 8000,
+                  "owner": "Bilal Khan",
+                  "due": "Today",
+                  "tags": [
+                    "“Legal reviewing”"
+                  ]
+                },
+                {
+                  "title": "Marble Cafe",
+                  "subtitle": "CRM seats · DL-4131",
+                  "value": 3700,
+                  "owner": "Chloe Dubois",
+                  "due": "Yesterday",
+                  "tags": [
+                    "“Legal reviewing”"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Won",
+              "cards": [
+                {
+                  "title": "Lumen Labs",
+                  "subtitle": "Support upgrade · DL-4132",
+                  "value": 2900,
+                  "owner": "Dev Patel",
+                  "due": "2 h ago",
+                  "tags": [
+                    "“Signed!”"
+                  ]
+                },
+                {
+                  "title": "Orbit Foods",
+                  "subtitle": "CRM seats · DL-4133",
+                  "value": 6600,
+                  "owner": "Emeka Obi",
+                  "due": "Today",
+                  "tags": [
+                    "“Signed!”"
+                  ]
+                }
+              ],
+              "onDrop": "🎉 {title} won! The rep is celebrating on the floor"
+            }
+          ]
+        }
+      ],
+      "subtitle": "Board",
+      "actions": [
+        {
+          "label": "Export CSV"
+        },
+        {
+          "label": "New deal"
+        }
+      ]
+    },
+    {
+      "id": "contacts",
+      "title": "Contacts",
+      "icon": "users",
+      "widgets": [
+        {
+          "type": "table",
+          "span": 12,
+          "title": "Contacts",
+          "columns": [
+            {
+              "key": "name",
+              "label": "Contact",
+              "type": "person"
+            },
+            {
+              "key": "company",
+              "label": "Company"
+            },
+            {
+              "key": "phone",
+              "label": "Phone",
+              "type": "mono"
+            },
+            {
+              "key": "owner",
+              "label": "Owner",
+              "type": "person"
+            },
+            {
+              "key": "status",
+              "label": "Status",
+              "type": "badge"
+            },
+            {
+              "key": "deals",
+              "label": "Deals",
+              "type": "number"
+            },
+            {
+              "key": "ltv",
+              "label": "Lifetime value",
+              "type": "money"
+            },
+            {
+              "key": "last",
+              "label": "Last activity"
+            }
+          ],
+          "rows": [
+            {
+              "name": "Maya Chen",
+              "company": "Lumen Labs",
+              "phone": "+1 555 0120",
+              "owner": "Ava Morgan",
+              "status": "Customer",
+              "deals": 4,
+              "ltv": 18400,
+              "last": "Today"
+            },
+            {
+              "name": "Owen Price",
+              "company": "Orbit Foods",
+              "phone": "+1 555 0127",
+              "owner": "Bilal Khan",
+              "status": "Customer",
+              "deals": 3,
+              "ltv": 12900,
+              "last": "Today"
+            },
+            {
+              "name": "Sara Lind",
+              "company": "Kite Studio",
+              "phone": "+1 555 0134",
+              "owner": "Chloe Dubois",
+              "status": "Prospect",
+              "deals": 1,
+              "ltv": 3900,
+              "last": "Yesterday"
+            },
+            {
+              "name": "Tomi Adebayo",
+              "company": "Fernway Bank",
+              "phone": "+1 555 0141",
+              "owner": "Dev Patel",
+              "status": "Customer",
+              "deals": 5,
+              "ltv": 22100,
+              "last": "Dec 5"
+            },
+            {
+              "name": "Ines Duarte",
+              "company": "Atlas Freight",
+              "phone": "+1 555 0148",
+              "owner": "Emeka Obi",
+              "status": "Lead",
+              "deals": 0,
+              "ltv": 0,
+              "last": "Dec 5"
+            },
+            {
+              "name": "Liam Ward",
+              "company": "Saffron Hotels",
+              "phone": "+1 555 0155",
+              "owner": "Freya Lund",
+              "status": "Customer",
+              "deals": 2,
+              "ltv": 8800,
+              "last": "Dec 4"
+            },
+            {
+              "name": "Hana Sato",
+              "company": "Granite Works",
+              "phone": "+1 555 0162",
+              "owner": "Gabe Torres",
+              "status": "Customer",
+              "deals": 6,
+              "ltv": 26400,
+              "last": "Dec 3"
+            },
+            {
+              "name": "Felix Roth",
+              "company": "Pixel Forge",
+              "phone": "+1 555 0169",
+              "owner": "Hira Malik",
+              "status": "Prospect",
+              "deals": 1,
+              "ltv": 4800,
+              "last": "Dec 2"
+            },
+            {
+              "name": "Nadia Rossi",
+              "company": "Bloom & Co",
+              "phone": "+1 555 0176",
+              "owner": "Ivo Novak",
+              "status": "Customer",
+              "deals": 3,
+              "ltv": 11200,
+              "last": "Nov 30"
+            },
+            {
+              "name": "Yusuf Ali",
+              "company": "Northgate",
+              "phone": "+1 555 0183",
+              "owner": "Ava Morgan",
+              "status": "Lead",
+              "deals": 0,
+              "ltv": 0,
+              "last": "Nov 29"
+            },
+            {
+              "name": "Grace Lin",
+              "company": "Harbor Dental",
+              "phone": "+1 555 0190",
+              "owner": "Bilal Khan",
+              "status": "Customer",
+              "deals": 2,
+              "ltv": 7600,
+              "last": "Nov 27"
+            },
+            {
+              "name": "Pablo Ortiz",
+              "company": "Marble Cafe",
+              "phone": "+1 555 0197",
+              "owner": "Chloe Dubois",
+              "status": "Customer",
+              "deals": 4,
+              "ltv": 15300,
+              "last": "Nov 25"
+            }
+          ],
+          "tabs": [
+            "All 12",
+            "Customer 8",
+            "Prospect 2",
+            "Lead 2"
+          ],
+          "search": true
+        }
+      ],
+      "subtitle": "Sorted by lifetime value",
+      "actions": [
+        {
+          "label": "Add lead"
+        }
+      ]
+    },
+    {
+      "id": "team",
+      "title": "Team",
+      "icon": "users",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Team revenue",
+          "value": 295600,
+          "format": "currency",
+          "icon": "wallet"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Target reached",
+          "value": 84,
+          "format": "percent",
+          "icon": "target"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Calls",
+          "value": 1515,
+          "icon": "phone"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Call → deal",
+          "value": 6,
+          "format": "percent",
+          "icon": "zap"
+        },
+        {
+          "type": "reps",
+          "span": 12,
+          "cols": 3,
+          "items": [
+            {
+              "name": "Ava Morgan",
+              "role": "Senior AE",
+              "status": "Online",
+              "pct": 112,
+              "quota": "$41k",
+              "stats": [
+                {
+                  "label": "Deals",
+                  "value": 14
+                },
+                {
+                  "label": "Calls",
+                  "value": 182
+                },
+                {
+                  "label": "Conv.",
+                  "value": "8%"
+                }
+              ]
+            },
+            {
+              "name": "Bilal Khan",
+              "role": "AE",
+              "status": "Online",
+              "pct": 104,
+              "quota": "$38k",
+              "stats": [
+                {
+                  "label": "Deals",
+                  "value": 12
+                },
+                {
+                  "label": "Calls",
+                  "value": 176
+                },
+                {
+                  "label": "Conv.",
+                  "value": "7%"
+                }
+              ]
+            },
+            {
+              "name": "Chloe Dubois",
+              "role": "AE",
+              "status": "Away",
+              "pct": 97,
+              "quota": "$36k",
+              "stats": [
+                {
+                  "label": "Deals",
+                  "value": 11
+                },
+                {
+                  "label": "Calls",
+                  "value": 169
+                },
+                {
+                  "label": "Conv.",
+                  "value": "7%"
+                }
+              ]
+            },
+            {
+              "name": "Dev Patel",
+              "role": "SDR",
+              "status": "Online",
+              "pct": 91,
+              "quota": "$33k",
+              "stats": [
+                {
+                  "label": "Deals",
+                  "value": 10
+                },
+                {
+                  "label": "Calls",
+                  "value": 201
+                },
+                {
+                  "label": "Conv.",
+                  "value": "5%"
+                }
+              ]
+            },
+            {
+              "name": "Emeka Obi",
+              "role": "SDR",
+              "status": "Online",
+              "pct": 86,
+              "quota": "$31k",
+              "stats": [
+                {
+                  "label": "Deals",
+                  "value": 9
+                },
+                {
+                  "label": "Calls",
+                  "value": 214
+                },
+                {
+                  "label": "Conv.",
+                  "value": "4%"
+                }
+              ]
+            },
+            {
+              "name": "Freya Lund",
+              "role": "AE",
+              "status": "Online",
+              "pct": 80,
+              "quota": "$29k",
+              "stats": [
+                {
+                  "label": "Deals",
+                  "value": 9
+                },
+                {
+                  "label": "Calls",
+                  "value": 158
+                },
+                {
+                  "label": "Conv.",
+                  "value": "6%"
+                }
+              ]
+            },
+            {
+              "name": "Gabe Torres",
+              "role": "Senior AE",
+              "status": "Online",
+              "pct": 76,
+              "quota": "$27k",
+              "stats": [
+                {
+                  "label": "Deals",
+                  "value": 8
+                },
+                {
+                  "label": "Calls",
+                  "value": 149
+                },
+                {
+                  "label": "Conv.",
+                  "value": "5%"
+                }
+              ]
+            },
+            {
+              "name": "Hira Malik",
+              "role": "Account manager",
+              "status": "Away",
+              "pct": 71,
+              "quota": "$26k",
+              "stats": [
+                {
+                  "label": "Deals",
+                  "value": 7
+                },
+                {
+                  "label": "Calls",
+                  "value": 131
+                },
+                {
+                  "label": "Conv.",
+                  "value": "5%"
+                }
+              ]
+            },
+            {
+              "name": "Ivo Novak",
+              "role": "SDR",
+              "status": "Online",
+              "pct": 64,
+              "quota": "$23k",
+              "stats": [
+                {
+                  "label": "Deals",
+                  "value": 6
+                },
+                {
+                  "label": "Calls",
+                  "value": 135
+                },
+                {
+                  "label": "Conv.",
+                  "value": "4%"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "subtitle": "9 reps on the floor · coach anyone with Iris",
+      "actions": [
+        {
+          "label": "Coach the team"
+        }
+      ]
+    },
+    {
+      "id": "reports",
+      "title": "Reports",
+      "icon": "chart",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Revenue · 12 mo",
+          "value": 2493900,
+          "format": "currency",
+          "icon": "wallet"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Best month",
+          "value": 295600,
+          "format": "currency",
+          "icon": "trophy"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Win rate",
+          "value": 68,
+          "format": "percent",
+          "icon": "target"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Avg deal",
+          "value": 3248,
+          "format": "currency",
+          "icon": "chart"
+        },
+        {
+          "type": "line",
+          "span": 8,
+          "title": "Revenue vs target",
+          "labels": [
+            "Jan",
+            "Feb",
+            "Mar",
+            "Apr",
+            "May",
+            "Jun",
+            "Jul",
+            "Aug",
+            "Sep",
+            "Oct",
+            "Nov",
+            "Dec"
+          ],
+          "series": [
+            {
+              "name": "Revenue",
+              "data": [
+                148000,
+                156000,
+                171000,
+                162000,
+                168000,
+                182000,
+                201000,
+                214000,
+                226000,
+                241000,
+                234000,
+                296000
+              ]
+            },
+            {
+              "name": "Target",
+              "data": [
+                150000,
+                160000,
+                165000,
+                170000,
+                180000,
+                190000,
+                200000,
+                210000,
+                230000,
+                250000,
+                260000,
+                300000
+              ],
+              "dashed": true
+            }
+          ],
+          "format": "currency"
+        },
+        {
+          "type": "funnel",
+          "span": 4,
+          "title": "Conversion",
+          "stages": [
+            {
+              "label": "Lead",
+              "value": 33
+            },
+            {
+              "label": "Qualified",
+              "value": 30
+            },
+            {
+              "label": "Proposal",
+              "value": 27
+            },
+            {
+              "label": "Negotiation",
+              "value": 23
+            },
+            {
+              "label": "Won",
+              "value": 13
+            }
+          ]
+        },
+        {
+          "type": "bar",
+          "span": 6,
+          "title": "Revenue by rep",
+          "labels": [
+            "Ava",
+            "Bilal",
+            "Chloe",
+            "Dev",
+            "Emeka",
+            "Freya",
+            "Gabe",
+            "Hira",
+            "Ivo"
+          ],
+          "series": [
+            {
+              "name": "Revenue",
+              "data": [
+                41200,
+                38400,
+                35900,
+                33100,
+                30800,
+                29200,
+                27400,
+                25900,
+                23100
+              ]
+            }
+          ],
+          "format": "currency"
+        },
+        {
+          "type": "bar",
+          "span": 6,
+          "title": "Pipeline value by stage",
+          "labels": [
+            "Lead",
+            "Qualified",
+            "Proposal",
+            "Negotiation",
+            "Won",
+            "Lost"
+          ],
+          "series": [
+            {
+              "name": "Value",
+              "data": [
+                12400,
+                16500,
+                19300,
+                17600,
+                80200,
+                9800
+              ]
+            }
+          ],
+          "format": "currency"
+        }
+      ],
+      "subtitle": "Last 12 months",
+      "actions": [
+        {
+          "label": "Print"
+        },
+        {
+          "label": "Export CSV"
+        }
+      ]
+    },
+    {
+      "id": "settings",
+      "title": "Settings",
+      "icon": "settings",
+      "widgets": [
+        {
+          "type": "settings",
+          "span": 6,
+          "title": "Workspace",
+          "fields": [
+            {
+              "label": "Dashboard name",
+              "value": "Pulse HQ"
+            },
+            {
+              "label": "Wall logo text",
+              "value": "TechDSolution"
+            },
+            {
+              "label": "Your name",
+              "value": "Clinton Boniface"
+            },
+            {
+              "label": "Role",
+              "value": "Admin"
+            },
+            {
+              "label": "Currency",
+              "type": "select",
+              "options": [
+                "USD",
+                "EUR",
+                "GBP",
+                "NGN",
+                "INR",
+                "AED"
+              ],
+              "value": "USD"
+            }
+          ],
+          "save": "Saved automatically"
+        },
+        {
+          "type": "settings",
+          "span": 6,
+          "title": "AI assistant",
+          "fields": [
+            {
+              "label": "Auto-coach",
+              "help": "Iris coaches reps under 80% of target",
+              "type": "toggle",
+              "value": true
+            },
+            {
+              "label": "AI rep agents",
+              "type": "select",
+              "options": [
+                "Auto",
+                "Approve",
+                "Off"
+              ],
+              "value": "Approve"
+            },
+            {
+              "label": "Demo activity",
+              "help": "Bubbles and floaters on the floor",
+              "type": "toggle",
+              "value": true
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "span": 6,
+          "title": "Team & characters",
+          "items": [
+            {
+              "title": "Ava Morgan",
+              "subtitle": "Target $40k · on the floor",
+              "badge": "Edit"
+            },
+            {
+              "title": "Bilal Khan",
+              "subtitle": "Target $38k · on the floor",
+              "badge": "Edit"
+            },
+            {
+              "title": "Chloe Dubois",
+              "subtitle": "Target $36k · on the floor",
+              "badge": "Edit"
+            },
+            {
+              "title": "Dev Patel",
+              "subtitle": "Target $34k · on the floor",
+              "badge": "Edit"
+            },
+            {
+              "title": "Emeka Obi",
+              "subtitle": "Target $32k · on the floor",
+              "badge": "Edit"
+            }
+          ],
+          "action": "Add rep"
+        },
+        {
+          "type": "settings",
+          "span": 6,
+          "title": "Data",
+          "fields": [
+            {
+              "label": "Import deals",
+              "help": "CSV with company, value, stage, owner",
+              "value": "deals-2026.csv"
+            },
+            {
+              "label": "API endpoint",
+              "value": "https://api.techdsolution.com/hq"
+            }
+          ],
+          "save": "Import"
+        }
+      ],
+      "subtitle": "Make Pulse HQ yours",
+      "actions": [
+        {
+          "label": "Reset"
+        }
+      ]
+    }
+  ],
+  "brand": {
+    "name": "TechDSolution",
+    "logo": "../../assets/brand/techdsolution-logo.png",
+    "logoDark": "../../assets/brand/techdsolution-logo-dark.png",
+    "logoMark": "../../assets/brand/techdsolution-mark.png",
+    "logoMarkDark": "../../assets/brand/techdsolution-mark-dark.png",
+    "favicon": "../../assets/brand/techdsolution-icon.png"
   }
 }

@@ -1,8 +1,8 @@
 # Isometric Office · `3d-dashboard`
 
-**Team / CRM (playful).** CSS isometric office scene + dashboard panels.
+**Team CRM (playful).** Light grey page, slim transparent icon rail, a full-width isometric sales floor drawn in CSS 3D with rep tokens, live speech bubbles and +$ floaters, frosted white glass cards, near-black buttons, orange and green accents; Inter.
 
-**Best for:** Gamified or showcase dashboards: virtual offices, team presence, demo-day wow factor.
+**Best for:** Sales teams that like a playful live view: an office floor of AI reps, pipeline board, contacts, team coaching, reports and workspace settings.
 
 Inspired by: [3D Dashboard](https://codexrui.com/components/3d-dashboard) (layout reference only; code, names and data are original).
 
@@ -17,8 +17,8 @@ Inspired by: [3D Dashboard](https://codexrui.com/components/3d-dashboard) (layou
 
 | | |
 |---|---|
-| Theme | preset `soft`, accent `#4c6ef5` |
+| Theme | preset `clean`, accent `#f26b3a` |
 | Navigation | `rail` |
-| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo` |
-| Pages (4) | Office, Pipeline, Team, Settings |
-| Components | [agenda](../../src/components/agenda/), [chat](../../src/components/chat/), [iso](../../src/components/iso/), [kanban](../../src/components/kanban/), [kpi](../../src/components/kpi/), [list](../../src/components/list/), [profile](../../src/components/profile/), [progress](../../src/components/progress/), [settings](../../src/components/settings/) |
+| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo`, `searchPlaceholder`, `palettes` |
+| Pages (6) | Overview, Pipeline, Contacts, Team, Reports, Settings |
+| Components | [bar](../../src/components/bar/), [floor](../../src/components/floor/), [funnel](../../src/components/funnel/), [gauge](../../src/components/gauge/), [kanban](../../src/components/kanban/), [kpi](../../src/components/kpi/), [line](../../src/components/line/), [list](../../src/components/list/), [reps](../../src/components/reps/), [settings](../../src/components/settings/), [stats](../../src/components/stats/), [table](../../src/components/table/) |

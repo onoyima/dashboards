@@ -15,13 +15,24 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
 ```json
 {
   "type": "settings",
-  "span": 7,
+  "span": 6,
   "title": "Workspace",
   "fields": [
     {
-      "label": "Workspace name",
-      "type": "text",
-      "value": "My workspace"
+      "label": "Dashboard name",
+      "value": "Pulse HQ"
+    },
+    {
+      "label": "Wall logo text",
+      "value": "TechDSolution"
+    },
+    {
+      "label": "Your name",
+      "value": "Clinton Boniface"
+    },
+    {
+      "label": "Role",
+      "value": "Admin"
     },
     {
       "label": "Currency",
@@ -30,27 +41,13 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
         "USD",
         "EUR",
         "GBP",
-        "NGN"
+        "NGN",
+        "INR",
+        "AED"
       ],
       "value": "USD"
-    },
-    {
-      "label": "Email digests",
-      "help": "Weekly summary every Monday",
-      "type": "toggle",
-      "value": true
-    },
-    {
-      "label": "Two-factor sign-in",
-      "type": "toggle",
-      "value": true
-    },
-    {
-      "label": "Compact tables",
-      "type": "toggle",
-      "value": false
     }
   ],
-  "save": "Save changes"
+  "save": "Saved automatically"
 }
 ```

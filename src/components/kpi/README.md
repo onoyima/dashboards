@@ -15,10 +15,12 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
 ```json
 {
   "type": "kpi",
-  "span": 4,
-  "label": "Deals this week",
-  "value": 12,
-  "icon": "briefcase",
-  "delta": 20
+  "span": 3,
+  "label": "Total revenue · December",
+  "value": 295600,
+  "format": "currency",
+  "icon": "wallet",
+  "delta": 26.2,
+  "deltaLabel": "vs last month"
 }
 ```

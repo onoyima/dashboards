@@ -2,11 +2,12 @@
   "id": "3d-dashboard",
   "order": 31,
   "name": "Isometric Office",
-  "category": "Team / CRM (playful)",
-  "style": "CSS isometric office scene + dashboard panels",
-  "bestFor": "Gamified or showcase dashboards: virtual offices, team presence, demo-day wow factor.",
+  "category": "Team CRM (playful)",
+  "style": "Light grey page, slim transparent icon rail, a full-width isometric sales floor drawn in CSS 3D with rep tokens, live speech bubbles and +$ floaters, frosted white glass cards, near-black buttons, orange and green accents; Inter",
+  "bestFor": "Sales teams that like a playful live view: an office floor of AI reps, pipeline board, contacts, team coaching, reports and workspace settings.",
   "source": {
     "name": "3D Dashboard",
     "url": "https://codexrui.com/components/3d-dashboard"
-  }
+  },
+  "rebuilt": true
 }
