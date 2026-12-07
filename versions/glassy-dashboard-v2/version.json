@@ -1,12 +1,13 @@
 {
   "id": "glassy-dashboard-v2",
-  "order": 12,
-  "name": "Mint Wallet",
-  "category": "Personal / business finance",
-  "style": "Dark glass, card-first, ⌘K palette",
-  "bestFor": "Banking and wallet apps: balances, transfers, spending, recent activity.",
+  "order": 2,
+  "name": "Saltwind Wallet",
+  "category": "Multi-currency wallet (light glass)",
+  "style": "warm sand room, white glass cards (r22) with an inset highlight and warm shadow, black payment cards with grey chips, a 54px icon rail and top tabs; Inter",
+  "bestFor": "Personal or small-business banking: six currency wallets, cards with controls, transfers and activity, savings goals with auto-save, a bills calendar, reports, invoices, contacts with quick transfer and a rewards programme.",
   "source": {
     "name": "Glassy Dashboard v2",
     "url": "https://codexrui.com/components/glassy-dashboard-v2"
-  }
+  },
+  "rebuilt": true
 }

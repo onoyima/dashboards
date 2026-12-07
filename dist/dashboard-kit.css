@@ -2787,6 +2787,39 @@ html, body { margin: 0; height: 100%; }
 .dk-root[data-skin="sage"] .dk-w-hero .dk-btn-inv { background: #1f2a37 !important; color: #fff !important; }
 .dk-root[data-skin="sage"] .dk-w-hero .dk-btn-ghost-inv { color: var(--hero-ink) !important; border-color: rgba(31, 42, 55, .25); background: transparent !important; }
 
+/* ---- src/skins/saltglass.css ---- */
+/* Skin "saltglass" (glassy-dashboard-v2): warm sand room, white glass cards (r22) with an inset highlight, a white rim and a warm shadow,
+   black payment cards with soft grey chips, a 54px icon rail; Inter. Dark mode: charcoal glass. */
+.dk-root.dk-root[data-skin="saltglass"] {
+  --bg: #d6cdc1; --bg-image: radial-gradient(50% 55% at 85% 5%, rgba(255, 236, 205, .85), transparent 70%), radial-gradient(45% 55% at 5% 95%, rgba(170, 150, 125, .6), transparent 70%), linear-gradient(175deg, #ddd4c8, #c6baab);
+  --panel: rgba(255, 255, 255, .42); --panel-solid: #f8f5f1; --panel-border: rgba(255, 255, 255, .8); --tile: rgba(255, 255, 255, .55); --chip: #f3f3f3; --nav-bg: rgba(255, 255, 255, .4);
+  --panel-blur: blur(24px) saturate(140%); --panel-shadow: inset 0 1px 0 #fff, 0 18px 40px -26px rgba(50, 36, 22, .5); --text: #1e1e20; --muted: rgba(30, 30, 32, .58); --line: rgba(30, 30, 32, .07); --track: rgba(30, 30, 32, .08); --ink: #1e1e20; --radius: 22px; --gap: 14px;
+  --accent: #1e1e20; --accent-2: #c9a36a; --s1: #1e1e20; --s2: #c9a36a; --s3: #8a9a4b; --s4: #c8714a; --s5: #3f7fa6; --s6: #8a6fb0; --s7: #7a7065;
+  --hero-bg: #0d0d0d; --hero-ink: #fff; --dark-card: #181818; --tab-active: #1e1e20; --tab-active-ink: #fff; --font: Inter, ui-sans-serif, system-ui, sans-serif;
+}
+.dk-root.dk-root[data-skin="saltglass"][data-mode="dark"] {
+  --bg: #121212; --bg-image: radial-gradient(50% 55% at 85% 5%, rgba(201, 163, 106, .2), transparent 70%), radial-gradient(45% 55% at 5% 95%, rgba(110, 95, 80, .3), transparent 70%);
+  --panel: rgba(40, 38, 36, .55); --panel-solid: #1f1e1c; --panel-border: rgba(255, 255, 255, .08); --tile: rgba(255, 255, 255, .05); --chip: rgba(255, 255, 255, .08); --nav-bg: rgba(30, 29, 27, .6);
+  --panel-shadow: inset 0 1px 0 rgba(255, 255, 255, .06), 0 18px 40px -26px rgba(0, 0, 0, .7); --text: #f4f2ef; --muted: rgba(244, 242, 239, .58); --line: rgba(255, 255, 255, .07); --track: rgba(255, 255, 255, .08); --ink: #f4f2ef;
+  --accent: #c9a36a !important; --s1: #c9a36a; --s2: #f4f2ef; --tab-active: #c9a36a; --tab-active-ink: #121212; color-scheme: dark;
+}
+.dk-root[data-skin="saltglass"] .dk-app { grid-template-columns: 70px minmax(0, 1fr); }
+.dk-root[data-skin="saltglass"] .dk-nav { background: var(--nav-bg); backdrop-filter: blur(22px); border-right: 1px solid var(--panel-border); }
+.dk-root[data-skin="saltglass"] .dk-nav > .dk-brand b { display: none; }
+.dk-root[data-skin="saltglass"] .dk-nav-i { border-radius: 14px; width: 44px; height: 44px; }
+.dk-root[data-skin="saltglass"] .dk-nav-i.on { background: #1e1e20; color: #fff; }
+.dk-root[data-skin="saltglass"][data-mode="dark"] .dk-nav-i.on { background: #c9a36a; color: #121212; }
+.dk-root[data-skin="saltglass"] .dk-head-t h1 { font-size: 30px; font-weight: 600; letter-spacing: -.03em; }
+.dk-root[data-skin="saltglass"] .dk-search, .dk-root[data-skin="saltglass"] .dk-icon-btn, .dk-root[data-skin="saltglass"] .dk-tabs { background: var(--panel); border: 1px solid var(--panel-border); border-radius: 99px; backdrop-filter: blur(20px); }
+.dk-root[data-skin="saltglass"] .dk-btn { border-radius: 99px; background: #1e1e20; color: #fff !important; --accent-ink: #fff; }
+.dk-root[data-skin="saltglass"][data-mode="dark"] .dk-btn:not(.dk-btn-sec) { background: #c9a36a; color: #121212 !important; }
+.dk-root[data-skin="saltglass"] .dk-btn-sec { background: var(--panel-solid); color: var(--text) !important; border: 1px solid var(--panel-border); }
+.dk-root[data-skin="saltglass"] .dk-ichip { background: #f3f3f3; color: #1e1e20; }
+.dk-root[data-skin="saltglass"][data-mode="dark"] .dk-ichip { background: rgba(201, 163, 106, .16); color: #c9a36a; }
+.dk-root[data-skin="saltglass"] .dk-bcard { background: linear-gradient(135deg, #181818, #0d0d0d) !important; color: #fff !important; }
+.dk-root[data-skin="saltglass"] .dk-bcard .dk-btn, .dk-root[data-skin="saltglass"] .dk-bcard button { background: rgba(255, 255, 255, .12); color: #fff !important; }
+.dk-root[data-skin="saltglass"] .dk-ktags > * { color: var(--text) !important; background: var(--chip) !important; }
+
 /* ---- src/skins/sand.css ---- */
 /* Skin "sand" (glassy-dashboard-v58): warm taupe page under a soft sunlit wallpaper, frosted cream gradient r28 cards with an inset
    highlight and deep soft shadow, butter-yellow accent, dark pills; Plus Jakarta Sans. Dark mode: espresso glass. */
