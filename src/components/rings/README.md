@@ -8,7 +8,7 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
 
 **Files:** `rings.css`, `rings.js`
 
-**Used in 8 versions:** [admin-dashboard-v15](../../../versions/admin-dashboard-v15/), [admin-dashboard-v20](../../../versions/admin-dashboard-v20/), [admin-dashboard-v25](../../../versions/admin-dashboard-v25/), [dashboard-v21](../../../versions/dashboard-v21/), [dashboard-v28](../../../versions/dashboard-v28/), [dashboard-v29](../../../versions/dashboard-v29/), [dashboard-v60](../../../versions/dashboard-v60/), [dashboard-v63](../../../versions/dashboard-v63/)
+**Used in 9 versions:** [admin-dashboard-v15](../../../versions/admin-dashboard-v15/), [admin-dashboard-v20](../../../versions/admin-dashboard-v20/), [admin-dashboard-v25](../../../versions/admin-dashboard-v25/), [admin-dashboard-v7](../../../versions/admin-dashboard-v7/), [dashboard-v21](../../../versions/dashboard-v21/), [dashboard-v28](../../../versions/dashboard-v28/), [dashboard-v29](../../../versions/dashboard-v29/), [dashboard-v60](../../../versions/dashboard-v60/), [dashboard-v63](../../../versions/dashboard-v63/)
 
 ## Example (from `admin-dashboard-v15`)
 

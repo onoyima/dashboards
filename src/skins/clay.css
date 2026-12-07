@@ -13,7 +13,7 @@
   --bg: radial-gradient(40% 40% at 80% 10%, #2d2448, transparent 70%), #17122a; --panel: linear-gradient(165deg, #2a2240, #241d38); --panel-solid: #261f3b; --tile: #30284c; --chip: #3a2f58;
   --panel-shadow: inset 0 1px 1px rgba(255, 255, 255, .07), 0 18px 30px -14px rgba(0, 0, 0, .6); --text: #f1ebff; --muted: #a99cc8; --line: rgba(255, 255, 255, .07); --track: #3a3057; --ink: #f1ebff;
 }
-.dk-root[data-skin="clay"] { background: var(--bg); background-attachment: fixed; }
+.dk-root[data-skin="clay"] { background: var(--bg); }
 .dk-root[data-skin="clay"] .dk-app { grid-template-columns: 260px minmax(0, 1fr); gap: 22px; padding: 18px 24px 30px 18px; }
 .dk-root[data-skin="clay"] .dk-nav { background: linear-gradient(175deg, #a99ae2, #9a8bd8 55%, #8f7fcf); border: 0; border-radius: 30px; box-shadow: inset 0 2px 3px rgba(255, 255, 255, .45), 0 22px 40px -20px rgba(80, 50, 140, .5); color: #fff; }
 .dk-root[data-skin="clay"] .dk-nav .dk-brand b, .dk-root[data-skin="clay"] .dk-nav-user b { color: #fff; } .dk-root[data-skin="clay"] .dk-nav-user span, .dk-root[data-skin="clay"] .dk-nav-g { color: rgba(255, 255, 255, .75); }

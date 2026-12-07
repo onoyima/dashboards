@@ -343,9 +343,9 @@
   {
     "id": "admin-dashboard-v7",
     "name": "Shopfront",
-    "category": "E-commerce admin",
-    "style": "Clean light, blue accent, target gauge",
-    "bestFor": "Standard online store admins: revenue, target tracking, product stats, recent orders.",
+    "category": "Digital product store admin",
+    "style": "Liquid glass: frosted white cards with a sheen and inset highlight over a deep pine wallpaper, transparent sidebar, green / red tinted change chips, warm sand chips; Plus Jakarta Sans",
+    "bestFor": "Shops that sell digital products and subscriptions: orders, products, customers, analytics, plans, coupons, reviews, goals, a roadmap and a launch calendar.",
     "source": {
       "name": "Admin Dashboard v7",
       "url": "https://codexrui.com/components/admin-dashboard-v7"

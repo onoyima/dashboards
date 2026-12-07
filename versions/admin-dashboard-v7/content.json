@@ -5,37 +5,31 @@
   "currency": "USD",
   "notifications": [
     {
-      "title": "New deal assigned to you",
-      "time": "2 min ago",
-      "from": "Priya Raman"
+      "title": "Live · $28 today · 1 new order",
+      "time": "Just now",
+      "from": "Store"
     },
     {
-      "title": "Invoice INV-2043 is overdue",
+      "title": "2 reviews are waiting for a reply",
       "time": "1 h ago",
-      "from": "Billing"
+      "from": "Reviews"
     },
     {
-      "title": "Noah Fischer mentioned you",
-      "time": "3 h ago",
-      "from": "Noah Fischer"
+      "title": "Coupon WINTER20 ends Friday",
+      "time": "Today",
+      "from": "Coupons"
     }
   ],
-  "brand": {
-    "name": "TechDSolution",
-    "logo": "../../assets/brand/techdsolution-logo.png",
-    "logoDark": "../../assets/brand/techdsolution-logo-dark.png",
-    "logoMark": "../../assets/brand/techdsolution-mark.png",
-    "logoMarkDark": "../../assets/brand/techdsolution-mark-dark.png",
-    "favicon": "../../assets/brand/techdsolution-icon.png"
-  },
   "user": {
     "name": "Clinton Boniface",
-    "role": "Store admin"
+    "role": "Store owner"
   },
   "theme": {
     "preset": "clean",
-    "accent": "#1c7ed6",
-    "accent2": "#4dabf7"
+    "skin": "pine",
+    "accent": "#11804b",
+    "accent2": "#d2373e",
+    "radius": 22
   },
   "layout": {
     "nav": "sidebar"
@@ -53,89 +47,1255 @@
     "entrance": true,
     "live": true,
     "sound": true,
-    "undo": true
+    "undo": true,
+    "searchPlaceholder": "Search products, orders, customers…",
+    "palettes": [
+      {
+        "name": "Pine",
+        "accent": "#11804b",
+        "accent2": "#d2373e"
+      },
+      {
+        "name": "Midnight",
+        "accent": "#3b5bdb",
+        "accent2": "#e8590c"
+      },
+      {
+        "name": "Graphite",
+        "accent": "#495057",
+        "accent2": "#f59f00"
+      },
+      {
+        "name": "Sandstone",
+        "accent": "#b8743a",
+        "accent2": "#2b8a3e"
+      }
+    ]
   },
   "pages": [
     {
-      "id": "dashboard",
-      "title": "Dashboard",
+      "id": "overview",
+      "title": "Overview",
       "icon": "home",
+      "widgets": [
+        {
+          "type": "line",
+          "span": 8,
+          "title": "Revenue",
+          "labels": [
+            "Jul",
+            "Aug",
+            "Sep",
+            "Oct",
+            "Nov",
+            "Dec"
+          ],
+          "series": [
+            {
+              "name": "Revenue",
+              "data": [
+                7200,
+                8400,
+                9100,
+                10300,
+                11800,
+                11291
+              ]
+            }
+          ],
+          "format": "currency",
+          "tabs": [
+            "Revenue",
+            "Orders"
+          ],
+          "subtitle": "$58,091 · 1,672 paid orders · avg $34.74 · $2,000 refunded"
+        },
+        {
+          "type": "gauge",
+          "span": 4,
+          "title": "Monthly goal",
+          "subtitle": "On pace · $2,860 to go · $119 a day",
+          "value": 74,
+          "max": 100,
+          "format": "percent",
+          "caption": "$8,140 of $11,000",
+          "stroke": 16
+        },
+        {
+          "type": "kpigrid",
+          "span": 12,
+          "cols": 4,
+          "items": [
+            {
+              "label": "Revenue this month",
+              "value": 8140,
+              "format": "currency",
+              "delta": 12.4,
+              "highlight": true
+            },
+            {
+              "label": "Paid orders",
+              "value": 352,
+              "format": null,
+              "delta": 8.1,
+              "highlight": false
+            },
+            {
+              "label": "Average order",
+              "value": 34.74,
+              "format": "currency",
+              "delta": 2.2,
+              "highlight": false
+            },
+            {
+              "label": "Conversion",
+              "value": "0.34%",
+              "format": null,
+              "delta": 0.4,
+              "highlight": false
+            },
+            {
+              "label": "Recurring revenue",
+              "value": 4647,
+              "format": "currency",
+              "delta": 6.3,
+              "highlight": false
+            },
+            {
+              "label": "New customers",
+              "value": 72,
+              "format": null,
+              "delta": 14,
+              "highlight": false
+            },
+            {
+              "label": "Refund rate",
+              "value": 4.5,
+              "format": "percent",
+              "delta": -1.1,
+              "highlight": false
+            },
+            {
+              "label": "Average rating",
+              "value": 4.7,
+              "format": null,
+              "delta": 0.2,
+              "highlight": false
+            }
+          ]
+        },
+        {
+          "type": "actions",
+          "span": 4,
+          "title": "Quick actions",
+          "items": [
+            {
+              "label": "Add a product",
+              "sub": "Starts as a draft",
+              "icon": "plus"
+            },
+            {
+              "label": "Create a coupon",
+              "sub": "3 running",
+              "icon": "tag"
+            },
+            {
+              "label": "Check reviews",
+              "sub": "2 waiting",
+              "icon": "star"
+            },
+            {
+              "label": "Pending payments",
+              "sub": "2 orders",
+              "icon": "clock"
+            },
+            {
+              "label": "Open the roadmap",
+              "sub": "2 in review",
+              "icon": "kanban"
+            },
+            {
+              "label": "Plan the week",
+              "sub": "9 events",
+              "icon": "calendar"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "span": 4,
+          "title": "Sales by category",
+          "items": [
+            {
+              "title": "Dashboards",
+              "subtitle": "128 sold",
+              "value": 6000,
+              "format": "currency",
+              "pct": 100
+            },
+            {
+              "title": "Cards & sections",
+              "subtitle": "73 sold",
+              "value": 1600,
+              "format": "currency",
+              "pct": 27
+            },
+            {
+              "title": "Login & auth",
+              "subtitle": "90 sold",
+              "value": 1500,
+              "format": "currency",
+              "pct": 25
+            },
+            {
+              "title": "Navigation",
+              "subtitle": "68 sold",
+              "value": 1300,
+              "format": "currency",
+              "pct": 22
+            },
+            {
+              "title": "Commerce",
+              "subtitle": "55 sold",
+              "value": 1000,
+              "format": "currency",
+              "pct": 17
+            },
+            {
+              "title": "Motion",
+              "subtitle": "46 sold",
+              "value": 642,
+              "format": "currency",
+              "pct": 11
+            }
+          ],
+          "subtitle": "30 days · $12.1K"
+        },
+        {
+          "type": "funnel",
+          "span": 4,
+          "title": "Store funnel",
+          "subtitle": "Visit → order 0.34% · cart → order 4%",
+          "stages": [
+            {
+              "label": "Visits",
+              "value": 102500
+            },
+            {
+              "label": "Product views",
+              "value": 53300
+            },
+            {
+              "label": "Added to cart",
+              "value": 8500
+            },
+            {
+              "label": "Checkout",
+              "value": 5200
+            },
+            {
+              "label": "Paid",
+              "value": 352
+            }
+          ]
+        },
+        {
+          "type": "heatmap",
+          "span": 6,
+          "title": "When people buy",
+          "cols": [
+            "6a",
+            "9a",
+            "12p",
+            "3p",
+            "6p",
+            "9p"
+          ],
+          "rows": [
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri",
+            "Sat",
+            "Sun"
+          ],
+          "values": [
+            [
+              1,
+              4,
+              6,
+              5,
+              4,
+              2
+            ],
+            [
+              1,
+              5,
+              7,
+              6,
+              5,
+              2
+            ],
+            [
+              2,
+              4,
+              8,
+              6,
+              4,
+              3
+            ],
+            [
+              1,
+              5,
+              7,
+              5,
+              6,
+              3
+            ],
+            [
+              2,
+              3,
+              6,
+              5,
+              7,
+              5
+            ],
+            [
+              1,
+              2,
+              4,
+              5,
+              6,
+              6
+            ],
+            [
+              0,
+              2,
+              3,
+              4,
+              5,
+              4
+            ]
+          ],
+          "legend": [
+            "Fewer",
+            "More"
+          ]
+        },
+        {
+          "type": "donut",
+          "span": 3,
+          "title": "One-time vs subscriptions",
+          "items": [
+            {
+              "label": "One-time",
+              "value": 7493
+            },
+            {
+              "label": "Subscriptions",
+              "value": 4647
+            }
+          ],
+          "format": "currency",
+          "center": {
+            "label": "This month",
+            "value": "$12.1K"
+          }
+        },
+        {
+          "type": "list",
+          "span": 3,
+          "title": "Needs attention",
+          "items": [
+            {
+              "title": "2 payments pending",
+              "subtitle": "CX-40912 · CX-40917",
+              "icon": "clock"
+            },
+            {
+              "title": "2 reviews waiting",
+              "subtitle": "Auth flows kit · Mega menu set",
+              "icon": "star"
+            },
+            {
+              "title": "Draft not published",
+              "subtitle": "Motion loaders 2",
+              "icon": "file"
+            },
+            {
+              "title": "Low catalogue space",
+              "subtitle": "20 of 40 slots used",
+              "icon": "box"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "span": 6,
+          "title": "Live store feed",
+          "items": [
+            {
+              "title": "Lena bought Atlas admin kit",
+              "subtitle": "$49 · Card · 2 min ago"
+            },
+            {
+              "title": "Arjun started Business 2.0",
+              "subtitle": "$29/mo · 18 min ago"
+            },
+            {
+              "title": "Chidi left a 5★ review",
+              "subtitle": "Auth flows kit · 1 h ago"
+            },
+            {
+              "title": "Refund · Cart & wishlist",
+              "subtitle": "−$19 · 3 h ago"
+            }
+          ],
+          "live": [
+            {
+              "title": "Sofia bought Glass cards pack",
+              "subtitle": "$19 · Apple Pay · now"
+            },
+            {
+              "title": "Marcus bought Pricing sections",
+              "subtitle": "$24 · Card · now"
+            }
+          ]
+        },
+        {
+          "type": "chat",
+          "span": 6,
+          "title": "Store assistant",
+          "subtitle": "How can I help?",
+          "messages": [
+            {
+              "text": "Hi Clinton! Sales are up 12% this month. Ask me anything about the store."
+            }
+          ],
+          "suggestions": [
+            "How are sales today?",
+            "What are the best sellers?",
+            "How are subscriptions doing?",
+            "Any refunds or failed payments?"
+          ],
+          "placeholder": "Ask the store assistant…",
+          "autoReply": "Today: $28 from 1 order. Best seller this week is Atlas admin kit (41 sold)."
+        }
+      ],
+      "subtitle": "Good morning, Clinton · Monday, December 7 · 6 things need your attention",
+      "actions": [
+        {
+          "label": "Customize"
+        },
+        {
+          "label": "New product"
+        }
+      ]
+    },
+    {
+      "id": "orders",
+      "title": "Orders",
+      "icon": "cart",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Revenue today",
+          "value": 28,
+          "format": "currency",
+          "icon": "wallet"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Orders today",
+          "value": 2,
+          "icon": "cart"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Pending payments",
+          "value": 2,
+          "icon": "clock"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Refunded · 30d",
+          "value": 2000,
+          "format": "currency",
+          "icon": "undo"
+        },
+        {
+          "type": "table",
+          "span": 12,
+          "title": "Orders",
+          "columns": [
+            {
+              "key": "id",
+              "label": "Order",
+              "type": "mono"
+            },
+            {
+              "key": "customer",
+              "label": "Customer",
+              "type": "person"
+            },
+            {
+              "key": "items",
+              "label": "Items"
+            },
+            {
+              "key": "pay",
+              "label": "Payment"
+            },
+            {
+              "key": "total",
+              "label": "Total",
+              "type": "money"
+            },
+            {
+              "key": "status",
+              "label": "Status",
+              "type": "badge"
+            }
+          ],
+          "rows": [
+            {
+              "id": "CX-40917",
+              "customer": "Lena Hoffmann · DE",
+              "items": "Atlas admin kit +2 more",
+              "pay": "Card",
+              "total": 28,
+              "status": "Pending"
+            },
+            {
+              "id": "CX-40914",
+              "customer": "Arjun Mehta · IN",
+              "items": "Orbit analytics UI",
+              "pay": "Apple Pay",
+              "total": 49,
+              "status": "Paid"
+            },
+            {
+              "id": "CX-40911",
+              "customer": "Chidi Okeke · NG",
+              "items": "Pulse CRM screens",
+              "pay": "Card",
+              "total": 117,
+              "status": "Paid"
+            },
+            {
+              "id": "CX-40908",
+              "customer": "Sofia Russo · IT",
+              "items": "Glass cards pack +2 more",
+              "pay": "Apple Pay",
+              "total": 19,
+              "status": "Refunded"
+            },
+            {
+              "id": "CX-40905",
+              "customer": "Marcus Lee · US",
+              "items": "Pricing sections",
+              "pay": "Card",
+              "total": 59,
+              "status": "Paid"
+            },
+            {
+              "id": "CX-40902",
+              "customer": "Yara Haddad · AE",
+              "items": "Auth flows kit",
+              "pay": "Apple Pay",
+              "total": 24,
+              "status": "Pending"
+            },
+            {
+              "id": "CX-40899",
+              "customer": "Tom Becker · GB",
+              "items": "Sign-up templates +2 more",
+              "pay": "Card",
+              "total": 87,
+              "status": "Paid"
+            },
+            {
+              "id": "CX-40896",
+              "customer": "Ana Souza · BR",
+              "items": "Mega menu set",
+              "pay": "Apple Pay",
+              "total": 15,
+              "status": "Failed"
+            }
+          ],
+          "tabs": [
+            "All 380",
+            "Paid 352",
+            "Pending 2",
+            "Refunded 16",
+            "Failed 10"
+          ],
+          "search": true
+        }
+      ],
+      "subtitle": "1,123 orders since September 1 · 2 today",
+      "badge": 2,
+      "actions": [
+        {
+          "label": "Export CSV"
+        }
+      ]
+    },
+    {
+      "id": "products",
+      "title": "Products",
+      "icon": "box",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Revenue · 30d",
+          "value": 12142,
+          "format": "currency",
+          "icon": "wallet"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Sold · 30d",
+          "value": 460,
+          "icon": "bag"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Avg rating",
+          "value": 4.7,
+          "icon": "star"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Best seller",
+          "value": "Atlas admin kit",
+          "icon": "trophy"
+        },
+        {
+          "type": "cards",
+          "span": 12,
+          "cols": 4,
+          "filters": [
+            "All",
+            "Dashboards",
+            "Cards & sections",
+            "Login & auth",
+            "Navigation",
+            "Commerce",
+            "Motion"
+          ],
+          "items": [
+            {
+              "title": "Atlas admin kit",
+              "tag": "Dashboards",
+              "status": "Published",
+              "text": "$49 · ★ 4.9 · 41 sold in 30 days",
+              "meta": "30-day revenue $2,009 · BESTSELLER",
+              "pinned": true,
+              "actions": [
+                "Edit",
+                "View"
+              ]
+            },
+            {
+              "title": "Orbit analytics UI",
+              "tag": "Dashboards",
+              "status": "Published",
+              "text": "$59 · ★ 4.8 · 33 sold in 30 days",
+              "meta": "30-day revenue $1,947 · BESTSELLER",
+              "pinned": true,
+              "actions": [
+                "Edit",
+                "View"
+              ]
+            },
+            {
+              "title": "Pulse CRM screens",
+              "tag": "Dashboards",
+              "status": "Published",
+              "text": "$39 · ★ 4.7 · 28 sold in 30 days",
+              "meta": "30-day revenue $1,092",
+              "pinned": false,
+              "actions": [
+                "Edit",
+                "View"
+              ]
+            },
+            {
+              "title": "Glass cards pack",
+              "tag": "Cards & sections",
+              "status": "Published",
+              "text": "$19 · ★ 4.6 · 26 sold in 30 days",
+              "meta": "30-day revenue $494",
+              "pinned": false,
+              "actions": [
+                "Edit",
+                "View"
+              ]
+            },
+            {
+              "title": "Pricing sections",
+              "tag": "Cards & sections",
+              "status": "Published",
+              "text": "$24 · ★ 4.5 · 21 sold in 30 days",
+              "meta": "30-day revenue $504",
+              "pinned": false,
+              "actions": [
+                "Edit",
+                "View"
+              ]
+            },
+            {
+              "title": "Auth flows kit",
+              "tag": "Login & auth",
+              "status": "Published",
+              "text": "$17 · ★ 4.8 · 37 sold in 30 days",
+              "meta": "30-day revenue $629",
+              "pinned": false,
+              "actions": [
+                "Edit",
+                "View"
+              ]
+            },
+            {
+              "title": "Sign-up templates",
+              "tag": "Login & auth",
+              "status": "Published",
+              "text": "$15 · ★ 4.4 · 22 sold in 30 days",
+              "meta": "30-day revenue $330",
+              "pinned": false,
+              "actions": [
+                "Edit",
+                "View"
+              ]
+            },
+            {
+              "title": "Mega menu set",
+              "tag": "Navigation",
+              "status": "Published",
+              "text": "$19 · ★ 4.6 · 24 sold in 30 days",
+              "meta": "30-day revenue $456",
+              "pinned": false,
+              "actions": [
+                "Edit",
+                "View"
+              ]
+            },
+            {
+              "title": "Sidebar patterns",
+              "tag": "Navigation",
+              "status": "Published",
+              "text": "$21 · ★ 4.7 · 19 sold in 30 days",
+              "meta": "30-day revenue $399",
+              "pinned": false,
+              "actions": [
+                "Edit",
+                "View"
+              ]
+            },
+            {
+              "title": "Checkout screens",
+              "tag": "Commerce",
+              "status": "Published",
+              "text": "$29 · ★ 4.5 · 18 sold in 30 days",
+              "meta": "30-day revenue $522",
+              "pinned": false,
+              "actions": [
+                "Edit",
+                "View"
+              ]
+            },
+            {
+              "title": "Cart & wishlist",
+              "tag": "Commerce",
+              "status": "Published",
+              "text": "$19 · ★ 4.3 · 14 sold in 30 days",
+              "meta": "30-day revenue $266",
+              "pinned": false,
+              "actions": [
+                "Edit",
+                "View"
+              ]
+            },
+            {
+              "title": "Micro-motion pack",
+              "tag": "Motion",
+              "status": "Draft",
+              "text": "$14 · ★ 4.9 · 23 sold in 30 days",
+              "meta": "30-day revenue $322",
+              "pinned": false,
+              "actions": [
+                "Edit",
+                "View"
+              ]
+            }
+          ]
+        }
+      ],
+      "subtitle": "21 products · 20 of 40 catalogue slots used",
+      "badge": 2,
+      "actions": [
+        {
+          "label": "New product"
+        }
+      ]
+    },
+    {
+      "id": "customers",
+      "title": "Customers",
+      "icon": "users",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Customers",
+          "value": 600,
+          "icon": "users"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "New · 30d",
+          "value": 72,
+          "icon": "user",
+          "delta": 14
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Subscribers",
+          "value": 193,
+          "icon": "refresh"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Avg lifetime value",
+          "value": 96.8,
+          "format": "currency",
+          "icon": "wallet"
+        },
+        {
+          "type": "table",
+          "span": 12,
+          "title": "Customers",
+          "columns": [
+            {
+              "key": "name",
+              "label": "Customer",
+              "type": "person"
+            },
+            {
+              "key": "cc",
+              "label": "Country"
+            },
+            {
+              "key": "orders",
+              "label": "Orders",
+              "type": "number"
+            },
+            {
+              "key": "ltv",
+              "label": "Lifetime value",
+              "type": "money"
+            },
+            {
+              "key": "last",
+              "label": "Last order"
+            },
+            {
+              "key": "plan",
+              "label": "Plan",
+              "type": "badge"
+            }
+          ],
+          "rows": [
+            {
+              "name": "Lena Hoffmann · VIP",
+              "cc": "DE",
+              "orders": 14,
+              "ltv": 612,
+              "last": "Today",
+              "plan": "Enterprise"
+            },
+            {
+              "name": "Arjun Mehta · VIP",
+              "cc": "IN",
+              "orders": 11,
+              "ltv": 488,
+              "last": "Today",
+              "plan": "Business 2.0"
+            },
+            {
+              "name": "Chidi Okeke",
+              "cc": "NG",
+              "orders": 6,
+              "ltv": 214,
+              "last": "Dec 5",
+              "plan": "Business 2.0"
+            },
+            {
+              "name": "Sofia Russo",
+              "cc": "IT",
+              "orders": 4,
+              "ltv": 131,
+              "last": "Dec 3",
+              "plan": "Starter"
+            },
+            {
+              "name": "Marcus Lee",
+              "cc": "US",
+              "orders": 3,
+              "ltv": 117,
+              "last": "Nov 29",
+              "plan": "None"
+            },
+            {
+              "name": "Yara Haddad",
+              "cc": "AE",
+              "orders": 2,
+              "ltv": 58,
+              "last": "Nov 26",
+              "plan": "Starter"
+            },
+            {
+              "name": "Tom Becker",
+              "cc": "GB",
+              "orders": 2,
+              "ltv": 49,
+              "last": "Nov 20",
+              "plan": "None"
+            },
+            {
+              "name": "Ana Souza",
+              "cc": "BR",
+              "orders": 1,
+              "ltv": 15,
+              "last": "Nov 14",
+              "plan": "None"
+            }
+          ],
+          "tabs": [
+            "All 600",
+            "New 72",
+            "Returning 315",
+            "VIP 2",
+            "Subscribers 193"
+          ],
+          "search": true
+        }
+      ],
+      "subtitle": "600 customers · 193 on a plan",
+      "actions": [
+        {
+          "label": "Export CSV"
+        }
+      ]
+    },
+    {
+      "id": "analytics",
+      "title": "Analytics",
+      "icon": "analytics",
       "widgets": [
         {
           "type": "kpi",
           "span": 3,
           "label": "Revenue",
-          "value": 128400,
+          "value": 12142,
           "format": "currency",
           "icon": "wallet",
-          "delta": 7.8,
-          "trend": [
-            27,
-            31,
-            30,
-            27,
-            31,
-            36,
-            39,
-            39,
-            46,
-            40
-          ]
+          "delta": 12.4
         },
         {
           "type": "kpi",
           "span": 3,
-          "label": "Orders",
-          "value": 2140,
+          "label": "Paid orders",
+          "value": 352,
           "icon": "cart",
-          "delta": 5.2,
-          "trend": [
-            28,
-            38,
-            37,
-            32,
-            29,
-            27,
-            38,
-            44,
-            41,
-            47
-          ]
+          "delta": 8.1
         },
         {
           "type": "kpi",
           "span": 3,
-          "label": "Products sold",
-          "value": 5320,
-          "icon": "box",
-          "delta": 3.6,
-          "trend": [
-            29,
-            35,
-            33,
-            29,
-            28,
-            34,
-            36,
-            40,
-            44,
-            44
-          ]
+          "label": "Visitors",
+          "value": 102500,
+          "icon": "users",
+          "delta": 5.6
         },
         {
           "type": "kpi",
           "span": 3,
-          "label": "Returns",
-          "value": 1.8,
-          "format": "percent",
-          "icon": "undo",
-          "delta": -0.2,
-          "invert": true
+          "label": "Conversion",
+          "value": "0.34%",
+          "icon": "target",
+          "delta": 0.4
+        },
+        {
+          "type": "bar",
+          "span": 8,
+          "title": "Revenue per day",
+          "labels": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22",
+            "23",
+            "24",
+            "25",
+            "26",
+            "27",
+            "28",
+            "29",
+            "30"
+          ],
+          "series": [
+            {
+              "name": "Revenue",
+              "data": [
+                380,
+                490,
+                384,
+                351,
+                322,
+                375,
+                504,
+                538,
+                514,
+                541,
+                401,
+                305,
+                341,
+                461,
+                578,
+                489,
+                451,
+                432,
+                428,
+                450,
+                535,
+                542,
+                540,
+                495,
+                527,
+                460,
+                509,
+                567,
+                630,
+                574
+              ]
+            }
+          ],
+          "format": "currency",
+          "tabs": [
+            "7 days",
+            "30 days",
+            "90 days"
+          ],
+          "subtitle": "Nov 8 – Dec 7 · best day Dec 4"
+        },
+        {
+          "type": "kpigrid",
+          "span": 4,
+          "cols": 2,
+          "title": "What stands out",
+          "items": [
+            {
+              "label": "Best day",
+              "value": "Dec 4"
+            },
+            {
+              "label": "Top source",
+              "value": "Social 31%"
+            },
+            {
+              "label": "Busiest hour",
+              "value": "1 PM"
+            },
+            {
+              "label": "Top category",
+              "value": "Dashboards"
+            },
+            {
+              "label": "Top country",
+              "value": "United States"
+            },
+            {
+              "label": "Average order",
+              "value": "$34.74"
+            }
+          ]
         },
         {
           "type": "line",
+          "span": 12,
+          "title": "Revenue forecast",
+          "labels": [
+            "Sep",
+            "Oct",
+            "Nov",
+            "Dec",
+            "Jan",
+            "Feb",
+            "Mar"
+          ],
+          "series": [
+            {
+              "name": "Actual",
+              "data": [
+                9100,
+                10300,
+                11800,
+                12142,
+                null,
+                null,
+                null
+              ]
+            },
+            {
+              "name": "Forecast",
+              "data": [
+                null,
+                null,
+                null,
+                12142,
+                12900,
+                13600,
+                14400
+              ],
+              "dashed": true
+            }
+          ],
+          "format": "currency",
+          "tabs": [
+            "+3M",
+            "+6M"
+          ],
+          "subtitle": "Next month ≈ $12.9K · +$750 a month"
+        }
+      ],
+      "subtitle": "Nov 8 – Dec 7",
+      "actions": [
+        {
+          "label": "Export CSV"
+        },
+        {
+          "label": "Ask the assistant"
+        }
+      ]
+    },
+    {
+      "id": "plans",
+      "title": "Plans",
+      "icon": "refresh",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "MRR",
+          "value": 4647,
+          "format": "currency",
+          "icon": "refresh",
+          "delta": 6.3
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Subscribers",
+          "value": 193,
+          "icon": "users"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Avg per subscriber",
+          "value": 24.08,
+          "format": "currency",
+          "icon": "wallet"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Churn",
+          "value": 1.6,
+          "format": "percent",
+          "icon": "down",
+          "delta": -0.3,
+          "invert": true
+        },
+        {
+          "type": "cards",
+          "span": 12,
+          "cols": 3,
+          "items": [
+            {
+              "title": "Starter",
+              "tag": "$9 / month",
+              "status": "On pricing page",
+              "text": "Every kit · personal use · updates",
+              "progress": 18,
+              "meta": "93 subscribers · 18% of MRR",
+              "pinned": false,
+              "actions": [
+                "Edit price"
+              ]
+            },
+            {
+              "title": "Business 2.0",
+              "tag": "$29 / month",
+              "status": "On pricing page",
+              "text": "Commercial use · team of 5 · priority support · MOST POPULAR",
+              "progress": 54,
+              "meta": "87 subscribers · 54% of MRR",
+              "pinned": true,
+              "actions": [
+                "Edit price"
+              ]
+            },
+            {
+              "title": "Enterprise",
+              "tag": "$99 / month",
+              "status": "On pricing page",
+              "text": "Unlimited seats · source files · custom requests",
+              "progress": 28,
+              "meta": "13 subscribers · 28% of MRR",
+              "pinned": false,
+              "actions": [
+                "Edit price"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "bar",
           "span": 8,
-          "title": "Revenue",
+          "title": "Recurring revenue by plan",
           "labels": [
             "Jan",
             "Feb",
@@ -152,757 +1312,692 @@
           ],
           "series": [
             {
-              "name": "Revenue",
+              "name": "Starter",
               "data": [
-                99000,
-                118000,
-                105000,
-                93000,
-                99000,
-                110000,
-                112000,
-                131000,
-                136000,
-                125000,
-                124000,
-                118000
+                420,
+                460,
+                500,
+                540,
+                580,
+                620,
+                660,
+                700,
+                740,
+                780,
+                820,
+                837
+              ]
+            },
+            {
+              "name": "Business 2.0",
+              "data": [
+                1200,
+                1350,
+                1500,
+                1640,
+                1780,
+                1900,
+                2030,
+                2160,
+                2290,
+                2400,
+                2480,
+                2523
+              ]
+            },
+            {
+              "name": "Enterprise",
+              "data": [
+                600,
+                700,
+                800,
+                900,
+                990,
+                1000,
+                1090,
+                1180,
+                1190,
+                1280,
+                1290,
+                1287
               ]
             }
           ],
+          "stacked": true,
           "format": "currency"
         },
         {
-          "type": "gauge",
+          "type": "list",
           "span": 4,
-          "title": "Monthly target",
-          "value": 86,
-          "format": "percent",
-          "caption": "$128k of $150k",
+          "title": "This month",
           "items": [
             {
-              "label": "Today",
-              "value": 4820,
-              "format": "currency"
+              "title": "New subscriptions",
+              "subtitle": "+$600",
+              "icon": "refresh"
             },
             {
-              "label": "Left",
-              "value": 21600,
-              "format": "currency"
-            }
-          ]
-        },
-        {
-          "type": "bar",
-          "span": 5,
-          "title": "Product stats",
-          "labels": [
-            "Apparel",
-            "Kitchen",
-            "Bags",
-            "Home",
-            "Footwear",
-            "Other"
-          ],
-          "series": [
-            {
-              "name": "Units",
-              "data": [
-                1820,
-                1410,
-                960,
-                770,
-                540,
-                210
-              ]
-            }
-          ]
-        },
-        {
-          "type": "table",
-          "span": 7,
-          "title": "Recent orders",
-          "columns": [
-            {
-              "key": "id",
-              "label": "Order",
-              "type": "mono"
+              "title": "Cancellations",
+              "subtitle": "−$18",
+              "icon": "refresh"
             },
             {
-              "key": "customer",
-              "label": "Customer",
-              "type": "person"
-            },
-            {
-              "key": "product",
-              "label": "Product"
-            },
-            {
-              "key": "date",
-              "label": "Date"
-            },
-            {
-              "key": "status",
-              "label": "Status",
-              "type": "badge"
-            },
-            {
-              "key": "total",
-              "label": "Total",
-              "type": "money"
+              "title": "Net change",
+              "subtitle": "+$582",
+              "icon": "refresh"
             }
           ],
-          "rows": [
-            {
-              "id": "#10482",
-              "customer": "Hana Sato",
-              "product": "Linen overshirt",
-              "date": "Dec 07",
-              "total": 128,
-              "status": "Processing"
-            },
-            {
-              "id": "#10489",
-              "customer": "Noah Fischer",
-              "product": "Ceramic pour-over",
-              "date": "Dec 07",
-              "total": 46,
-              "status": "Delivered"
-            },
-            {
-              "id": "#10496",
-              "customer": "Amara Diallo",
-              "product": "Trail runner 2",
-              "date": "Dec 06",
-              "total": 189,
-              "status": "Pending"
-            },
-            {
-              "id": "#10503",
-              "customer": "Ivan Petrov",
-              "product": "Wool beanie",
-              "date": "Dec 06",
-              "total": 32,
-              "status": "Delivered"
-            },
-            {
-              "id": "#10510",
-              "customer": "Sofia Marin",
-              "product": "Desk lamp mini",
-              "date": "Dec 05",
-              "total": 74,
-              "status": "Refunded"
-            }
-          ]
+          "action": "Latest subscriptions"
+        }
+      ],
+      "subtitle": "193 subscribers · $4,647 a month",
+      "actions": [
+        {
+          "label": "New plan"
         }
       ]
     },
     {
-      "id": "orders",
-      "title": "Orders",
-      "icon": "cart",
+      "id": "coupons",
+      "title": "Coupons",
+      "icon": "tag",
       "widgets": [
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Running",
+          "value": 3,
+          "icon": "tag"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Times used",
+          "value": 418,
+          "icon": "check"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Discount given",
+          "value": 2130,
+          "format": "currency",
+          "icon": "gift"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Sales with a coupon",
+          "value": 9840,
+          "format": "currency",
+          "icon": "wallet"
+        },
+        {
+          "type": "cards",
+          "span": 12,
+          "cols": 3,
+          "filters": [
+            "All",
+            "Running",
+            "Paused",
+            "Ended"
+          ],
+          "items": [
+            {
+              "title": "WINTER20",
+              "status": "Running",
+              "tag": "20% off",
+              "text": "142 of 300 used · $4,120 in sales",
+              "progress": 47,
+              "meta": "Ends Dec 11",
+              "actions": [
+                "Edit",
+                "Pause"
+              ]
+            },
+            {
+              "title": "WELCOME10",
+              "status": "Running",
+              "tag": "10% off first order",
+              "text": "188 of 500 used · $3,240 in sales",
+              "progress": 38,
+              "meta": "No end date",
+              "actions": [
+                "Edit",
+                "Pause"
+              ]
+            },
+            {
+              "title": "BUNDLE15",
+              "status": "Running",
+              "tag": "15% off 2+ kits",
+              "text": "61 of 200 used · $1,880 in sales",
+              "progress": 31,
+              "meta": "Ends Dec 31",
+              "actions": [
+                "Edit",
+                "Pause"
+              ]
+            },
+            {
+              "title": "FLASH50",
+              "status": "Paused",
+              "tag": "50% off",
+              "text": "19 of 50 used · $420 in sales",
+              "progress": 38,
+              "meta": "Paused Dec 2",
+              "actions": [
+                "Edit",
+                "Resume"
+              ]
+            },
+            {
+              "title": "BLACKFRI",
+              "status": "Ended",
+              "tag": "40% off",
+              "text": "8 of 8 used · $180 in sales",
+              "progress": 100,
+              "meta": "Ended Nov 30",
+              "actions": [
+                "Edit",
+                "Resume"
+              ]
+            }
+          ]
+        }
+      ],
+      "subtitle": "3 running now",
+      "actions": [
+        {
+          "label": "New coupon"
+        }
+      ]
+    },
+    {
+      "id": "reviews",
+      "title": "Reviews",
+      "icon": "star",
+      "widgets": [
+        {
+          "type": "progress",
+          "span": 4,
+          "title": "Rating · 4.7 average",
+          "items": [
+            {
+              "label": "5 ★",
+              "value": 64,
+              "max": 100
+            },
+            {
+              "label": "4 ★",
+              "value": 17,
+              "max": 100
+            },
+            {
+              "label": "3 ★",
+              "value": 11,
+              "max": 100
+            },
+            {
+              "label": "2 ★",
+              "value": 5,
+              "max": 100
+            },
+            {
+              "label": "1 ★",
+              "value": 3,
+              "max": 100
+            }
+          ]
+        },
         {
           "type": "stats",
-          "span": 12,
-          "items": [
-            {
-              "label": "New",
-              "value": 48,
-              "icon": "plus"
-            },
-            {
-              "label": "Processing",
-              "value": 23,
-              "icon": "clock"
-            },
-            {
-              "label": "Shipped",
-              "value": 112,
-              "icon": "truck"
-            },
-            {
-              "label": "Refunds",
-              "value": 3,
-              "icon": "undo"
-            }
-          ]
-        },
-        {
-          "type": "table",
-          "span": 12,
-          "title": "All orders",
-          "columns": [
-            {
-              "key": "id",
-              "label": "Order",
-              "type": "mono"
-            },
-            {
-              "key": "customer",
-              "label": "Customer",
-              "type": "person"
-            },
-            {
-              "key": "product",
-              "label": "Product"
-            },
-            {
-              "key": "date",
-              "label": "Date"
-            },
-            {
-              "key": "status",
-              "label": "Status",
-              "type": "badge"
-            },
-            {
-              "key": "total",
-              "label": "Total",
-              "type": "money"
-            }
-          ],
-          "rows": [
-            {
-              "id": "#10482",
-              "customer": "Hana Sato",
-              "product": "Linen overshirt",
-              "date": "Dec 07",
-              "total": 128,
-              "status": "Processing"
-            },
-            {
-              "id": "#10489",
-              "customer": "Noah Fischer",
-              "product": "Ceramic pour-over",
-              "date": "Dec 07",
-              "total": 46,
-              "status": "Delivered"
-            },
-            {
-              "id": "#10496",
-              "customer": "Amara Diallo",
-              "product": "Trail runner 2",
-              "date": "Dec 06",
-              "total": 189,
-              "status": "Pending"
-            },
-            {
-              "id": "#10503",
-              "customer": "Ivan Petrov",
-              "product": "Wool beanie",
-              "date": "Dec 06",
-              "total": 32,
-              "status": "Delivered"
-            },
-            {
-              "id": "#10510",
-              "customer": "Sofia Marin",
-              "product": "Desk lamp mini",
-              "date": "Dec 05",
-              "total": 74,
-              "status": "Refunded"
-            },
-            {
-              "id": "#10517",
-              "customer": "Ethan Clarke",
-              "product": "Canvas tote",
-              "date": "Dec 05",
-              "total": 28,
-              "status": "Delivered"
-            },
-            {
-              "id": "#10524",
-              "customer": "Zara Haddad",
-              "product": "Bamboo cutlery set",
-              "date": "Dec 04",
-              "total": 22,
-              "status": "Processing"
-            },
-            {
-              "id": "#10531",
-              "customer": "Kenji Mori",
-              "product": "Weekender bag",
-              "date": "Dec 04",
-              "total": 240,
-              "status": "Cancelled"
-            },
-            {
-              "id": "#10538",
-              "customer": "Lucia Romano",
-              "product": "Glass water bottle",
-              "date": "Dec 07",
-              "total": 128,
-              "status": "Processing"
-            },
-            {
-              "id": "#10545",
-              "customer": "Omar Haidari",
-              "product": "Merino socks (3)",
-              "date": "Dec 07",
-              "total": 46,
-              "status": "Delivered"
-            }
-          ],
-          "searchable": true
-        }
-      ],
-      "subtitle": "Track fulfilment",
-      "badge": "12"
-    },
-    {
-      "id": "products",
-      "title": "Products",
-      "icon": "box",
-      "widgets": [
-        {
-          "type": "table",
-          "span": 12,
-          "title": "Catalog",
-          "columns": [
-            {
-              "key": "name",
-              "label": "Product",
-              "type": "strong"
-            },
-            {
-              "key": "sku",
-              "label": "SKU",
-              "type": "mono"
-            },
-            {
-              "key": "category",
-              "label": "Category"
-            },
-            {
-              "key": "stock",
-              "label": "Stock",
-              "type": "number"
-            },
-            {
-              "key": "status",
-              "label": "Status",
-              "type": "badge"
-            },
-            {
-              "key": "price",
-              "label": "Price",
-              "type": "money"
-            }
-          ],
-          "rows": [
-            {
-              "name": "Linen overshirt",
-              "sku": "SKU-3100",
-              "category": "Apparel",
-              "stock": 124,
-              "price": 68,
-              "status": "In stock"
-            },
-            {
-              "name": "Ceramic pour-over",
-              "sku": "SKU-3113",
-              "category": "Kitchen",
-              "stock": 18,
-              "price": 42,
-              "status": "Low stock"
-            },
-            {
-              "name": "Trail runner 2",
-              "sku": "SKU-3126",
-              "category": "Footwear",
-              "stock": 0,
-              "price": 129,
-              "status": "Out of stock"
-            },
-            {
-              "name": "Wool beanie",
-              "sku": "SKU-3139",
-              "category": "Apparel",
-              "stock": 342,
-              "price": 24,
-              "status": "In stock"
-            },
-            {
-              "name": "Desk lamp mini",
-              "sku": "SKU-3152",
-              "category": "Home",
-              "stock": 57,
-              "price": 59,
-              "status": "In stock"
-            },
-            {
-              "name": "Canvas tote",
-              "sku": "SKU-3165",
-              "category": "Bags",
-              "stock": 9,
-              "price": 19,
-              "status": "Low stock"
-            },
-            {
-              "name": "Bamboo cutlery set",
-              "sku": "SKU-3178",
-              "category": "Kitchen",
-              "stock": 210,
-              "price": 16,
-              "status": "In stock"
-            },
-            {
-              "name": "Weekender bag",
-              "sku": "SKU-3191",
-              "category": "Bags",
-              "stock": 33,
-              "price": 148,
-              "status": "In stock"
-            },
-            {
-              "name": "Glass water bottle",
-              "sku": "SKU-3204",
-              "category": "Apparel",
-              "stock": 124,
-              "price": 68,
-              "status": "In stock"
-            },
-            {
-              "name": "Merino socks (3)",
-              "sku": "SKU-3217",
-              "category": "Kitchen",
-              "stock": 18,
-              "price": 42,
-              "status": "Low stock"
-            }
-          ],
-          "searchable": true
-        }
-      ],
-      "subtitle": "10 products",
-      "actions": [
-        {
-          "label": "Add product"
-        }
-      ]
-    },
-    {
-      "id": "contacts",
-      "title": "Customers",
-      "icon": "users",
-      "widgets": [
-        {
-          "type": "table",
-          "span": 12,
-          "title": "Customers",
-          "columns": [
-            {
-              "key": "name",
-              "label": "Name",
-              "type": "person"
-            },
-            {
-              "key": "company",
-              "label": "Company"
-            },
-            {
-              "key": "email",
-              "label": "Email"
-            },
-            {
-              "key": "status",
-              "label": "Status",
-              "type": "badge"
-            },
-            {
-              "key": "last",
-              "label": "Last touch"
-            },
-            {
-              "key": "value",
-              "label": "Lifetime value",
-              "type": "money"
-            }
-          ],
-          "rows": [
-            {
-              "name": "Maya Okafor",
-              "company": "Brightline Labs",
-              "email": "maya.okafor@example.com",
-              "status": "Active",
-              "value": 24000,
-              "last": "2h ago"
-            },
-            {
-              "name": "Leo Brandt",
-              "company": "Kestrel Foods",
-              "email": "leo.brandt@example.com",
-              "status": "Lead",
-              "value": 8000,
-              "last": "Yesterday"
-            },
-            {
-              "name": "Priya Raman",
-              "company": "Halden Group",
-              "email": "priya.raman@example.com",
-              "status": "Active",
-              "value": 52000,
-              "last": "3d ago"
-            },
-            {
-              "name": "Tomás Ruiz",
-              "company": "Northpeak Media",
-              "email": "tom.s.ruiz@example.com",
-              "status": "Away",
-              "value": 3100,
-              "last": "Today"
-            },
-            {
-              "name": "Hana Sato",
-              "company": "Verde Logistics",
-              "email": "hana.sato@example.com",
-              "status": "Lead",
-              "value": 12800,
-              "last": "1w ago"
-            },
-            {
-              "name": "Noah Fischer",
-              "company": "Quillstone",
-              "email": "noah.fischer@example.com",
-              "status": "Active",
-              "value": 41000,
-              "last": "Today"
-            },
-            {
-              "name": "Amara Diallo",
-              "company": "Atlas Dental",
-              "email": "amara.diallo@example.com",
-              "status": "Churned",
-              "value": 0,
-              "last": "2mo ago"
-            },
-            {
-              "name": "Ivan Petrov",
-              "company": "Bluefin Studio",
-              "email": "ivan.petrov@example.com",
-              "status": "Active",
-              "value": 18500,
-              "last": "4d ago"
-            },
-            {
-              "name": "Sofia Marin",
-              "company": "Cobalt Energy",
-              "email": "sofia.marin@example.com",
-              "status": "Active",
-              "value": 24000,
-              "last": "2h ago"
-            },
-            {
-              "name": "Ethan Clarke",
-              "company": "Marigold Retail",
-              "email": "ethan.clarke@example.com",
-              "status": "Lead",
-              "value": 8000,
-              "last": "Yesterday"
-            }
-          ],
-          "searchable": true
-        }
-      ],
-      "subtitle": "10 people · 8 companies",
-      "actions": [
-        {
-          "label": "Add contact"
-        },
-        {
-          "label": "Import CSV",
-          "icon": "download"
-        }
-      ]
-    },
-    {
-      "id": "reports",
-      "title": "Reports",
-      "icon": "chart",
-      "widgets": [
-        {
-          "type": "bar",
           "span": 8,
-          "title": "Revenue by quarter",
-          "labels": [
-            "Q1",
-            "Q2",
-            "Q3",
-            "Q4"
-          ],
-          "series": [
-            {
-              "name": "2025",
-              "data": [
-                182000,
-                204000,
-                221000,
-                248000
-              ]
-            },
-            {
-              "name": "2026",
-              "data": [
-                210000,
-                236000,
-                262000,
-                301000
-              ]
-            }
-          ],
-          "format": "currency"
-        },
-        {
-          "type": "donut",
-          "span": 4,
-          "title": "Revenue by region",
+          "title": "Summary",
           "items": [
             {
-              "label": "North America",
-              "value": 48
+              "label": "Replied to",
+              "value": 19,
+              "format": "percent",
+              "icon": "message"
             },
             {
-              "label": "Europe",
-              "value": 31
+              "label": "4★ and up",
+              "value": 81,
+              "format": "percent",
+              "icon": "star"
             },
             {
-              "label": "Asia Pacific",
-              "value": 15
-            },
-            {
-              "label": "Other",
-              "value": 6
+              "label": "Waiting",
+              "value": 2,
+              "icon": "clock"
             }
-          ],
-          "format": "percent",
-          "center": {
-            "label": "Share",
-            "value": 100
-          }
+          ]
         },
         {
-          "type": "heatmap",
+          "type": "cards",
           "span": 12,
-          "title": "Activity by hour",
-          "rows": [
-            "Mon",
-            "Tue",
-            "Wed",
-            "Thu",
-            "Fri",
-            "Sat",
-            "Sun"
+          "cols": 2,
+          "filters": [
+            "All 64",
+            "Waiting 2",
+            "Live 58",
+            "Hidden 4"
           ],
-          "cols": [
-            "8",
-            "9",
-            "10",
-            "11",
-            "12",
-            "13",
-            "14",
-            "15",
-            "16",
-            "17",
-            "18"
-          ],
-          "values": [
-            [
-              18,
-              19,
-              27,
-              28,
-              25,
-              21,
-              23,
-              16,
-              13,
-              9,
-              11
-            ],
-            [
-              18,
-              24,
-              26,
-              32,
-              30,
-              23,
-              16,
-              17,
-              12,
-              12,
-              7
-            ],
-            [
-              18,
-              20,
-              23,
-              30,
-              29,
-              20,
-              18,
-              15,
-              10,
-              7,
-              12
-            ],
-            [
-              15,
-              24,
-              27,
-              29,
-              23,
-              25,
-              19,
-              11,
-              12,
-              9,
-              7
-            ],
-            [
-              16,
-              23,
-              24,
-              24,
-              24,
-              26,
-              21,
-              11,
-              13,
-              6,
-              9
-            ],
-            [
-              8,
-              9,
-              7,
-              12,
-              9,
-              10,
-              5,
-              10,
-              6,
-              8,
-              2
-            ],
-            [
-              6,
-              11,
-              12,
-              15,
-              10,
-              10,
-              7,
-              7,
-              5,
-              2,
-              4
-            ]
-          ],
-          "legend": [
-            "Fewer",
-            "More"
+          "items": [
+            {
+              "title": "Auth flows kit",
+              "tag": "★★★★★",
+              "status": "Waiting",
+              "text": "“Saved me a week on our sign-in screens. Clean tokens.”",
+              "meta": "Chidi Okeke · 1 h ago",
+              "actions": [
+                "Publish",
+                "Hide",
+                "Reply"
+              ]
+            },
+            {
+              "title": "Mega menu set",
+              "tag": "★★★★☆",
+              "status": "Waiting",
+              "text": "“Great patterns, would love a mobile drawer variant.”",
+              "meta": "Tom Becker · 3 h ago",
+              "actions": [
+                "Publish",
+                "Hide",
+                "Reply"
+              ]
+            },
+            {
+              "title": "Atlas admin kit",
+              "tag": "★★★★★",
+              "status": "Live",
+              "text": "“The best admin kit I have bought this year.”",
+              "meta": "Lena Hoffmann · Dec 5",
+              "actions": [
+                "Publish",
+                "Hide",
+                "Reply"
+              ]
+            },
+            {
+              "title": "Cart & wishlist",
+              "tag": "★★☆☆☆",
+              "status": "Hidden",
+              "text": "“Not what I expected for the price.”",
+              "meta": "Ana Souza · Dec 2",
+              "actions": [
+                "Publish",
+                "Hide",
+                "Reply"
+              ]
+            }
           ]
+        }
+      ],
+      "subtitle": "2 waiting for you",
+      "badge": 2,
+      "actions": [
+        {
+          "label": "Reply to all"
+        }
+      ]
+    },
+    {
+      "id": "goals",
+      "title": "Goals",
+      "icon": "target",
+      "widgets": [
+        {
+          "type": "rings",
+          "span": 4,
+          "title": "Average progress",
+          "items": [
+            {
+              "label": "All goals",
+              "value": 68
+            }
+          ],
+          "size": 150
+        },
+        {
+          "type": "stats",
+          "span": 8,
+          "title": "Status",
+          "items": [
+            {
+              "label": "On track",
+              "value": 4,
+              "icon": "check"
+            },
+            {
+              "label": "At risk",
+              "value": 1,
+              "icon": "bell"
+            },
+            {
+              "label": "Behind",
+              "value": 2,
+              "icon": "down"
+            },
+            {
+              "label": "Done",
+              "value": 1,
+              "icon": "trophy"
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "span": 12,
+          "cols": 4,
+          "filters": [
+            "All",
+            "On track",
+            "At risk",
+            "Behind",
+            "Done"
+          ],
+          "items": [
+            {
+              "title": "December revenue",
+              "tag": "Store · revenue",
+              "status": "On track",
+              "progress": 74,
+              "text": "$8,140 of $11,000",
+              "meta": "24 days left · $119 a day"
+            },
+            {
+              "title": "Reach 250 subscribers",
+              "tag": "Plans · subscribers",
+              "status": "On track",
+              "progress": 77,
+              "text": "193 of 250",
+              "meta": "Mar 31 · 114 days left"
+            },
+            {
+              "title": "4.8 average rating",
+              "tag": "Reviews · rating",
+              "status": "At risk",
+              "progress": 62,
+              "text": "4.7 of 4.8",
+              "meta": "Dec 31"
+            },
+            {
+              "title": "Ship 4 new kits",
+              "tag": "Products · launches",
+              "status": "Behind",
+              "progress": 50,
+              "text": "2 of 4",
+              "meta": "Dec 20 · checked in by hand"
+            },
+            {
+              "title": "Cut refunds below 3%",
+              "tag": "Orders · refund rate",
+              "status": "Behind",
+              "progress": 40,
+              "text": "4.5% now",
+              "meta": "Jan 31"
+            },
+            {
+              "title": "1,000 newsletter readers",
+              "tag": "Marketing · audience",
+              "status": "On track",
+              "progress": 88,
+              "text": "880 of 1,000",
+              "meta": "Jan 15"
+            },
+            {
+              "title": "Launch roadmap page",
+              "tag": "Product · milestone",
+              "status": "Done",
+              "progress": 100,
+              "text": "Shipped",
+              "meta": "Done Dec 1"
+            },
+            {
+              "title": "Grow conversion to 0.4%",
+              "tag": "Store · conversion",
+              "status": "On track",
+              "progress": 85,
+              "text": "0.34% of 0.4%",
+              "meta": "Feb 28"
+            }
+          ]
+        }
+      ],
+      "subtitle": "8 goals · 4 on track · 1 at risk",
+      "actions": [
+        {
+          "label": "New goal"
+        }
+      ]
+    },
+    {
+      "id": "roadmap",
+      "title": "Roadmap",
+      "icon": "kanban",
+      "widgets": [
+        {
+          "type": "kanban",
+          "span": 12,
+          "title": "Roadmap",
+          "subtitle": "Drag ideas between stages",
+          "columns": [
+            {
+              "title": "Ideas",
+              "cards": [
+                {
+                  "title": "Mobile drawer variants",
+                  "subtitle": "Navigation",
+                  "tags": [
+                    "Navigation"
+                  ]
+                },
+                {
+                  "title": "Dark mode for checkout",
+                  "subtitle": "Commerce",
+                  "tags": [
+                    "Commerce"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "In review",
+              "cards": [
+                {
+                  "title": "Motion loaders 2",
+                  "subtitle": "Motion",
+                  "tags": [
+                    "Motion"
+                  ]
+                },
+                {
+                  "title": "Onboarding screens",
+                  "subtitle": "Dashboards",
+                  "tags": [
+                    "Dashboards"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Building",
+              "cards": [
+                {
+                  "title": "Pricing tables v3",
+                  "subtitle": "Cards & sections",
+                  "tags": [
+                    "Cards & sections"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Shipped",
+              "cards": [
+                {
+                  "title": "Roadmap page",
+                  "subtitle": "Store",
+                  "tags": [
+                    "Store"
+                  ]
+                },
+                {
+                  "title": "Glass cards pack",
+                  "subtitle": "Cards & sections",
+                  "tags": [
+                    "Cards & sections"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "subtitle": "2 in review",
+      "badge": 2,
+      "actions": [
+        {
+          "label": "New idea"
+        }
+      ]
+    },
+    {
+      "id": "calendar",
+      "title": "Calendar",
+      "icon": "calendar",
+      "widgets": [
+        {
+          "type": "monthgrid",
+          "span": 8,
+          "month": "2026-12",
+          "today": "2026-12-07",
+          "filters": true,
+          "kinds": {
+            "Launch": "#11804b",
+            "Campaign": "#d2373e",
+            "Newsletter": "#3b82f6",
+            "Live stream": "#a855f7",
+            "Meeting": "#f59e0b",
+            "Deadline": "#131816"
+          },
+          "events": [
+            {
+              "date": "2026-12-01",
+              "title": "Roadmap page ships",
+              "kind": "Launch"
+            },
+            {
+              "date": "2026-12-03",
+              "title": "Newsletter #48",
+              "kind": "Newsletter"
+            },
+            {
+              "date": "2026-12-04",
+              "title": "Winter promo week",
+              "kind": "Campaign"
+            },
+            {
+              "date": "2026-12-07",
+              "title": "Team sync",
+              "kind": "Meeting"
+            },
+            {
+              "date": "2026-12-08",
+              "title": "Motion loaders 2 ships",
+              "kind": "Launch"
+            },
+            {
+              "date": "2026-12-10",
+              "title": "Live build stream",
+              "kind": "Live stream"
+            },
+            {
+              "date": "2026-12-11",
+              "title": "WINTER20 ends",
+              "kind": "Deadline"
+            },
+            {
+              "date": "2026-12-14",
+              "title": "Onboarding screens ship",
+              "kind": "Launch"
+            },
+            {
+              "date": "2026-12-15",
+              "title": "Quarterly taxes due",
+              "kind": "Deadline"
+            },
+            {
+              "date": "2026-12-17",
+              "title": "Newsletter #49",
+              "kind": "Newsletter"
+            },
+            {
+              "date": "2026-12-18",
+              "title": "Holiday bundle",
+              "kind": "Campaign"
+            },
+            {
+              "date": "2026-12-20",
+              "title": "Pricing tables v3",
+              "kind": "Launch"
+            },
+            {
+              "date": "2026-12-22",
+              "title": "Year review",
+              "kind": "Meeting"
+            },
+            {
+              "date": "2026-12-31",
+              "title": "Books close",
+              "kind": "Deadline"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "span": 4,
+          "title": "Coming up",
+          "items": [
+            {
+              "title": "Motion loaders 2 ships",
+              "subtitle": "Launch · Tue Dec 8",
+              "icon": "calendar"
+            },
+            {
+              "title": "Live build stream",
+              "subtitle": "Live stream · Thu Dec 10",
+              "icon": "calendar"
+            },
+            {
+              "title": "WINTER20 ends",
+              "subtitle": "Deadline · Fri Dec 11",
+              "icon": "calendar"
+            },
+            {
+              "title": "Onboarding screens ship",
+              "subtitle": "Launch · Mon Dec 14",
+              "icon": "calendar"
+            },
+            {
+              "title": "Quarterly taxes due",
+              "subtitle": "Deadline · Tue Dec 15",
+              "icon": "calendar"
+            }
+          ],
+          "subtitle": "Next five"
+        }
+      ],
+      "subtitle": "December 2026 · 20 events",
+      "actions": [
+        {
+          "label": "Today"
+        },
+        {
+          "label": "New event"
         }
       ]
     },
@@ -913,65 +2008,147 @@
       "widgets": [
         {
           "type": "settings",
-          "span": 7,
-          "title": "Workspace",
+          "span": 6,
+          "title": "Store profile",
           "fields": [
             {
-              "label": "Workspace name",
-              "type": "text",
-              "value": "My workspace"
+              "label": "Store name",
+              "value": "TechDSolution UI"
             },
             {
-              "label": "Currency",
+              "label": "Domain",
+              "value": "shop.techdsolution.com"
+            },
+            {
+              "label": "Support email",
+              "value": "support@techdsolution.com"
+            },
+            {
+              "label": "Catalogue limit",
               "type": "select",
               "options": [
-                "USD",
-                "EUR",
-                "GBP",
-                "NGN"
+                "20",
+                "40"
               ],
-              "value": "USD"
-            },
+              "value": "40"
+            }
+          ],
+          "save": "Save"
+        },
+        {
+          "type": "settings",
+          "span": 6,
+          "title": "Checkout & alerts",
+          "fields": [
             {
-              "label": "Email digests",
-              "help": "Weekly summary every Monday",
+              "label": "Guest checkout",
               "type": "toggle",
               "value": true
             },
             {
-              "label": "Two-factor sign-in",
+              "label": "Sales tax",
               "type": "toggle",
               "value": true
             },
             {
-              "label": "Compact tables",
+              "label": "Abandoned-cart emails",
+              "type": "toggle",
+              "value": true
+            },
+            {
+              "label": "Order alerts",
+              "type": "toggle",
+              "value": true
+            },
+            {
+              "label": "Review alerts",
+              "type": "toggle",
+              "value": true
+            },
+            {
+              "label": "Weekly digest",
+              "type": "toggle",
+              "value": false
+            }
+          ]
+        },
+        {
+          "type": "settings",
+          "span": 6,
+          "title": "Look",
+          "fields": [
+            {
+              "label": "Wallpaper",
+              "type": "select",
+              "options": [
+                "Pine",
+                "Midnight",
+                "Graphite",
+                "Sandstone",
+                "Mist"
+              ],
+              "value": "Pine"
+            },
+            {
+              "label": "Glass tint",
+              "type": "select",
+              "options": [
+                "Clear",
+                "Frost",
+                "Linen",
+                "Sage",
+                "Stone",
+                "Slate",
+                "Onyx"
+              ],
+              "value": "Frost"
+            },
+            {
+              "label": "Card tilt",
+              "type": "toggle",
+              "value": true
+            },
+            {
+              "label": "Glow",
+              "type": "toggle",
+              "value": true
+            },
+            {
+              "label": "Animations",
+              "type": "toggle",
+              "value": true
+            }
+          ]
+        },
+        {
+          "type": "settings",
+          "span": 6,
+          "title": "Sample data",
+          "fields": [
+            {
+              "label": "Reset sample data",
+              "help": "Puts every number back to the demo state",
               "type": "toggle",
               "value": false
             }
           ],
-          "save": "Save changes"
-        },
+          "save": "Reset"
+        }
+      ],
+      "subtitle": "Store, checkout and look",
+      "actions": [
         {
-          "type": "profile",
-          "span": 5,
-          "name": "Maya Okafor",
-          "role": "Owner",
-          "stats": [
-            {
-              "label": "Projects",
-              "value": 12
-            },
-            {
-              "label": "Clients",
-              "value": 48
-            },
-            {
-              "label": "Years",
-              "value": 4
-            }
-          ]
+          "label": "Save"
         }
       ]
     }
-  ]
+  ],
+  "brand": {
+    "name": "TechDSolution",
+    "logo": "../../assets/brand/techdsolution-logo.png",
+    "logoDark": "../../assets/brand/techdsolution-logo-dark.png",
+    "logoMark": "../../assets/brand/techdsolution-mark.png",
+    "logoMarkDark": "../../assets/brand/techdsolution-mark-dark.png",
+    "favicon": "../../assets/brand/techdsolution-icon.png"
+  }
 }
