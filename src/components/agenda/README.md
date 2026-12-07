@@ -15,41 +15,18 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
 ```json
 {
   "type": "agenda",
-  "span": 5,
-  "title": "Today",
+  "span": 4,
+  "title": "Monday, 7 December",
   "items": [
     {
-      "time": "09:00",
+      "time": "10:00",
       "title": "Stand-up",
-      "subtitle": "Daily sync · 15 min"
+      "subtitle": "Team · 15 min"
     },
     {
-      "time": "10:30",
-      "title": "Discovery call",
-      "subtitle": "Kestrel Foods",
-      "people": [
-        "Leo Brandt",
-        "Tomás Ruiz"
-      ]
-    },
-    {
-      "time": "13:00",
-      "title": "Lunch & learn",
-      "subtitle": "Pricing strategy"
-    },
-    {
-      "time": "15:00",
-      "title": "Contract review",
-      "subtitle": "Northpeak Media",
-      "people": [
-        "Tomás Ruiz",
-        "Noah Fischer"
-      ]
-    },
-    {
-      "time": "17:30",
-      "title": "Wrap-up notes",
-      "subtitle": "Personal"
+      "time": "14:00",
+      "title": "Meeting with Arc Studio",
+      "subtitle": "02.00 – 04.00 pm"
     }
   ]
 }

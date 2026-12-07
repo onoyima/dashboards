@@ -15,10 +15,12 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
 ```json
 {
   "type": "timer",
-  "span": 4,
+  "span": 3,
+  "dark": true,
   "title": "Time tracker",
-  "project": "Mobile app v2",
-  "task": "Checkout flow",
-  "seconds": 5230
+  "project": "Build dashboard",
+  "task": "Layout and charts",
+  "seconds": 5050,
+  "running": true
 }
 ```

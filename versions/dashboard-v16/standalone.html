@@ -1627,6 +1627,37 @@ html, body { margin: 0; height: 100%; }
 .dk-root[data-skin="folio"][data-mode="dark"] .dk-search, .dk-root[data-skin="folio"][data-mode="dark"] .dk-search input { background: #2a2420; color: #f6efe3; }
 .dk-root[data-skin="folio"][data-mode="dark"] .dk-icon-btn { background: radial-gradient(circle at 35% 30%, #6a5f55, #3a332d); color: #f6efe3; box-shadow: 0 2px 4px rgba(0, 0, 0, .5), inset 0 1px 0 rgba(255, 255, 255, .15); }
 
+/* ---- src/skins/forest.css ---- */
+/* Skin "forest" (ai-dashboard-v5): light grey page, pale sidebar, white r28 cards with a soft green shadow, deep forest-green
+   highlight cards with hatched bars and mint accents, pill buttons; Plus Jakarta Sans. */
+.dk-root.dk-root[data-skin="forest"] {
+  --bg: #e2e2e4; --panel: #fff; --panel-solid: #fff; --panel-border: transparent; --tile: #f1f7f3; --chip: #f1f7f3;
+  --panel-shadow: 0 14px 28px -24px #2a533a; --text: #020503; --muted: #6d746f; --line: #ececec; --track: #e8efe9; --ink: #020503; --radius: 28px; --gap: 16px;
+  --accent: #2c5f42; --accent-2: #78bb94; --s1: #2c5f42; --s2: #78bb94; --s3: #0c2413; --s4: #4c67e6; --s5: #c7a96b; --s6: #3f7b55; --s7: #9aa39d;
+  --hero-bg: radial-gradient(70% 90% at 100% 100%, rgba(120, 187, 148, .35), transparent 60%), linear-gradient(145deg, #3f7b55, #0c2413); --hero-ink: #fff; --dark-card: #0c2413;
+  --tab-active: #2c5f42; --tab-active-ink: #fff; --font: "Plus Jakarta Sans", Inter, ui-sans-serif, system-ui, sans-serif;
+}
+.dk-root.dk-root[data-skin="forest"][data-mode="dark"] {
+  --bg: #0b0f0c; --panel: #141a16; --panel-solid: #141a16; --tile: #1a231d; --chip: #1c2a21; --text: #eef4ef; --muted: #98a49c; --line: rgba(255, 255, 255, .07); --track: #1f2c23; --ink: #eef4ef;
+  --s1: #78bb94; --accent: #78bb94; --s3: #cfe8d8; --tab-active: #78bb94; --tab-active-ink: #0b0f0c; --panel-shadow: 0 14px 28px -24px #000;
+}
+.dk-root[data-skin="forest"] .dk-app { grid-template-columns: 252px minmax(0, 1fr); gap: 18px; padding: 14px 22px 28px 14px; }
+.dk-root[data-skin="forest"] .dk-nav { background: #f7f7f7; border: 0; border-radius: 26px; box-shadow: none; }
+.dk-root[data-skin="forest"][data-mode="dark"] .dk-nav { background: #111612; }
+.dk-root[data-skin="forest"] .dk-nav-i { border-radius: 14px; color: var(--muted); position: relative; }
+.dk-root[data-skin="forest"] .dk-nav-i.on { background: transparent; color: var(--text); font-weight: 700; box-shadow: none; }
+.dk-root[data-skin="forest"] .dk-nav-i.on::before { content: ""; position: absolute; left: -14px; top: 8px; bottom: 8px; width: 5px; border-radius: 0 6px 6px 0; background: var(--accent); }
+.dk-root[data-skin="forest"] .dk-nav-i.on svg { color: var(--accent); }
+.dk-root[data-skin="forest"] .dk-promo { background: var(--hero-bg); color: #fff; border-radius: 22px; }
+.dk-root[data-skin="forest"] .dk-promo .dk-btn { background: #78bb94; color: #0c2413 !important; }
+.dk-root[data-skin="forest"] .dk-head-t h1 { font-size: 34px; font-weight: 600; letter-spacing: -.03em; }
+.dk-root[data-skin="forest"] .dk-search, .dk-root[data-skin="forest"] .dk-icon-btn { background: var(--panel-solid); border: 0; border-radius: 99px; }
+.dk-root[data-skin="forest"] .dk-btn { border-radius: 99px; background: linear-gradient(145deg, #3f7b55, #0c2413); color: #fff; --accent-ink: #fff; }
+.dk-root[data-skin="forest"][data-mode="dark"] .dk-btn:not(.dk-btn-sec) { background: #78bb94; color: #0b0f0c; }
+.dk-root[data-skin="forest"] .dk-btn-sec { background: transparent; color: var(--text); border: 1.5px solid var(--accent); }
+.dk-root[data-skin="forest"] .dk-w-hero .dk-btn, .dk-root[data-skin="forest"] .dk-dark .dk-btn { background: #78bb94; color: #0c2413 !important; }
+.dk-root[data-skin="forest"] .dk-w-bar .dk-bar-b, .dk-root[data-skin="forest"] .dk-bar rect { rx: 20; }
+
 /* ---- src/skins/fusion.css ---- */
 /* Skin "fusion" (dashboard-v55): light grey page with a big white rounded frame, no sidebar: a white brand pill and a white
    pill tab bar (active = black pill) on top, Poppins, white r24 cards with a hairline border, vivid orange accent with

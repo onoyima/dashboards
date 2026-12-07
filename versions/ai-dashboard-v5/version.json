@@ -3,10 +3,11 @@
   "order": 36,
   "name": "Buddy Projects",
   "category": "Project management with AI",
-  "style": "Soft warm, mascot assistant, time tracker",
-  "bestFor": "Project and productivity apps: reminders, collaboration, progress and time tracking with an AI buddy.",
+  "style": "Light grey page, pale sidebar, white r28 cards with a soft green shadow, deep forest-green hero cards with hatched bars, mint accents and pill buttons; an AI orb called Mint; Plus Jakarta Sans",
+  "bestFor": "Teams that plan projects and tasks: project KPIs, weekly analytics, reminders, team status, a progress gauge, a time tracker, task list, calendar, analytics and team pages.",
   "source": {
     "name": "AI Dashboard v5",
     "url": "https://codexrui.com/components/ai-dashboard-v5"
-  }
+  },
+  "rebuilt": true
 }
