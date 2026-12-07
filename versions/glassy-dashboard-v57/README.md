@@ -1,8 +1,8 @@
-# Vista · `glassy-dashboard-v57`
+# Smoke Studio · `glassy-dashboard-v57`
 
-**Personal workspace.** Spatial (visionOS-like) glass, big radii, bottom dock.
+**Designer studio (dark glass).** Dark glass panels with white rims and heavy blur over a full-bleed wallpaper, a transparent 156px sidebar, Coral-led accents; Poppins.
 
-**Best for:** Personal hubs and “my account” areas: profile, projects, calendar, inbox in one calm screen.
+**Best for:** Design studios and freelancers: overview, profile and projects, calendar, invoices with a preview, mail, messages, schedule, downloads, saved links, office locations and favourites.
 
 Inspired by: [Glassy Dashboard v57](https://codexrui.com/components/glassy-dashboard-v57) (layout reference only; code, names and data are original).
 
@@ -17,8 +17,8 @@ Inspired by: [Glassy Dashboard v57](https://codexrui.com/components/glassy-dashb
 
 | | |
 |---|---|
-| Theme | preset `spatial`, accent `#5c7cfa` |
-| Navigation | `bottom` |
-| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo` |
-| Pages (5) | Home, Calendar, Inbox, Tasks, Settings |
-| Components | [agenda](../../src/components/agenda/), [calendar](../../src/components/calendar/), [chat](../../src/components/chat/), [checklist](../../src/components/checklist/), [list](../../src/components/list/), [profile](../../src/components/profile/), [progress](../../src/components/progress/), [settings](../../src/components/settings/) |
+| Theme | preset `glass-dark`, accent `#ff7070`, mode `dark` |
+| Navigation | `sidebar` |
+| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo`, `searchPlaceholder`, `palettes` |
+| Pages (12) | Home, My profile, Calendar, Invoices, Settings, Mail, Messages, Schedule, Downloads, Saved, Locations, Favorites |
+| Components | [agenda](../../src/components/agenda/), [bar](../../src/components/bar/), [calendar](../../src/components/calendar/), [cards](../../src/components/cards/), [chat](../../src/components/chat/), [invoicedoc](../../src/components/invoicedoc/), [kpi](../../src/components/kpi/), [list](../../src/components/list/), [monthgrid](../../src/components/monthgrid/), [profile](../../src/components/profile/), [progress](../../src/components/progress/), [rings](../../src/components/rings/), [segbar](../../src/components/segbar/), [settings](../../src/components/settings/), [table](../../src/components/table/), [weekgrid](../../src/components/weekgrid/) |

@@ -12,10 +12,10 @@
   },
   {
     "id": "glassy-dashboard-v57",
-    "name": "Vista",
-    "category": "Personal workspace",
-    "style": "Spatial (visionOS-like) glass, big radii, bottom dock",
-    "bestFor": "Personal hubs and “my account” areas: profile, projects, calendar, inbox in one calm screen.",
+    "name": "Smoke Studio",
+    "category": "Designer studio (dark glass)",
+    "style": "Dark glass panels with white rims and heavy blur over a full-bleed wallpaper, a transparent 156px sidebar, Coral-led accents; Poppins",
+    "bestFor": "Design studios and freelancers: overview, profile and projects, calendar, invoices with a preview, mail, messages, schedule, downloads, saved links, office locations and favourites.",
     "source": {
       "name": "Glassy Dashboard v57",
       "url": "https://codexrui.com/components/glassy-dashboard-v57"
@@ -100,10 +100,10 @@
   },
   {
     "id": "glassy-dashboard-v5",
-    "name": "Pane",
-    "category": "Personal workspace",
-    "style": "Classic light glass, sidebar, profile + projects + calendar + inbox",
-    "bestFor": "Simple personal admin pages, freelancer portals, team member home screens.",
+    "name": "Dusk Studio",
+    "category": "Designer studio (dark glass)",
+    "style": "Dark glass panels with white rims and heavy blur over a full-bleed wallpaper, a transparent 156px sidebar, Sky-led accents; Poppins",
+    "bestFor": "Design studios and freelancers: overview, profile and projects, calendar, invoices with a preview, mail, messages, schedule, downloads, saved links, office locations and favourites.",
     "source": {
       "name": "Glassy Dashboard v5",
       "url": "https://codexrui.com/components/glassy-dashboard-v5"

@@ -1,0 +1,26 @@
+/* Skin "smoke" (glassy-dashboard-v57): near-black room under a warm ember wallpaper, smoked glass panels (r30) with white rims and
+   heavy blur, a transparent 156px sidebar, coral + sky accents; Poppins. Light mode: frosted milk glass. */
+.dk-root.dk-root[data-skin="smoke"] {
+  --bg: #1c1a19; --bg-image: radial-gradient(45% 55% at 80% 15%, rgba(255, 120, 90, .45), transparent 70%), radial-gradient(40% 50% at 10% 90%, rgba(118, 180, 255, .3), transparent 70%), radial-gradient(60% 60% at 50% 50%, #2a2524, #141312);
+  --panel: rgba(44, 43, 47, .36); --panel-solid: #232125; --panel-border: rgba(255, 255, 255, .14); --tile: rgba(255, 255, 255, .06); --chip: rgba(255, 255, 255, .09); --nav-bg: transparent;
+  --panel-blur: blur(34px) saturate(140%); --panel-shadow: inset 0 1px 0 rgba(255, 255, 255, .12); --text: #fff; --muted: rgba(255, 255, 255, .6); --line: rgba(255, 255, 255, .08); --track: rgba(255, 255, 255, .1); --ink: #fff; --radius: 30px; --gap: 16px;
+  --accent: #ff7070; --accent-2: #76b4ff; --s1: #ff7070; --s2: #76b4ff; --s3: #a78bfa; --s4: #fbbf24; --s5: #5eead4; --s6: #f472b6; --s7: rgba(255, 255, 255, .25);
+  --hero-bg: rgba(255, 255, 255, .08); --hero-ink: #fff; --dark-card: rgba(12, 12, 14, .66); --tab-active: rgba(255, 255, 255, .16); --tab-active-ink: #fff; --font: Poppins, Inter, ui-sans-serif, system-ui, sans-serif; color-scheme: dark;
+}
+.dk-root.dk-root[data-skin="smoke"][data-mode="light"] {
+  --bg: #ece6e2; --bg-image: radial-gradient(45% 55% at 80% 15%, rgba(255, 140, 110, .45), transparent 70%), radial-gradient(40% 50% at 10% 90%, rgba(118, 180, 255, .4), transparent 70%);
+  --panel: rgba(255, 255, 255, .5); --panel-solid: #faf7f5; --panel-border: rgba(255, 255, 255, .85); --tile: rgba(255, 255, 255, .5); --chip: rgba(0, 0, 0, .05);
+  --panel-shadow: inset 0 1px 0 #fff, 0 20px 40px -30px rgba(60, 30, 20, .3); --text: #1c1a19; --muted: rgba(28, 26, 25, .6); --line: rgba(0, 0, 0, .07); --track: rgba(0, 0, 0, .07); --ink: #1c1a19; --tab-active: #1c1a19; --tab-active-ink: #fff; --s7: rgba(0, 0, 0, .15); color-scheme: light;
+}
+.dk-root[data-skin="smoke"] .dk-app { grid-template-columns: 188px minmax(0, 1fr); } .dk-root[data-skin="smoke"] .dk-nav > .dk-brand b { display: none; }
+.dk-root[data-skin="smoke"] .dk-nav { background: transparent; border: 0; }
+.dk-root[data-skin="smoke"] .dk-nav-i { border-radius: 99px; color: var(--muted); }
+.dk-root[data-skin="smoke"] .dk-nav-i.on { background: var(--panel); color: var(--text); box-shadow: inset 0 0 0 1px var(--panel-border); backdrop-filter: blur(20px); }
+.dk-root[data-skin="smoke"] .dk-nav-i > em { background: #ff7070; color: #fff; }
+.dk-root[data-skin="smoke"] .dk-head-t h1 { font-size: 30px; font-weight: 600; letter-spacing: -.02em; }
+.dk-root[data-skin="smoke"] .dk-search, .dk-root[data-skin="smoke"] .dk-icon-btn { background: var(--panel); border: 1px solid var(--panel-border); border-radius: 99px; backdrop-filter: blur(20px); }
+.dk-root[data-skin="smoke"] .dk-btn { border-radius: 99px; background: #fff; color: #1c1a19 !important; --accent-ink: #1c1a19; }
+.dk-root[data-skin="smoke"][data-mode="light"] .dk-btn:not(.dk-btn-sec) { background: #1c1a19; color: #fff !important; }
+.dk-root[data-skin="smoke"] .dk-btn-sec { background: var(--panel); color: var(--text) !important; border: 1px solid var(--panel-border); }
+.dk-root[data-skin="smoke"] .dk-ichip { background: rgba(255, 112, 112, .16); color: #ff9a9a; }
+.dk-root[data-skin="smoke"][data-mode="light"] .dk-ichip { color: #d94f4f; }
