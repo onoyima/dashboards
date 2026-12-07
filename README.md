@@ -116,7 +116,7 @@ Each version id matches the dashboard name on the inspiration site, so "Glassy D
 | Version | Name | Look | Best for |
 |---|---|---|---|
 | [`glassy-dashboard-v2`](versions/glassy-dashboard-v2/) | Mint Wallet | Dark glass, card-first, ⌘K palette | Banking and wallet apps: balances, transfers, spending, recent activity. |
-| [`dashboard-v28`](versions/dashboard-v28/) | Lender | Clean with deep navy sidebar, portfolio donut, deal flow | Lending, investment and brokerage back-offices: loan books, portfolios, deal flow. |
+| [`dashboard-v28`](versions/dashboard-v28/) | Lender | Pale blue-grey page; a rounded frame whose left side is a green gradient sidebar (white pill active, count chips, goal meter) and right side a light sheet; Montserrat, white r17 cards with green-tinted shadows, folder-shaped loan-file cards and petrol pills | Lending, mortgage servicing and tokenization desks: loan files, minting pipeline, customers, deals, users & access and reports. |
 | [`dashboard-v21`](versions/dashboard-v21/) | Ledger Lite | Mono editorial black & white, dot-style expenses | Minimal finance trackers: expenses, balances, income sources, monthly report. |
 | [`ai-admin-dashboard`](versions/ai-admin-dashboard/) | Copilot Finance | Midnight dark, assistant panel, insight cards | Finance apps with an AI helper: balance, earnings, transfers and generated insights. |
 | [`ai-dashboard-v2`](versions/ai-dashboard-v2/) | Piggy | Clay pastel green, savings goals, assistant | Consumer money apps: balances, income vs expenses, savings goals, friendly AI tips. |

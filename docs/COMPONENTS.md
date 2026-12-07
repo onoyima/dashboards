@@ -7,23 +7,23 @@ All widgets also accept: `title`, `subtitle`, `span` (1–12), `rowSpan`, `actio
 | Component | What it is | Used by |
 |---|---|---|
 | [`actions`](../src/components/actions/) | Grid of quick-action buttons. | 5 versions |
-| [`agenda`](../src/components/agenda/) | Timeline of the day with coloured blocks and attendees. | 26 versions |
+| [`agenda`](../src/components/agenda/) | Timeline of the day with coloured blocks and attendees. | 27 versions |
 | [`balance`](../src/components/balance/) |  | 2 versions |
 | [`bankcard`](../src/components/bankcard/) | Payment card visual with balance and action buttons. | 2 versions |
 | [`bar`](../src/components/bar/) | Grouped or stacked bar chart with per-bar tooltips. | 32 versions |
 | [`calendar`](../src/components/calendar/) | Month grid with event dots and an upcoming list. | 20 versions |
-| [`cards`](../src/components/cards/) |  | 6 versions |
+| [`cards`](../src/components/cards/) |  | 7 versions |
 | [`cardstack`](../src/components/cardstack/) |  | 1 versions |
-| [`chat`](../src/components/chat/) | Message thread with suggestions and an input (assistant or inbox). | 21 versions |
-| [`checklist`](../src/components/checklist/) | Tickable task list; updates the “x of y done” subtitle. | 20 versions |
+| [`chat`](../src/components/chat/) | Message thread with suggestions and an input (assistant or inbox). | 22 versions |
+| [`checklist`](../src/components/checklist/) | Tickable task list; updates the “x of y done” subtitle. | 21 versions |
 | [`daystrip`](../src/components/daystrip/) |  | 3 versions |
 | [`dialer`](../src/components/dialer/) | Phone keypad with contact header and call button. | 4 versions |
 | [`donut`](../src/components/donut/) | Donut chart with centre total and value/percent legend. | 27 versions |
 | [`flows`](../src/components/flows/) |  | 1 versions |
 | [`funnel`](../src/components/funnel/) | Conversion funnel with step-to-step rates. | 6 versions |
 | [`gallery`](../src/components/gallery/) | Tiles with gradient artwork (releases, videos, files, team). | 8 versions |
-| [`gauge`](../src/components/gauge/) | Semicircle gauge; optional analog ticks and needle. | 13 versions |
-| [`heatmap`](../src/components/heatmap/) | Grid heatmap (habits, activity by hour). | 20 versions |
+| [`gauge`](../src/components/gauge/) | Semicircle gauge; optional analog ticks and needle. | 14 versions |
+| [`heatmap`](../src/components/heatmap/) | Grid heatmap (habits, activity by hour). | 19 versions |
 | [`hero`](../src/components/hero/) | Gradient banner with headline, text, inline stats and buttons. | 11 versions |
 | [`homes`](../src/components/homes/) |  | 1 versions |
 | [`invoicedoc`](../src/components/invoicedoc/) |  | 1 versions |
@@ -33,8 +33,8 @@ All widgets also accept: `title`, `subtitle`, `span` (1–12), `rowSpan`, `actio
 | [`kpigrid`](../src/components/kpigrid/) |  | 5 versions |
 | [`line`](../src/components/line/) | Line or area chart with hover crosshair and tooltip. Also registered as type "area". | 28 versions |
 | [`list`](../src/components/list/) | Rows with avatar or icon, title, subtitle, value, badge and meta. Variants for feeds, inboxes and leaderboards. | 42 versions |
-| [`matrix`](../src/components/matrix/) |  | 2 versions |
-| [`monthgrid`](../src/components/monthgrid/) |  | 5 versions |
+| [`matrix`](../src/components/matrix/) |  | 3 versions |
+| [`monthgrid`](../src/components/monthgrid/) |  | 6 versions |
 | [`note`](../src/components/note/) | Short insight or tip with optional button. | 8 versions |
 | [`nowplaying`](../src/components/nowplaying/) |  | 1 versions |
 | [`player`](../src/components/player/) |  | 2 versions |
@@ -44,7 +44,7 @@ All widgets also accept: `title`, `subtitle`, `span` (1–12), `rowSpan`, `actio
 | [`quicksend`](../src/components/quicksend/) |  | 1 versions |
 | [`radar`](../src/components/radar/) |  | 1 versions |
 | [`reps`](../src/components/reps/) |  | 1 versions |
-| [`rings`](../src/components/rings/) |  | 6 versions |
+| [`rings`](../src/components/rings/) |  | 7 versions |
 | [`segbar`](../src/components/segbar/) |  | 5 versions |
 | [`settings`](../src/components/settings/) | Settings form with text, select and toggle fields. | 52 versions |
 | [`slots`](../src/components/slots/) |  | 1 versions |

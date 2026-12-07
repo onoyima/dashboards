@@ -5,45 +5,39 @@
   "currency": "USD",
   "notifications": [
     {
-      "title": "New deal assigned to you",
-      "time": "2 min ago",
-      "from": "Priya Raman"
+      "title": "5 loans are ready to mint",
+      "time": "10 min ago",
+      "from": "Tokenization"
     },
     {
-      "title": "Invoice INV-2043 is overdue",
+      "title": "Riverside Lofts moved to Quality review",
       "time": "1 h ago",
-      "from": "Billing"
+      "from": "Marcus Hale"
     },
     {
-      "title": "Noah Fischer mentioned you",
-      "time": "3 h ago",
-      "from": "Noah Fischer"
+      "title": "2 invites are still pending",
+      "time": "Today",
+      "from": "Users"
     }
   ],
-  "brand": {
-    "name": "TechDSolution",
-    "logo": "../../assets/brand/techdsolution-logo.png",
-    "logoDark": "../../assets/brand/techdsolution-logo-dark.png",
-    "logoMark": "../../assets/brand/techdsolution-mark.png",
-    "logoMarkDark": "../../assets/brand/techdsolution-mark-dark.png",
-    "favicon": "../../assets/brand/techdsolution-icon.png"
-  },
   "user": {
     "name": "Clinton Boniface",
-    "role": "Portfolio manager"
+    "role": "TechDSolution Lending"
   },
   "theme": {
     "preset": "clean",
-    "accent": "#1d4ed8",
-    "accent2": "#0891b2",
-    "nav": "#0c1a3a",
-    "navText": "#aab6d3",
-    "navBrand": "#ffffff",
-    "navActive": "rgba(255,255,255,.1)",
-    "navActiveText": "#ffffff"
+    "skin": "orbit",
+    "accent": "#4caf50",
+    "accent2": "#2f6f86",
+    "radius": 17
   },
   "layout": {
-    "nav": "sidebar"
+    "nav": "sidebar",
+    "promo": {
+      "title": "Tokenization goal · 68%",
+      "text": "$2.38M of $3.5M this quarter · 25 days left",
+      "cta": "Open tokenization"
+    }
   },
   "features": {
     "commandPalette": true,
@@ -58,55 +52,188 @@
     "entrance": true,
     "live": true,
     "sound": true,
-    "undo": true
+    "undo": true,
+    "searchPlaceholder": "Search loans, customers, pages…",
+    "palettes": [
+      {
+        "name": "Meadow",
+        "accent": "#4caf50",
+        "accent2": "#2f6f86"
+      },
+      {
+        "name": "Ocean",
+        "accent": "#1e88e5",
+        "accent2": "#00897b"
+      },
+      {
+        "name": "Plum",
+        "accent": "#8e44ad",
+        "accent2": "#2f6f86"
+      },
+      {
+        "name": "Amber",
+        "accent": "#f59e0b",
+        "accent2": "#2f6f86"
+      }
+    ]
   },
   "pages": [
     {
-      "id": "portfolio",
-      "title": "Portfolio",
-      "icon": "pie",
+      "id": "dashboard",
+      "title": "Dashboard",
+      "icon": "grid",
       "widgets": [
         {
-          "type": "kpi",
-          "span": 3,
-          "label": "Loan book",
-          "value": 18400000,
-          "format": "compactCurrency",
-          "icon": "wallet",
-          "delta": 4.2
+          "type": "line",
+          "span": 8,
+          "title": "Tokenization",
+          "labels": [
+            "Sun",
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri",
+            "Sat"
+          ],
+          "series": [
+            {
+              "name": "Mortgage & Servicing",
+              "data": [
+                980,
+                1240,
+                1120,
+                1780.5,
+                1460,
+                1620,
+                1890
+              ]
+            },
+            {
+              "name": "MBS",
+              "data": [
+                620,
+                740,
+                880,
+                960,
+                1040,
+                990,
+                1210
+              ]
+            }
+          ],
+          "subtitle": "1,284 loans tokenized",
+          "format": "currency",
+          "smooth": true,
+          "tabs": [
+            "Hour",
+            "Day",
+            "Week",
+            "Month",
+            "Year",
+            "All"
+          ]
         },
         {
-          "type": "kpi",
-          "span": 3,
-          "label": "Disbursed (MTD)",
-          "value": 1240000,
-          "format": "compactCurrency",
-          "icon": "send",
-          "delta": 9.8
+          "type": "donut",
+          "span": 4,
+          "title": "M&A Portfolio",
+          "items": [
+            {
+              "label": "Total balance",
+              "value": 348456
+            },
+            {
+              "label": "Paid off loans",
+              "value": 213231
+            }
+          ],
+          "format": "currency",
+          "center": {
+            "value": "62%",
+            "label": "balance"
+          }
         },
         {
-          "type": "kpi",
-          "span": 3,
-          "label": "Default rate",
-          "value": 1.9,
-          "format": "percent",
-          "icon": "shield",
-          "delta": -0.3,
-          "invert": true
+          "type": "cards",
+          "span": 8,
+          "cols": 3,
+          "title": "Loan files",
+          "action": "All files",
+          "items": [
+            {
+              "title": "Maple Court 14",
+              "tag": "External · Shared",
+              "status": "Pending",
+              "text": "14 Maple Court, Austin TX · Adventure Lending",
+              "progress": 58,
+              "meta": "7 of 12 documents",
+              "actions": [
+                "Open"
+              ]
+            },
+            {
+              "title": "Riverside Lofts",
+              "tag": "Internal · Private",
+              "status": "Quality review",
+              "text": "88 River Rd, Denver CO · Harbor Mortgage",
+              "progress": 83,
+              "meta": "10 of 12 documents",
+              "actions": [
+                "Open"
+              ]
+            },
+            {
+              "title": "Oak Ridge Duplex",
+              "tag": "External · Shared",
+              "status": "Closed",
+              "text": "5 Oak Ridge, Boise ID · Crestline Bank",
+              "progress": 100,
+              "meta": "12 of 12 documents",
+              "actions": [
+                "Open"
+              ]
+            }
+          ]
         },
         {
-          "type": "kpi",
-          "span": 3,
-          "label": "Avg yield",
-          "value": 11.4,
-          "format": "percent",
-          "icon": "analytics",
-          "delta": 0.5
+          "type": "checklist",
+          "span": 4,
+          "title": "Tasks",
+          "subtitle": "7 open · 1 due today",
+          "tabs": [
+            "Today",
+            "3 days",
+            "1 week"
+          ],
+          "items": [
+            {
+              "title": "Verify income docs · Maple Court",
+              "due": "Today",
+              "tag": "03d 12h 23m"
+            },
+            {
+              "title": "Order appraisal · Bayview 3B",
+              "due": "Tomorrow",
+              "tag": "Rhea"
+            },
+            {
+              "title": "Sign servicing transfer · Oak Ridge",
+              "due": "Thu",
+              "tag": "Marcus",
+              "done": true
+            },
+            {
+              "title": "Mint batch #14",
+              "due": "Fri",
+              "tag": "Ines"
+            }
+          ]
         },
         {
           "type": "line",
           "span": 8,
-          "title": "Book growth",
+          "title": "Savings with Orbit",
           "labels": [
             "Jan",
             "Feb",
@@ -123,24 +250,621 @@
           ],
           "series": [
             {
-              "name": "Loan book",
+              "name": "Savings",
               "data": [
-                14000000,
-                15000000,
-                15000000,
-                15000000,
-                14000000,
-                16000000,
-                16000000,
-                17000000,
-                18000000,
-                16000000,
-                17000000,
-                17000000
+                1200,
+                1900,
+                2400,
+                3100,
+                3800,
+                4400,
+                5200,
+                5900,
+                6600,
+                7400,
+                8100,
+                8600
+              ],
+              "area": true
+            },
+            {
+              "name": "Projection",
+              "data": [
+                1000,
+                1600,
+                2200,
+                2900,
+                3500,
+                4200,
+                4900,
+                5500,
+                6200,
+                6900,
+                7600,
+                8300
+              ],
+              "dashed": true,
+              "color": "#f59e0b"
+            }
+          ],
+          "subtitle": "17,328 work hours · 153 total pools · $8,617.51 saved",
+          "format": "currency",
+          "smooth": true,
+          "area": true
+        },
+        {
+          "type": "rings",
+          "span": 4,
+          "title": "Team activities",
+          "items": [
+            {
+              "label": "Clinton",
+              "value": 65
+            },
+            {
+              "label": "Rhea",
+              "value": 27
+            },
+            {
+              "label": "Marcus",
+              "value": 79
+            },
+            {
+              "label": "Ines",
+              "value": 15
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "span": 8,
+          "title": "Portfolios",
+          "columns": [
+            {
+              "key": "name",
+              "label": "Name",
+              "type": "strong"
+            },
+            {
+              "key": "age",
+              "label": "Weighted age"
+            },
+            {
+              "key": "loans",
+              "label": "Active loans"
+            },
+            {
+              "key": "bal",
+              "label": "Balance",
+              "type": "money"
+            }
+          ],
+          "rows": [
+            {
+              "name": "Residential 2026-A",
+              "age": "72 / 360",
+              "loans": "153 / 400",
+              "bal": 348456
+            },
+            {
+              "name": "Commercial bridge",
+              "age": "18 / 120",
+              "loans": "42 / 60",
+              "bal": 212900
+            },
+            {
+              "name": "MBS pool 14",
+              "age": "96 / 360",
+              "loans": "310 / 500",
+              "bal": 1240000
+            },
+            {
+              "name": "Servicing book",
+              "age": "140 / 360",
+              "loans": "88 / 120",
+              "bal": 486200
+            }
+          ],
+          "action": "See all"
+        },
+        {
+          "type": "progress",
+          "span": 4,
+          "title": "Deal flow",
+          "items": [
+            {
+              "label": "Lead",
+              "value": 2,
+              "max": 4
+            },
+            {
+              "label": "Qualified",
+              "value": 2,
+              "max": 4
+            },
+            {
+              "label": "Proposal",
+              "value": 1,
+              "max": 4
+            },
+            {
+              "label": "Negotiation",
+              "value": 2,
+              "max": 4
+            },
+            {
+              "label": "Won",
+              "value": 2,
+              "max": 4
+            }
+          ],
+          "action": "Pipeline →"
+        }
+      ],
+      "greeting": "Welcome back, {name}",
+      "subtitle": "Your lending workspace at a glance",
+      "group": "Menu"
+    },
+    {
+      "id": "tokenization",
+      "title": "Tokenization",
+      "icon": "zap",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Minted this week",
+          "value": 36,
+          "icon": "zap",
+          "delta": 12.4
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Tokenized in Q4",
+          "value": 2220000,
+          "format": "compactCurrency",
+          "icon": "coins"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Ready to mint",
+          "value": 5,
+          "icon": "check",
+          "deltaLabel": "$1.77M waiting"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Avg hours to mint",
+          "value": 5.6,
+          "icon": "clock",
+          "delta": -8,
+          "invert": true
+        },
+        {
+          "type": "progress",
+          "span": 4,
+          "title": "Pipeline stages",
+          "items": [
+            {
+              "label": "Gathering",
+              "value": 18,
+              "max": 20
+            },
+            {
+              "label": "Underwriting",
+              "value": 11,
+              "max": 20
+            },
+            {
+              "label": "Ready to mint",
+              "value": 5,
+              "max": 20
+            }
+          ],
+          "action": "Mint ready loans"
+        },
+        {
+          "type": "bar",
+          "span": 5,
+          "title": "Minted per day",
+          "labels": [
+            "Sun",
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri",
+            "Sat"
+          ],
+          "series": [
+            {
+              "name": "Mortgage",
+              "data": [
+                4,
+                6,
+                5,
+                8,
+                7,
+                6,
+                9
+              ]
+            },
+            {
+              "name": "MBS",
+              "data": [
+                2,
+                3,
+                4,
+                3,
+                5,
+                4,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "type": "gauge",
+          "span": 3,
+          "title": "Q4 goal",
+          "value": 68,
+          "max": 100,
+          "format": "percent",
+          "caption": "$2.38M of $3.5M · projected 86%"
+        },
+        {
+          "type": "table",
+          "span": 12,
+          "title": "Recent mints",
+          "columns": [
+            {
+              "key": "id",
+              "label": "Token",
+              "type": "mono"
+            },
+            {
+              "key": "prop",
+              "label": "Property",
+              "type": "strong"
+            },
+            {
+              "key": "lender",
+              "label": "Lender"
+            },
+            {
+              "key": "amt",
+              "label": "Amount",
+              "type": "money"
+            },
+            {
+              "key": "net",
+              "label": "Network",
+              "type": "chip"
+            },
+            {
+              "key": "st",
+              "label": "Status",
+              "type": "badge"
+            },
+            {
+              "key": "when",
+              "label": "Minted"
+            }
+          ],
+          "rows": [
+            {
+              "id": "#OBT-4412",
+              "prop": "Maple Court 14",
+              "lender": "Adventure Lending",
+              "amt": 420000,
+              "net": "Ethereum",
+              "st": "Confirmed",
+              "when": "Today"
+            },
+            {
+              "id": "#OBT-4411",
+              "prop": "Riverside Lofts",
+              "lender": "Harbor Mortgage",
+              "amt": 380000,
+              "net": "Polygon",
+              "st": "Confirmed",
+              "when": "Today"
+            },
+            {
+              "id": "#OBT-4410",
+              "prop": "Oak Ridge Duplex",
+              "lender": "Crestline Bank",
+              "amt": 290000,
+              "net": "Ethereum",
+              "st": "Confirmed",
+              "when": "Yesterday"
+            },
+            {
+              "id": "#OBT-4409",
+              "prop": "Bayview 3B",
+              "lender": "Northfield Credit",
+              "amt": 310000,
+              "net": "Polygon",
+              "st": "Pending",
+              "when": "Yesterday"
+            },
+            {
+              "id": "#OBT-4408",
+              "prop": "Cedar Mews",
+              "lender": "Pinewood Capital",
+              "amt": 520000,
+              "net": "Ethereum",
+              "st": "Confirmed",
+              "when": "Dec 4"
+            },
+            {
+              "id": "#OBT-4407",
+              "prop": "Hillcrest 7",
+              "lender": "Adventure Lending",
+              "amt": 140000,
+              "net": "Polygon",
+              "st": "Confirmed",
+              "when": "Dec 3"
+            }
+          ],
+          "tabs": [
+            "All",
+            "Confirmed",
+            "Pending"
+          ],
+          "searchable": true
+        }
+      ],
+      "subtitle": "1,284 loans tokenized · 5 ready to mint",
+      "actions": [
+        {
+          "label": "Mint batch"
+        },
+        {
+          "label": "Export CSV"
+        }
+      ],
+      "group": "Menu"
+    },
+    {
+      "id": "loans",
+      "title": "Loan files",
+      "icon": "folder",
+      "widgets": [
+        {
+          "type": "cards",
+          "span": 8,
+          "cols": 3,
+          "filters": [
+            "All",
+            "Pending",
+            "Quality review",
+            "Closed"
+          ],
+          "items": [
+            {
+              "title": "Maple Court 14",
+              "tag": "External · Shared",
+              "status": "Pending",
+              "text": "14 Maple Court, Austin TX · Adventure Lending",
+              "progress": 58,
+              "meta": "7 of 12 documents",
+              "actions": [
+                "Open",
+                "Share"
+              ]
+            },
+            {
+              "title": "Riverside Lofts",
+              "tag": "Internal · Private",
+              "status": "Quality review",
+              "text": "88 River Rd, Denver CO · Harbor Mortgage",
+              "progress": 83,
+              "meta": "10 of 12 documents",
+              "actions": [
+                "Open",
+                "Share"
+              ]
+            },
+            {
+              "title": "Oak Ridge Duplex",
+              "tag": "External · Shared",
+              "status": "Closed",
+              "text": "5 Oak Ridge, Boise ID · Crestline Bank",
+              "progress": 100,
+              "meta": "12 of 12 documents",
+              "actions": [
+                "Open",
+                "Share"
+              ]
+            },
+            {
+              "title": "Bayview 3B",
+              "tag": "Internal · Shared",
+              "status": "Pending",
+              "text": "301 Bayview Ave, Tampa FL · Northfield Credit",
+              "progress": 33,
+              "meta": "4 of 12 documents",
+              "actions": [
+                "Open",
+                "Share"
+              ]
+            },
+            {
+              "title": "Cedar Mews",
+              "tag": "External · Private",
+              "status": "Quality review",
+              "text": "12 Cedar Mews, Raleigh NC · Pinewood Capital",
+              "progress": 75,
+              "meta": "9 of 12 documents",
+              "actions": [
+                "Open",
+                "Share"
+              ]
+            },
+            {
+              "title": "Hillcrest 7",
+              "tag": "Internal · Shared",
+              "status": "Pending",
+              "text": "7 Hillcrest Dr, Reno NV · Adventure Lending",
+              "progress": 50,
+              "meta": "6 of 12 documents",
+              "actions": [
+                "Open",
+                "Share"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "gauge",
+          "span": 4,
+          "title": "Documents",
+          "value": 69,
+          "max": 100,
+          "format": "percent",
+          "caption": "196 received · 89 missing"
+        },
+        {
+          "type": "donut",
+          "span": 6,
+          "title": "By status",
+          "items": [
+            {
+              "label": "Pending",
+              "value": 3
+            },
+            {
+              "label": "Quality review",
+              "value": 2
+            },
+            {
+              "label": "Closed",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "type": "bar",
+          "span": 6,
+          "title": "By lender",
+          "labels": [
+            "Adventure Lending",
+            "Harbor Mortgage",
+            "Crestline Bank",
+            "Northfield Credit",
+            "Pinewood Capital"
+          ],
+          "series": [
+            {
+              "name": "Files",
+              "data": [
+                2,
+                1,
+                1,
+                1,
+                1
               ]
             }
           ],
-          "format": "currency"
+          "horizontal": true
+        }
+      ],
+      "subtitle": "9 files · 6 still collecting documents",
+      "badge": 6,
+      "actions": [
+        {
+          "label": "Upload file"
+        },
+        {
+          "label": "Export CSV"
+        }
+      ],
+      "group": "Menu"
+    },
+    {
+      "id": "insights",
+      "title": "Insights",
+      "icon": "chart",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Originated",
+          "value": 6460000,
+          "format": "compactCurrency",
+          "icon": "wallet",
+          "delta": 9
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Tokenized",
+          "value": 5030000,
+          "format": "compactCurrency",
+          "icon": "zap",
+          "delta": 14
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Conversion",
+          "value": 77.9,
+          "format": "percent",
+          "icon": "target",
+          "delta": 3
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Average loan",
+          "value": 24100,
+          "format": "currency",
+          "icon": "coins"
+        },
+        {
+          "type": "bar",
+          "span": 8,
+          "title": "Loan volume",
+          "labels": [
+            "W1",
+            "W2",
+            "W3",
+            "W4",
+            "W5"
+          ],
+          "series": [
+            {
+              "name": "Originated",
+              "data": [
+                1100000,
+                1400000,
+                1200000,
+                1500000,
+                1260000
+              ]
+            },
+            {
+              "name": "Tokenized",
+              "data": [
+                800000,
+                1100000,
+                950000,
+                1200000,
+                980000
+              ]
+            }
+          ],
+          "format": "compactCurrency",
+          "tabs": [
+            "7D",
+            "30D",
+            "90D",
+            "12M"
+          ]
         },
         {
           "type": "donut",
@@ -148,152 +872,133 @@
           "title": "Portfolio mix",
           "items": [
             {
-              "label": "SME loans",
+              "label": "Residential",
               "value": 42
             },
             {
-              "label": "Mortgages",
-              "value": 28
+              "label": "Commercial",
+              "value": 26
             },
             {
-              "label": "Auto",
+              "label": "MBS pools",
               "value": 18
             },
             {
-              "label": "Consumer",
-              "value": 12
+              "label": "Bridge",
+              "value": 14
             }
           ],
-          "format": "percent",
-          "center": {
-            "label": "Mix",
-            "value": 100
-          }
+          "format": "percent"
+        },
+        {
+          "type": "bar",
+          "span": 6,
+          "title": "Top lenders",
+          "labels": [
+            "Adventure Lending",
+            "Harbor Mortgage",
+            "Crestline Bank",
+            "Northfield Credit",
+            "Pinewood Capital"
+          ],
+          "series": [
+            {
+              "name": "Volume",
+              "data": [
+                1800000,
+                1400000,
+                1100000,
+                900000,
+                700000
+              ]
+            }
+          ],
+          "horizontal": true,
+          "format": "compactCurrency"
         },
         {
           "type": "list",
-          "span": 5,
-          "title": "Team activity",
+          "span": 6,
+          "title": "Highlights",
           "items": [
             {
-              "title": "Maya Okafor closed a deal",
-              "subtitle": "Brightline Labs · $48,200",
-              "meta": "5m",
-              "icon": "trophy"
+              "title": "Tokenized volume up 14%",
+              "subtitle": "Best week since launch",
+              "icon": "sparkle"
             },
             {
-              "title": "Priya Raman commented on Q4 plan",
-              "subtitle": "“Let’s align on targets Friday”",
-              "meta": "22m",
-              "icon": "message"
+              "title": "Bridge loans convert fastest",
+              "subtitle": "5.1 h average to mint",
+              "icon": "sparkle"
             },
             {
-              "title": "New lead from website",
-              "subtitle": "Atlas Dental requested a demo",
-              "meta": "1h",
-              "icon": "zap"
-            },
-            {
-              "title": "Noah Fischer uploaded 3 files",
-              "subtitle": "Brand guidelines v2",
-              "meta": "3h",
-              "icon": "file"
-            }
-          ],
-          "variant": "feed"
-        },
-        {
-          "type": "table",
-          "span": 7,
-          "title": "Deal flow",
-          "columns": [
-            {
-              "key": "deal",
-              "label": "Applicant",
-              "type": "strong"
-            },
-            {
-              "key": "company",
-              "label": "Business"
-            },
-            {
-              "key": "stage",
-              "label": "Stage",
-              "type": "badge"
-            },
-            {
-              "key": "value",
-              "label": "Amount",
-              "type": "money"
-            }
-          ],
-          "rows": [
-            {
-              "deal": "Ivan Petrov",
-              "company": "Brightline Labs",
-              "owner": "Maya Okafor",
-              "value": 48200,
-              "stage": "Review",
-              "close": "Dec 12"
-            },
-            {
-              "deal": "Sofia Marin",
-              "company": "Kestrel Foods",
-              "owner": "Leo Brandt",
-              "value": 12500,
-              "stage": "Approved",
-              "close": "Dec 18"
-            },
-            {
-              "deal": "Ethan Clarke",
-              "company": "Halden Group",
-              "owner": "Priya Raman",
-              "value": 86400,
-              "stage": "Pending",
-              "close": "Jan 06"
-            },
-            {
-              "deal": "Zara Haddad",
-              "company": "Northpeak Media",
-              "owner": "Tomás Ruiz",
-              "value": 9800,
-              "stage": "Declined",
-              "close": "Dec 09"
-            },
-            {
-              "deal": "Kenji Mori",
-              "company": "Verde Logistics",
-              "owner": "Hana Sato",
-              "value": 132000,
-              "stage": "Approved",
-              "close": "Nov 28"
+              "title": "3 lenders added this month",
+              "subtitle": "Granite Trust, Bluebird Homes, Sankofa",
+              "icon": "sparkle"
             }
           ]
         }
-      ]
+      ],
+      "subtitle": "Volume, mix and conversion",
+      "actions": [
+        {
+          "label": "Export"
+        }
+      ],
+      "group": "Menu"
     },
     {
-      "id": "contacts",
-      "title": "Borrowers",
+      "id": "customers",
+      "title": "Customers",
       "icon": "users",
       "widgets": [
         {
+          "type": "kpi",
+          "span": 3,
+          "label": "Total customers",
+          "value": 14,
+          "icon": "users"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Active",
+          "value": 8,
+          "icon": "check"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Open pipeline",
+          "value": 4570000,
+          "format": "compactCurrency",
+          "icon": "briefcase"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Avg lifetime value",
+          "value": 472000,
+          "format": "compactCurrency",
+          "icon": "coins"
+        },
+        {
           "type": "table",
           "span": 12,
-          "title": "Borrowers",
+          "title": "Customers",
           "columns": [
             {
               "key": "name",
-              "label": "Name",
+              "label": "Customer",
               "type": "person"
             },
             {
-              "key": "company",
+              "key": "co",
               "label": "Company"
             },
             {
-              "key": "email",
-              "label": "Email"
+              "key": "city",
+              "label": "City"
             },
             {
               "key": "status",
@@ -301,466 +1006,615 @@
               "type": "badge"
             },
             {
-              "key": "last",
-              "label": "Last touch"
+              "key": "value",
+              "label": "Value",
+              "type": "money"
             },
             {
-              "key": "value",
-              "label": "Lifetime value",
-              "type": "money"
+              "key": "last",
+              "label": "Last contact"
             }
           ],
           "rows": [
             {
-              "name": "Maya Okafor",
-              "company": "Brightline Labs",
-              "email": "maya.okafor@example.com",
+              "name": "Rhea Didierjean",
+              "co": "Adventure Lending",
+              "city": "Austin",
               "status": "Active",
-              "value": 24000,
-              "last": "2h ago"
+              "value": 620000,
+              "last": "Today"
             },
             {
-              "name": "Leo Brandt",
-              "company": "Kestrel Foods",
-              "email": "leo.brandt@example.com",
-              "status": "Lead",
-              "value": 8000,
+              "name": "Marcus Hale",
+              "co": "Harbor Mortgage",
+              "city": "Denver",
+              "status": "Active",
+              "value": 540000,
+              "last": "Today"
+            },
+            {
+              "name": "Ines Okafor",
+              "co": "Crestline Bank",
+              "city": "Boise",
+              "status": "Prospect",
+              "value": 310000,
               "last": "Yesterday"
             },
             {
-              "name": "Priya Raman",
-              "company": "Halden Group",
-              "email": "priya.raman@example.com",
+              "name": "Tom Brady-Lee",
+              "co": "Northfield Credit",
+              "city": "Tampa",
               "status": "Active",
-              "value": 52000,
-              "last": "3d ago"
+              "value": 480000,
+              "last": "Dec 4"
             },
             {
-              "name": "Tomás Ruiz",
-              "company": "Northpeak Media",
-              "email": "tom.s.ruiz@example.com",
-              "status": "Away",
-              "value": 3100,
-              "last": "Today"
-            },
-            {
-              "name": "Hana Sato",
-              "company": "Verde Logistics",
-              "email": "hana.sato@example.com",
-              "status": "Lead",
-              "value": 12800,
-              "last": "1w ago"
-            },
-            {
-              "name": "Noah Fischer",
-              "company": "Quillstone",
-              "email": "noah.fischer@example.com",
+              "name": "Sara Lind",
+              "co": "Pinewood Capital",
+              "city": "Raleigh",
               "status": "Active",
-              "value": 41000,
-              "last": "Today"
+              "value": 450000,
+              "last": "Dec 2"
             },
             {
-              "name": "Amara Diallo",
-              "company": "Atlas Dental",
-              "email": "amara.diallo@example.com",
+              "name": "Owen Price",
+              "co": "Granite Trust",
+              "city": "Reno",
               "status": "Churned",
-              "value": 0,
-              "last": "2mo ago"
+              "value": 120000,
+              "last": "Nov 20"
             },
             {
-              "name": "Ivan Petrov",
-              "company": "Bluefin Studio",
-              "email": "ivan.petrov@example.com",
+              "name": "Lea Moreau",
+              "co": "Bluebird Homes",
+              "city": "Austin",
+              "status": "Prospect",
+              "value": 270000,
+              "last": "Nov 28"
+            },
+            {
+              "name": "Kofi Mensah",
+              "co": "Sankofa Finance",
+              "city": "Atlanta",
               "status": "Active",
-              "value": 18500,
-              "last": "4d ago"
-            },
-            {
-              "name": "Sofia Marin",
-              "company": "Cobalt Energy",
-              "email": "sofia.marin@example.com",
-              "status": "Active",
-              "value": 24000,
-              "last": "2h ago"
-            },
-            {
-              "name": "Ethan Clarke",
-              "company": "Marigold Retail",
-              "email": "ethan.clarke@example.com",
-              "status": "Lead",
-              "value": 8000,
-              "last": "Yesterday"
+              "value": 390000,
+              "last": "Dec 1"
             }
+          ],
+          "tabs": [
+            "All",
+            "Active",
+            "Prospect",
+            "Churned"
           ],
           "searchable": true
         }
       ],
-      "subtitle": "10 people · 8 companies",
+      "subtitle": "14 customers · 8 active",
+      "badge": 12,
       "actions": [
         {
-          "label": "Add contact"
+          "label": "Add customer"
         },
         {
-          "label": "Import CSV",
-          "icon": "download"
+          "label": "Export"
         }
-      ]
+      ],
+      "group": "CRM"
     },
     {
-      "id": "pipeline",
-      "title": "Applications",
+      "id": "deals",
+      "title": "Deals",
       "icon": "kanban",
       "widgets": [
         {
           "type": "kpi",
           "span": 3,
           "label": "Open pipeline",
-          "value": 412800,
-          "format": "currency",
-          "icon": "briefcase",
-          "delta": 8.4
+          "value": 4570000,
+          "format": "compactCurrency",
+          "icon": "briefcase"
         },
         {
           "type": "kpi",
           "span": 3,
-          "label": "Weighted",
-          "value": 186300,
-          "format": "currency",
-          "icon": "target",
-          "delta": 5.1
+          "label": "Weighted forecast",
+          "value": 2330000,
+          "format": "compactCurrency",
+          "icon": "analytics"
         },
         {
           "type": "kpi",
           "span": 3,
-          "label": "Avg deal size",
-          "value": 18400,
-          "format": "currency",
-          "icon": "tag",
-          "delta": -2.3
+          "label": "Won this quarter",
+          "value": 990000,
+          "format": "compactCurrency",
+          "icon": "trophy"
         },
         {
           "type": "kpi",
           "span": 3,
           "label": "Win rate",
-          "value": 31.5,
+          "value": 16.7,
           "format": "percent",
-          "icon": "trophy",
-          "delta": 3.2
+          "icon": "target"
         },
         {
           "type": "kanban",
           "span": 12,
-          "title": "Deal board",
-          "subtitle": "Drag cards between columns",
+          "title": "Deals",
+          "subtitle": "Drag deals between stages",
+          "tabs": [
+            "Board",
+            "List"
+          ],
+          "format": "compactCurrency",
           "columns": [
             {
-              "title": "Applied",
+              "title": "Lead",
               "cards": [
                 {
-                  "title": "Website revamp",
-                  "subtitle": "Halden Group",
-                  "value": 12000,
-                  "owner": "Tomás Ruiz",
-                  "due": "Dec 9",
+                  "title": "Maple Court refinance",
+                  "subtitle": "Adventure Lending",
+                  "value": 420000,
                   "tags": [
-                    "Hot"
-                  ]
+                    "20%"
+                  ],
+                  "due": "Dec 10"
                 },
                 {
-                  "title": "Fleet tracking",
-                  "subtitle": "Northpeak Media",
-                  "value": 8400,
-                  "owner": "Hana Sato",
-                  "due": "Dec 12",
+                  "title": "Bayview 3B purchase",
+                  "subtitle": "Northfield Credit",
+                  "value": 310000,
                   "tags": [
-                    "Renewal"
-                  ]
-                },
-                {
-                  "title": "POS hardware",
-                  "subtitle": "Verde Logistics",
-                  "value": 26500,
-                  "owner": "Noah Fischer",
-                  "due": "Dec 15"
+                    "15%"
+                  ],
+                  "due": "Dec 10"
                 }
               ]
             },
             {
-              "title": "Underwriting",
+              "title": "Qualified",
               "cards": [
                 {
-                  "title": "Annual audit",
-                  "subtitle": "Quillstone",
-                  "value": 4200,
-                  "owner": "Amara Diallo",
-                  "due": "Dec 19",
+                  "title": "Cedar Mews bridge",
+                  "subtitle": "Pinewood Capital",
+                  "value": 680000,
                   "tags": [
-                    "Hot"
-                  ]
+                    "35%"
+                  ],
+                  "due": "Dec 13"
                 },
                 {
-                  "title": "Clinic software",
-                  "subtitle": "Atlas Dental",
-                  "value": 61000,
-                  "owner": "Ivan Petrov",
-                  "due": "Jan 4"
+                  "title": "Hillcrest 7 HELOC",
+                  "subtitle": "Adventure Lending",
+                  "value": 140000,
+                  "tags": [
+                    "40%"
+                  ],
+                  "due": "Dec 13"
                 }
               ]
             },
             {
-              "title": "Approved",
+              "title": "Proposal",
               "cards": [
                 {
-                  "title": "Brand refresh",
-                  "subtitle": "Bluefin Studio",
-                  "value": 17800,
-                  "owner": "Sofia Marin",
-                  "due": "Jan 9",
+                  "title": "Riverside Lofts pool",
+                  "subtitle": "Harbor Mortgage",
+                  "value": 1200000,
                   "tags": [
-                    "Renewal"
-                  ]
-                },
-                {
-                  "title": "Cloud backup",
-                  "subtitle": "Cobalt Energy",
-                  "value": 9300,
-                  "owner": "Ethan Clarke",
-                  "due": "Dec 9",
-                  "tags": [
-                    "Hot"
-                  ]
-                },
-                {
-                  "title": "Loyalty app",
-                  "subtitle": "Marigold Retail",
-                  "value": 33000,
-                  "owner": "Zara Haddad",
-                  "due": "Dec 12"
+                    "55%"
+                  ],
+                  "due": "Dec 16"
                 }
               ]
             },
             {
-              "title": "Funded",
+              "title": "Negotiation",
               "cards": [
                 {
-                  "title": "Solar install",
-                  "subtitle": "Pinewood Health",
-                  "value": 74000,
-                  "owner": "Kenji Mori",
-                  "due": "Dec 15"
+                  "title": "Oak Ridge servicing",
+                  "subtitle": "Crestline Bank",
+                  "value": 860000,
+                  "tags": [
+                    "75%"
+                  ],
+                  "due": "Dec 19"
                 },
                 {
-                  "title": "Warehouse WMS",
-                  "subtitle": "Sable Motors",
-                  "value": 21000,
-                  "owner": "Lucia Romano",
-                  "due": "Dec 19",
+                  "title": "Granite MBS tranche",
+                  "subtitle": "Granite Trust",
+                  "value": 960000,
                   "tags": [
-                    "Hot"
-                  ]
+                    "70%"
+                  ],
+                  "due": "Dec 19"
+                }
+              ]
+            },
+            {
+              "title": "Won",
+              "cards": [
+                {
+                  "title": "Sunset Plaza",
+                  "subtitle": "Harbor Mortgage",
+                  "value": 540000,
+                  "tags": [
+                    "100%"
+                  ],
+                  "due": "Dec 22"
+                },
+                {
+                  "title": "Willow Park",
+                  "subtitle": "Crestline Bank",
+                  "value": 450000,
+                  "tags": [
+                    "100%"
+                  ],
+                  "due": "Dec 22"
                 }
               ]
             }
           ]
         }
       ],
-      "subtitle": "Move deals through stages",
+      "subtitle": "10 open deals",
+      "badge": 10,
       "actions": [
         {
           "label": "New deal"
         }
-      ]
+      ],
+      "group": "CRM"
     },
     {
-      "id": "reports",
-      "title": "Reports",
-      "icon": "chart",
+      "id": "users",
+      "title": "Users & access",
+      "icon": "shield",
       "widgets": [
         {
-          "type": "bar",
-          "span": 8,
-          "title": "Revenue by quarter",
-          "labels": [
-            "Q1",
-            "Q2",
-            "Q3",
-            "Q4"
-          ],
-          "series": [
-            {
-              "name": "2025",
-              "data": [
-                182000,
-                204000,
-                221000,
-                248000
-              ]
-            },
-            {
-              "name": "2026",
-              "data": [
-                210000,
-                236000,
-                262000,
-                301000
-              ]
-            }
-          ],
-          "format": "currency"
+          "type": "kpi",
+          "span": 3,
+          "label": "Total users",
+          "value": 12,
+          "icon": "users"
         },
         {
-          "type": "donut",
-          "span": 4,
-          "title": "Revenue by region",
-          "items": [
-            {
-              "label": "North America",
-              "value": 48
-            },
-            {
-              "label": "Europe",
-              "value": 31
-            },
-            {
-              "label": "Asia Pacific",
-              "value": 15
-            },
-            {
-              "label": "Other",
-              "value": 6
-            }
-          ],
+          "type": "kpi",
+          "span": 3,
+          "label": "Online now",
+          "value": 3,
+          "icon": "zap"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Pending invites",
+          "value": 2,
+          "icon": "mail"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Two-factor adoption",
+          "value": 50,
           "format": "percent",
-          "center": {
-            "label": "Share",
-            "value": 100
-          }
+          "icon": "lock"
         },
         {
-          "type": "heatmap",
-          "span": 12,
-          "title": "Activity by hour",
+          "type": "table",
+          "span": 8,
+          "title": "Users & access",
+          "columns": [
+            {
+              "key": "name",
+              "label": "User",
+              "type": "person"
+            },
+            {
+              "key": "role",
+              "label": "Role",
+              "type": "badge"
+            },
+            {
+              "key": "team",
+              "label": "Team"
+            },
+            {
+              "key": "status",
+              "label": "Status",
+              "type": "chip"
+            },
+            {
+              "key": "tfa",
+              "label": "2FA"
+            },
+            {
+              "key": "last",
+              "label": "Last active"
+            }
+          ],
           "rows": [
-            "Mon",
-            "Tue",
-            "Wed",
-            "Thu",
-            "Fri",
-            "Sat",
-            "Sun"
+            {
+              "name": "Clinton Boniface",
+              "role": "Admin",
+              "team": "Leadership",
+              "status": "Online",
+              "tfa": "On",
+              "last": "Now"
+            },
+            {
+              "name": "Rhea Didierjean",
+              "role": "Manager",
+              "team": "Origination",
+              "status": "Online",
+              "tfa": "On",
+              "last": "5 min"
+            },
+            {
+              "name": "Marcus Hale",
+              "role": "Agent",
+              "team": "Underwriting",
+              "status": "Online",
+              "tfa": "Off",
+              "last": "12 min"
+            },
+            {
+              "name": "Ines Okafor",
+              "role": "Agent",
+              "team": "Processing",
+              "status": "Away",
+              "tfa": "On",
+              "last": "1 h"
+            },
+            {
+              "name": "Kofi Mensah",
+              "role": "Viewer",
+              "team": "Finance",
+              "status": "Invited",
+              "tfa": "Off",
+              "last": "—"
+            },
+            {
+              "name": "Lea Moreau",
+              "role": "Agent",
+              "team": "Servicing",
+              "status": "Offline",
+              "tfa": "Off",
+              "last": "Yesterday"
+            }
+          ],
+          "tabs": [
+            "All",
+            "Admins",
+            "Managers",
+            "Agents",
+            "Viewers"
+          ]
+        },
+        {
+          "type": "matrix",
+          "span": 4,
+          "title": "Roles & permissions",
+          "rows": [
+            "Admin",
+            "Manager",
+            "Agent",
+            "Viewer"
           ],
           "cols": [
-            "8",
-            "9",
-            "10",
-            "11",
-            "12",
-            "13",
-            "14",
-            "15",
-            "16",
-            "17",
-            "18"
+            "View",
+            "Edit",
+            "Mint",
+            "Export"
           ],
           "values": [
             [
-              14,
-              26,
-              25,
-              28,
-              30,
-              26,
-              22,
-              13,
-              13,
-              7,
-              12
+              1,
+              1,
+              1,
+              1
             ],
             [
-              21,
-              23,
-              29,
-              25,
-              25,
-              24,
-              19,
-              17,
-              11,
-              7,
-              9
+              1,
+              1,
+              1,
+              0
             ],
             [
-              18,
-              23,
-              29,
-              30,
-              29,
-              24,
-              21,
-              11,
-              12,
-              5,
-              7
+              1,
+              1,
+              0,
+              0
             ],
             [
-              19,
-              25,
-              27,
-              27,
-              30,
-              28,
-              16,
-              17,
-              14,
-              6,
-              6
-            ],
-            [
-              16,
-              24,
-              27,
-              32,
-              25,
-              21,
-              17,
-              13,
-              11,
-              9,
-              7
-            ],
-            [
-              5,
-              8,
-              10,
-              11,
-              12,
-              6,
-              7,
-              11,
-              2,
-              9,
-              8
-            ],
-            [
-              6,
-              13,
-              14,
-              13,
-              13,
-              14,
-              9,
-              8,
-              6,
-              8,
-              8
+              1,
+              0,
+              0,
+              0
             ]
-          ],
-          "legend": [
-            "Fewer",
-            "More"
           ]
+        },
+        {
+          "type": "list",
+          "span": 12,
+          "title": "Audit log",
+          "items": [
+            {
+              "title": "Rhea minted batch #13",
+              "subtitle": "Today 09:12",
+              "icon": "shield"
+            },
+            {
+              "title": "Marcus changed Oak Ridge status",
+              "subtitle": "Today 08:40",
+              "icon": "shield"
+            },
+            {
+              "title": "Clinton Boniface invited Kofi Mensah",
+              "subtitle": "Yesterday",
+              "icon": "shield"
+            }
+          ],
+          "variant": "feed"
         }
-      ]
+      ],
+      "subtitle": "12 users · 2 invites pending",
+      "badge": 2,
+      "actions": [
+        {
+          "label": "Invite user"
+        },
+        {
+          "label": "Export"
+        }
+      ],
+      "group": "CRM"
+    },
+    {
+      "id": "inbox",
+      "title": "Inbox",
+      "icon": "inbox",
+      "widgets": [
+        {
+          "type": "list",
+          "span": 4,
+          "title": "Conversations",
+          "items": [
+            {
+              "title": "Rhea Didierjean",
+              "subtitle": "Appraisal booked for Maple Court",
+              "meta": "9:12",
+              "unread": true
+            },
+            {
+              "title": "Harbor Mortgage",
+              "subtitle": "Updated rate sheet attached",
+              "meta": "8:40",
+              "unread": true
+            },
+            {
+              "title": "Marcus Hale",
+              "subtitle": "Riverside needs a second review",
+              "meta": "Yesterday",
+              "unread": true
+            },
+            {
+              "title": "Sara Lind",
+              "subtitle": "Can we close before the 20th?",
+              "meta": "Mon",
+              "unread": false
+            }
+          ],
+          "variant": "inbox",
+          "tabs": [
+            "All",
+            "Unread"
+          ]
+        },
+        {
+          "type": "chat",
+          "span": 8,
+          "title": "Rhea Didierjean",
+          "subtitle": "Adventure Lending · View customer",
+          "messages": [
+            {
+              "text": "Appraisal is booked for Thursday at Maple Court."
+            },
+            {
+              "text": "Perfect — I will update the loan file.",
+              "me": true
+            },
+            {
+              "text": "They also asked for the title report."
+            }
+          ],
+          "suggestions": [
+            "Thanks, received!",
+            "Sending the documents now.",
+            "Can we schedule a quick call?"
+          ],
+          "placeholder": "Write a reply…"
+        }
+      ],
+      "subtitle": "3 unread",
+      "badge": 3,
+      "actions": [
+        {
+          "label": "New message"
+        }
+      ],
+      "group": "CRM"
+    },
+    {
+      "id": "tasks",
+      "title": "Tasks",
+      "icon": "check",
+      "widgets": [
+        {
+          "type": "checklist",
+          "span": 8,
+          "title": "Tasks",
+          "subtitle": "Today · this week",
+          "tabs": [
+            "All",
+            "Today",
+            "Upcoming",
+            "Completed"
+          ],
+          "items": [
+            {
+              "title": "Verify income docs · Maple Court",
+              "due": "Today · 03d 12h left",
+              "tag": "Rhea"
+            },
+            {
+              "title": "Order appraisal · Bayview 3B",
+              "due": "Today",
+              "tag": "Ines"
+            },
+            {
+              "title": "Quality review · Riverside Lofts",
+              "due": "Wed",
+              "tag": "Marcus"
+            },
+            {
+              "title": "Mint batch #14",
+              "due": "Fri",
+              "tag": "Ines"
+            },
+            {
+              "title": "Send rate sheet to Pinewood",
+              "due": "Fri",
+              "tag": "Clinton Boniface"
+            },
+            {
+              "title": "Close Oak Ridge file",
+              "due": "Done",
+              "tag": "Marcus",
+              "done": true
+            }
+          ]
+        },
+        {
+          "type": "gauge",
+          "span": 4,
+          "title": "Progress",
+          "value": 43,
+          "max": 100,
+          "format": "percent",
+          "caption": "3 of 7 done this week"
+        }
+      ],
+      "subtitle": "7 open",
+      "badge": 7,
+      "actions": [
+        {
+          "label": "New task"
+        }
+      ],
+      "group": "Workspace"
     },
     {
       "id": "team",
@@ -768,95 +1622,293 @@
       "icon": "users",
       "widgets": [
         {
-          "type": "list",
-          "span": 6,
-          "title": "Members",
+          "type": "cards",
+          "span": 8,
+          "cols": 2,
           "items": [
             {
-              "title": "Maya Okafor",
-              "subtitle": "Product designer",
-              "badge": "Online"
+              "title": "Clinton Boniface",
+              "tag": "Head of lending",
+              "status": "Online",
+              "progress": 65,
+              "text": "Deals 4 · pipeline $1.2M · customers 6",
+              "meta": "Workload Balanced",
+              "actions": [
+                "Message",
+                "Email"
+              ]
             },
             {
-              "title": "Leo Brandt",
-              "subtitle": "Frontend engineer",
-              "badge": "Away"
+              "title": "Rhea Didierjean",
+              "tag": "Loan officer",
+              "status": "Online",
+              "progress": 27,
+              "text": "Deals 3 · pipeline $0.9M · customers 4",
+              "meta": "Workload Balanced",
+              "actions": [
+                "Message",
+                "Email"
+              ]
             },
             {
-              "title": "Priya Raman",
-              "subtitle": "Account executive",
-              "badge": "Online"
+              "title": "Marcus Hale",
+              "tag": "Underwriter",
+              "status": "Away",
+              "progress": 79,
+              "text": "Deals 2 · pipeline $0.8M · customers 3",
+              "meta": "Workload Busy",
+              "actions": [
+                "Message",
+                "Email"
+              ]
             },
             {
-              "title": "Tomás Ruiz",
-              "subtitle": "Data analyst",
-              "badge": "Online"
-            },
-            {
-              "title": "Hana Sato",
-              "subtitle": "Support lead",
-              "badge": "Away"
-            },
-            {
-              "title": "Noah Fischer",
-              "subtitle": "Project manager",
-              "badge": "Online"
-            },
-            {
-              "title": "Amara Diallo",
-              "subtitle": "Backend engineer",
-              "badge": "Online"
-            },
-            {
-              "title": "Ivan Petrov",
-              "subtitle": "Marketing lead",
-              "badge": "Away"
+              "title": "Ines Okafor",
+              "tag": "Processor",
+              "status": "Offline",
+              "progress": 15,
+              "text": "Deals 1 · pipeline $0.4M · customers 2",
+              "meta": "Workload Balanced",
+              "actions": [
+                "Message",
+                "Email"
+              ]
             }
           ]
         },
         {
-          "type": "progress",
-          "span": 6,
-          "title": "Capacity this week",
+          "type": "list",
+          "span": 4,
+          "title": "Pipeline leaderboard",
           "items": [
             {
-              "label": "Maya Okafor",
-              "value": 32,
-              "max": 40,
-              "format": "number",
-              "meta": "hours booked"
+              "title": "Clinton Boniface",
+              "value": 1200000,
+              "format": "compactCurrency",
+              "pct": 100
             },
             {
-              "label": "Leo Brandt",
-              "value": 38,
-              "max": 40,
-              "format": "number",
-              "meta": "hours booked"
+              "title": "Rhea Didierjean",
+              "value": 900000,
+              "format": "compactCurrency",
+              "pct": 75
             },
             {
-              "label": "Priya Raman",
-              "value": 24,
-              "max": 40,
-              "format": "number",
-              "meta": "hours booked"
+              "title": "Marcus Hale",
+              "value": 800000,
+              "format": "compactCurrency",
+              "pct": 66
             },
             {
-              "label": "Tomás Ruiz",
-              "value": 40,
-              "max": 40,
-              "format": "number",
-              "meta": "hours booked"
+              "title": "Ines Okafor",
+              "value": 400000,
+              "format": "compactCurrency",
+              "pct": 33
+            }
+          ],
+          "ranked": true
+        }
+      ],
+      "subtitle": "4 members · 3 online",
+      "actions": [
+        {
+          "label": "Invite member"
+        }
+      ],
+      "group": "Workspace"
+    },
+    {
+      "id": "calendar",
+      "title": "Calendar",
+      "icon": "calendar",
+      "widgets": [
+        {
+          "type": "monthgrid",
+          "span": 8,
+          "month": "2026-12",
+          "today": "2026-12-07",
+          "kinds": {
+            "Closing": "#4caf50",
+            "Meeting": "#2f6f86",
+            "Call": "#f59e0b",
+            "Review": "#8e44ad"
+          },
+          "events": [
+            {
+              "date": "2026-12-03",
+              "time": "10a",
+              "title": "Oak Ridge closing",
+              "kind": "Closing"
             },
             {
-              "label": "Hana Sato",
-              "value": 29,
-              "max": 40,
-              "format": "number",
-              "meta": "hours booked"
+              "date": "2026-12-07",
+              "time": "9a",
+              "title": "Pipeline sync",
+              "kind": "Meeting"
+            },
+            {
+              "date": "2026-12-08",
+              "time": "2p",
+              "title": "Call Harbor Mortgage",
+              "kind": "Call"
+            },
+            {
+              "date": "2026-12-10",
+              "time": "11a",
+              "title": "Riverside review",
+              "kind": "Review"
+            },
+            {
+              "date": "2026-12-14",
+              "time": "3p",
+              "title": "Maple Court closing",
+              "kind": "Closing"
+            },
+            {
+              "date": "2026-12-17",
+              "time": "10a",
+              "title": "Lender summit",
+              "kind": "Meeting"
+            },
+            {
+              "date": "2026-12-21",
+              "time": "1p",
+              "title": "Q4 audit review",
+              "kind": "Review"
+            }
+          ]
+        },
+        {
+          "type": "agenda",
+          "span": 4,
+          "title": "Today",
+          "items": [
+            {
+              "time": "09:00",
+              "title": "Pipeline sync",
+              "subtitle": "Whole team"
+            },
+            {
+              "time": "13:00",
+              "title": "Appraisal follow-up",
+              "subtitle": "Maple Court"
             }
           ]
         }
-      ]
+      ],
+      "subtitle": "December 2026 · 12 events",
+      "actions": [
+        {
+          "label": "New event"
+        }
+      ],
+      "group": "Workspace"
+    },
+    {
+      "id": "reports",
+      "title": "Reports",
+      "icon": "file",
+      "widgets": [
+        {
+          "type": "cards",
+          "span": 12,
+          "cols": 4,
+          "items": [
+            {
+              "title": "Portfolio performance",
+              "tag": "Weekly",
+              "text": "Balances, ages and yields per pool",
+              "meta": "Delivers M–F 08:00",
+              "actions": [
+                "CSV",
+                "Generate"
+              ]
+            },
+            {
+              "title": "Tokenization summary",
+              "tag": "Daily",
+              "text": "Minted loans by network and lender",
+              "meta": "Delivers M–F 08:00",
+              "actions": [
+                "CSV",
+                "Generate"
+              ]
+            },
+            {
+              "title": "CRM pipeline",
+              "tag": "Weekly",
+              "text": "Deals by stage and owner",
+              "meta": "Delivers M–F 08:00",
+              "actions": [
+                "CSV",
+                "Generate"
+              ]
+            },
+            {
+              "title": "Team productivity",
+              "tag": "Monthly",
+              "text": "Tasks, files and response times",
+              "meta": "Delivers M–F 08:00",
+              "actions": [
+                "CSV",
+                "Generate"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "span": 12,
+          "title": "Report history",
+          "columns": [
+            {
+              "key": "name",
+              "label": "Report",
+              "type": "strong"
+            },
+            {
+              "key": "type",
+              "label": "Type",
+              "type": "chip"
+            },
+            {
+              "key": "when",
+              "label": "Generated"
+            },
+            {
+              "key": "size",
+              "label": "Size"
+            }
+          ],
+          "rows": [
+            {
+              "name": "Portfolio performance · Nov",
+              "type": "PDF",
+              "when": "Dec 1",
+              "size": "1.2 MB"
+            },
+            {
+              "name": "Tokenization summary · W48",
+              "type": "CSV",
+              "when": "Nov 30",
+              "size": "84 KB"
+            },
+            {
+              "name": "CRM pipeline · Nov",
+              "type": "PDF",
+              "when": "Dec 1",
+              "size": "640 KB"
+            }
+          ]
+        }
+      ],
+      "subtitle": "4 reports · scheduled delivery on",
+      "actions": [
+        {
+          "label": "Generate report"
+        }
+      ],
+      "group": "Workspace"
     },
     {
       "id": "settings",
@@ -864,66 +1916,69 @@
       "icon": "settings",
       "widgets": [
         {
+          "type": "profile",
+          "span": 4,
+          "name": "Clinton Boniface",
+          "role": "Head of lending · TechDSolution",
+          "stats": [
+            {
+              "label": "Loans",
+              "value": 153
+            },
+            {
+              "label": "Minted",
+              "value": 1284
+            },
+            {
+              "label": "Team",
+              "value": 12
+            }
+          ]
+        },
+        {
           "type": "settings",
-          "span": 7,
-          "title": "Workspace",
+          "span": 8,
+          "title": "Personal details",
           "fields": [
             {
-              "label": "Workspace name",
+              "label": "Full name",
               "type": "text",
-              "value": "My workspace"
+              "value": "Clinton Boniface"
             },
             {
-              "label": "Currency",
-              "type": "select",
-              "options": [
-                "USD",
-                "EUR",
-                "GBP",
-                "NGN"
-              ],
-              "value": "USD"
+              "label": "Email",
+              "type": "text",
+              "value": "clinton@techdsolution.com"
             },
             {
-              "label": "Email digests",
-              "help": "Weekly summary every Monday",
-              "type": "toggle",
-              "value": true
+              "label": "Title",
+              "type": "text",
+              "value": "Head of lending"
+            },
+            {
+              "label": "Phone",
+              "type": "text",
+              "value": "+234 801 234 5678"
             },
             {
               "label": "Two-factor sign-in",
               "type": "toggle",
               "value": true
-            },
-            {
-              "label": "Compact tables",
-              "type": "toggle",
-              "value": false
             }
           ],
-          "save": "Save changes"
-        },
-        {
-          "type": "profile",
-          "span": 5,
-          "name": "Maya Okafor",
-          "role": "Owner",
-          "stats": [
-            {
-              "label": "Projects",
-              "value": 12
-            },
-            {
-              "label": "Clients",
-              "value": 48
-            },
-            {
-              "label": "Years",
-              "value": 4
-            }
-          ]
+          "save": "Save profile"
         }
-      ]
+      ],
+      "subtitle": "Profile, workspace, notifications, appearance and security",
+      "group": "Workspace"
     }
-  ]
+  ],
+  "brand": {
+    "name": "TechDSolution",
+    "logo": "../../assets/brand/techdsolution-logo.png",
+    "logoDark": "../../assets/brand/techdsolution-logo-dark.png",
+    "logoMark": "../../assets/brand/techdsolution-mark.png",
+    "logoMarkDark": "../../assets/brand/techdsolution-mark-dark.png",
+    "favicon": "../../assets/brand/techdsolution-icon.png"
+  }
 }

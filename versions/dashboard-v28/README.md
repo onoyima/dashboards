@@ -1,8 +1,8 @@
 # Lender · `dashboard-v28`
 
-**Lending / fintech CRM.** Clean with deep navy sidebar, portfolio donut, deal flow.
+**Lending & mortgage CRM.** Pale blue-grey page; a rounded frame whose left side is a green gradient sidebar (white pill active, count chips, goal meter) and right side a light sheet; Montserrat, white r17 cards with green-tinted shadows, folder-shaped loan-file cards and petrol pills.
 
-**Best for:** Lending, investment and brokerage back-offices: loan books, portfolios, deal flow.
+**Best for:** Lending, mortgage servicing and tokenization desks: loan files, minting pipeline, customers, deals, users & access and reports.
 
 Inspired by: [Dashboard v28](https://codexrui.com/components/dashboard-v28) (layout reference only; code, names and data are original).
 
@@ -17,8 +17,8 @@ Inspired by: [Dashboard v28](https://codexrui.com/components/dashboard-v28) (lay
 
 | | |
 |---|---|
-| Theme | preset `clean`, accent `#1d4ed8` |
+| Theme | preset `clean`, accent `#4caf50` |
 | Navigation | `sidebar` |
-| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo` |
-| Pages (6) | Portfolio, Borrowers, Applications, Reports, Team, Settings |
-| Components | [bar](../../src/components/bar/), [donut](../../src/components/donut/), [heatmap](../../src/components/heatmap/), [kanban](../../src/components/kanban/), [kpi](../../src/components/kpi/), [line](../../src/components/line/), [list](../../src/components/list/), [profile](../../src/components/profile/), [progress](../../src/components/progress/), [settings](../../src/components/settings/), [table](../../src/components/table/) |
+| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo`, `searchPlaceholder`, `palettes` |
+| Pages (13) | Dashboard, Tokenization, Loan files, Insights, Customers, Deals, Users & access, Inbox, Tasks, Team, Calendar, Reports, Settings |
+| Components | [agenda](../../src/components/agenda/), [bar](../../src/components/bar/), [cards](../../src/components/cards/), [chat](../../src/components/chat/), [checklist](../../src/components/checklist/), [donut](../../src/components/donut/), [gauge](../../src/components/gauge/), [kanban](../../src/components/kanban/), [kpi](../../src/components/kpi/), [line](../../src/components/line/), [list](../../src/components/list/), [matrix](../../src/components/matrix/), [monthgrid](../../src/components/monthgrid/), [profile](../../src/components/profile/), [progress](../../src/components/progress/), [rings](../../src/components/rings/), [settings](../../src/components/settings/), [table](../../src/components/table/) |

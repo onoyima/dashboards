@@ -2,11 +2,12 @@
   "id": "dashboard-v28",
   "order": 26,
   "name": "Lender",
-  "category": "Lending / fintech CRM",
-  "style": "Clean with deep navy sidebar, portfolio donut, deal flow",
-  "bestFor": "Lending, investment and brokerage back-offices: loan books, portfolios, deal flow.",
+  "category": "Lending & mortgage CRM",
+  "style": "Pale blue-grey page; a rounded frame whose left side is a green gradient sidebar (white pill active, count chips, goal meter) and right side a light sheet; Montserrat, white r17 cards with green-tinted shadows, folder-shaped loan-file cards and petrol pills",
+  "bestFor": "Lending, mortgage servicing and tokenization desks: loan files, minting pipeline, customers, deals, users & access and reports.",
   "source": {
     "name": "Dashboard v28",
     "url": "https://codexrui.com/components/dashboard-v28"
-  }
+  },
+  "rebuilt": true
 }
