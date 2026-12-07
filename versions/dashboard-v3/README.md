@@ -1,8 +1,8 @@
-# Homebase · `dashboard-v3`
+# Studio Desk · `dashboard-v3`
 
-**Personal workspace.** Clean light with pink accent.
+**Freelance designer workspace.** Mint-sage page, white cards with pastel cream / sky / pink / grey tiles, a dark glass application dock and a built-in second planner board; Plus Jakarta Sans.
 
-**Best for:** Simple personal dashboards: projects, details, calendar, inbox.
+**Best for:** Freelancers and studios: revenue and projects, profile and availability, ongoing projects, calendar, invoices, messages, file vault, bookmarks, team hubs, favourites, plus a planner board.
 
 Inspired by: [Dashboard v3](https://codexrui.com/components/dashboard-v3) (layout reference only; code, names and data are original).
 
@@ -17,8 +17,8 @@ Inspired by: [Dashboard v3](https://codexrui.com/components/dashboard-v3) (layou
 
 | | |
 |---|---|
-| Theme | preset `clean`, accent `#d6336c` |
-| Navigation | `sidebar` |
-| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo` |
-| Pages (4) | Home, Calendar, Inbox, Settings |
-| Components | [agenda](../../src/components/agenda/), [calendar](../../src/components/calendar/), [chat](../../src/components/chat/), [list](../../src/components/list/), [profile](../../src/components/profile/), [progress](../../src/components/progress/), [settings](../../src/components/settings/) |
+| Theme | preset `clean`, accent `#1f2a37` |
+| Navigation | `dock` |
+| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo`, `searchPlaceholder`, `palettes` |
+| Pages (12) | Overview, Projects, Invoices, Messages, Downloads, Bookmarks, Hubs, Favorites, Settings, Dashboard 2, Workflows, Integrations |
+| Components | [agenda](../../src/components/agenda/), [bar](../../src/components/bar/), [calendar](../../src/components/calendar/), [cards](../../src/components/cards/), [chat](../../src/components/chat/), [flows](../../src/components/flows/), [hero](../../src/components/hero/), [kpi](../../src/components/kpi/), [list](../../src/components/list/), [note](../../src/components/note/), [profile](../../src/components/profile/), [progress](../../src/components/progress/), [rings](../../src/components/rings/), [segbar](../../src/components/segbar/), [settings](../../src/components/settings/), [table](../../src/components/table/), [weekgrid](../../src/components/weekgrid/) |

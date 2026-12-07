@@ -1,0 +1,31 @@
+/* Skin "sage" (dashboard-v3): mint-sage page, white cards with pastel cream / sky / pink / grey tiles, a dark glass application
+   dock; Plus Jakarta Sans. */
+.dk-root.dk-root[data-skin="sage"] {
+  --bg: #d8e4dc; --panel: #fff; --panel-solid: #fff; --panel-border: rgba(255, 255, 255, .8); --tile: #f0f2f8; --chip: #e2ede5; --nav-bg: rgba(20, 24, 38, .92);
+  --panel-shadow: 0 10px 30px -22px rgba(30, 60, 45, .35); --text: #1f2a37; --muted: #6b7684; --line: #edf1ee; --track: #e8efe9; --ink: #1f2a37; --radius: 22px; --gap: 14px;
+  --accent: #1f2a37; --accent-2: #5fb38a; --s1: #5fb38a; --s2: #1f2a37; --s3: #5aa9e6; --s4: #ec7f9a; --s5: #e0b25a; --s6: #8b7fd0; --s7: #c9d3cc;
+  --hero-bg: #fef5e4; --hero-ink: #1f2a37; --dark-card: #141826; --tab-active: #1f2a37; --tab-active-ink: #fff; --font: "Plus Jakarta Sans", Inter, ui-sans-serif, system-ui, sans-serif;
+}
+.dk-root.dk-root[data-skin="sage"][data-mode="dark"] {
+  --bg: #0e1411; --panel: #161e1a; --panel-solid: #161e1a; --panel-border: rgba(255, 255, 255, .06); --tile: #1c2520; --chip: #22302a; --text: #eef3f0; --muted: #98a59e; --line: rgba(255, 255, 255, .07); --track: #22302a; --ink: #eef3f0;
+  --accent: #8fd4b0 !important; --s2: #eef3f0; --hero-bg: #2a2618; --hero-ink: #fef5e4; --tab-active: #8fd4b0; --tab-active-ink: #0e1411;
+}
+.dk-root[data-skin="sage"] .dk-nav { background: var(--nav-bg); border: 1px solid rgba(255, 255, 255, .08); backdrop-filter: blur(18px); }
+.dk-root[data-skin="sage"] .dk-nav .dk-brand-img .dk-logo-d { display: block !important; } .dk-root[data-skin="sage"] .dk-nav .dk-brand-img .dk-logo-i:not(.dk-logo-d) { display: none !important; }
+.dk-root[data-skin="sage"] .dk-nav .dk-logo-i { width: 44px; height: auto; }
+.dk-root[data-skin="sage"] .dk-nav-i { color: rgba(255, 255, 255, .6); border-radius: 16px; }
+.dk-root[data-skin="sage"] .dk-nav-i:hover { color: #fff; background: rgba(255, 255, 255, .08); }
+.dk-root[data-skin="sage"] .dk-nav-i.on { background: #fff; color: #141826; }
+.dk-root[data-skin="sage"] .dk-nav-g { display: none; }
+.dk-root[data-skin="sage"] .dk-head-t h1 { font-size: 30px; font-weight: 700; letter-spacing: -.03em; }
+.dk-root[data-skin="sage"] .dk-search, .dk-root[data-skin="sage"] .dk-icon-btn { background: var(--panel-solid); border: 0; border-radius: 99px; }
+.dk-root[data-skin="sage"] .dk-btn { border-radius: 99px; background: #1f2a37; color: #fff !important; --accent-ink: #fff; }
+.dk-root[data-skin="sage"][data-mode="dark"] .dk-btn:not(.dk-btn-sec) { background: #8fd4b0; color: #0e1411 !important; }
+.dk-root[data-skin="sage"] .dk-btn-sec { background: var(--panel-solid); color: var(--text) !important; border: 0; }
+.dk-root[data-skin="sage"]:not([data-mode="dark"]) .dk-w-kpi:nth-of-type(4n+1) { background: #fef5e4; } .dk-root[data-skin="sage"]:not([data-mode="dark"]) .dk-w-kpi:nth-of-type(4n+2) { background: #e1f3fd; }
+.dk-root[data-skin="sage"]:not([data-mode="dark"]) .dk-w-kpi:nth-of-type(4n+3) { background: #ffe8eb; } .dk-root[data-skin="sage"]:not([data-mode="dark"]) .dk-w-kpi:nth-of-type(4n+4) { background: #f0f2f8; }
+.dk-root[data-skin="sage"] .dk-w-kpi .dk-ichip { background: rgba(255, 255, 255, .75); color: #1f2a37; }
+.dk-root[data-skin="sage"] .dk-ichip { background: #e2ede5; color: #2f7a55; }
+.dk-root[data-skin="sage"][data-mode="dark"] .dk-ichip { background: #22302a; color: #8fd4b0; }
+.dk-root[data-skin="sage"] .dk-w-hero .dk-btn-inv { background: #1f2a37 !important; color: #fff !important; }
+.dk-root[data-skin="sage"] .dk-w-hero .dk-btn-ghost-inv { color: var(--hero-ink) !important; border-color: rgba(31, 42, 55, .25); background: transparent !important; }

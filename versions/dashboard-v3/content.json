@@ -5,430 +5,35 @@
   "currency": "USD",
   "notifications": [
     {
-      "title": "New deal assigned to you",
-      "time": "2 min ago",
-      "from": "Priya Raman"
+      "title": "Northwind approved the brand refresh",
+      "time": "10 min ago",
+      "from": "Projects"
     },
     {
-      "title": "Invoice INV-2043 is overdue",
+      "title": "Payment received · $21,400",
       "time": "1 h ago",
-      "from": "Billing"
+      "from": "Invoices"
     },
     {
-      "title": "Noah Fischer mentioned you",
-      "time": "3 h ago",
-      "from": "Noah Fischer"
+      "title": "Kofi uploaded final assets",
+      "time": "Today",
+      "from": "Files"
     }
   ],
-  "brand": {
-    "name": "TechDSolution",
-    "logo": "../../assets/brand/techdsolution-logo.png",
-    "logoDark": "../../assets/brand/techdsolution-logo-dark.png",
-    "logoMark": "../../assets/brand/techdsolution-mark.png",
-    "logoMarkDark": "../../assets/brand/techdsolution-mark-dark.png",
-    "favicon": "../../assets/brand/techdsolution-icon.png"
-  },
   "user": {
     "name": "Clinton Boniface",
-    "role": "Designer"
+    "role": "Product designer"
   },
   "theme": {
     "preset": "clean",
-    "accent": "#d6336c",
-    "accent2": "#f783ac"
+    "skin": "sage",
+    "accent": "#1f2a37",
+    "accent2": "#5fb38a",
+    "radius": 22
   },
   "layout": {
-    "nav": "sidebar"
+    "nav": "dock"
   },
-  "pages": [
-    {
-      "id": "home",
-      "title": "Home",
-      "icon": "home",
-      "widgets": [
-        {
-          "type": "progress",
-          "span": 4,
-          "title": "Projects",
-          "items": [
-            {
-              "label": "Brand book",
-              "value": 80,
-              "meta": "Atlas Dental"
-            },
-            {
-              "label": "App icons",
-              "value": 45,
-              "meta": "Bluefin Studio"
-            },
-            {
-              "label": "Pitch deck",
-              "value": 20,
-              "meta": "Cobalt Energy"
-            }
-          ]
-        },
-        {
-          "type": "profile",
-          "span": 4,
-          "name": "Clinton Boniface",
-          "role": "Designer",
-          "about": "Based in Dublin. Available from January.",
-          "stats": [
-            {
-              "label": "Projects",
-              "value": 31
-            },
-            {
-              "label": "Clients",
-              "value": 12
-            },
-            {
-              "label": "Awards",
-              "value": 3
-            }
-          ]
-        },
-        {
-          "type": "calendar",
-          "span": 4,
-          "title": "Calendar",
-          "today": "2026-12-07",
-          "events": [
-            {
-              "date": "2026-12-03",
-              "title": "Team sync",
-              "time": "10:00"
-            },
-            {
-              "date": "2026-12-07",
-              "title": "Client demo",
-              "time": "14:30"
-            },
-            {
-              "date": "2026-12-09",
-              "title": "Design review",
-              "time": "11:00"
-            },
-            {
-              "date": "2026-12-12",
-              "title": "Quarterly review",
-              "time": "09:00"
-            },
-            {
-              "date": "2026-12-15",
-              "title": "Launch day",
-              "time": "All day"
-            },
-            {
-              "date": "2026-12-18",
-              "title": "Board meeting",
-              "time": "16:00"
-            },
-            {
-              "date": "2026-12-22",
-              "title": "Holiday party",
-              "time": "18:00"
-            },
-            {
-              "date": "2026-12-28",
-              "title": "Year-end close",
-              "time": "12:00"
-            }
-          ],
-          "upcoming": 2
-        },
-        {
-          "type": "list",
-          "span": 12,
-          "title": "Inbox",
-          "items": [
-            {
-              "title": "Noah Fischer",
-              "subtitle": "Can we move our call to Thursday?",
-              "meta": "9:41",
-              "unread": true
-            },
-            {
-              "title": "Amara Diallo",
-              "subtitle": "Signed contract attached",
-              "meta": "9:12",
-              "unread": true
-            },
-            {
-              "title": "Ivan Petrov",
-              "subtitle": "Quick question about the invoice",
-              "meta": "Yesterday",
-              "unread": false
-            },
-            {
-              "title": "Sofia Marin",
-              "subtitle": "Thanks for the walkthrough today!",
-              "meta": "Yesterday",
-              "unread": false
-            },
-            {
-              "title": "Ethan Clarke",
-              "subtitle": "Updated the forecast sheet",
-              "meta": "Mon",
-              "unread": false
-            }
-          ],
-          "variant": "inbox"
-        }
-      ]
-    },
-    {
-      "id": "calendar",
-      "title": "Calendar",
-      "icon": "calendar",
-      "widgets": [
-        {
-          "type": "calendar",
-          "span": 5,
-          "title": "December",
-          "today": "2026-12-07",
-          "events": [
-            {
-              "date": "2026-12-03",
-              "title": "Team sync",
-              "time": "10:00"
-            },
-            {
-              "date": "2026-12-07",
-              "title": "Client demo",
-              "time": "14:30"
-            },
-            {
-              "date": "2026-12-09",
-              "title": "Design review",
-              "time": "11:00"
-            },
-            {
-              "date": "2026-12-12",
-              "title": "Quarterly review",
-              "time": "09:00"
-            },
-            {
-              "date": "2026-12-15",
-              "title": "Launch day",
-              "time": "All day"
-            },
-            {
-              "date": "2026-12-18",
-              "title": "Board meeting",
-              "time": "16:00"
-            },
-            {
-              "date": "2026-12-22",
-              "title": "Holiday party",
-              "time": "18:00"
-            },
-            {
-              "date": "2026-12-28",
-              "title": "Year-end close",
-              "time": "12:00"
-            }
-          ],
-          "upcoming": 4
-        },
-        {
-          "type": "agenda",
-          "span": 7,
-          "title": "Today",
-          "items": [
-            {
-              "time": "09:00",
-              "title": "Stand-up",
-              "subtitle": "Daily sync · 15 min"
-            },
-            {
-              "time": "10:30",
-              "title": "Discovery call",
-              "subtitle": "Kestrel Foods",
-              "people": [
-                "Leo Brandt",
-                "Tomás Ruiz"
-              ]
-            },
-            {
-              "time": "13:00",
-              "title": "Lunch & learn",
-              "subtitle": "Pricing strategy"
-            },
-            {
-              "time": "15:00",
-              "title": "Contract review",
-              "subtitle": "Northpeak Media",
-              "people": [
-                "Tomás Ruiz",
-                "Noah Fischer"
-              ]
-            },
-            {
-              "time": "17:30",
-              "title": "Wrap-up notes",
-              "subtitle": "Personal"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "inbox",
-      "title": "Inbox",
-      "icon": "inbox",
-      "widgets": [
-        {
-          "type": "list",
-          "span": 5,
-          "title": "Messages",
-          "items": [
-            {
-              "title": "Noah Fischer",
-              "subtitle": "Can we move our call to Thursday?",
-              "meta": "9:41",
-              "unread": true
-            },
-            {
-              "title": "Amara Diallo",
-              "subtitle": "Signed contract attached",
-              "meta": "9:12",
-              "unread": true
-            },
-            {
-              "title": "Ivan Petrov",
-              "subtitle": "Quick question about the invoice",
-              "meta": "Yesterday",
-              "unread": false
-            },
-            {
-              "title": "Sofia Marin",
-              "subtitle": "Thanks for the walkthrough today!",
-              "meta": "Yesterday",
-              "unread": false
-            },
-            {
-              "title": "Ethan Clarke",
-              "subtitle": "Updated the forecast sheet",
-              "meta": "Mon",
-              "unread": false
-            },
-            {
-              "title": "Zara Haddad",
-              "subtitle": "Are the new mockups ready?",
-              "meta": "Sun",
-              "unread": false
-            },
-            {
-              "title": "Kenji Mori",
-              "subtitle": "Can we move our call to Thursday?",
-              "meta": "9:41",
-              "unread": false
-            },
-            {
-              "title": "Lucia Romano",
-              "subtitle": "Signed contract attached",
-              "meta": "9:12",
-              "unread": false
-            }
-          ],
-          "variant": "inbox"
-        },
-        {
-          "type": "chat",
-          "span": 7,
-          "title": "Noah Fischer",
-          "subtitle": "Online",
-          "messages": [
-            {
-              "text": "Hi! Can we move our call to Thursday?"
-            },
-            {
-              "text": "Sure, does 2pm work for you?",
-              "me": true
-            },
-            {
-              "text": "Perfect. I’ll send the agenda."
-            }
-          ],
-          "suggestions": [
-            "Sounds good",
-            "Send agenda",
-            "Reschedule"
-          ]
-        }
-      ],
-      "badge": "2"
-    },
-    {
-      "id": "settings",
-      "title": "Settings",
-      "icon": "settings",
-      "widgets": [
-        {
-          "type": "settings",
-          "span": 7,
-          "title": "Workspace",
-          "fields": [
-            {
-              "label": "Workspace name",
-              "type": "text",
-              "value": "My workspace"
-            },
-            {
-              "label": "Currency",
-              "type": "select",
-              "options": [
-                "USD",
-                "EUR",
-                "GBP",
-                "NGN"
-              ],
-              "value": "USD"
-            },
-            {
-              "label": "Email digests",
-              "help": "Weekly summary every Monday",
-              "type": "toggle",
-              "value": true
-            },
-            {
-              "label": "Two-factor sign-in",
-              "type": "toggle",
-              "value": true
-            },
-            {
-              "label": "Compact tables",
-              "type": "toggle",
-              "value": false
-            }
-          ],
-          "save": "Save changes"
-        },
-        {
-          "type": "profile",
-          "span": 5,
-          "name": "Maya Okafor",
-          "role": "Owner",
-          "stats": [
-            {
-              "label": "Projects",
-              "value": 12
-            },
-            {
-              "label": "Clients",
-              "value": 48
-            },
-            {
-              "label": "Years",
-              "value": 4
-            }
-          ]
-        }
-      ]
-    }
-  ],
   "features": {
     "commandPalette": true,
     "themeToggle": true,
@@ -442,6 +47,1026 @@
     "entrance": true,
     "live": true,
     "sound": true,
-    "undo": true
+    "undo": true,
+    "searchPlaceholder": "Search PROJ / CHAT / INV / FILE…",
+    "palettes": [
+      {
+        "name": "Sage",
+        "accent": "#1f2a37",
+        "accent2": "#5fb38a"
+      },
+      {
+        "name": "Sky",
+        "accent": "#1f2a37",
+        "accent2": "#5aa9e6"
+      },
+      {
+        "name": "Rose",
+        "accent": "#1f2a37",
+        "accent2": "#ec7f9a"
+      },
+      {
+        "name": "Sand",
+        "accent": "#1f2a37",
+        "accent2": "#e0b25a"
+      }
+    ]
+  },
+  "pages": [
+    {
+      "id": "home",
+      "title": "Overview",
+      "icon": "home",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Total revenue",
+          "value": 48250,
+          "format": "currency",
+          "icon": "wallet",
+          "delta": 14.2
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Active projects",
+          "value": 12,
+          "icon": "briefcase",
+          "sub": "3 due this week"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Tasks finished",
+          "value": 148,
+          "icon": "check",
+          "sub": "148 of 160 · 92.5%"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Client rating",
+          "value": 4.98,
+          "icon": "star",
+          "sub": "of 5 · 38 reviews"
+        },
+        {
+          "type": "bar",
+          "span": 8,
+          "title": "Weekly productivity & billable hours",
+          "labels": [
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri",
+            "Sat",
+            "Sun"
+          ],
+          "series": [
+            {
+              "name": "Hours",
+              "data": [
+                6.5,
+                7.2,
+                6.8,
+                7.9,
+                8.5,
+                3.1,
+                1.2
+              ]
+            }
+          ],
+          "highlight": 4,
+          "subtitle": "Peak Friday · 8.5 h"
+        },
+        {
+          "type": "list",
+          "span": 4,
+          "title": "Live team activity",
+          "items": [
+            {
+              "title": "Northwind approved the brand refresh",
+              "meta": "10m",
+              "icon": "check"
+            },
+            {
+              "title": "Payment received · $21,400",
+              "meta": "1h",
+              "icon": "coins"
+            },
+            {
+              "title": "Kofi uploaded final assets",
+              "meta": "3h",
+              "icon": "file"
+            }
+          ],
+          "variant": "feed",
+          "action": "View projects"
+        },
+        {
+          "type": "progress",
+          "span": 6,
+          "title": "Ongoing projects",
+          "items": [
+            {
+              "label": "Brand refresh · Northwind · 4 days left",
+              "value": 82
+            },
+            {
+              "label": "Dashboard UI · Atlas · 11 days left",
+              "value": 56
+            },
+            {
+              "label": "Design system · Kite · 20 days left",
+              "value": 24
+            }
+          ]
+        },
+        {
+          "type": "segbar",
+          "span": 6,
+          "title": "Storage archive & drive",
+          "items": [
+            {
+              "label": "Projects",
+              "value": 38.4
+            },
+            {
+              "label": "Archives",
+              "value": 17.2
+            },
+            {
+              "label": "Other",
+              "value": 8.6
+            }
+          ],
+          "max": 100,
+          "caption": "64.2 of 100 GB used"
+        }
+      ],
+      "subtitle": "Dashboard overview · March 2026"
+    },
+    {
+      "id": "projects",
+      "title": "Projects",
+      "icon": "briefcase",
+      "widgets": [
+        {
+          "type": "profile",
+          "span": 4,
+          "name": "Clinton Boniface",
+          "role": "Senior product designer",
+          "about": "Online · clinton@techdsolution.com · +234 800 000 0000 · Available Mon–Thu, schedule a time slot.",
+          "tags": [
+            "UI/UX",
+            "Design systems",
+            "Motion"
+          ],
+          "stats": [
+            {
+              "label": "Time slots",
+              "value": 6
+            },
+            {
+              "label": "Meetings",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "span": 8,
+          "cols": 3,
+          "title": "Ongoing projects",
+          "items": [
+            {
+              "title": "Brand refresh",
+              "tag": "Northwind Labs",
+              "status": "Review",
+              "progress": 82,
+              "meta": "4 days left"
+            },
+            {
+              "title": "Dashboard UI",
+              "tag": "Atlas Freight",
+              "status": "Build",
+              "progress": 56,
+              "meta": "11 days left"
+            },
+            {
+              "title": "Design system",
+              "tag": "Kite Logistics",
+              "status": "Discovery",
+              "progress": 24,
+              "meta": "20 days left"
+            }
+          ]
+        },
+        {
+          "type": "calendar",
+          "span": 8,
+          "month": "2026-03",
+          "today": "2026-03-12",
+          "events": [
+            {
+              "date": "2026-03-12",
+              "time": "10:00",
+              "title": "Northwind review"
+            },
+            {
+              "date": "2026-03-16",
+              "time": "14:00",
+              "title": "Atlas kickoff"
+            },
+            {
+              "date": "2026-03-20",
+              "time": "11:00",
+              "title": "Kite workshop"
+            }
+          ],
+          "upcoming": 3
+        },
+        {
+          "type": "list",
+          "span": 4,
+          "title": "Inbox",
+          "items": [
+            {
+              "title": "Maya · Northwind",
+              "subtitle": "Approved! 🎉",
+              "meta": "10m"
+            },
+            {
+              "title": "Leo · Atlas",
+              "subtitle": "Can we move kickoff?",
+              "meta": "1h"
+            },
+            {
+              "title": "Ivy · Kite",
+              "subtitle": "Workshop agenda attached",
+              "meta": "3h"
+            }
+          ],
+          "variant": "inbox",
+          "action": "View all"
+        }
+      ],
+      "subtitle": "My profile and projects"
+    },
+    {
+      "id": "invoices",
+      "title": "Invoices",
+      "icon": "invoice",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 4,
+          "label": "Total billed",
+          "value": 64500,
+          "format": "currency",
+          "icon": "invoice",
+          "sub": "5 invoices"
+        },
+        {
+          "type": "kpi",
+          "span": 4,
+          "label": "Paid",
+          "value": 52300,
+          "format": "currency",
+          "icon": "check",
+          "sub": "3 invoices"
+        },
+        {
+          "type": "kpi",
+          "span": 4,
+          "label": "Pending",
+          "value": 12200,
+          "format": "currency",
+          "icon": "clock",
+          "sub": "2 invoices"
+        },
+        {
+          "type": "table",
+          "span": 12,
+          "title": "Invoices & financials",
+          "columns": [
+            {
+              "key": "n",
+              "label": "Invoice #",
+              "type": "mono"
+            },
+            {
+              "key": "c",
+              "label": "Client",
+              "type": "strong"
+            },
+            {
+              "key": "p",
+              "label": "Project"
+            },
+            {
+              "key": "i",
+              "label": "Issued"
+            },
+            {
+              "key": "d",
+              "label": "Due"
+            },
+            {
+              "key": "a",
+              "label": "Amount",
+              "type": "money"
+            },
+            {
+              "key": "st",
+              "label": "Status",
+              "type": "badge"
+            }
+          ],
+          "rows": [
+            {
+              "n": "INV-2041",
+              "c": "Northwind Labs",
+              "p": "Brand refresh",
+              "i": "Mar 2",
+              "d": "Mar 16",
+              "a": 18500,
+              "st": "Paid"
+            },
+            {
+              "n": "INV-2042",
+              "c": "Fernway Pay",
+              "p": "App onboarding",
+              "i": "Mar 5",
+              "d": "Mar 19",
+              "a": 12400,
+              "st": "Paid"
+            },
+            {
+              "n": "INV-2043",
+              "c": "Atlas Freight",
+              "p": "Dashboard UI",
+              "i": "Mar 9",
+              "d": "Mar 23",
+              "a": 21400,
+              "st": "Paid"
+            },
+            {
+              "n": "INV-2044",
+              "c": "Kite Logistics",
+              "p": "Design system",
+              "i": "Mar 14",
+              "d": "Mar 28",
+              "a": 7800,
+              "st": "Pending"
+            },
+            {
+              "n": "INV-2045",
+              "c": "Halo Apps",
+              "p": "Landing pages",
+              "i": "Mar 18",
+              "d": "Apr 1",
+              "a": 4400,
+              "st": "Pending"
+            }
+          ],
+          "tabs": [
+            "All",
+            "Paid",
+            "Pending"
+          ],
+          "badges": {
+            "Paid": "good",
+            "Pending": "warn"
+          }
+        }
+      ],
+      "subtitle": "Billing for March",
+      "actions": [
+        {
+          "label": "Create invoice"
+        }
+      ]
+    },
+    {
+      "id": "inbox",
+      "title": "Messages",
+      "icon": "message",
+      "widgets": [
+        {
+          "type": "list",
+          "span": 4,
+          "title": "Threads",
+          "items": [
+            {
+              "title": "Maya Lin",
+              "subtitle": "Approved! 🎉",
+              "meta": "10m",
+              "unread": true
+            },
+            {
+              "title": "Leo Park",
+              "subtitle": "Can we move kickoff?",
+              "meta": "1h",
+              "unread": true
+            },
+            {
+              "title": "Ivy Stone",
+              "subtitle": "Workshop agenda attached",
+              "meta": "3h",
+              "unread": true
+            }
+          ],
+          "variant": "inbox"
+        },
+        {
+          "type": "chat",
+          "span": 8,
+          "title": "Leo Park",
+          "subtitle": "Active now · Product lead, Atlas Freight",
+          "messages": [
+            {
+              "text": "Can we move kickoff to Tuesday?"
+            },
+            {
+              "text": "Tuesday 14:00 works for me.",
+              "me": true
+            },
+            {
+              "text": "Perfect, sending the invite."
+            }
+          ],
+          "suggestions": [
+            "Thanks!",
+            "Share the brief",
+            "Add Kofi"
+          ],
+          "placeholder": "Reply…",
+          "autoReply": "Invite sent ✓"
+        }
+      ],
+      "subtitle": "3 new",
+      "badge": "3"
+    },
+    {
+      "id": "downloads",
+      "title": "Downloads",
+      "icon": "download",
+      "widgets": [
+        {
+          "type": "segbar",
+          "span": 12,
+          "title": "Storage",
+          "items": [
+            {
+              "label": "Projects",
+              "value": 38.4
+            },
+            {
+              "label": "Archives",
+              "value": 17.2
+            },
+            {
+              "label": "Other",
+              "value": 8.6
+            }
+          ],
+          "max": 100,
+          "caption": "64.2 of 100 GB used"
+        },
+        {
+          "type": "table",
+          "span": 12,
+          "title": "Deliverables & downloads vault",
+          "columns": [
+            {
+              "key": "t",
+              "label": "Type",
+              "type": "badge"
+            },
+            {
+              "key": "n",
+              "label": "Name",
+              "type": "strong"
+            },
+            {
+              "key": "z",
+              "label": "Size"
+            },
+            {
+              "key": "w",
+              "label": "When"
+            }
+          ],
+          "rows": [
+            {
+              "t": "Archive",
+              "n": "northwind-brand-final.zip",
+              "z": "412 MB",
+              "w": "Today"
+            },
+            {
+              "t": "Document",
+              "n": "atlas-brief.pdf",
+              "z": "2.1 MB",
+              "w": "Yesterday"
+            },
+            {
+              "t": "Package",
+              "n": "kite-tokens-v2.tgz",
+              "z": "840 KB",
+              "w": "Mar 9"
+            },
+            {
+              "t": "Code",
+              "n": "halo-landing.tsx",
+              "z": "38 KB",
+              "w": "Mar 6"
+            }
+          ],
+          "badges": {
+            "Archive": "info",
+            "Document": "muted",
+            "Package": "warn",
+            "Code": "good"
+          }
+        }
+      ],
+      "subtitle": "Files you’ve delivered"
+    },
+    {
+      "id": "bookmarks",
+      "title": "Bookmarks",
+      "icon": "pin",
+      "widgets": [
+        {
+          "type": "list",
+          "span": 12,
+          "title": "Saved bookmarks",
+          "items": [
+            {
+              "title": "Type scale generator",
+              "subtitle": "typescale.example",
+              "badge": "Design tools",
+              "icon": "star"
+            },
+            {
+              "title": "Accessible colour pairs",
+              "subtitle": "contrast.example",
+              "badge": "Guidelines",
+              "icon": "star"
+            },
+            {
+              "title": "Spring easing snippet",
+              "subtitle": "snippets.example",
+              "badge": "Code snippet",
+              "icon": "star"
+            },
+            {
+              "title": "Annual reports gallery",
+              "subtitle": "gallery.example",
+              "badge": "Inspiration",
+              "icon": "star"
+            }
+          ],
+          "action": "Add bookmark"
+        }
+      ],
+      "subtitle": "Links worth keeping"
+    },
+    {
+      "id": "hubs",
+      "title": "Hubs",
+      "icon": "globe",
+      "widgets": [
+        {
+          "type": "cards",
+          "span": 12,
+          "cols": 4,
+          "items": [
+            {
+              "title": "Lagos",
+              "tag": "Nigeria · WAT",
+              "text": "14:20 · 31°C",
+              "meta": "4 members active"
+            },
+            {
+              "title": "London",
+              "tag": "UK · GMT",
+              "text": "13:20 · 9°C",
+              "meta": "3 members active"
+            },
+            {
+              "title": "Berlin",
+              "tag": "Germany · CET",
+              "text": "14:20 · 6°C",
+              "meta": "2 members active"
+            },
+            {
+              "title": "Toronto",
+              "tag": "Canada · EST",
+              "text": "08:20 · −2°C",
+              "meta": "2 members active"
+            }
+          ]
+        }
+      ],
+      "subtitle": "Team locations"
+    },
+    {
+      "id": "favorites",
+      "title": "Favorites",
+      "icon": "star",
+      "widgets": [
+        {
+          "type": "cards",
+          "span": 12,
+          "cols": 4,
+          "items": [
+            {
+              "tag": "PROJECT",
+              "title": "Brand refresh",
+              "pinned": true
+            },
+            {
+              "tag": "TEAMMATE",
+              "title": "Kofi Mensah",
+              "pinned": true
+            },
+            {
+              "tag": "DELIVERABLE",
+              "title": "northwind-brand-final.zip",
+              "pinned": true
+            },
+            {
+              "tag": "PROJECT",
+              "title": "Dashboard UI",
+              "pinned": true
+            }
+          ]
+        }
+      ],
+      "subtitle": "Starred and pinned"
+    },
+    {
+      "id": "settings",
+      "title": "Settings",
+      "icon": "settings",
+      "widgets": [
+        {
+          "type": "settings",
+          "span": 8,
+          "title": "Account & workspace",
+          "fields": [
+            {
+              "label": "Full name",
+              "value": "Clinton Boniface"
+            },
+            {
+              "label": "Job designation",
+              "value": "Senior product designer"
+            },
+            {
+              "label": "Email",
+              "value": "clinton@techdsolution.com"
+            },
+            {
+              "label": "Phone",
+              "value": "+234 800 000 0000"
+            },
+            {
+              "label": "Short bio",
+              "value": "Designing calm software for busy teams."
+            }
+          ],
+          "save": "Save changes"
+        }
+      ],
+      "subtitle": "Profile and workspace"
+    },
+    {
+      "id": "board",
+      "title": "Dashboard 2",
+      "icon": "grid",
+      "widgets": [
+        {
+          "type": "hero",
+          "span": 8,
+          "eyebrow": "Hi, Clinton! 👋 ✨",
+          "title": "What are your *plans* for today?",
+          "text": "Plan the day, keep notes in sync and share boards with your team.",
+          "stats": [
+            {
+              "label": "Stay organized",
+              "value": "12 tasks"
+            },
+            {
+              "label": "Sync your notes",
+              "value": "3 devices"
+            },
+            {
+              "label": "Collaborate and share",
+              "value": "5 people"
+            }
+          ],
+          "cta": {
+            "label": "Add new board"
+          },
+          "secondary": {
+            "label": "Export data .xls"
+          },
+          "icon": "sparkle"
+        },
+        {
+          "type": "list",
+          "span": 4,
+          "title": "Notifications",
+          "items": [
+            {
+              "title": "Upcoming event",
+              "subtitle": "Design review · 10:30 · May 12",
+              "icon": "calendar",
+              "unread": true
+            },
+            {
+              "title": "Message from Jonah",
+              "subtitle": "“Logo v3 is on the board”",
+              "icon": "message",
+              "unread": true
+            }
+          ],
+          "action": "Clear",
+          "variant": "feed"
+        },
+        {
+          "type": "progress",
+          "span": 6,
+          "title": "Today tasks",
+          "subtitle": "+3 today",
+          "items": [
+            {
+              "label": "Wireframes for onboarding",
+              "value": 64,
+              "meta": "May 12 · 09:00 · 3 comments · 2 files · due May 14"
+            },
+            {
+              "label": "Logo refinements",
+              "value": 40,
+              "meta": "May 12 · 11:30 · 1 comments · 4 files · due May 15"
+            },
+            {
+              "label": "Motion study",
+              "value": 100,
+              "meta": "May 13 · 14:00 · 5 comments · 1 files · due May 13"
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "span": 6,
+          "cols": 2,
+          "title": "Assignments",
+          "action": "Add new assignment",
+          "filters": [
+            "All",
+            "Motion design",
+            "Logo"
+          ],
+          "items": [
+            {
+              "title": "Onboarding motion",
+              "tag": "Motion design",
+              "status": "High",
+              "meta": "Assignee Ava Moreno",
+              "actions": [
+                "Edit"
+              ]
+            },
+            {
+              "title": "Brand mark v3",
+              "tag": "Logo",
+              "status": "Medium",
+              "meta": "Assignee Jonah Pike",
+              "actions": [
+                "Edit"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "weekgrid",
+          "span": 8,
+          "title": "May",
+          "days": [
+            "Mon 12",
+            "Tue 13",
+            "Wed 14",
+            "Thu 15",
+            "Fri 16",
+            "Sat 17",
+            "Sun 18"
+          ],
+          "start": 9,
+          "end": 17,
+          "kinds": {
+            "Meeting": "#6366f1",
+            "Design": "#10b981"
+          },
+          "events": [
+            [
+              0,
+              10,
+              1,
+              "Design review",
+              "Meeting"
+            ],
+            [
+              2,
+              13,
+              2,
+              "Prototype sprint",
+              "Design"
+            ],
+            [
+              4,
+              15,
+              1,
+              "Board meeting",
+              "Meeting"
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "span": 4,
+          "title": "Go premium",
+          "text": "Unlimited boards, version history and shared workspaces.",
+          "icon": "sparkle",
+          "cta": {
+            "label": "Find out more"
+          }
+        },
+        {
+          "type": "rings",
+          "span": 6,
+          "title": "Categories",
+          "items": [
+            {
+              "label": "Marketing · 5/5 done",
+              "value": 90
+            },
+            {
+              "label": "Typography · 2 left",
+              "value": 65
+            }
+          ]
+        },
+        {
+          "type": "agenda",
+          "span": 6,
+          "title": "Board meeting",
+          "subtitle": "Fri 16 · 15:00 · Reschedule or accept invite",
+          "items": [
+            {
+              "time": "15:00",
+              "title": "Quarterly board meeting",
+              "subtitle": "Room 4 · video call",
+              "people": [
+                "Ava Moreno",
+                "Jonah Pike",
+                "Sara Lind",
+                "Kofi Mensah"
+              ]
+            }
+          ]
+        }
+      ],
+      "group": "Dashboard 2",
+      "subtitle": "Dashboard · workflows · integrations",
+      "actions": [
+        {
+          "label": "Add new board"
+        },
+        {
+          "label": "Export data .xls"
+        }
+      ]
+    },
+    {
+      "id": "workflows",
+      "title": "Workflows",
+      "icon": "refresh",
+      "widgets": [
+        {
+          "type": "flows",
+          "span": 12,
+          "cols": 3,
+          "items": [
+            {
+              "name": "Sync design files",
+              "when": "A file changes in the design tool",
+              "then": "Post a preview to team chat",
+              "runs": 54,
+              "last": "5m ago",
+              "icon": "refresh",
+              "on": true
+            },
+            {
+              "name": "Ticket to board",
+              "when": "An issue is labelled design",
+              "then": "Create a card on this board",
+              "runs": 21,
+              "last": "1h ago",
+              "icon": "kanban",
+              "on": true
+            },
+            {
+              "name": "Weekly digest",
+              "when": "Fridays 17:00",
+              "then": "Email a summary to the team",
+              "runs": 8,
+              "last": "May 9",
+              "icon": "mail",
+              "on": false
+            }
+          ]
+        }
+      ],
+      "group": "Dashboard 2",
+      "subtitle": "2 active · 1 paused",
+      "actions": [
+        {
+          "label": "Create workflow"
+        }
+      ]
+    },
+    {
+      "id": "integrations",
+      "title": "Integrations",
+      "icon": "zap",
+      "widgets": [
+        {
+          "type": "cards",
+          "span": 12,
+          "cols": 3,
+          "items": [
+            {
+              "title": "Design tool",
+              "status": "Connected",
+              "actions": [
+                "Disconnect"
+              ]
+            },
+            {
+              "title": "Code host",
+              "status": "Connected",
+              "actions": [
+                "Disconnect"
+              ]
+            },
+            {
+              "title": "Team chat",
+              "status": "Connected",
+              "actions": [
+                "Disconnect"
+              ]
+            },
+            {
+              "title": "Wiki",
+              "status": "Connected",
+              "actions": [
+                "Disconnect"
+              ]
+            },
+            {
+              "title": "Issue tracker",
+              "status": "Not connected",
+              "actions": [
+                "Connect"
+              ]
+            },
+            {
+              "title": "Cloud storage",
+              "status": "Not connected",
+              "actions": [
+                "Connect"
+              ]
+            }
+          ]
+        }
+      ],
+      "group": "Dashboard 2",
+      "subtitle": "4 connected"
+    }
+  ],
+  "brand": {
+    "name": "TechDSolution",
+    "logo": "../../assets/brand/techdsolution-logo.png",
+    "logoDark": "../../assets/brand/techdsolution-logo-dark.png",
+    "logoMark": "../../assets/brand/techdsolution-mark.png",
+    "logoMarkDark": "../../assets/brand/techdsolution-mark-dark.png",
+    "favicon": "../../assets/brand/techdsolution-icon.png"
   }
 }

@@ -539,17 +539,6 @@
     }
   },
   {
-    "id": "dashboard-v3",
-    "name": "Homebase",
-    "category": "Personal workspace",
-    "style": "Clean light with pink accent",
-    "bestFor": "Simple personal dashboards: projects, details, calendar, inbox.",
-    "source": {
-      "name": "Dashboard v3",
-      "url": "https://codexrui.com/components/dashboard-v3"
-    }
-  },
-  {
     "id": "dashboard-v2",
     "name": "Insight",
     "category": "Finance analytics",
@@ -580,6 +569,17 @@
     "source": {
       "name": "Dashboard v1",
       "url": "https://codexrui.com/components/dashboard-v1"
+    }
+  },
+  {
+    "id": "dashboard-v3",
+    "name": "Studio Desk",
+    "category": "Freelance designer workspace",
+    "style": "Mint-sage page, white cards with pastel cream / sky / pink / grey tiles, a dark glass application dock and a built-in second planner board; Plus Jakarta Sans",
+    "bestFor": "Freelancers and studios: revenue and projects, profile and availability, ongoing projects, calendar, invoices, messages, file vault, bookmarks, team hubs, favourites, plus a planner board.",
+    "source": {
+      "name": "Dashboard v3",
+      "url": "https://codexrui.com/components/dashboard-v3"
     }
   }
 ]
