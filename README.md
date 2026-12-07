@@ -135,17 +135,17 @@ Each version id matches the dashboard name on the inspiration site, so "Glassy D
 | [`admin-dashboard-v15`](versions/admin-dashboard-v15/) | Iris | Pale lavender frame with a floating indigo rail, white cards with deep soft shadows, dark indigo radial hero, dark segmented pills and a lime send key | Store admin consoles and marketplaces: users, orders, products, analytics, roles & permissions and a support inbox. |
 | [`admin-dashboard-v7`](versions/admin-dashboard-v7/) | Shopfront | Liquid glass: frosted white cards with a sheen and inset highlight over a deep pine wallpaper, transparent sidebar, green / red tinted change chips, warm sand chips; Plus Jakarta Sans | Shops that sell digital products and subscriptions: orders, products, customers, analytics, plans, coupons, reviews, goals, a roadmap and a launch calendar. |
 
-### Analytics (2)
+### Analytics (1)
 
 | Version | Name | Look | Best for |
 |---|---|---|---|
-| [`glassy-dashboard-v24`](versions/glassy-dashboard-v24/) | Lens | Dock sidebar, rolling counters, glass panels over a deep blurred scene | Showcase analytics for any product: landing-page demos, investor dashboards, status overviews. |
 | [`glassy-analytics-dashboard`](versions/glassy-analytics-dashboard/) | Arcade Analytics | Neon dark, banner tiles, release gallery | Content and channel analytics: game studios, streamers, creators, media catalogs. |
 
-### Teams, agencies & operations (12)
+### Teams, agencies & operations (13)
 
 | Version | Name | Look | Best for |
 |---|---|---|---|
+| [`glassy-dashboard-v24`](versions/glassy-dashboard-v24/) | Terra Studio | warm taupe room under a blurred wallpaper, frosted warm-white gradient cards (r30) with an inset highlight and a peach rim, dark chips, terracotta accent, rolling odometer numbers, sidebar that folds into a dock; Inter | Studios and agencies: a sprint hero, week strip, quick actions, revenue and channels, team pulse, media library, inbox, live activity and appearance settings. |
 | [`glassy-dashboard`](versions/glassy-dashboard/) | Midnight Planner | near-black room, gradient glass cards (r16) with layered shadows and a white rim, indigo and emerald accents, a 68px icon rail; Plus Jakarta Sans | Personal or small-team planning: today tasks, assignments, a week strip, performance KPIs, calendar with an agenda, messages, a notes composer, workflow automations and integrations. |
 | [`dashboard-v63`](versions/dashboard-v63/) | Studio | Warm amber liquid glass, grouped caramel sidebar, hero with progress ring, odometer numbers, timer | Studios and agencies: projects, clients, invoices, time tracking and team in one workspace. |
 | [`dashboard-v22`](versions/dashboard-v22/) | Crew | Mint-to-sand gradient frame, deep-green pill icon rail with a mint active circle, dark-green radial hero cards, white r24 cards, mint keys and odometer numbers; Geist type | Teams that share a video library and meet on calls: members, focus hours, a video player, saved items, cloud storage, chat, calls and settings. |

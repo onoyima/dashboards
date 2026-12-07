@@ -8,7 +8,7 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
 
 **Files:** `targetbar.css`, `targetbar.js`
 
-**Used in 5 versions:** [dashboard-v21](../../../versions/dashboard-v21/), [dashboard-v29](../../../versions/dashboard-v29/), [dashboard-v60](../../../versions/dashboard-v60/), [glassy-dashboard-v42](../../../versions/glassy-dashboard-v42/), [glassy-dashboard-v7](../../../versions/glassy-dashboard-v7/)
+**Used in 6 versions:** [dashboard-v21](../../../versions/dashboard-v21/), [dashboard-v29](../../../versions/dashboard-v29/), [dashboard-v60](../../../versions/dashboard-v60/), [glassy-dashboard-v24](../../../versions/glassy-dashboard-v24/), [glassy-dashboard-v42](../../../versions/glassy-dashboard-v42/), [glassy-dashboard-v7](../../../versions/glassy-dashboard-v7/)
 
 ## Example (from `dashboard-v21`)
 

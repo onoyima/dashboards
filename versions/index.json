@@ -56,10 +56,10 @@
   },
   {
     "id": "glassy-dashboard-v24",
-    "name": "Lens",
-    "category": "General analytics",
-    "style": "Dock sidebar, rolling counters, glass panels over a deep blurred scene",
-    "bestFor": "Showcase analytics for any product: landing-page demos, investor dashboards, status overviews.",
+    "name": "Terra Studio",
+    "category": "Creative studio operations (warm glass)",
+    "style": "warm taupe room under a blurred wallpaper, frosted warm-white gradient cards (r30) with an inset highlight and a peach rim, dark chips, terracotta accent, rolling odometer numbers, sidebar that folds into a dock; Inter",
+    "bestFor": "Studios and agencies: a sprint hero, week strip, quick actions, revenue and channels, team pulse, media library, inbox, live activity and appearance settings.",
     "source": {
       "name": "Glassy Dashboard v24",
       "url": "https://codexrui.com/components/glassy-dashboard-v24"

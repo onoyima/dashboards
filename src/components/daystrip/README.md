@@ -8,7 +8,7 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
 
 **Files:** `daystrip.css`, `daystrip.js`
 
-**Used in 7 versions:** [ai-admin-dashboard](../../../versions/ai-admin-dashboard/), [dashboard-v18](../../../versions/dashboard-v18/), [dashboard-v22](../../../versions/dashboard-v22/), [dashboard-v26](../../../versions/dashboard-v26/), [dashboard-v29](../../../versions/dashboard-v29/), [dashboard-v60](../../../versions/dashboard-v60/), [dashboard-v63](../../../versions/dashboard-v63/)
+**Used in 8 versions:** [ai-admin-dashboard](../../../versions/ai-admin-dashboard/), [dashboard-v18](../../../versions/dashboard-v18/), [dashboard-v22](../../../versions/dashboard-v22/), [dashboard-v26](../../../versions/dashboard-v26/), [dashboard-v29](../../../versions/dashboard-v29/), [dashboard-v60](../../../versions/dashboard-v60/), [dashboard-v63](../../../versions/dashboard-v63/), [glassy-dashboard-v24](../../../versions/glassy-dashboard-v24/)
 
 ## Example (from `ai-admin-dashboard`)
 

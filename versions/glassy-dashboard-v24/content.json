@@ -5,40 +5,39 @@
   "currency": "USD",
   "notifications": [
     {
-      "title": "New deal assigned to you",
-      "time": "2 min ago",
-      "from": "Priya Raman"
+      "title": "6 requests waiting for review",
+      "time": "Now",
+      "from": "Approvals"
     },
     {
-      "title": "Invoice INV-2043 is overdue",
-      "time": "1 h ago",
+      "title": "Team payout of $8.4k due",
+      "time": "Today",
       "from": "Billing"
     },
     {
-      "title": "Noah Fischer mentioned you",
-      "time": "3 h ago",
-      "from": "Noah Fischer"
+      "title": "Rory mentioned you",
+      "time": "22 min ago",
+      "from": "Inbox"
     }
   ],
-  "brand": {
-    "name": "TechDSolution",
-    "logo": "../../assets/brand/techdsolution-logo.png",
-    "logoDark": "../../assets/brand/techdsolution-logo-dark.png",
-    "logoMark": "../../assets/brand/techdsolution-mark.png",
-    "logoMarkDark": "../../assets/brand/techdsolution-mark-dark.png",
-    "favicon": "../../assets/brand/techdsolution-icon.png"
-  },
   "user": {
     "name": "Clinton Boniface",
-    "role": "Growth"
+    "role": "Studio lead"
   },
   "theme": {
-    "preset": "glass-dark",
-    "accent": "#4dabf7",
-    "accent2": "#9775fa"
+    "preset": "glass",
+    "skin": "terra",
+    "accent": "#2a231d",
+    "accent2": "#f0694f",
+    "radius": 30
   },
   "layout": {
-    "nav": "dock"
+    "nav": "sidebar",
+    "promo": {
+      "title": "Unlock the full studio",
+      "text": "Unlimited members, media storage and client portals.",
+      "cta": "Upgrade"
+    }
   },
   "features": {
     "commandPalette": true,
@@ -54,492 +53,783 @@
     "live": true,
     "sound": true,
     "undo": true,
-    "countUp": "odometer"
+    "countUp": "odometer",
+    "intro": {
+      "subtitle": "Your studio, assembled"
+    },
+    "searchPlaceholder": "Search pages, run an action…",
+    "palettes": [
+      {
+        "name": "Terracotta",
+        "accent": "#2a231d",
+        "accent2": "#f0694f"
+      },
+      {
+        "name": "Sage",
+        "accent": "#2a231d",
+        "accent2": "#7c9a7e"
+      },
+      {
+        "name": "Plum",
+        "accent": "#2a231d",
+        "accent2": "#9b5d8c"
+      },
+      {
+        "name": "Ocean",
+        "accent": "#2a231d",
+        "accent2": "#3f7fa6"
+      }
+    ]
   },
   "pages": [
     {
-      "id": "overview",
-      "title": "Overview",
+      "id": "dashboard",
+      "title": "Dashboard",
       "icon": "grid",
       "widgets": [
         {
+          "type": "hero",
+          "span": 8,
+          "eyebrow": "Sprint 24 · 4 online",
+          "title": "Your studio is *on a roll* this week",
+          "text": "7 things need your attention today.",
+          "stats": [
+            {
+              "label": "Projects live",
+              "value": "12"
+            },
+            {
+              "label": "Due today",
+              "value": "3"
+            },
+            {
+              "label": "On time",
+              "value": "94%"
+            }
+          ],
+          "cta": {
+            "label": "View sprint"
+          },
+          "secondary": {
+            "label": "Add member"
+          }
+        },
+        {
+          "type": "daystrip",
+          "span": 4,
+          "title": "This week",
+          "items": [
+            {
+              "time": "10:00",
+              "title": "Brand film review",
+              "place": "Studio A",
+              "next": true
+            },
+            {
+              "time": "15:30",
+              "title": "Client call · Halden Group",
+              "place": "Video"
+            }
+          ]
+        },
+        {
           "type": "kpi",
           "span": 3,
-          "label": "Visitors",
-          "value": 284190,
-          "format": "compact",
+          "label": "Active people",
+          "value": 24,
           "icon": "users",
-          "delta": 12.4,
-          "trend": [
-            28,
-            29,
-            32,
-            37,
-            30,
-            26,
-            41,
-            36,
-            36,
-            46,
-            39,
-            40
-          ]
+          "sub": "4 online now"
         },
         {
           "type": "kpi",
           "span": 3,
-          "label": "Sign-ups",
-          "value": 9412,
-          "icon": "zap",
-          "delta": 8.1,
-          "trend": [
-            29,
-            35,
-            39,
-            34,
-            27,
-            32,
-            39,
-            41,
-            39,
-            42,
-            42,
-            38
-          ]
+          "label": "Open deals",
+          "value": 4900000,
+          "format": "currency",
+          "icon": "briefcase",
+          "delta": 12
         },
         {
           "type": "kpi",
           "span": 3,
-          "label": "MRR",
-          "value": 84200,
+          "label": "Revenue this month",
+          "value": 68400,
           "format": "currency",
           "icon": "wallet",
-          "delta": 5.6,
-          "trend": [
-            30,
-            33,
-            27,
-            31,
-            27,
-            26,
-            38,
-            38,
-            40,
-            38,
-            35,
-            38
-          ]
+          "delta": 9.4,
+          "deltaLabel": "vs last month"
         },
         {
           "type": "kpi",
           "span": 3,
-          "label": "Churn",
-          "value": 2.1,
+          "label": "Uptime",
+          "value": 99.9,
           "format": "percent",
-          "icon": "activity",
-          "delta": -0.4,
-          "invert": true
+          "icon": "activity"
         },
         {
-          "type": "line",
+          "type": "actions",
+          "span": 12,
+          "cols": 3,
+          "items": [
+            {
+              "label": "Review requests",
+              "subtitle": "6 waiting",
+              "icon": "check"
+            },
+            {
+              "label": "Pay the team",
+              "subtitle": "$8.4k due",
+              "icon": "wallet"
+            },
+            {
+              "label": "New announcement",
+              "subtitle": "Everyone",
+              "icon": "message"
+            },
+            {
+              "label": "Answer support",
+              "subtitle": "4 open",
+              "icon": "help"
+            },
+            {
+              "label": "Download a report",
+              "subtitle": "6 ready",
+              "icon": "download"
+            },
+            {
+              "label": "Back up now",
+              "subtitle": "Last 6h ago",
+              "icon": "shield"
+            }
+          ]
+        },
+        {
+          "type": "bar",
           "span": 8,
-          "title": "Traffic",
+          "title": "Revenue",
           "labels": [
-            "Jan",
-            "Feb",
-            "Mar",
-            "Apr",
-            "May",
             "Jun",
             "Jul",
             "Aug",
             "Sep",
             "Oct",
-            "Nov",
-            "Dec"
+            "Nov"
           ],
           "series": [
             {
-              "name": "Visitors",
+              "name": "Profit",
               "data": [
-                224000,
-                248000,
-                240000,
-                249000,
-                224000,
-                233000,
-                256000,
-                285000,
-                261000,
-                302000,
-                241000,
-                274000
+                42310,
+                49488,
+                52669,
+                45882,
+                47543,
+                45531
               ]
             },
             {
-              "name": "Returning",
+              "name": "Cost",
               "data": [
-                94000,
-                109000,
-                91000,
-                98000,
-                85000,
-                96000,
-                105000,
-                116000,
-                117000,
-                107000,
-                120000,
-                113000
+                26576,
+                27803,
+                25981,
+                25568,
+                26769,
+                27991
               ]
             }
           ],
-          "format": "compact"
+          "stacked": true,
+          "format": "currency",
+          "tabs": [
+            "3 months",
+            "6 months",
+            "12 months"
+          ],
+          "action": "Record a deal"
         },
         {
           "type": "donut",
           "span": 4,
-          "title": "Channels",
+          "title": "Revenue by channel",
           "items": [
             {
-              "label": "Organic",
-              "value": 46
+              "label": "Retainers",
+              "value": 44
             },
             {
-              "label": "Direct",
-              "value": 27
+              "label": "Projects",
+              "value": 31
             },
             {
-              "label": "Social",
-              "value": 17
+              "label": "Licensing",
+              "value": 15
             },
             {
-              "label": "Referral",
+              "label": "Workshops",
               "value": 10
             }
           ],
           "format": "percent",
           "center": {
-            "label": "Mix",
-            "value": 100
+            "label": "This month",
+            "value": "$68k"
           }
         },
         {
-          "type": "list",
-          "span": 6,
-          "title": "Top pages",
+          "type": "cards",
+          "span": 12,
+          "cols": 4,
+          "title": "Team pulse",
           "items": [
             {
-              "title": "/pricing",
-              "subtitle": "42k views",
-              "value": 4.2,
-              "format": "percent",
-              "icon": "file"
+              "title": "Ines Duarte",
+              "tag": "Creative lead",
+              "status": "Online",
+              "progress": 92,
+              "meta": "Focus 92% · 12 tasks · 31 h",
+              "actions": [
+                "Message"
+              ]
             },
             {
-              "title": "/features",
-              "subtitle": "31k views",
-              "value": 3.1,
-              "format": "percent",
-              "icon": "file"
+              "title": "Bayo Adeyemi",
+              "tag": "Account director",
+              "status": "In a call",
+              "progress": 84,
+              "meta": "Focus 84% · 9 tasks · 28 h",
+              "actions": [
+                "Message"
+              ]
             },
             {
-              "title": "/blog/launch",
-              "subtitle": "18k views",
-              "value": 1.8,
-              "format": "percent",
-              "icon": "file"
+              "title": "Lena Park",
+              "tag": "Producer",
+              "status": "Online",
+              "progress": 78,
+              "meta": "Focus 78% · 14 tasks · 34 h",
+              "actions": [
+                "Message"
+              ]
             },
             {
-              "title": "/docs/start",
-              "subtitle": "12k views",
-              "value": 1.2,
-              "format": "percent",
-              "icon": "file"
-            },
-            {
-              "title": "/careers",
-              "subtitle": "6k views",
-              "value": 0.6,
-              "format": "percent",
-              "icon": "file"
+              "title": "Rory Quinn",
+              "tag": "Designer",
+              "status": "Away",
+              "progress": 66,
+              "meta": "Focus 66% · 7 tasks · 22 h",
+              "actions": [
+                "Message"
+              ]
             }
           ]
         },
         {
-          "type": "heatmap",
-          "span": 6,
-          "title": "Weekly activity",
-          "rows": [
+          "type": "targetbar",
+          "span": 4,
+          "label": "Monthly target",
+          "value": 68400,
+          "target": 80000,
+          "format": "currency",
+          "headline": "86% of $80k",
+          "chip": "9 days left"
+        },
+        {
+          "type": "bar",
+          "span": 4,
+          "title": "Focus time",
+          "labels": [
             "Mon",
             "Tue",
             "Wed",
             "Thu",
-            "Fri",
-            "Sat",
-            "Sun"
+            "Fri"
           ],
-          "cols": [
-            "00",
-            "04",
-            "08",
-            "12",
-            "16",
-            "20"
+          "series": [
+            {
+              "name": "Hours",
+              "data": [
+                5.2,
+                6.1,
+                4.4,
+                6.8,
+                3.9
+              ]
+            }
           ],
-          "values": [
-            [
-              2,
-              1,
-              6,
-              9,
-              8,
-              4
-            ],
-            [
-              2,
-              1,
-              7,
-              9,
-              7,
-              4
-            ],
-            [
-              2,
-              1,
-              8,
-              9,
-              6,
-              4
-            ],
-            [
-              2,
-              1,
-              9,
-              9,
-              8,
-              4
-            ],
-            [
-              2,
-              1,
-              10,
-              9,
-              7,
-              4
-            ],
-            [
-              2,
-              1,
-              11,
-              9,
-              6,
-              4
-            ],
-            [
-              2,
-              1,
-              12,
-              9,
-              8,
-              4
-            ]
-          ],
-          "legend": [
-            "Low",
-            "High"
+          "tabs": [
+            "Weekly",
+            "Monthly"
           ]
+        },
+        {
+          "type": "line",
+          "span": 4,
+          "title": "Growth",
+          "labels": [
+            "Jun",
+            "Jul",
+            "Aug",
+            "Sep",
+            "Oct",
+            "Nov"
+          ],
+          "series": [
+            {
+              "name": "Clients",
+              "data": [
+                18,
+                20,
+                21,
+                24,
+                26,
+                29
+              ]
+            }
+          ],
+          "area": true,
+          "smooth": true
+        },
+        {
+          "type": "cards",
+          "span": 8,
+          "cols": 3,
+          "title": "Latest media",
+          "items": [
+            {
+              "title": "Brand film · teaser",
+              "tag": "0:42",
+              "meta": "Dec 5 · 12.4k views · 38 comments",
+              "actions": [
+                "Play"
+              ]
+            },
+            {
+              "title": "Spring campaign · moodboard walk-through",
+              "tag": "3:18",
+              "meta": "Dec 3 · 4.1k views · 12 comments",
+              "actions": [
+                "Play"
+              ]
+            },
+            {
+              "title": "Studio tour",
+              "tag": "2:05",
+              "meta": "Nov 29 · 8.8k views · 26 comments",
+              "actions": [
+                "Play"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "span": 4,
+          "title": "Tasks",
+          "action": "Add task",
+          "items": [
+            {
+              "title": "Review cut 3 · brand film",
+              "tag": "Today",
+              "due": "11:00",
+              "done": true
+            },
+            {
+              "title": "Send invoice · Quillstone",
+              "tag": "Today",
+              "due": "14:00",
+              "done": false
+            },
+            {
+              "title": "Moodboard · spring campaign",
+              "tag": "Tomorrow",
+              "due": "10:00",
+              "done": false
+            },
+            {
+              "title": "Team retro",
+              "tag": "Fri",
+              "due": "16:00",
+              "done": false
+            }
+          ]
+        },
+        {
+          "type": "stats",
+          "span": 12,
+          "title": "Deal pipeline",
+          "items": [
+            {
+              "label": "New",
+              "value": "9 · $420k"
+            },
+            {
+              "label": "Discovery",
+              "value": "7 · $1.1M"
+            },
+            {
+              "label": "Negotiation",
+              "value": "5 · $1.6M"
+            },
+            {
+              "label": "Contract",
+              "value": "3 · $1.2M"
+            },
+            {
+              "label": "Closed",
+              "value": "4 · $640k"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "span": 4,
+          "title": "Top performers",
+          "items": [
+            {
+              "title": "Ines Duarte",
+              "subtitle": "Creative lead",
+              "value": 184000,
+              "format": "currency"
+            },
+            {
+              "title": "Bayo Adeyemi",
+              "subtitle": "Account director",
+              "value": 142000,
+              "format": "currency"
+            },
+            {
+              "title": "Lena Park",
+              "subtitle": "Producer",
+              "value": 96000,
+              "format": "currency"
+            },
+            {
+              "title": "Rory Quinn",
+              "subtitle": "Designer",
+              "value": 71000,
+              "format": "currency"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "span": 4,
+          "title": "Notifications",
+          "items": [
+            {
+              "title": "Lena approved the storyboard",
+              "subtitle": "Brand film · 5m",
+              "icon": "check"
+            },
+            {
+              "title": "Rory mentioned you",
+              "subtitle": "“Can you review cut 3?” · 22m",
+              "icon": "message"
+            },
+            {
+              "title": "6 reports are ready",
+              "subtitle": "Files · 1h",
+              "icon": "file"
+            },
+            {
+              "title": "Backup completed",
+              "subtitle": "System · 3h",
+              "icon": "shield"
+            }
+          ],
+          "tabs": [
+            "All",
+            "Mentions",
+            "Files"
+          ]
+        },
+        {
+          "type": "list",
+          "span": 4,
+          "title": "Live activity",
+          "items": [
+            {
+              "title": "Deal closed · Halden Group",
+              "subtitle": "$120k retainer · 4m",
+              "icon": "trophy"
+            },
+            {
+              "title": "Ines approved 3 requests",
+              "subtitle": "Approvals · 18m",
+              "icon": "check"
+            },
+            {
+              "title": "New sign-in from Lisbon",
+              "subtitle": "Security · 40m",
+              "icon": "shield"
+            },
+            {
+              "title": "Bayo uploaded 24 files",
+              "subtitle": "Brand film · 1h",
+              "icon": "download"
+            },
+            {
+              "title": "Nightly backup finished",
+              "subtitle": "System · 6h",
+              "icon": "refresh"
+            }
+          ],
+          "variant": "feed",
+          "live": true
+        }
+      ],
+      "greeting": "Good morning, *{name}*",
+      "subtitle": "Monday, 7 December · 7 things need your attention",
+      "actions": [
+        {
+          "label": "Invite a member"
+        },
+        {
+          "label": "Activity log"
         }
       ]
     },
     {
-      "id": "reports",
-      "title": "Reports",
+      "id": "analytics",
+      "title": "Analytics",
       "icon": "chart",
       "widgets": [
         {
           "type": "bar",
           "span": 8,
-          "title": "Revenue by quarter",
+          "title": "Revenue",
           "labels": [
-            "Q1",
-            "Q2",
-            "Q3",
-            "Q4"
+            "Jun",
+            "Jul",
+            "Aug",
+            "Sep",
+            "Oct",
+            "Nov"
           ],
           "series": [
             {
-              "name": "2025",
+              "name": "Profit",
               "data": [
-                182000,
-                204000,
-                221000,
-                248000
+                42310,
+                49488,
+                52669,
+                45882,
+                47543,
+                45531
               ]
             },
             {
-              "name": "2026",
+              "name": "Cost",
               "data": [
-                210000,
-                236000,
-                262000,
-                301000
+                26576,
+                27803,
+                25981,
+                25568,
+                26769,
+                27991
               ]
             }
           ],
-          "format": "currency"
+          "stacked": true,
+          "format": "currency",
+          "tabs": [
+            "3 months",
+            "6 months",
+            "12 months"
+          ],
+          "action": "Record a deal"
         },
         {
           "type": "donut",
           "span": 4,
-          "title": "Revenue by region",
+          "title": "Revenue by channel",
           "items": [
             {
-              "label": "North America",
-              "value": 48
+              "label": "Retainers",
+              "value": 44
             },
             {
-              "label": "Europe",
+              "label": "Projects",
               "value": 31
             },
             {
-              "label": "Asia Pacific",
+              "label": "Licensing",
               "value": 15
             },
             {
-              "label": "Other",
-              "value": 6
+              "label": "Workshops",
+              "value": 10
             }
           ],
           "format": "percent",
           "center": {
-            "label": "Share",
-            "value": 100
+            "label": "This month",
+            "value": "$68k"
           }
         },
         {
-          "type": "heatmap",
-          "span": 12,
-          "title": "Activity by hour",
-          "rows": [
+          "type": "stats",
+          "span": 8,
+          "title": "Deal pipeline",
+          "items": [
+            {
+              "label": "New",
+              "value": "9 · $420k"
+            },
+            {
+              "label": "Discovery",
+              "value": "7 · $1.1M"
+            },
+            {
+              "label": "Negotiation",
+              "value": "5 · $1.6M"
+            },
+            {
+              "label": "Contract",
+              "value": "3 · $1.2M"
+            },
+            {
+              "label": "Closed",
+              "value": "4 · $640k"
+            }
+          ]
+        },
+        {
+          "type": "targetbar",
+          "span": 4,
+          "label": "Monthly target",
+          "value": 68400,
+          "target": 80000,
+          "format": "currency",
+          "headline": "86% of $80k",
+          "chip": "9 days left"
+        },
+        {
+          "type": "list",
+          "span": 4,
+          "title": "Top performers",
+          "items": [
+            {
+              "title": "Ines Duarte",
+              "subtitle": "Creative lead",
+              "value": 184000,
+              "format": "currency"
+            },
+            {
+              "title": "Bayo Adeyemi",
+              "subtitle": "Account director",
+              "value": 142000,
+              "format": "currency"
+            },
+            {
+              "title": "Lena Park",
+              "subtitle": "Producer",
+              "value": 96000,
+              "format": "currency"
+            },
+            {
+              "title": "Rory Quinn",
+              "subtitle": "Designer",
+              "value": 71000,
+              "format": "currency"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "span": 4,
+          "title": "Tasks",
+          "action": "Add task",
+          "items": [
+            {
+              "title": "Review cut 3 · brand film",
+              "tag": "Today",
+              "due": "11:00",
+              "done": true
+            },
+            {
+              "title": "Send invoice · Quillstone",
+              "tag": "Today",
+              "due": "14:00",
+              "done": false
+            },
+            {
+              "title": "Moodboard · spring campaign",
+              "tag": "Tomorrow",
+              "due": "10:00",
+              "done": false
+            },
+            {
+              "title": "Team retro",
+              "tag": "Fri",
+              "due": "16:00",
+              "done": false
+            }
+          ]
+        },
+        {
+          "type": "bar",
+          "span": 4,
+          "title": "Focus time",
+          "labels": [
             "Mon",
             "Tue",
             "Wed",
             "Thu",
-            "Fri",
-            "Sat",
-            "Sun"
+            "Fri"
           ],
-          "cols": [
-            "8",
-            "9",
-            "10",
-            "11",
-            "12",
-            "13",
-            "14",
-            "15",
-            "16",
-            "17",
-            "18"
+          "series": [
+            {
+              "name": "Hours",
+              "data": [
+                5.2,
+                6.1,
+                4.4,
+                6.8,
+                3.9
+              ]
+            }
           ],
-          "values": [
-            [
-              16,
-              20,
-              26,
-              26,
-              24,
-              25,
-              23,
-              18,
-              10,
-              7,
-              7
-            ],
-            [
-              16,
-              22,
-              23,
-              30,
-              26,
-              23,
-              21,
-              15,
-              12,
-              12,
-              11
-            ],
-            [
-              16,
-              22,
-              29,
-              31,
-              27,
-              24,
-              16,
-              11,
-              10,
-              8,
-              10
-            ],
-            [
-              15,
-              25,
-              24,
-              25,
-              24,
-              26,
-              16,
-              12,
-              12,
-              12,
-              6
-            ],
-            [
-              22,
-              26,
-              27,
-              31,
-              26,
-              23,
-              20,
-              16,
-              7,
-              10,
-              11
-            ],
-            [
-              12,
-              12,
-              14,
-              8,
-              14,
-              8,
-              13,
-              6,
-              9,
-              9,
-              9
-            ],
-            [
-              8,
-              8,
-              10,
-              10,
-              13,
-              8,
-              10,
-              8,
-              5,
-              2,
-              6
-            ]
-          ],
-          "legend": [
-            "Fewer",
-            "More"
+          "tabs": [
+            "Weekly",
+            "Monthly"
           ]
+        },
+        {
+          "type": "line",
+          "span": 4,
+          "title": "Growth",
+          "labels": [
+            "Jun",
+            "Jul",
+            "Aug",
+            "Sep",
+            "Oct",
+            "Nov"
+          ],
+          "series": [
+            {
+              "name": "Clients",
+              "data": [
+                18,
+                20,
+                21,
+                24,
+                26,
+                29
+              ]
+            }
+          ],
+          "area": true,
+          "smooth": true
+        }
+      ],
+      "subtitle": "Revenue, pipeline and focus",
+      "actions": [
+        {
+          "label": "Download report"
         }
       ]
     },
@@ -549,95 +839,403 @@
       "icon": "users",
       "widgets": [
         {
-          "type": "list",
-          "span": 6,
-          "title": "Members",
+          "type": "cards",
+          "span": 12,
+          "cols": 3,
+          "filters": [
+            "All",
+            "Online",
+            "Away"
+          ],
           "items": [
             {
-              "title": "Maya Okafor",
-              "subtitle": "Product designer",
-              "badge": "Online"
+              "title": "Ines Duarte",
+              "tag": "Creative lead",
+              "status": "Online",
+              "meta": "Lisbon",
+              "actions": [
+                "Message",
+                "Call"
+              ]
             },
             {
-              "title": "Leo Brandt",
-              "subtitle": "Frontend engineer",
-              "badge": "Away"
+              "title": "Bayo Adeyemi",
+              "tag": "Account director",
+              "status": "Online",
+              "meta": "Lagos",
+              "actions": [
+                "Message",
+                "Call"
+              ]
             },
             {
-              "title": "Priya Raman",
-              "subtitle": "Account executive",
-              "badge": "Online"
+              "title": "Lena Park",
+              "tag": "Producer",
+              "status": "Online",
+              "meta": "Seoul",
+              "actions": [
+                "Message",
+                "Call"
+              ]
             },
             {
-              "title": "Tomás Ruiz",
-              "subtitle": "Data analyst",
-              "badge": "Online"
+              "title": "Rory Quinn",
+              "tag": "Designer",
+              "status": "Away",
+              "meta": "Dublin",
+              "actions": [
+                "Message",
+                "Call"
+              ]
             },
             {
-              "title": "Hana Sato",
-              "subtitle": "Support lead",
-              "badge": "Away"
+              "title": "Tess Moreau",
+              "tag": "Motion designer",
+              "status": "Online",
+              "meta": "Lyon",
+              "actions": [
+                "Message",
+                "Call"
+              ]
             },
             {
-              "title": "Noah Fischer",
-              "subtitle": "Project manager",
-              "badge": "Online"
-            },
-            {
-              "title": "Amara Diallo",
-              "subtitle": "Backend engineer",
-              "badge": "Online"
-            },
-            {
-              "title": "Ivan Petrov",
-              "subtitle": "Marketing lead",
-              "badge": "Away"
-            }
-          ]
-        },
-        {
-          "type": "progress",
-          "span": 6,
-          "title": "Capacity this week",
-          "items": [
-            {
-              "label": "Maya Okafor",
-              "value": 32,
-              "max": 40,
-              "format": "number",
-              "meta": "hours booked"
-            },
-            {
-              "label": "Leo Brandt",
-              "value": 38,
-              "max": 40,
-              "format": "number",
-              "meta": "hours booked"
-            },
-            {
-              "label": "Priya Raman",
-              "value": 24,
-              "max": 40,
-              "format": "number",
-              "meta": "hours booked"
-            },
-            {
-              "label": "Tomás Ruiz",
-              "value": 40,
-              "max": 40,
-              "format": "number",
-              "meta": "hours booked"
-            },
-            {
-              "label": "Hana Sato",
-              "value": 29,
-              "max": 40,
-              "format": "number",
-              "meta": "hours booked"
+              "title": "Kai Nakamura",
+              "tag": "Developer",
+              "status": "Away",
+              "meta": "Osaka",
+              "actions": [
+                "Message",
+                "Call"
+              ]
             }
           ]
         }
+      ],
+      "subtitle": "24 people · 4 online",
+      "actions": [
+        {
+          "label": "Invite"
+        }
       ]
+    },
+    {
+      "id": "schedule",
+      "title": "Schedule",
+      "icon": "calendar",
+      "widgets": [
+        {
+          "type": "calendar",
+          "span": 8,
+          "month": "2026-12",
+          "today": "2026-12-07",
+          "events": [
+            {
+              "date": "2026-12-07",
+              "time": "10:00",
+              "title": "Brand film review"
+            },
+            {
+              "date": "2026-12-07",
+              "time": "15:30",
+              "title": "Client call · Halden Group"
+            },
+            {
+              "date": "2026-12-09",
+              "time": "09:00",
+              "title": "Shoot day"
+            },
+            {
+              "date": "2026-12-11",
+              "time": "16:00",
+              "title": "Team retro"
+            },
+            {
+              "date": "2026-12-15",
+              "time": "11:00",
+              "title": "Spring campaign kickoff"
+            }
+          ],
+          "upcoming": 4
+        },
+        {
+          "type": "agenda",
+          "span": 4,
+          "title": "Monday, Dec 7",
+          "items": [
+            {
+              "time": "10:00",
+              "title": "Brand film review",
+              "subtitle": "Studio A",
+              "people": [
+                "Ines Duarte",
+                "Bayo Adeyemi",
+                "Lena Park"
+              ]
+            },
+            {
+              "time": "15:30",
+              "title": "Client call · Halden Group",
+              "subtitle": "Video",
+              "people": [
+                "Bayo Adeyemi",
+                "Lena Park"
+              ]
+            }
+          ]
+        }
+      ],
+      "subtitle": "December",
+      "actions": [
+        {
+          "label": "New event"
+        }
+      ]
+    },
+    {
+      "id": "media",
+      "title": "Media library",
+      "icon": "video",
+      "widgets": [
+        {
+          "type": "cards",
+          "span": 12,
+          "cols": 3,
+          "filters": [
+            "Recent",
+            "Popular"
+          ],
+          "items": [
+            {
+              "title": "Brand film · teaser",
+              "tag": "0:42",
+              "meta": "Dec 5 · 12.4k views · 38 comments",
+              "actions": [
+                "Play"
+              ]
+            },
+            {
+              "title": "Spring campaign · moodboard walk-through",
+              "tag": "3:18",
+              "meta": "Dec 3 · 4.1k views · 12 comments",
+              "actions": [
+                "Play"
+              ]
+            },
+            {
+              "title": "Studio tour",
+              "tag": "2:05",
+              "meta": "Nov 29 · 8.8k views · 26 comments",
+              "actions": [
+                "Play"
+              ]
+            },
+            {
+              "title": "Behind the shoot · day 2",
+              "tag": "5:51",
+              "meta": "Nov 24 · 6.2k views · 19 comments",
+              "actions": [
+                "Play"
+              ]
+            },
+            {
+              "title": "Client workshop recap",
+              "tag": "11:30",
+              "meta": "Nov 20 · 2.3k views · 7 comments",
+              "actions": [
+                "Play"
+              ]
+            }
+          ]
+        }
+      ],
+      "subtitle": "5 videos",
+      "actions": [
+        {
+          "label": "Upload"
+        }
+      ]
+    },
+    {
+      "id": "inbox",
+      "title": "Inbox",
+      "icon": "inbox",
+      "widgets": [
+        {
+          "type": "list",
+          "span": 4,
+          "title": "Conversations",
+          "items": [
+            {
+              "title": "Rory Quinn",
+              "subtitle": "Can you review cut 3?",
+              "meta": "22m",
+              "unread": true
+            },
+            {
+              "title": "Halden Group",
+              "subtitle": "Contract signed 🎉",
+              "meta": "1h",
+              "unread": true
+            },
+            {
+              "title": "Lena Park",
+              "subtitle": "Shoot call sheet attached",
+              "meta": "3h",
+              "unread": true
+            },
+            {
+              "title": "Tess Moreau",
+              "subtitle": "Font licence question",
+              "meta": "Yesterday",
+              "unread": false
+            }
+          ],
+          "variant": "inbox"
+        },
+        {
+          "type": "chat",
+          "span": 8,
+          "title": "Rory Quinn",
+          "subtitle": "Editor · online",
+          "messages": [
+            {
+              "text": "Cut 3 is up, can you review before lunch?"
+            },
+            {
+              "text": "On it, give me 20 minutes.",
+              "me": true
+            }
+          ],
+          "suggestions": [
+            "Looks great",
+            "Notes coming",
+            "Call me"
+          ],
+          "placeholder": "Message Rory…",
+          "autoReply": "Thanks!"
+        }
+      ],
+      "subtitle": "3 unread",
+      "badge": "3"
+    },
+    {
+      "id": "activity",
+      "title": "Activity",
+      "icon": "activity",
+      "widgets": [
+        {
+          "type": "list",
+          "span": 8,
+          "title": "Live activity",
+          "items": [
+            {
+              "title": "Deal closed · Halden Group",
+              "subtitle": "$120k retainer · 4m",
+              "icon": "trophy"
+            },
+            {
+              "title": "Ines approved 3 requests",
+              "subtitle": "Approvals · 18m",
+              "icon": "check"
+            },
+            {
+              "title": "New sign-in from Lisbon",
+              "subtitle": "Security · 40m",
+              "icon": "shield"
+            },
+            {
+              "title": "Bayo uploaded 24 files",
+              "subtitle": "Brand film · 1h",
+              "icon": "download"
+            },
+            {
+              "title": "Nightly backup finished",
+              "subtitle": "System · 6h",
+              "icon": "refresh"
+            }
+          ],
+          "variant": "feed",
+          "live": true
+        },
+        {
+          "type": "list",
+          "span": 4,
+          "title": "Up next",
+          "items": [
+            {
+              "title": "Brand film review",
+              "subtitle": "10:00 · Studio A",
+              "icon": "video"
+            },
+            {
+              "title": "Client call",
+              "subtitle": "15:30 · Halden Group",
+              "icon": "phone"
+            }
+          ],
+          "action": "Join"
+        },
+        {
+          "type": "list",
+          "span": 4,
+          "title": "Notifications",
+          "items": [
+            {
+              "title": "Lena approved the storyboard",
+              "subtitle": "Brand film · 5m",
+              "icon": "check"
+            },
+            {
+              "title": "Rory mentioned you",
+              "subtitle": "“Can you review cut 3?” · 22m",
+              "icon": "message"
+            },
+            {
+              "title": "6 reports are ready",
+              "subtitle": "Files · 1h",
+              "icon": "file"
+            },
+            {
+              "title": "Backup completed",
+              "subtitle": "System · 3h",
+              "icon": "shield"
+            }
+          ],
+          "tabs": [
+            "All",
+            "Mentions",
+            "Files"
+          ]
+        },
+        {
+          "type": "stats",
+          "span": 8,
+          "title": "Deal pipeline",
+          "items": [
+            {
+              "label": "New",
+              "value": "9 · $420k"
+            },
+            {
+              "label": "Discovery",
+              "value": "7 · $1.1M"
+            },
+            {
+              "label": "Negotiation",
+              "value": "5 · $1.6M"
+            },
+            {
+              "label": "Contract",
+              "value": "3 · $1.2M"
+            },
+            {
+              "label": "Closed",
+              "value": "4 · $640k"
+            }
+          ]
+        }
+      ],
+      "subtitle": "Everything happening in the studio"
     },
     {
       "id": "settings",
@@ -646,65 +1244,77 @@
       "widgets": [
         {
           "type": "settings",
-          "span": 7,
-          "title": "Workspace",
+          "span": 6,
+          "title": "Appearance",
           "fields": [
             {
-              "label": "Workspace name",
-              "type": "text",
-              "value": "My workspace"
-            },
-            {
-              "label": "Currency",
+              "label": "Accent colour",
               "type": "select",
               "options": [
-                "USD",
-                "EUR",
-                "GBP",
-                "NGN"
+                "Terracotta",
+                "Sage",
+                "Plum",
+                "Ocean"
               ],
-              "value": "USD"
+              "value": "Terracotta"
             },
             {
-              "label": "Email digests",
-              "help": "Weekly summary every Monday",
-              "type": "toggle",
-              "value": true
+              "label": "Glass frost",
+              "type": "select",
+              "options": [
+                "40%",
+                "60%",
+                "80%"
+              ],
+              "value": "60%"
             },
             {
-              "label": "Two-factor sign-in",
-              "type": "toggle",
-              "value": true
-            },
-            {
-              "label": "Compact tables",
+              "label": "Reduce motion",
               "type": "toggle",
               "value": false
+            },
+            {
+              "label": "Sidebar",
+              "type": "select",
+              "options": [
+                "Open",
+                "Dock"
+              ],
+              "value": "Open"
             }
           ],
-          "save": "Save changes"
+          "save": "Replay intro"
         },
         {
-          "type": "profile",
-          "span": 5,
-          "name": "Maya Okafor",
-          "role": "Owner",
-          "stats": [
+          "type": "settings",
+          "span": 6,
+          "title": "Profile",
+          "fields": [
             {
-              "label": "Projects",
-              "value": 12
+              "label": "Display name",
+              "value": "Clinton Boniface"
             },
             {
-              "label": "Clients",
-              "value": 48
+              "label": "Email",
+              "value": "clinton@example.com"
             },
             {
-              "label": "Years",
-              "value": 4
+              "label": "Role",
+              "value": "Studio lead"
             }
-          ]
+          ],
+          "save": "Save"
         }
-      ]
+      ],
+      "subtitle": "Appearance and profile"
     }
-  ]
+  ],
+  "brand": {
+    "name": "TechDSolution",
+    "logo": "../../assets/brand/techdsolution-logo.png",
+    "logoDark": "../../assets/brand/techdsolution-logo-dark.png",
+    "logoMark": "../../assets/brand/techdsolution-mark.png",
+    "logoMarkDark": "../../assets/brand/techdsolution-mark-dark.png",
+    "favicon": "../../assets/brand/techdsolution-icon.png"
+  }
 }

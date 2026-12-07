@@ -1,8 +1,8 @@
-# Lens · `glassy-dashboard-v24`
+# Terra Studio · `glassy-dashboard-v24`
 
-**General analytics.** Dock sidebar, rolling counters, glass panels over a deep blurred scene.
+**Creative studio operations (warm glass).** warm taupe room under a blurred wallpaper, frosted warm-white gradient cards (r30) with an inset highlight and a peach rim, dark chips, terracotta accent, rolling odometer numbers, sidebar that folds into a dock; Inter.
 
-**Best for:** Showcase analytics for any product: landing-page demos, investor dashboards, status overviews.
+**Best for:** Studios and agencies: a sprint hero, week strip, quick actions, revenue and channels, team pulse, media library, inbox, live activity and appearance settings.
 
 Inspired by: [Glassy Dashboard v24](https://codexrui.com/components/glassy-dashboard-v24) (layout reference only; code, names and data are original).
 
@@ -17,8 +17,8 @@ Inspired by: [Glassy Dashboard v24](https://codexrui.com/components/glassy-dashb
 
 | | |
 |---|---|
-| Theme | preset `glass-dark`, accent `#4dabf7` |
-| Navigation | `dock` |
-| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo`, `countUp` |
-| Pages (4) | Overview, Reports, Team, Settings |
-| Components | [bar](../../src/components/bar/), [donut](../../src/components/donut/), [heatmap](../../src/components/heatmap/), [kpi](../../src/components/kpi/), [line](../../src/components/line/), [list](../../src/components/list/), [profile](../../src/components/profile/), [progress](../../src/components/progress/), [settings](../../src/components/settings/) |
+| Theme | preset `glass`, accent `#2a231d` |
+| Navigation | `sidebar` |
+| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo`, `countUp`, `intro`, `searchPlaceholder`, `palettes` |
+| Pages (8) | Dashboard, Analytics, Team, Schedule, Media library, Inbox, Activity, Settings |
+| Components | [actions](../../src/components/actions/), [agenda](../../src/components/agenda/), [bar](../../src/components/bar/), [calendar](../../src/components/calendar/), [cards](../../src/components/cards/), [chat](../../src/components/chat/), [checklist](../../src/components/checklist/), [daystrip](../../src/components/daystrip/), [donut](../../src/components/donut/), [hero](../../src/components/hero/), [kpi](../../src/components/kpi/), [line](../../src/components/line/), [list](../../src/components/list/), [settings](../../src/components/settings/), [stats](../../src/components/stats/), [targetbar](../../src/components/targetbar/) |
