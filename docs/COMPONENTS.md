@@ -10,12 +10,12 @@ All widgets also accept: `title`, `subtitle`, `span` (1–12), `rowSpan`, `actio
 | [`agenda`](../src/components/agenda/) | Timeline of the day with coloured blocks and attendees. | 23 versions |
 | [`balance`](../src/components/balance/) |  | 5 versions |
 | [`bankcard`](../src/components/bankcard/) | Payment card visual with balance and action buttons. | 2 versions |
-| [`bar`](../src/components/bar/) | Grouped or stacked bar chart with per-bar tooltips. | 37 versions |
-| [`calendar`](../src/components/calendar/) | Month grid with event dots and an upcoming list. | 16 versions |
-| [`cards`](../src/components/cards/) |  | 18 versions |
+| [`bar`](../src/components/bar/) | Grouped or stacked bar chart with per-bar tooltips. | 38 versions |
+| [`calendar`](../src/components/calendar/) | Month grid with event dots and an upcoming list. | 15 versions |
+| [`cards`](../src/components/cards/) |  | 19 versions |
 | [`cardstack`](../src/components/cardstack/) |  | 3 versions |
-| [`chat`](../src/components/chat/) | Message thread with suggestions and an input (assistant or inbox). | 26 versions |
-| [`checklist`](../src/components/checklist/) | Tickable task list; updates the “x of y done” subtitle. | 19 versions |
+| [`chat`](../src/components/chat/) | Message thread with suggestions and an input (assistant or inbox). | 27 versions |
+| [`checklist`](../src/components/checklist/) | Tickable task list; updates the “x of y done” subtitle. | 18 versions |
 | [`daystrip`](../src/components/daystrip/) |  | 7 versions |
 | [`dialer`](../src/components/dialer/) | Phone keypad with contact header and call button. | 4 versions |
 | [`donut`](../src/components/donut/) | Donut chart with centre total and value/percent legend. | 32 versions |
@@ -24,7 +24,7 @@ All widgets also accept: `title`, `subtitle`, `span` (1–12), `rowSpan`, `actio
 | [`funnel`](../src/components/funnel/) | Conversion funnel with step-to-step rates. | 14 versions |
 | [`gallery`](../src/components/gallery/) | Tiles with gradient artwork (releases, videos, files, team). | 8 versions |
 | [`gauge`](../src/components/gauge/) | Semicircle gauge; optional analog ticks and needle. | 19 versions |
-| [`heatmap`](../src/components/heatmap/) | Grid heatmap (habits, activity by hour). | 19 versions |
+| [`heatmap`](../src/components/heatmap/) | Grid heatmap (habits, activity by hour). | 20 versions |
 | [`hero`](../src/components/hero/) | Gradient banner with headline, text, inline stats and buttons. | 18 versions |
 | [`homes`](../src/components/homes/) |  | 1 versions |
 | [`invoicedoc`](../src/components/invoicedoc/) |  | 1 versions |
@@ -40,25 +40,25 @@ All widgets also accept: `title`, `subtitle`, `span` (1–12), `rowSpan`, `actio
 | [`nowplaying`](../src/components/nowplaying/) |  | 1 versions |
 | [`player`](../src/components/player/) |  | 4 versions |
 | [`products`](../src/components/products/) |  | 2 versions |
-| [`profile`](../src/components/profile/) | Person card with avatar, about, tags and stats. | 36 versions |
+| [`profile`](../src/components/profile/) | Person card with avatar, about, tags and stats. | 35 versions |
 | [`progress`](../src/components/progress/) | Labelled progress bars (goals, limits, capacity). | 34 versions |
 | [`projector`](../src/components/projector/) |  | 1 versions |
 | [`quicksend`](../src/components/quicksend/) |  | 2 versions |
 | [`radar`](../src/components/radar/) |  | 1 versions |
 | [`reps`](../src/components/reps/) |  | 3 versions |
-| [`rings`](../src/components/rings/) |  | 11 versions |
+| [`rings`](../src/components/rings/) |  | 12 versions |
 | [`segbar`](../src/components/segbar/) |  | 11 versions |
 | [`settings`](../src/components/settings/) | Settings form with text, select and toggle fields. | 51 versions |
 | [`slots`](../src/components/slots/) |  | 1 versions |
-| [`spotlight`](../src/components/spotlight/) |  | 4 versions |
+| [`spotlight`](../src/components/spotlight/) |  | 5 versions |
 | [`stackcols`](../src/components/stackcols/) |  | 1 versions |
 | [`stats`](../src/components/stats/) | A strip of small stat blocks inside one card. | 11 versions |
 | [`sticky`](../src/components/sticky/) |  | 1 versions |
 | [`switchtile`](../src/components/switchtile/) |  | 1 versions |
-| [`table`](../src/components/table/) | Sortable table with optional filter box and typed cells. | 45 versions |
+| [`table`](../src/components/table/) | Sortable table with optional filter box and typed cells. | 46 versions |
 | [`targetbar`](../src/components/targetbar/) |  | 3 versions |
 | [`timer`](../src/components/timer/) | Start/pause time tracker. Also used by the floating timer pill. | 2 versions |
-| [`weekgrid`](../src/components/weekgrid/) |  | 4 versions |
+| [`weekgrid`](../src/components/weekgrid/) |  | 5 versions |
 
 ## Adding a component
 

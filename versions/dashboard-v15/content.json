@@ -5,351 +5,35 @@
   "currency": "USD",
   "notifications": [
     {
-      "title": "New deal assigned to you",
-      "time": "2 min ago",
-      "from": "Priya Raman"
+      "title": "Lesson with tutor Emma in 30 min",
+      "time": "Today 14:00",
+      "from": "Schedule"
     },
     {
-      "title": "Invoice INV-2043 is overdue",
+      "title": "Amara passed you on the leaderboard",
       "time": "1 h ago",
-      "from": "Billing"
+      "from": "Friends"
     },
     {
-      "title": "Noah Fischer mentioned you",
-      "time": "3 h ago",
-      "from": "Noah Fischer"
+      "title": "Keep your 12-day streak going!",
+      "time": "Today",
+      "from": "Streaks"
     }
   ],
-  "brand": {
-    "name": "TechDSolution",
-    "logo": "../../assets/brand/techdsolution-logo.png",
-    "logoDark": "../../assets/brand/techdsolution-logo-dark.png",
-    "logoMark": "../../assets/brand/techdsolution-mark.png",
-    "logoMarkDark": "../../assets/brand/techdsolution-mark-dark.png",
-    "favicon": "../../assets/brand/techdsolution-icon.png"
-  },
   "user": {
     "name": "Clinton Boniface",
-    "role": "Learner"
+    "role": "Learner · B1"
   },
   "theme": {
-    "preset": "clay",
-    "accent": "#1c7ed6",
-    "accent2": "#f783ac"
+    "preset": "clean",
+    "skin": "periwinkle",
+    "accent": "#5b54d6",
+    "accent2": "#ff8fb1",
+    "radius": 28
   },
   "layout": {
     "nav": "sidebar"
   },
-  "pages": [
-    {
-      "id": "learn",
-      "title": "Learn",
-      "icon": "book",
-      "widgets": [
-        {
-          "type": "kpi",
-          "span": 4,
-          "label": "Day streak",
-          "value": 42,
-          "icon": "flame",
-          "delta": 5,
-          "color": "#f76707",
-          "accent": true
-        },
-        {
-          "type": "kpi",
-          "span": 4,
-          "label": "XP this week",
-          "value": 1840,
-          "icon": "zap",
-          "delta": 12
-        },
-        {
-          "type": "kpi",
-          "span": 4,
-          "label": "Words learned",
-          "value": 1260,
-          "icon": "book",
-          "delta": 4
-        },
-        {
-          "type": "progress",
-          "span": 4,
-          "title": "Courses",
-          "items": [
-            {
-              "label": "Spanish B1",
-              "value": 64,
-              "meta": "Unit 7 of 11"
-            },
-            {
-              "label": "Japanese A2",
-              "value": 38,
-              "meta": "Unit 4 of 10"
-            },
-            {
-              "label": "French A1",
-              "value": 12,
-              "meta": "Unit 1 of 8"
-            }
-          ],
-          "multicolor": true
-        },
-        {
-          "type": "checklist",
-          "span": 4,
-          "title": "Homework",
-          "subtitle": "1 of 4 done",
-          "items": [
-            {
-              "title": "Listening: market dialogue",
-              "tag": "Spanish",
-              "done": true
-            },
-            {
-              "title": "Kanji set 12",
-              "tag": "Japanese",
-              "due": "Today"
-            },
-            {
-              "title": "Write 5 sentences",
-              "tag": "Spanish",
-              "due": "Tue"
-            },
-            {
-              "title": "Numbers quiz",
-              "tag": "French",
-              "due": "Wed"
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "span": 4,
-          "title": "Friends",
-          "items": [
-            {
-              "title": "Tomás Ruiz",
-              "subtitle": "2410 XP"
-            },
-            {
-              "title": "Hana Sato",
-              "subtitle": "1980 XP"
-            },
-            {
-              "title": "Noah Fischer",
-              "subtitle": "1840 XP"
-            },
-            {
-              "title": "Amara Diallo",
-              "subtitle": "1500 XP"
-            },
-            {
-              "title": "Ivan Petrov",
-              "subtitle": "990 XP"
-            }
-          ],
-          "ranked": true
-        },
-        {
-          "type": "line",
-          "span": 12,
-          "title": "Performance",
-          "labels": [
-            "W1",
-            "W2",
-            "W3",
-            "W4",
-            "W5",
-            "W6",
-            "W7",
-            "W8"
-          ],
-          "series": [
-            {
-              "name": "Score",
-              "data": [
-                62,
-                68,
-                66,
-                74,
-                78,
-                81,
-                79,
-                86
-              ]
-            }
-          ],
-          "format": "percent",
-          "height": 190
-        }
-      ],
-      "greeting": "¡Hola, {name}!"
-    },
-    {
-      "id": "calendar",
-      "title": "Calendar",
-      "icon": "calendar",
-      "widgets": [
-        {
-          "type": "calendar",
-          "span": 5,
-          "title": "December",
-          "today": "2026-12-07",
-          "events": [
-            {
-              "date": "2026-12-03",
-              "title": "Team sync",
-              "time": "10:00"
-            },
-            {
-              "date": "2026-12-07",
-              "title": "Client demo",
-              "time": "14:30"
-            },
-            {
-              "date": "2026-12-09",
-              "title": "Design review",
-              "time": "11:00"
-            },
-            {
-              "date": "2026-12-12",
-              "title": "Quarterly review",
-              "time": "09:00"
-            },
-            {
-              "date": "2026-12-15",
-              "title": "Launch day",
-              "time": "All day"
-            },
-            {
-              "date": "2026-12-18",
-              "title": "Board meeting",
-              "time": "16:00"
-            },
-            {
-              "date": "2026-12-22",
-              "title": "Holiday party",
-              "time": "18:00"
-            },
-            {
-              "date": "2026-12-28",
-              "title": "Year-end close",
-              "time": "12:00"
-            }
-          ],
-          "upcoming": 4
-        },
-        {
-          "type": "agenda",
-          "span": 7,
-          "title": "Today",
-          "items": [
-            {
-              "time": "09:00",
-              "title": "Stand-up",
-              "subtitle": "Daily sync · 15 min"
-            },
-            {
-              "time": "10:30",
-              "title": "Discovery call",
-              "subtitle": "Kestrel Foods",
-              "people": [
-                "Leo Brandt",
-                "Tomás Ruiz"
-              ]
-            },
-            {
-              "time": "13:00",
-              "title": "Lunch & learn",
-              "subtitle": "Pricing strategy"
-            },
-            {
-              "time": "15:00",
-              "title": "Contract review",
-              "subtitle": "Northpeak Media",
-              "people": [
-                "Tomás Ruiz",
-                "Noah Fischer"
-              ]
-            },
-            {
-              "time": "17:30",
-              "title": "Wrap-up notes",
-              "subtitle": "Personal"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "settings",
-      "title": "Settings",
-      "icon": "settings",
-      "widgets": [
-        {
-          "type": "settings",
-          "span": 7,
-          "title": "Workspace",
-          "fields": [
-            {
-              "label": "Workspace name",
-              "type": "text",
-              "value": "My workspace"
-            },
-            {
-              "label": "Currency",
-              "type": "select",
-              "options": [
-                "USD",
-                "EUR",
-                "GBP",
-                "NGN"
-              ],
-              "value": "USD"
-            },
-            {
-              "label": "Email digests",
-              "help": "Weekly summary every Monday",
-              "type": "toggle",
-              "value": true
-            },
-            {
-              "label": "Two-factor sign-in",
-              "type": "toggle",
-              "value": true
-            },
-            {
-              "label": "Compact tables",
-              "type": "toggle",
-              "value": false
-            }
-          ],
-          "save": "Save changes"
-        },
-        {
-          "type": "profile",
-          "span": 5,
-          "name": "Maya Okafor",
-          "role": "Owner",
-          "stats": [
-            {
-              "label": "Projects",
-              "value": 12
-            },
-            {
-              "label": "Clients",
-              "value": 48
-            },
-            {
-              "label": "Years",
-              "value": 4
-            }
-          ]
-        }
-      ]
-    }
-  ],
   "features": {
     "commandPalette": true,
     "themeToggle": true,
@@ -363,6 +47,1197 @@
     "entrance": true,
     "live": true,
     "sound": true,
-    "undo": true
+    "undo": true,
+    "intro": {
+      "subtitle": "Language learning"
+    },
+    "searchPlaceholder": "Search courses, words, tutors…",
+    "palettes": [
+      {
+        "name": "Periwinkle",
+        "accent": "#5b54d6",
+        "accent2": "#ff8fb1"
+      },
+      {
+        "name": "Sky",
+        "accent": "#2f6fe0",
+        "accent2": "#7cc4ff"
+      },
+      {
+        "name": "Mint",
+        "accent": "#1f9d6b",
+        "accent2": "#9be3c0"
+      },
+      {
+        "name": "Rose",
+        "accent": "#d6457a",
+        "accent2": "#ffc0d6"
+      }
+    ]
+  },
+  "pages": [
+    {
+      "id": "dashboard",
+      "title": "Dashboard",
+      "icon": "home",
+      "widgets": [
+        {
+          "type": "cards",
+          "span": 12,
+          "cols": 3,
+          "title": "Select a course",
+          "subtitle": "Start learning today",
+          "action": "All courses",
+          "items": [
+            {
+              "title": "Everyday conversation",
+              "tag": "Speaking · A2",
+              "text": "Small talk, travel and ordering food with confidence.",
+              "meta": "Dec 2 – Jan 13 · 15 min/lesson · 18/28 lessons",
+              "progress": 64,
+              "status": "In progress",
+              "actions": [
+                "Continue"
+              ]
+            },
+            {
+              "title": "Business English",
+              "tag": "Writing · B2",
+              "text": "Meetings, emails and presentations at work.",
+              "meta": "Nov 18 – Jan 27 · 15 min/lesson · 11/26 lessons",
+              "progress": 41,
+              "status": "In progress",
+              "actions": [
+                "Continue"
+              ]
+            },
+            {
+              "title": "Grammar boost",
+              "tag": "Grammar · B1",
+              "text": "Tenses, conditionals and articles without the stress.",
+              "meta": "Dec 9 – Feb 3 · 15 min/lesson · 5/24 lessons",
+              "progress": 22,
+              "status": "In progress",
+              "actions": [
+                "Continue"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "span": 8,
+          "title": "Performance chart",
+          "labels": [
+            "Sun",
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri",
+            "Sat"
+          ],
+          "series": [
+            {
+              "name": "Theory",
+              "data": [
+                42,
+                55,
+                48,
+                61,
+                58,
+                66,
+                72
+              ]
+            },
+            {
+              "name": "Practice",
+              "data": [
+                30,
+                38,
+                52,
+                49,
+                63,
+                70,
+                78
+              ]
+            },
+            {
+              "name": "Lexicon",
+              "data": [
+                35,
+                33,
+                41,
+                47,
+                45,
+                52,
+                57
+              ],
+              "dashed": true
+            }
+          ],
+          "format": "percent",
+          "tabs": [
+            "Weekly",
+            "Monthly"
+          ],
+          "subtitle": "+7 more practice sessions than last week",
+          "action": "Open progress"
+        },
+        {
+          "type": "progress",
+          "span": 4,
+          "title": "Homework",
+          "tabs": [
+            "Day",
+            "Week"
+          ],
+          "items": [
+            {
+              "label": "Learn 10 new words",
+              "value": 57
+            },
+            {
+              "label": "Grammar task · conditionals",
+              "value": 42
+            },
+            {
+              "label": "Watch a video + answer 3 questions",
+              "value": 31
+            },
+            {
+              "label": "Write 3 sentences with new idioms",
+              "value": 84
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "span": 12,
+          "title": "Friends score",
+          "columns": [
+            {
+              "key": "n",
+              "label": "Name",
+              "type": "person"
+            },
+            {
+              "key": "l",
+              "label": "Lessons",
+              "type": "number"
+            },
+            {
+              "key": "h",
+              "label": "Hours",
+              "type": "number"
+            },
+            {
+              "key": "st",
+              "label": "Streak"
+            },
+            {
+              "key": "p",
+              "label": "Points",
+              "type": "number"
+            }
+          ],
+          "rows": [
+            {
+              "n": "Amara Okafor",
+              "l": 48,
+              "h": 36,
+              "st": "21 days",
+              "p": 1840
+            },
+            {
+              "n": "Lucas Meyer",
+              "l": 44,
+              "h": 31,
+              "st": "15 days",
+              "p": 1625
+            },
+            {
+              "n": "Clinton Boniface",
+              "l": 41,
+              "h": 29,
+              "st": "12 days",
+              "p": 1560
+            },
+            {
+              "n": "Yuki Sato",
+              "l": 37,
+              "h": 25,
+              "st": "9 days",
+              "p": 1390
+            },
+            {
+              "n": "Inés García",
+              "l": 30,
+              "h": 22,
+              "st": "6 days",
+              "p": 1120
+            }
+          ],
+          "tabs": [
+            "All",
+            "Friends"
+          ]
+        }
+      ],
+      "subtitle": "Good to see you, Clinton — let’s keep the streak going",
+      "actions": [
+        {
+          "label": "Start lesson"
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "title": "Speaking",
+      "icon": "mic",
+      "widgets": [
+        {
+          "type": "spotlight",
+          "span": 8,
+          "eyebrow": "Speaking practice · B1",
+          "title": "Describe your perfect weekend",
+          "subtitle": "Talk for 60–90 seconds. Use the past and future tense.",
+          "chip": "Tap to start",
+          "facts": [
+            {
+              "label": "Level",
+              "value": "B1"
+            },
+            {
+              "label": "Target length",
+              "value": "90 s"
+            },
+            {
+              "label": "Best score",
+              "value": "82"
+            }
+          ],
+          "actions": [
+            "Start recording",
+            "New topic"
+          ]
+        },
+        {
+          "type": "list",
+          "span": 4,
+          "title": "Topics",
+          "items": [
+            {
+              "title": "Describe your perfect weekend",
+              "subtitle": "B1 · 2 min",
+              "icon": "mic"
+            },
+            {
+              "title": "Talk about your job",
+              "subtitle": "B2 · 3 min",
+              "icon": "mic"
+            },
+            {
+              "title": "Order at a restaurant",
+              "subtitle": "A2 · 2 min",
+              "icon": "mic"
+            },
+            {
+              "title": "Give directions",
+              "subtitle": "A2 · 1 min",
+              "icon": "mic"
+            },
+            {
+              "title": "Argue for remote work",
+              "subtitle": "C1 · 4 min",
+              "icon": "mic"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "span": 12,
+          "title": "Recent sessions",
+          "columns": [
+            {
+              "key": "t",
+              "label": "Topic",
+              "type": "strong"
+            },
+            {
+              "key": "len",
+              "label": "Length"
+            },
+            {
+              "key": "f",
+              "label": "Fluency",
+              "type": "progress"
+            },
+            {
+              "key": "p",
+              "label": "Pronunciation",
+              "type": "progress"
+            },
+            {
+              "key": "g",
+              "label": "Grammar",
+              "type": "progress"
+            }
+          ],
+          "rows": [
+            {
+              "t": "Talk about your job",
+              "len": "2:48",
+              "f": 78,
+              "p": 71,
+              "g": 84
+            },
+            {
+              "t": "Order at a restaurant",
+              "len": "1:52",
+              "f": 88,
+              "p": 80,
+              "g": 90
+            },
+            {
+              "t": "Give directions",
+              "len": "1:05",
+              "f": 72,
+              "p": 76,
+              "g": 69
+            },
+            {
+              "t": "Your hometown",
+              "len": "2:20",
+              "f": 81,
+              "p": 74,
+              "g": 77
+            }
+          ]
+        }
+      ],
+      "subtitle": "Pick a topic, talk and get instant feedback"
+    },
+    {
+      "id": "progress",
+      "title": "Progress",
+      "icon": "analytics",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Day streak",
+          "value": 12,
+          "icon": "flame",
+          "sub": "best 21"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Hours learned",
+          "value": 146,
+          "icon": "clock",
+          "sub": "+4.5h this week"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Words learned",
+          "value": 823,
+          "icon": "book",
+          "sub": "74% of goal"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Total score",
+          "value": 9640,
+          "icon": "trophy",
+          "delta": 6.2
+        },
+        {
+          "type": "line",
+          "span": 8,
+          "title": "Performance chart",
+          "labels": [
+            "Sun",
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri",
+            "Sat"
+          ],
+          "series": [
+            {
+              "name": "Theory",
+              "data": [
+                42,
+                55,
+                48,
+                61,
+                58,
+                66,
+                72
+              ]
+            },
+            {
+              "name": "Practice",
+              "data": [
+                30,
+                38,
+                52,
+                49,
+                63,
+                70,
+                78
+              ]
+            },
+            {
+              "name": "Lexicon",
+              "data": [
+                35,
+                33,
+                41,
+                47,
+                45,
+                52,
+                57
+              ],
+              "dashed": true
+            }
+          ],
+          "format": "percent",
+          "tabs": [
+            "Weekly",
+            "Monthly"
+          ],
+          "subtitle": "+7 more practice sessions than last week",
+          "action": "Open progress"
+        },
+        {
+          "type": "rings",
+          "span": 4,
+          "title": "Skill balance",
+          "items": [
+            {
+              "label": "Theory",
+              "value": 35
+            },
+            {
+              "label": "Practice",
+              "value": 52
+            },
+            {
+              "label": "Lexicon",
+              "value": 47
+            }
+          ]
+        },
+        {
+          "type": "bar",
+          "span": 6,
+          "title": "Minutes per day",
+          "labels": [
+            "Sun",
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri",
+            "Sat"
+          ],
+          "series": [
+            {
+              "name": "Minutes",
+              "data": [
+                22,
+                34,
+                41,
+                28,
+                36,
+                45,
+                18
+              ]
+            }
+          ],
+          "subtitle": "Goal 30 min a day",
+          "highlight": 5
+        },
+        {
+          "type": "heatmap",
+          "span": 6,
+          "title": "Study streak",
+          "cols": [
+            "W1",
+            "W2",
+            "W3",
+            "W4",
+            "W5",
+            "W6",
+            "W7",
+            "W8",
+            "W9",
+            "W10",
+            "W11",
+            "W12",
+            "W13",
+            "W14",
+            "W15",
+            "W16"
+          ],
+          "rows": [
+            "M",
+            "T",
+            "W",
+            "T",
+            "F",
+            "S",
+            "S"
+          ],
+          "values": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              6,
+              6,
+              6
+            ],
+            [
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              9,
+              9,
+              9
+            ],
+            [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              7,
+              7,
+              7
+            ],
+            [
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              10,
+              10,
+              10
+            ],
+            [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              8,
+              8,
+              8
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              6,
+              6,
+              6
+            ],
+            [
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              9,
+              9,
+              9
+            ]
+          ],
+          "legend": [
+            "Less",
+            "More"
+          ]
+        }
+      ],
+      "subtitle": "Your learning, week by week"
+    },
+    {
+      "id": "courses",
+      "title": "Courses",
+      "icon": "book",
+      "widgets": [
+        {
+          "type": "cards",
+          "span": 12,
+          "cols": 3,
+          "filters": [
+            "All 6",
+            "In progress 3",
+            "Not started 2",
+            "Completed 1"
+          ],
+          "items": [
+            {
+              "title": "Everyday conversation",
+              "tag": "Speaking · A2",
+              "text": "Small talk, travel and ordering food with confidence.",
+              "meta": "Dec 2 – Jan 13 · 15 min/lesson · 18/28 lessons",
+              "progress": 64,
+              "status": "In progress",
+              "actions": [
+                "Continue"
+              ]
+            },
+            {
+              "title": "Business English",
+              "tag": "Writing · B2",
+              "text": "Meetings, emails and presentations at work.",
+              "meta": "Nov 18 – Jan 27 · 15 min/lesson · 11/26 lessons",
+              "progress": 41,
+              "status": "In progress",
+              "actions": [
+                "Continue"
+              ]
+            },
+            {
+              "title": "Grammar boost",
+              "tag": "Grammar · B1",
+              "text": "Tenses, conditionals and articles without the stress.",
+              "meta": "Dec 9 – Feb 3 · 15 min/lesson · 5/24 lessons",
+              "progress": 22,
+              "status": "In progress",
+              "actions": [
+                "Continue"
+              ]
+            },
+            {
+              "title": "Pronunciation lab",
+              "tag": "Speaking · B1",
+              "text": "Vowels, stress and rhythm with instant feedback.",
+              "meta": "Jan 6 – Feb 17 · 15 min/lesson · 0/20 lessons",
+              "progress": 0,
+              "status": "Not started",
+              "actions": [
+                "Start course"
+              ]
+            },
+            {
+              "title": "Idioms & phrasal verbs",
+              "tag": "Vocabulary · B2",
+              "text": "200 phrases natives actually use.",
+              "meta": "Jan 13 – Mar 3 · 15 min/lesson · 0/22 lessons",
+              "progress": 0,
+              "status": "Not started",
+              "actions": [
+                "Start course"
+              ]
+            },
+            {
+              "title": "Exam prep · IELTS",
+              "tag": "Exam · C1",
+              "text": "Strategy and timed practice for all four papers.",
+              "meta": "Sep 1 – Nov 24 · 15 min/lesson · 30/30 lessons",
+              "progress": 100,
+              "status": "Completed",
+              "actions": [
+                "Review course"
+              ]
+            }
+          ]
+        }
+      ],
+      "subtitle": "6 courses · 3 in progress",
+      "actions": [
+        {
+          "label": "Browse catalogue"
+        }
+      ]
+    },
+    {
+      "id": "schedule",
+      "title": "Schedule",
+      "icon": "calendar",
+      "widgets": [
+        {
+          "type": "weekgrid",
+          "span": 8,
+          "title": "This week",
+          "days": [
+            "Mon 7",
+            "Tue 8",
+            "Wed 9",
+            "Thu 10",
+            "Fri 11",
+            "Sat 12",
+            "Sun 13"
+          ],
+          "start": 8,
+          "end": 17,
+          "kinds": {
+            "Speaking": "#8fb0ff",
+            "Grammar": "#ff9fc0",
+            "Vocabulary": "#b8a8ff",
+            "Exam": "#8fdcb0"
+          },
+          "events": [
+            [
+              0,
+              9,
+              1,
+              "Speaking · Emma",
+              "Speaking"
+            ],
+            [
+              0,
+              14,
+              1,
+              "Grammar · Noah",
+              "Grammar"
+            ],
+            [
+              1,
+              10,
+              2,
+              "Business English",
+              "Vocabulary"
+            ],
+            [
+              2,
+              15,
+              1,
+              "Speaking club",
+              "Speaking"
+            ],
+            [
+              3,
+              9,
+              1,
+              "Grammar · Noah",
+              "Grammar"
+            ],
+            [
+              4,
+              11,
+              2,
+              "Mock exam",
+              "Exam"
+            ],
+            [
+              5,
+              10,
+              1,
+              "Idioms",
+              "Vocabulary"
+            ]
+          ]
+        },
+        {
+          "type": "agenda",
+          "span": 4,
+          "title": "Up next",
+          "items": [
+            {
+              "time": "14:00",
+              "title": "Speaking · small talk",
+              "subtitle": "Tutor Emma Clarke · video",
+              "people": [
+                "Emma Clarke"
+              ]
+            },
+            {
+              "time": "Tue 10:00",
+              "title": "Business English",
+              "subtitle": "Tutor Liam Ford",
+              "people": [
+                "Liam Ford"
+              ]
+            },
+            {
+              "time": "Wed 15:00",
+              "title": "Speaking club",
+              "subtitle": "6 learners · Tutor Emma",
+              "people": [
+                "Emma Clarke",
+                "Yuki Sato",
+                "Lucas Meyer"
+              ]
+            }
+          ]
+        }
+      ],
+      "subtitle": "7 lessons · 9 hours planned this week",
+      "actions": [
+        {
+          "label": "Add lesson"
+        }
+      ]
+    },
+    {
+      "id": "library",
+      "title": "Library",
+      "icon": "listing",
+      "widgets": [
+        {
+          "type": "cards",
+          "span": 12,
+          "cols": 4,
+          "filters": [
+            "All",
+            "Learning",
+            "Known"
+          ],
+          "items": [
+            {
+              "title": "serendipity",
+              "tag": "noun · /ˌser.ənˈdɪp.ə.ti/",
+              "text": "a happy accident — “Finding that café was pure serendipity.”",
+              "status": "Known",
+              "actions": [
+                "Still learning",
+                "I know it"
+              ]
+            },
+            {
+              "title": "procrastinate",
+              "tag": "verb · /prəˈkræs.tɪ.neɪt/",
+              "text": "to delay doing something — “I procrastinate when tasks feel big.”",
+              "status": "Learning",
+              "actions": [
+                "Still learning",
+                "I know it"
+              ]
+            },
+            {
+              "title": "meticulous",
+              "tag": "adjective · /məˈtɪk.jə.ləs/",
+              "text": "very careful about detail — “She keeps meticulous notes.”",
+              "status": "Known",
+              "actions": [
+                "Still learning",
+                "I know it"
+              ]
+            },
+            {
+              "title": "come across",
+              "tag": "phrasal verb · /kʌm əˈkrɒs/",
+              "text": "to find by chance — “I came across an old photo.”",
+              "status": "Learning",
+              "actions": [
+                "Still learning",
+                "I know it"
+              ]
+            },
+            {
+              "title": "resilient",
+              "tag": "adjective · /rɪˈzɪl.i.ənt/",
+              "text": "able to recover quickly — “Kids are remarkably resilient.”",
+              "status": "Known",
+              "actions": [
+                "Still learning",
+                "I know it"
+              ]
+            },
+            {
+              "title": "nuance",
+              "tag": "noun · /ˈnjuː.ɑːns/",
+              "text": "a subtle difference — “Translation loses some nuance.”",
+              "status": "Learning",
+              "actions": [
+                "Still learning",
+                "I know it"
+              ]
+            },
+            {
+              "title": "mitigate",
+              "tag": "verb · /ˈmɪt.ɪ.ɡeɪt/",
+              "text": "to make less severe — “Plans mitigate risk.”",
+              "status": "Learning",
+              "actions": [
+                "Still learning",
+                "I know it"
+              ]
+            },
+            {
+              "title": "break the ice",
+              "tag": "idiom · /breɪk ði aɪs/",
+              "text": "to ease first tension — “A joke helped break the ice.”",
+              "status": "Learning",
+              "actions": [
+                "Still learning",
+                "I know it"
+              ]
+            }
+          ]
+        }
+      ],
+      "subtitle": "3 of 8 words mastered — tap a card to flip it",
+      "actions": [
+        {
+          "label": "New word"
+        }
+      ]
+    },
+    {
+      "id": "inbox",
+      "title": "Inbox",
+      "icon": "inbox",
+      "widgets": [
+        {
+          "type": "list",
+          "span": 4,
+          "title": "Messages",
+          "items": [
+            {
+              "title": "Emma Clarke",
+              "subtitle": "Great job today! Homework is in your library.",
+              "meta": "10m",
+              "unread": true
+            },
+            {
+              "title": "Speaking club",
+              "subtitle": "Lucas: see you Wednesday!",
+              "meta": "1h",
+              "unread": true
+            },
+            {
+              "title": "Liam Ford",
+              "subtitle": "Here are the slides from our lesson.",
+              "meta": "Yesterday",
+              "unread": false
+            },
+            {
+              "title": "Amara Okafor",
+              "subtitle": "Race you to 2,000 points 😄",
+              "meta": "Mon",
+              "unread": false
+            }
+          ],
+          "variant": "inbox"
+        },
+        {
+          "type": "chat",
+          "span": 8,
+          "title": "Emma Clarke",
+          "subtitle": "Tutor · online",
+          "messages": [
+            {
+              "text": "Great job today! Your fluency score went up to 78."
+            },
+            {
+              "text": "Thanks! The past tense still trips me up.",
+              "me": true
+            },
+            {
+              "text": "Totally normal. I added a 10-minute drill to your homework."
+            }
+          ],
+          "suggestions": [
+            "Thank you!",
+            "Can we practise idioms next?",
+            "Reschedule Tuesday"
+          ],
+          "placeholder": "Write to your tutor…",
+          "autoReply": "Of course — I’ll prepare some for Tuesday."
+        }
+      ],
+      "subtitle": "Tutors and study buddies",
+      "badge": "2"
+    },
+    {
+      "id": "settings",
+      "title": "Settings",
+      "icon": "settings",
+      "widgets": [
+        {
+          "type": "settings",
+          "span": 6,
+          "title": "Profile",
+          "fields": [
+            {
+              "label": "Name",
+              "value": "Clinton Boniface"
+            },
+            {
+              "label": "Email",
+              "value": "clinton@techdsolution.com"
+            },
+            {
+              "label": "Current level",
+              "type": "select",
+              "options": [
+                "A1",
+                "A2",
+                "B1",
+                "B2",
+                "C1"
+              ],
+              "value": "B1"
+            }
+          ],
+          "save": "Save"
+        },
+        {
+          "type": "settings",
+          "span": 6,
+          "title": "Learning",
+          "fields": [
+            {
+              "label": "Daily goal",
+              "type": "select",
+              "options": [
+                "15 min",
+                "30 min",
+                "45 min",
+                "60 min"
+              ],
+              "value": "30 min"
+            },
+            {
+              "label": "Focus",
+              "type": "select",
+              "options": [
+                "Speaking",
+                "Grammar",
+                "Vocabulary"
+              ],
+              "value": "Speaking"
+            },
+            {
+              "label": "Accent",
+              "type": "select",
+              "options": [
+                "American",
+                "British",
+                "Australian"
+              ],
+              "value": "British"
+            }
+          ]
+        },
+        {
+          "type": "settings",
+          "span": 6,
+          "title": "Appearance",
+          "fields": [
+            {
+              "label": "Reduce motion",
+              "type": "toggle",
+              "value": false
+            },
+            {
+              "label": "Play intro on open",
+              "type": "toggle",
+              "value": true
+            }
+          ]
+        },
+        {
+          "type": "settings",
+          "span": 6,
+          "title": "Notifications",
+          "fields": [
+            {
+              "label": "Daily reminder",
+              "type": "toggle",
+              "value": true
+            },
+            {
+              "label": "Streak alerts",
+              "type": "toggle",
+              "value": true
+            },
+            {
+              "label": "Friend activity",
+              "type": "toggle",
+              "value": false
+            },
+            {
+              "label": "New courses",
+              "type": "toggle",
+              "value": true
+            }
+          ]
+        }
+      ],
+      "subtitle": "Profile, learning and appearance"
+    }
+  ],
+  "brand": {
+    "name": "TechDSolution",
+    "logo": "../../assets/brand/techdsolution-logo.png",
+    "logoDark": "../../assets/brand/techdsolution-logo-dark.png",
+    "logoMark": "../../assets/brand/techdsolution-mark.png",
+    "logoMarkDark": "../../assets/brand/techdsolution-mark-dark.png",
+    "favicon": "../../assets/brand/techdsolution-icon.png"
   }
 }
