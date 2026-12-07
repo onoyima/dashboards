@@ -1119,29 +1119,29 @@
           ]
         },
         {
-          "type": "switchtile",
+          "type": "settings",
           "span": 6,
           "title": "Your campaigns",
-          "items": [
+          "fields": [
             {
-              "label": "Winter webinar series",
-              "sub": "3,210 reached",
-              "on": true
+              "label": "Winter webinar series · 3,210 reached",
+              "type": "toggle",
+              "value": true
             },
             {
-              "label": "Partner referral push",
-              "sub": "1,840 reached",
-              "on": true
+              "label": "Partner referral push · 1,840 reached",
+              "type": "toggle",
+              "value": true
             },
             {
-              "label": "Renewal nudges",
-              "sub": "960 reached",
-              "on": false
+              "label": "Renewal nudges · 960 reached",
+              "type": "toggle",
+              "value": false
             },
             {
-              "label": "Outbound — fintech",
-              "sub": "2,480 reached",
-              "on": true
+              "label": "Outbound — fintech · 2,480 reached",
+              "type": "toggle",
+              "value": true
             }
           ]
         },
@@ -1415,17 +1415,17 @@
             {
               "time": "09:00",
               "title": "Pipeline review",
-              "sub": "Meeting · whole team"
+              "subtitle": "Meeting · whole team"
             },
             {
               "time": "13:00",
               "title": "Call Fernway Bank",
-              "sub": "Call · $18,600"
+              "subtitle": "Call · $18,600"
             },
             {
               "time": "16:30",
               "title": "Send Kite & Co proposal",
-              "sub": "Follow-up · $21,000"
+              "subtitle": "Follow-up · $21,000"
             }
           ]
         }
@@ -1881,24 +1881,24 @@
           "height": 180
         },
         {
-          "type": "switchtile",
+          "type": "settings",
           "span": 12,
           "title": "Automations",
-          "items": [
+          "fields": [
             {
-              "label": "Auto-assign leads",
-              "sub": "Round-robin across the team",
-              "on": true
+              "label": "Auto-assign leads · Round-robin across the team",
+              "type": "toggle",
+              "value": true
             },
             {
-              "label": "Follow-up nudges",
-              "sub": "Remind owners after 3 quiet days",
-              "on": true
+              "label": "Follow-up nudges · Remind owners after 3 quiet days",
+              "type": "toggle",
+              "value": true
             },
             {
-              "label": "Weekly pipeline digest",
-              "sub": "Every Monday 8:00",
-              "on": false
+              "label": "Weekly pipeline digest · Every Monday 8:00",
+              "type": "toggle",
+              "value": false
             }
           ]
         },

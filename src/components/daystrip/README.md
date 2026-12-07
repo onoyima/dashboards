@@ -8,16 +8,16 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
 
 **Files:** `daystrip.css`, `daystrip.js`
 
-**Used in 2 versions:** [dashboard-v60](../../../versions/dashboard-v60/), [dashboard-v63](../../../versions/dashboard-v63/)
+**Used in 3 versions:** [dashboard-v29](../../../versions/dashboard-v29/), [dashboard-v60](../../../versions/dashboard-v60/), [dashboard-v63](../../../versions/dashboard-v63/)
 
-## Example (from `dashboard-v60`)
+## Example (from `dashboard-v29`)
 
 ```json
 {
   "type": "daystrip",
   "span": 4,
   "title": "Today",
-  "today": "2026-12-06",
+  "today": "2026-12-07",
   "note": "3 meetings",
   "items": [
     {

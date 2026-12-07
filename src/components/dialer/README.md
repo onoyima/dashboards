@@ -8,9 +8,9 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
 
 **Files:** `dialer.css`, `dialer.js`
 
-**Used in 3 versions:** [dashboard-v60](../../../versions/dashboard-v60/), [glassy-dashboard-v31](../../../versions/glassy-dashboard-v31/), [glassy-dashboard-v58](../../../versions/glassy-dashboard-v58/)
+**Used in 4 versions:** [dashboard-v29](../../../versions/dashboard-v29/), [dashboard-v60](../../../versions/dashboard-v60/), [glassy-dashboard-v31](../../../versions/glassy-dashboard-v31/), [glassy-dashboard-v58](../../../versions/glassy-dashboard-v58/)
 
-## Example (from `dashboard-v60`)
+## Example (from `dashboard-v29`)
 
 ```json
 {

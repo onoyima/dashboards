@@ -8,7 +8,7 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
 
 **Files:** `switchtile.css`, `switchtile.js`
 
-**Used in 2 versions:** [admin-dashboard-v25](../../../versions/admin-dashboard-v25/), [dashboard-v40](../../../versions/dashboard-v40/)
+**Used in 1 versions:** [admin-dashboard-v25](../../../versions/admin-dashboard-v25/)
 
 ## Example (from `admin-dashboard-v25`)
 

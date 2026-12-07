@@ -8,7 +8,7 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
 
 **Files:** `segbar.css`, `segbar.js`
 
-**Used in 4 versions:** [admin-dashboard-v15](../../../versions/admin-dashboard-v15/), [dashboard-v60](../../../versions/dashboard-v60/), [dashboard-v62](../../../versions/dashboard-v62/), [dashboard-v64](../../../versions/dashboard-v64/)
+**Used in 5 versions:** [admin-dashboard-v15](../../../versions/admin-dashboard-v15/), [dashboard-v29](../../../versions/dashboard-v29/), [dashboard-v60](../../../versions/dashboard-v60/), [dashboard-v62](../../../versions/dashboard-v62/), [dashboard-v64](../../../versions/dashboard-v64/)
 
 ## Example (from `admin-dashboard-v15`)
 

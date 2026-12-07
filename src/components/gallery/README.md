@@ -8,7 +8,7 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
 
 **Files:** `gallery.css`, `gallery.js`
 
-**Used in 7 versions:** [admin-dashboard-v2](../../../versions/admin-dashboard-v2/), [dashboard-v18](../../../versions/dashboard-v18/), [dashboard-v22](../../../versions/dashboard-v22/), [dashboard-v60](../../../versions/dashboard-v60/), [dashboard-v63](../../../versions/dashboard-v63/), [glassy-analytics-dashboard](../../../versions/glassy-analytics-dashboard/), [skeuomorphism-crm-dashboard](../../../versions/skeuomorphism-crm-dashboard/)
+**Used in 8 versions:** [admin-dashboard-v2](../../../versions/admin-dashboard-v2/), [dashboard-v18](../../../versions/dashboard-v18/), [dashboard-v22](../../../versions/dashboard-v22/), [dashboard-v29](../../../versions/dashboard-v29/), [dashboard-v60](../../../versions/dashboard-v60/), [dashboard-v63](../../../versions/dashboard-v63/), [glassy-analytics-dashboard](../../../versions/glassy-analytics-dashboard/), [skeuomorphism-crm-dashboard](../../../versions/skeuomorphism-crm-dashboard/)
 
 ## Example (from `admin-dashboard-v2`)
 

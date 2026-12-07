@@ -685,6 +685,8 @@ html, body { margin: 0; height: 100%; }
 .dk-qs-a .dk-chip.on { background: var(--accent); color: var(--accent-ink, #fff); border-color: transparent; }
 .dk-qs-row { display: flex; gap: 8px; } .dk-qs-row input { flex: 1; min-width: 0; } .dk-qs-row .dk-btn { white-space: nowrap; }
 .dk-qs-n { margin: 0; font-size: 12px; color: var(--muted); }
+.dk-qs-row input { font: inherit; font-size: 14px; color: var(--text); background: var(--chip); border: 1px solid var(--line); border-radius: 99px; padding: 9px 14px; }
+.dk-qs-row input:focus { outline: 2px solid var(--accent); outline-offset: 0; }
 
 /* ---- src/components/radar/radar.css ---- */
 /* Component: radar. */
@@ -1277,6 +1279,49 @@ html, body { margin: 0; height: 100%; }
 .dk-root[data-skin="claret"] .dk-accent p { color: inherit; opacity: .85; }
 .dk-root[data-skin="claret"] .dk-dark .dk-btn { background: #fff; --accent-ink: #2a1419; } .dk-root[data-skin="claret"] .dk-dark .dk-btn-sec { background: rgba(255, 255, 255, .1); --accent-ink: #fff; border-color: rgba(255, 255, 255, .15); }
 .dk-root[data-skin="claret"] .dk-dark .dk-chip { background: rgba(255, 255, 255, .12); color: #fff; }
+
+/* ---- src/skins/coral.css ---- */
+/* Skin "coral" (dashboard-v29): light-grey page, big off-white frame (r40), narrow black pill rail with a coral logo tile and a
+   coral active key, Outfit type, flat white cards (r30, no shadow), coral gradient highlights, black contrast cards and
+   pale-peach tiles with hatched remainders. */
+.dk-root.dk-root[data-skin="coral"] {
+  --bg: #e6e6e9; --frame: #f7f6f4; --panel: #fff; --panel-solid: #fff; --panel-border: transparent; --tile: #fbf1ec; --chip: #f6efeb;
+  --panel-shadow: none; --text: #1f1f1f; --muted: #85807c; --line: rgba(0, 0, 0, .07); --track: #f3e7e1; --ink: #1f1f1f; --radius: 30px; --gap: 16px;
+  --accent: #f2735a; --accent-2: #f4a28c; --s1: #f2735a; --s2: #2a2a2a; --s3: #f4a28c; --s4: #f7c9b8; --s5: #6b6b6b; --s6: #e14b3b;
+  --hero-bg: linear-gradient(135deg, #f2735a, #f4a28c); --hero-ink: #fff; --dark-card: #2a2a2a;
+  --tab-active: #1f1f1f; --tab-active-ink: #fff; --font: Outfit, "Plus Jakarta Sans", Inter, ui-sans-serif, system-ui, sans-serif;
+}
+.dk-root.dk-root[data-skin="coral"][data-mode="dark"] {
+  --bg: #0f0e0e; --frame: #161515; --panel: #1f1d1c; --panel-solid: #1f1d1c; --tile: #2a2422; --chip: #2c2725; --text: #f6f1ee; --muted: #a59d98;
+  --line: rgba(255, 255, 255, .08); --track: #332925; --ink: #f6f1ee; --dark-card: #0b0a0a; --tab-active: #f2735a;
+}
+.dk-root[data-skin="coral"] .dk-app { grid-template-columns: 54px minmax(0, 1fr); gap: 26px; margin: 22px; padding: 18px 28px 32px 18px; background: var(--frame); border-radius: 40px; min-height: calc(100vh - 44px); }
+.dk-root[data-skin="coral"] .dk-main { padding: 4px 0 0; }
+.dk-root[data-skin="coral"] .dk-nav { position: sticky; top: 18px; height: calc(100vh - 80px); width: 54px; padding: 10px 0; gap: 4px; align-items: center; border-radius: 30px; background: #141414; border: 0; }
+.dk-root[data-skin="coral"] .dk-nav > .dk-brand { padding: 0 0 10px; justify-content: center; }
+.dk-root[data-skin="coral"] .dk-nav > .dk-brand b, .dk-root[data-skin="coral"] .dk-nav-i > span, .dk-root[data-skin="coral"] .dk-nav-g, .dk-root[data-skin="coral"] .dk-nav-user, .dk-root[data-skin="coral"] .dk-promo, .dk-root[data-skin="coral"] .dk-collapse { display: none; }
+.dk-root[data-skin="coral"] .dk-brand-img { width: 38px; height: 38px; border-radius: 12px; background: linear-gradient(135deg, #f2735a, #f4a28c); display: grid; place-items: center; overflow: hidden; } .dk-root[data-skin="coral"] .dk-brand-img .dk-logo-i { width: 30px; height: auto; filter: brightness(0) invert(1); }
+.dk-root[data-skin="coral"] .dk-nav-list { gap: 2px; align-items: center; overflow-y: auto; scrollbar-width: none; } .dk-root[data-skin="coral"] .dk-nav-end { align-items: center; gap: 2px; }
+.dk-root[data-skin="coral"] .dk-nav-i { width: 38px; height: 38px; padding: 0; border-radius: 50%; justify-content: center; color: rgba(255, 255, 255, .62); flex: none; position: relative; }
+.dk-root[data-skin="coral"] .dk-nav-i:hover { background: rgba(255, 255, 255, .1); color: #fff; }
+.dk-root[data-skin="coral"] .dk-nav-i.on { background: #f2735a; color: #fff; }
+.dk-root[data-skin="coral"] .dk-nav-i.on::after { content: ""; position: absolute; right: -8px; top: 50%; width: 4px; height: 16px; margin-top: -8px; border-radius: 4px; background: #f2735a; }
+.dk-root[data-skin="coral"] .dk-nav-i em { position: absolute; top: -1px; right: -2px; min-width: 15px; height: 15px; line-height: 15px; padding: 0 4px; font-size: 9px; background: #f2735a; color: #fff; border-radius: 99px; }
+.dk-root[data-skin="coral"] .dk-head { flex-wrap: nowrap; } .dk-root[data-skin="coral"] .dk-head-t { flex: 1; min-width: 0; }
+.dk-root[data-skin="coral"] .dk-head-t h1 { font-size: 34px; font-weight: 500; letter-spacing: -.025em; } .dk-root[data-skin="coral"] .dk-head-t h1 em { color: var(--accent); font-style: normal; }
+.dk-root[data-skin="coral"] .dk-head-a { flex-wrap: nowrap; gap: 8px; }
+.dk-root[data-skin="coral"] .dk-search { width: 300px; height: 46px; border-radius: 99px; background: var(--panel-solid); border: 0; }
+.dk-root[data-skin="coral"] .dk-icon-btn { width: 46px; height: 46px; border-radius: 50%; background: var(--panel-solid); border: 0; }
+.dk-root[data-skin="coral"] .dk-head-user div { display: none; }
+.dk-root[data-skin="coral"] .dk-btn { border-radius: 99px; background: #1f1f1f; --accent-ink: #fff; }
+.dk-root[data-skin="coral"][data-mode="dark"] .dk-btn { background: #f2735a; }
+.dk-root[data-skin="coral"] .dk-btn-sec { background: var(--chip); color: var(--text); border: 0; }
+.dk-root[data-skin="coral"] .dk-seg button.on { background: #1f1f1f; color: #fff; } .dk-root[data-skin="coral"][data-mode="dark"] .dk-seg button.on { background: #f2735a; }
+.dk-root[data-skin="coral"] .dk-card.dk-dark { background: var(--dark-card); }
+.dk-root[data-skin="coral"] .dk-accent .dk-btn, .dk-root[data-skin="coral"] .dk-w-hero .dk-btn-inv { background: #fff; --accent-ink: #d9553c; color: #d9553c !important; }
+.dk-root[data-skin="coral"] .dk-accent p { color: inherit; opacity: .9; }
+.dk-root[data-skin="coral"] .dk-dark .dk-btn { background: #f2735a; } .dk-root[data-skin="coral"] .dk-dark .dk-chip { background: rgba(255, 255, 255, .12); color: #fff; }
+.dk-root[data-skin="coral"] .dk-kanban-c, .dk-root[data-skin="coral"] .dk-kb-card { border-radius: 20px; }
 
 /* ---- src/skins/ember.css ---- */
 /* Skin "ember" (admin-dashboard-v20): store admin on a deep cobalt wallpaper with a light bloom. Frosted pale-blue glass

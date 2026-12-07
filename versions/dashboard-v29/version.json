@@ -2,11 +2,12 @@
   "id": "dashboard-v29",
   "order": 25,
   "name": "Quota",
-  "category": "Sales team",
-  "style": "Soft warm light, quarter target hero, leaderboard",
-  "bestFor": "Sales team homepages: rep dashboards, SDR tools, daily selling cockpits.",
+  "category": "Sales CRM",
+  "style": "Off-white frame on a light-grey page, a black pill rail with a coral active key, Outfit type, flat white cards, coral gradient deal cards, black contrast cards, pale-peach tiles, hatched progress and odometer digits",
+  "bestFor": "Sales CRMs and agency workspaces with many modules (14 pages): pipeline, leads, calls, meetings, projects, notes, files and recordings.",
   "source": {
     "name": "Dashboard v29",
     "url": "https://codexrui.com/components/dashboard-v29"
-  }
+  },
+  "rebuilt": true
 }
