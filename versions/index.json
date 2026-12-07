@@ -475,9 +475,9 @@
   {
     "id": "dashboard-v13",
     "name": "Campus Control",
-    "category": "Education admin",
-    "style": "Clean light green, approvals queue",
-    "bestFor": "Course and school administration: approvals, admin desk, learner progress.",
+    "category": "Medical e-learning admin",
+    "style": "Pale sky page, pastel lilac / butter / sky / mint r26 cards with a lilac glow, black pill sidebar and buttons, emoji in titles and status chips; Plus Jakarta Sans",
+    "bestFor": "Course platform admins: approvals queue, users and roles, course library, events, payments, support inbox, analytics, settings with a roles matrix.",
     "source": {
       "name": "Dashboard v13",
       "url": "https://codexrui.com/components/dashboard-v13"

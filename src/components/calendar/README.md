@@ -8,56 +8,46 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
 
 **Files:** `calendar.css`, `calendar.js`
 
-**Used in 15 versions:** [dashboard-v13](../../../versions/dashboard-v13/), [dashboard-v17](../../../versions/dashboard-v17/), [dashboard-v3](../../../versions/dashboard-v3/), [dashboard-v63](../../../versions/dashboard-v63/), [dashboard-v64](../../../versions/dashboard-v64/), [dashboard-v7](../../../versions/dashboard-v7/), [dashboard-v8](../../../versions/dashboard-v8/), [glassy-dashboard](../../../versions/glassy-dashboard/), [glassy-dashboard-v30](../../../versions/glassy-dashboard-v30/), [glassy-dashboard-v31](../../../versions/glassy-dashboard-v31/), [glassy-dashboard-v4](../../../versions/glassy-dashboard-v4/), [glassy-dashboard-v42](../../../versions/glassy-dashboard-v42/), [glassy-dashboard-v5](../../../versions/glassy-dashboard-v5/), [glassy-dashboard-v57](../../../versions/glassy-dashboard-v57/), [glassy-dashboard-v58](../../../versions/glassy-dashboard-v58/)
+**Used in 14 versions:** [dashboard-v17](../../../versions/dashboard-v17/), [dashboard-v3](../../../versions/dashboard-v3/), [dashboard-v63](../../../versions/dashboard-v63/), [dashboard-v64](../../../versions/dashboard-v64/), [dashboard-v7](../../../versions/dashboard-v7/), [dashboard-v8](../../../versions/dashboard-v8/), [glassy-dashboard](../../../versions/glassy-dashboard/), [glassy-dashboard-v30](../../../versions/glassy-dashboard-v30/), [glassy-dashboard-v31](../../../versions/glassy-dashboard-v31/), [glassy-dashboard-v4](../../../versions/glassy-dashboard-v4/), [glassy-dashboard-v42](../../../versions/glassy-dashboard-v42/), [glassy-dashboard-v5](../../../versions/glassy-dashboard-v5/), [glassy-dashboard-v57](../../../versions/glassy-dashboard-v57/), [glassy-dashboard-v58](../../../versions/glassy-dashboard-v58/)
 
-## Example (from `dashboard-v13`)
+## Example (from `dashboard-v17`)
 
 ```json
 {
   "type": "calendar",
-  "span": 5,
-  "title": "December",
+  "span": 8,
+  "month": "2026-12",
   "today": "2026-12-07",
   "events": [
     {
-      "date": "2026-12-03",
-      "title": "Team sync",
-      "time": "10:00"
-    },
-    {
       "date": "2026-12-07",
-      "title": "Client demo",
-      "time": "14:30"
+      "time": "10:00",
+      "title": "Landing design meeting"
     },
     {
       "date": "2026-12-09",
-      "title": "Design review",
-      "time": "11:00"
+      "time": "14:00",
+      "title": "Interview"
     },
     {
-      "date": "2026-12-12",
-      "title": "Quarterly review",
-      "time": "09:00"
+      "date": "2026-12-11",
+      "time": "09:30",
+      "title": "Client kickoff"
     },
     {
-      "date": "2026-12-15",
-      "title": "Launch day",
-      "time": "All day"
+      "date": "2026-12-14",
+      "time": "10:00",
+      "title": "Team meeting"
     },
     {
-      "date": "2026-12-18",
-      "title": "Board meeting",
-      "time": "16:00"
+      "date": "2026-12-17",
+      "time": "09:00",
+      "title": "Meeting with new client"
     },
     {
-      "date": "2026-12-22",
-      "title": "Holiday party",
-      "time": "18:00"
-    },
-    {
-      "date": "2026-12-28",
-      "title": "Year-end close",
-      "time": "12:00"
+      "date": "2026-12-20",
+      "time": "15:00",
+      "title": "Board meeting"
     }
   ],
   "upcoming": 4

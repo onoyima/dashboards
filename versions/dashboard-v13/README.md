@@ -1,8 +1,8 @@
 # Campus Control · `dashboard-v13`
 
-**Education admin.** Clean light green, approvals queue.
+**Medical e-learning admin.** Pale sky page, pastel lilac / butter / sky / mint r26 cards with a lilac glow, black pill sidebar and buttons, emoji in titles and status chips; Plus Jakarta Sans.
 
-**Best for:** Course and school administration: approvals, admin desk, learner progress.
+**Best for:** Course platform admins: approvals queue, users and roles, course library, events, payments, support inbox, analytics, settings with a roles matrix.
 
 Inspired by: [Dashboard v13](https://codexrui.com/components/dashboard-v13) (layout reference only; code, names and data are original).
 
@@ -17,8 +17,8 @@ Inspired by: [Dashboard v13](https://codexrui.com/components/dashboard-v13) (lay
 
 | | |
 |---|---|
-| Theme | preset `clean`, accent `#2b8a3e` |
+| Theme | preset `clean`, accent `#0b0b0c` |
 | Navigation | `sidebar` |
-| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo` |
-| Pages (4) | Admin desk, Calendar, Team, Settings |
-| Components | [agenda](../../src/components/agenda/), [calendar](../../src/components/calendar/), [checklist](../../src/components/checklist/), [kpi](../../src/components/kpi/), [list](../../src/components/list/), [profile](../../src/components/profile/), [progress](../../src/components/progress/), [settings](../../src/components/settings/), [table](../../src/components/table/) |
+| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo`, `searchPlaceholder`, `palettes` |
+| Pages (8) | Control Center 🕰️, Users 👥, Courses 📚, Events 📅, Payments 💳, Inbox 📬, Analytics 📈, Settings ⚙️ |
+| Components | [actions](../../src/components/actions/), [bar](../../src/components/bar/), [cards](../../src/components/cards/), [donut](../../src/components/donut/), [kpi](../../src/components/kpi/), [list](../../src/components/list/), [matrix](../../src/components/matrix/), [progress](../../src/components/progress/), [settings](../../src/components/settings/), [table](../../src/components/table/) |

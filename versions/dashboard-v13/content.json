@@ -5,458 +5,35 @@
   "currency": "USD",
   "notifications": [
     {
-      "title": "New deal assigned to you",
-      "time": "2 min ago",
-      "from": "Priya Raman"
+      "title": "Priya Nair requested access ⏳",
+      "time": "12 min ago",
+      "from": "Approvals"
     },
     {
-      "title": "Invoice INV-2043 is overdue",
-      "time": "1 h ago",
-      "from": "Billing"
+      "title": "Payment INV-20476 failed ⚠️",
+      "time": "Dec 3",
+      "from": "Payments"
     },
     {
-      "title": "Noah Fischer mentioned you",
-      "time": "3 h ago",
-      "from": "Noah Fischer"
+      "title": "New ticket: video won’t load 📬",
+      "time": "Today",
+      "from": "Inbox"
     }
   ],
-  "brand": {
-    "name": "TechDSolution",
-    "logo": "../../assets/brand/techdsolution-logo.png",
-    "logoDark": "../../assets/brand/techdsolution-logo-dark.png",
-    "logoMark": "../../assets/brand/techdsolution-mark.png",
-    "logoMarkDark": "../../assets/brand/techdsolution-mark-dark.png",
-    "favicon": "../../assets/brand/techdsolution-icon.png"
-  },
   "user": {
     "name": "Clinton Boniface",
-    "role": "Program admin"
+    "role": "Platform admin"
   },
   "theme": {
     "preset": "clean",
-    "accent": "#2b8a3e",
-    "accent2": "#69db7c"
+    "skin": "candy",
+    "accent": "#0b0b0c",
+    "accent2": "#c77ddb",
+    "radius": 26
   },
   "layout": {
     "nav": "sidebar"
   },
-  "pages": [
-    {
-      "id": "desk",
-      "title": "Admin desk",
-      "icon": "grid",
-      "widgets": [
-        {
-          "type": "kpi",
-          "span": 3,
-          "label": "Learners",
-          "value": 3840,
-          "icon": "users",
-          "delta": 6
-        },
-        {
-          "type": "kpi",
-          "span": 3,
-          "label": "Courses",
-          "value": 42,
-          "icon": "book",
-          "delta": 2
-        },
-        {
-          "type": "kpi",
-          "span": 3,
-          "label": "Pending approvals",
-          "value": 17,
-          "icon": "check",
-          "delta": 13,
-          "invert": true
-        },
-        {
-          "type": "kpi",
-          "span": 3,
-          "label": "Completion",
-          "value": 71.4,
-          "format": "percent",
-          "icon": "trophy",
-          "delta": 3
-        },
-        {
-          "type": "checklist",
-          "span": 6,
-          "title": "Approvals queue",
-          "subtitle": "0 of 5 done",
-          "items": [
-            {
-              "title": "Course: Data Literacy 2",
-              "tag": "Course"
-            },
-            {
-              "title": "Refund: Sami Koval",
-              "tag": "Billing"
-            },
-            {
-              "title": "Instructor: Grace Lin",
-              "tag": "Staff"
-            },
-            {
-              "title": "Certificate batch #14",
-              "tag": "Certs"
-            },
-            {
-              "title": "Syllabus change: UX 101",
-              "tag": "Course"
-            }
-          ]
-        },
-        {
-          "type": "progress",
-          "span": 6,
-          "title": "Progress by cohort",
-          "items": [
-            {
-              "label": "Autumn A",
-              "value": 88
-            },
-            {
-              "label": "Autumn B",
-              "value": 74
-            },
-            {
-              "label": "Winter A",
-              "value": 41
-            },
-            {
-              "label": "Evening",
-              "value": 63
-            }
-          ]
-        },
-        {
-          "type": "table",
-          "span": 12,
-          "title": "Enrolments",
-          "columns": [
-            {
-              "key": "name",
-              "label": "Learner",
-              "type": "person"
-            },
-            {
-              "key": "course",
-              "label": "Course"
-            },
-            {
-              "key": "progress",
-              "label": "Progress",
-              "type": "progress"
-            },
-            {
-              "key": "status",
-              "label": "Status",
-              "type": "badge"
-            }
-          ],
-          "rows": [
-            {
-              "name": "Maya Okafor",
-              "course": "UX 101",
-              "progress": 92,
-              "status": "Active"
-            },
-            {
-              "name": "Leo Brandt",
-              "course": "Data Literacy",
-              "progress": 45,
-              "status": "Active"
-            },
-            {
-              "name": "Priya Raman",
-              "course": "Python I",
-              "progress": 67,
-              "status": "Review"
-            },
-            {
-              "name": "Tomás Ruiz",
-              "course": "UX 101",
-              "progress": 100,
-              "status": "Completed"
-            },
-            {
-              "name": "Hana Sato",
-              "course": "Marketing",
-              "progress": 12,
-              "status": "Pending"
-            },
-            {
-              "name": "Noah Fischer",
-              "course": "Python I",
-              "progress": 80,
-              "status": "Active"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "calendar",
-      "title": "Calendar",
-      "icon": "calendar",
-      "widgets": [
-        {
-          "type": "calendar",
-          "span": 5,
-          "title": "December",
-          "today": "2026-12-07",
-          "events": [
-            {
-              "date": "2026-12-03",
-              "title": "Team sync",
-              "time": "10:00"
-            },
-            {
-              "date": "2026-12-07",
-              "title": "Client demo",
-              "time": "14:30"
-            },
-            {
-              "date": "2026-12-09",
-              "title": "Design review",
-              "time": "11:00"
-            },
-            {
-              "date": "2026-12-12",
-              "title": "Quarterly review",
-              "time": "09:00"
-            },
-            {
-              "date": "2026-12-15",
-              "title": "Launch day",
-              "time": "All day"
-            },
-            {
-              "date": "2026-12-18",
-              "title": "Board meeting",
-              "time": "16:00"
-            },
-            {
-              "date": "2026-12-22",
-              "title": "Holiday party",
-              "time": "18:00"
-            },
-            {
-              "date": "2026-12-28",
-              "title": "Year-end close",
-              "time": "12:00"
-            }
-          ],
-          "upcoming": 4
-        },
-        {
-          "type": "agenda",
-          "span": 7,
-          "title": "Today",
-          "items": [
-            {
-              "time": "09:00",
-              "title": "Stand-up",
-              "subtitle": "Daily sync · 15 min"
-            },
-            {
-              "time": "10:30",
-              "title": "Discovery call",
-              "subtitle": "Kestrel Foods",
-              "people": [
-                "Leo Brandt",
-                "Tomás Ruiz"
-              ]
-            },
-            {
-              "time": "13:00",
-              "title": "Lunch & learn",
-              "subtitle": "Pricing strategy"
-            },
-            {
-              "time": "15:00",
-              "title": "Contract review",
-              "subtitle": "Northpeak Media",
-              "people": [
-                "Tomás Ruiz",
-                "Noah Fischer"
-              ]
-            },
-            {
-              "time": "17:30",
-              "title": "Wrap-up notes",
-              "subtitle": "Personal"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "team",
-      "title": "Team",
-      "icon": "users",
-      "widgets": [
-        {
-          "type": "list",
-          "span": 6,
-          "title": "Members",
-          "items": [
-            {
-              "title": "Maya Okafor",
-              "subtitle": "Product designer",
-              "badge": "Online"
-            },
-            {
-              "title": "Leo Brandt",
-              "subtitle": "Frontend engineer",
-              "badge": "Away"
-            },
-            {
-              "title": "Priya Raman",
-              "subtitle": "Account executive",
-              "badge": "Online"
-            },
-            {
-              "title": "Tomás Ruiz",
-              "subtitle": "Data analyst",
-              "badge": "Online"
-            },
-            {
-              "title": "Hana Sato",
-              "subtitle": "Support lead",
-              "badge": "Away"
-            },
-            {
-              "title": "Noah Fischer",
-              "subtitle": "Project manager",
-              "badge": "Online"
-            },
-            {
-              "title": "Amara Diallo",
-              "subtitle": "Backend engineer",
-              "badge": "Online"
-            },
-            {
-              "title": "Ivan Petrov",
-              "subtitle": "Marketing lead",
-              "badge": "Away"
-            }
-          ]
-        },
-        {
-          "type": "progress",
-          "span": 6,
-          "title": "Capacity this week",
-          "items": [
-            {
-              "label": "Maya Okafor",
-              "value": 32,
-              "max": 40,
-              "format": "number",
-              "meta": "hours booked"
-            },
-            {
-              "label": "Leo Brandt",
-              "value": 38,
-              "max": 40,
-              "format": "number",
-              "meta": "hours booked"
-            },
-            {
-              "label": "Priya Raman",
-              "value": 24,
-              "max": 40,
-              "format": "number",
-              "meta": "hours booked"
-            },
-            {
-              "label": "Tomás Ruiz",
-              "value": 40,
-              "max": 40,
-              "format": "number",
-              "meta": "hours booked"
-            },
-            {
-              "label": "Hana Sato",
-              "value": 29,
-              "max": 40,
-              "format": "number",
-              "meta": "hours booked"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "settings",
-      "title": "Settings",
-      "icon": "settings",
-      "widgets": [
-        {
-          "type": "settings",
-          "span": 7,
-          "title": "Workspace",
-          "fields": [
-            {
-              "label": "Workspace name",
-              "type": "text",
-              "value": "My workspace"
-            },
-            {
-              "label": "Currency",
-              "type": "select",
-              "options": [
-                "USD",
-                "EUR",
-                "GBP",
-                "NGN"
-              ],
-              "value": "USD"
-            },
-            {
-              "label": "Email digests",
-              "help": "Weekly summary every Monday",
-              "type": "toggle",
-              "value": true
-            },
-            {
-              "label": "Two-factor sign-in",
-              "type": "toggle",
-              "value": true
-            },
-            {
-              "label": "Compact tables",
-              "type": "toggle",
-              "value": false
-            }
-          ],
-          "save": "Save changes"
-        },
-        {
-          "type": "profile",
-          "span": 5,
-          "name": "Maya Okafor",
-          "role": "Owner",
-          "stats": [
-            {
-              "label": "Projects",
-              "value": 12
-            },
-            {
-              "label": "Clients",
-              "value": 48
-            },
-            {
-              "label": "Years",
-              "value": 4
-            }
-          ]
-        }
-      ]
-    }
-  ],
   "features": {
     "commandPalette": true,
     "themeToggle": true,
@@ -470,6 +47,1175 @@
     "entrance": true,
     "live": true,
     "sound": true,
-    "undo": true
+    "undo": true,
+    "searchPlaceholder": "Search users, courses, events",
+    "palettes": [
+      {
+        "name": "Candy",
+        "accent": "#0b0b0c",
+        "accent2": "#c77ddb"
+      },
+      {
+        "name": "Ocean",
+        "accent": "#0b3a5b",
+        "accent2": "#5fb3e8"
+      },
+      {
+        "name": "Sunset",
+        "accent": "#7a2e12",
+        "accent2": "#f59e6b"
+      },
+      {
+        "name": "Forest",
+        "accent": "#14532d",
+        "accent2": "#86c98f"
+      },
+      {
+        "name": "Mono",
+        "accent": "#111",
+        "accent2": "#999"
+      }
+    ]
+  },
+  "pages": [
+    {
+      "id": "control",
+      "title": "Control Center 🕰️",
+      "icon": "home",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Total users 🎉",
+          "value": 7,
+          "icon": "users",
+          "delta": 16
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Live courses",
+          "value": 3,
+          "icon": "book"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Needs review",
+          "value": 6,
+          "icon": "clock",
+          "sub": "approval queue"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Collected",
+          "value": 296,
+          "format": "currency",
+          "icon": "coins",
+          "delta": 12
+        },
+        {
+          "type": "cards",
+          "span": 8,
+          "cols": 2,
+          "title": "Approval queue",
+          "subtitle": "6 waiting on you",
+          "action": "All courses",
+          "items": [
+            {
+              "title": "Emergency triage",
+              "tag": "Course · 12 lessons",
+              "text": "Dr. Felix Hart wants to publish.",
+              "status": "Draft 📝",
+              "actions": [
+                "Review",
+                "Publish"
+              ]
+            },
+            {
+              "title": "Priya Nair",
+              "tag": "Access request",
+              "text": "Student · wants Pharmacology basics.",
+              "status": "Pending ⏳",
+              "actions": [
+                "Approve",
+                "Decline"
+              ]
+            },
+            {
+              "title": "Video won’t load in lesson 4",
+              "tag": "Support · High",
+              "text": "Kenji Mori · ECG interpretation",
+              "status": "Open 📬",
+              "actions": [
+                "Reply"
+              ]
+            },
+            {
+              "title": "INV-20476 · $49",
+              "tag": "Payment",
+              "text": "Card declined for Tobi Adeyemi.",
+              "status": "Failed ⚠️",
+              "actions": [
+                "Review"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "span": 4,
+          "title": "Recent activity",
+          "items": [
+            {
+              "title": "Kenji finished Anatomy module 3 🎓",
+              "meta": "5m",
+              "icon": "trophy"
+            },
+            {
+              "title": "$49 paid by Kenji Mori 💳",
+              "meta": "1h",
+              "icon": "card"
+            },
+            {
+              "title": "Felix drafted Emergency triage 📝",
+              "meta": "3h",
+              "icon": "edit"
+            },
+            {
+              "title": "Priya Nair signed up 👋",
+              "meta": "Today",
+              "icon": "user"
+            },
+            {
+              "title": "Webinar “ECG Q&A” scheduled 📅",
+              "meta": "Yesterday",
+              "icon": "calendar"
+            }
+          ],
+          "variant": "feed"
+        },
+        {
+          "type": "progress",
+          "span": 6,
+          "title": "Workspace health 💪",
+          "action": "Open analytics",
+          "items": [
+            {
+              "label": "Active learners",
+              "value": 5,
+              "max": 7
+            },
+            {
+              "label": "Published courses",
+              "value": 3,
+              "max": 6
+            },
+            {
+              "label": "Events live",
+              "value": 3,
+              "max": 4
+            }
+          ]
+        },
+        {
+          "type": "actions",
+          "span": 6,
+          "title": "Shortcuts",
+          "cols": 2,
+          "items": [
+            {
+              "label": "Approvals",
+              "subtitle": "6 waiting",
+              "icon": "check"
+            },
+            {
+              "label": "Audit log",
+              "subtitle": "Who changed what",
+              "icon": "shield"
+            },
+            {
+              "label": "Add user",
+              "subtitle": "Invite by email",
+              "icon": "user"
+            },
+            {
+              "label": "New course",
+              "subtitle": "Start a draft",
+              "icon": "book"
+            }
+          ]
+        }
+      ],
+      "subtitle": "Everything that needs an admin decision today",
+      "actions": [
+        {
+          "label": "Approvals"
+        },
+        {
+          "label": "Audit log"
+        }
+      ]
+    },
+    {
+      "id": "users",
+      "title": "Users 👥",
+      "icon": "users",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "All users",
+          "value": 7,
+          "icon": "users"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Active",
+          "value": 5,
+          "icon": "check"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Pending",
+          "value": 1,
+          "icon": "clock"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Instructors",
+          "value": 2,
+          "icon": "book"
+        },
+        {
+          "type": "table",
+          "span": 12,
+          "title": "Users",
+          "columns": [
+            {
+              "key": "n",
+              "label": "Name",
+              "type": "person"
+            },
+            {
+              "key": "e",
+              "label": "Email"
+            },
+            {
+              "key": "r",
+              "label": "Role"
+            },
+            {
+              "key": "c",
+              "label": "Courses",
+              "type": "number"
+            },
+            {
+              "key": "j",
+              "label": "Joined"
+            },
+            {
+              "key": "st",
+              "label": "Status",
+              "type": "badge"
+            }
+          ],
+          "rows": [
+            {
+              "n": "Dr. Amina Yusuf",
+              "e": "amina@medlearn.io",
+              "r": "Instructor",
+              "c": 3,
+              "j": "Mar 2025",
+              "st": "Active"
+            },
+            {
+              "n": "Kenji Mori",
+              "e": "kenji@medlearn.io",
+              "r": "Student",
+              "c": 4,
+              "j": "Jun 2025",
+              "st": "Active"
+            },
+            {
+              "n": "Laura Benet",
+              "e": "laura@medlearn.io",
+              "r": "Moderator",
+              "c": 0,
+              "j": "Jan 2025",
+              "st": "Active"
+            },
+            {
+              "n": "Tobi Adeyemi",
+              "e": "tobi@medlearn.io",
+              "r": "Student",
+              "c": 2,
+              "j": "Oct 2025",
+              "st": "Active"
+            },
+            {
+              "n": "Dr. Felix Hart",
+              "e": "felix@medlearn.io",
+              "r": "Instructor",
+              "c": 2,
+              "j": "Feb 2025",
+              "st": "Active"
+            },
+            {
+              "n": "Priya Nair",
+              "e": "priya@medlearn.io",
+              "r": "Student",
+              "c": 0,
+              "j": "Dec 2026",
+              "st": "Pending"
+            },
+            {
+              "n": "Marc Duval",
+              "e": "marc@medlearn.io",
+              "r": "Student",
+              "c": 1,
+              "j": "Aug 2025",
+              "st": "Suspended"
+            }
+          ],
+          "badges": {
+            "Active": "good",
+            "Pending ⏳": "warn",
+            "Pending": "warn",
+            "Suspended": "bad",
+            "Published 👏": "good",
+            "Published": "good",
+            "Draft 📝": "muted",
+            "Draft": "muted",
+            "Archived": "muted",
+            "Open 📬": "info",
+            "Answered": "good",
+            "Closed": "muted",
+            "Paid": "good",
+            "Refunded": "muted",
+            "Failed ⚠️": "bad",
+            "Live": "good"
+          },
+          "tabs": [
+            "All",
+            "Student",
+            "Instructor",
+            "Moderator",
+            "Admin",
+            "Pending",
+            "Suspended"
+          ],
+          "searchable": true
+        }
+      ],
+      "subtitle": "Members, roles and access",
+      "actions": [
+        {
+          "label": "Add user"
+        },
+        {
+          "label": "Export CSV"
+        }
+      ]
+    },
+    {
+      "id": "courses",
+      "title": "Courses 📚",
+      "icon": "book",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "All courses",
+          "value": 6,
+          "icon": "book"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Published",
+          "value": 3,
+          "icon": "check"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Drafts",
+          "value": 2,
+          "icon": "edit"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Lifetime revenue",
+          "value": 101042,
+          "format": "currency",
+          "icon": "coins"
+        },
+        {
+          "type": "cards",
+          "span": 12,
+          "cols": 3,
+          "filters": [
+            "All",
+            "Published",
+            "Draft",
+            "Archived"
+          ],
+          "items": [
+            {
+              "title": "Clinical anatomy essentials",
+              "tag": "Dr. Amina Yusuf",
+              "text": "Systems-based anatomy with 3D models and quizzes.",
+              "meta": "24 lessons · 412 students · $49",
+              "status": "Published 👏",
+              "actions": [
+                "Edit",
+                "Unpublish"
+              ]
+            },
+            {
+              "title": "ECG interpretation",
+              "tag": "Dr. Felix Hart",
+              "text": "From rhythm strips to 12-lead in six weeks.",
+              "meta": "18 lessons · 296 students · $39",
+              "status": "Published 👏",
+              "actions": [
+                "Edit",
+                "Unpublish"
+              ]
+            },
+            {
+              "title": "Pharmacology basics",
+              "tag": "Dr. Amina Yusuf",
+              "text": "Drug classes, dosing and interactions.",
+              "meta": "20 lessons · 188 students · $29",
+              "status": "Published 👏",
+              "actions": [
+                "Edit",
+                "Unpublish"
+              ]
+            },
+            {
+              "title": "Emergency triage",
+              "tag": "Dr. Felix Hart",
+              "text": "Prioritise patients under pressure.",
+              "meta": "12 lessons · 0 students · $59",
+              "status": "Draft 📝",
+              "actions": [
+                "Edit",
+                "Publish"
+              ]
+            },
+            {
+              "title": "Medical ethics",
+              "tag": "Dr. Amina Yusuf",
+              "text": "Consent, confidentiality and tough calls.",
+              "meta": "10 lessons · 0 students · $19",
+              "status": "Draft 📝",
+              "actions": [
+                "Edit",
+                "Publish"
+              ]
+            },
+            {
+              "title": "Suturing workshop",
+              "tag": "Laura Benet",
+              "text": "Archived hands-on module (2024).",
+              "meta": "8 lessons · 74 students · $0",
+              "status": "Archived",
+              "actions": [
+                "Delete"
+              ]
+            }
+          ]
+        }
+      ],
+      "subtitle": "Your course library",
+      "actions": [
+        {
+          "label": "New course"
+        }
+      ]
+    },
+    {
+      "id": "events",
+      "title": "Events 📅",
+      "icon": "calendar",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "All events",
+          "value": 4,
+          "icon": "calendar"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Live",
+          "value": 3,
+          "icon": "play"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Drafts",
+          "value": 1,
+          "icon": "edit"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Upcoming",
+          "value": 0,
+          "icon": "clock"
+        },
+        {
+          "type": "table",
+          "span": 12,
+          "title": "Events",
+          "columns": [
+            {
+              "key": "n",
+              "label": "Event",
+              "type": "strong"
+            },
+            {
+              "key": "t",
+              "label": "Type"
+            },
+            {
+              "key": "d",
+              "label": "Description"
+            },
+            {
+              "key": "w",
+              "label": "When"
+            },
+            {
+              "key": "st",
+              "label": "Status",
+              "type": "badge"
+            }
+          ],
+          "rows": [
+            {
+              "n": "ECG Q&A",
+              "t": "Webinar",
+              "d": "Live questions with Dr. Hart",
+              "w": "Dec 9 · 18:00",
+              "st": "Live"
+            },
+            {
+              "n": "Anatomy lab 3",
+              "t": "Lesson",
+              "d": "3D heart model walkthrough",
+              "w": "Dec 10 · 10:00",
+              "st": "Live"
+            },
+            {
+              "n": "Pharmacology quiz",
+              "t": "Exam",
+              "d": "40 questions · 60 minutes",
+              "w": "Dec 12 · 09:00",
+              "st": "Live"
+            },
+            {
+              "n": "Case study write-up",
+              "t": "Task",
+              "d": "Submit a 1-page triage case",
+              "w": "Dec 15",
+              "st": "Draft 📝"
+            }
+          ],
+          "badges": {
+            "Active": "good",
+            "Pending ⏳": "warn",
+            "Pending": "warn",
+            "Suspended": "bad",
+            "Published 👏": "good",
+            "Published": "good",
+            "Draft 📝": "muted",
+            "Draft": "muted",
+            "Archived": "muted",
+            "Open 📬": "info",
+            "Answered": "good",
+            "Closed": "muted",
+            "Paid": "good",
+            "Refunded": "muted",
+            "Failed ⚠️": "bad",
+            "Live": "good"
+          },
+          "tabs": [
+            "All",
+            "Webinar",
+            "Lesson",
+            "Task",
+            "Exam",
+            "Drafts"
+          ]
+        }
+      ],
+      "subtitle": "Webinars, lessons, tasks and exams",
+      "actions": [
+        {
+          "label": "Schedule event"
+        }
+      ]
+    },
+    {
+      "id": "payments",
+      "title": "Payments 💳",
+      "icon": "card",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Collected",
+          "value": 296,
+          "format": "currency",
+          "icon": "coins"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Awaiting",
+          "value": 49,
+          "format": "currency",
+          "icon": "clock"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Refunded",
+          "value": 39,
+          "format": "currency",
+          "icon": "undo"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Transactions",
+          "value": 7,
+          "icon": "transfer"
+        },
+        {
+          "type": "table",
+          "span": 12,
+          "title": "Payments",
+          "columns": [
+            {
+              "key": "ref",
+              "label": "Reference",
+              "type": "mono"
+            },
+            {
+              "key": "m",
+              "label": "Date · method"
+            },
+            {
+              "key": "l",
+              "label": "Learner",
+              "type": "person"
+            },
+            {
+              "key": "c",
+              "label": "Course"
+            },
+            {
+              "key": "a",
+              "label": "Amount",
+              "type": "money"
+            },
+            {
+              "key": "st",
+              "label": "Status",
+              "type": "badge"
+            }
+          ],
+          "rows": [
+            {
+              "ref": "INV-20481",
+              "m": "Dec 7 · Card",
+              "l": "Kenji Mori",
+              "c": "Clinical anatomy essentials",
+              "a": 49,
+              "st": "Paid"
+            },
+            {
+              "ref": "INV-20480",
+              "m": "Dec 6 · PayPal",
+              "l": "Tobi Adeyemi",
+              "c": "ECG interpretation",
+              "a": 39,
+              "st": "Paid"
+            },
+            {
+              "ref": "INV-20479",
+              "m": "Dec 6 · Card",
+              "l": "Priya Nair",
+              "c": "Pharmacology basics",
+              "a": 29,
+              "st": "Pending"
+            },
+            {
+              "ref": "INV-20478",
+              "m": "Dec 5 · Card",
+              "l": "Marc Duval",
+              "c": "ECG interpretation",
+              "a": 39,
+              "st": "Refunded"
+            },
+            {
+              "ref": "INV-20477",
+              "m": "Dec 4 · Bank",
+              "l": "Kenji Mori",
+              "c": "Pharmacology basics",
+              "a": 29,
+              "st": "Paid"
+            },
+            {
+              "ref": "INV-20476",
+              "m": "Dec 3 · Card",
+              "l": "Tobi Adeyemi",
+              "c": "Clinical anatomy essentials",
+              "a": 49,
+              "st": "Failed ⚠️"
+            },
+            {
+              "ref": "INV-20475",
+              "m": "Dec 2 · Card",
+              "l": "Laura Benet",
+              "c": "ECG interpretation",
+              "a": 39,
+              "st": "Paid"
+            }
+          ],
+          "badges": {
+            "Active": "good",
+            "Pending ⏳": "warn",
+            "Pending": "warn",
+            "Suspended": "bad",
+            "Published 👏": "good",
+            "Published": "good",
+            "Draft 📝": "muted",
+            "Draft": "muted",
+            "Archived": "muted",
+            "Open 📬": "info",
+            "Answered": "good",
+            "Closed": "muted",
+            "Paid": "good",
+            "Refunded": "muted",
+            "Failed ⚠️": "bad",
+            "Live": "good"
+          },
+          "tabs": [
+            "All",
+            "Paid",
+            "Pending",
+            "Refunded",
+            "Failed"
+          ]
+        }
+      ],
+      "subtitle": "Course sales and refunds",
+      "actions": [
+        {
+          "label": "Export CSV"
+        }
+      ]
+    },
+    {
+      "id": "inbox",
+      "title": "Inbox 📬",
+      "icon": "inbox",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "All tickets",
+          "value": 4,
+          "icon": "inbox"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Open",
+          "value": 2,
+          "icon": "message"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Answered",
+          "value": 1,
+          "icon": "check"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "High priority",
+          "value": 1,
+          "icon": "flame"
+        },
+        {
+          "type": "cards",
+          "span": 12,
+          "cols": 2,
+          "filters": [
+            "All",
+            "Open",
+            "Answered",
+            "Closed"
+          ],
+          "items": [
+            {
+              "title": "Video won’t load in lesson 4",
+              "tag": "Kenji Mori · Dec 7 · High",
+              "text": "The ECG lesson 4 video spins forever on my tablet.",
+              "status": "Open 📬",
+              "actions": [
+                "Reply",
+                "Close"
+              ]
+            },
+            {
+              "title": "Certificate name typo",
+              "tag": "Tobi Adeyemi · Dec 6 · Normal",
+              "text": "My certificate says “Tobi Adeyemmi”.",
+              "status": "Open 📬",
+              "actions": [
+                "Reply",
+                "Close"
+              ]
+            },
+            {
+              "title": "Refund request",
+              "tag": "Marc Duval · Dec 5 · Normal",
+              "text": "I bought the same course twice by mistake.",
+              "status": "Answered",
+              "actions": [
+                "Reply",
+                "Close"
+              ]
+            },
+            {
+              "title": "Quiz score not saved",
+              "tag": "Priya Nair · Dec 1 · Low",
+              "text": "Finished the anatomy quiz but the score is blank.",
+              "status": "Closed",
+              "actions": [
+                "Reply",
+                "Close"
+              ]
+            }
+          ]
+        }
+      ],
+      "subtitle": "Support tickets from learners",
+      "badge": "2"
+    },
+    {
+      "id": "analytics",
+      "title": "Analytics 📈",
+      "icon": "analytics",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Enrollments",
+          "value": 1468,
+          "icon": "users",
+          "delta": 9.4
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Collected",
+          "value": 296,
+          "format": "currency",
+          "icon": "coins"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Avg progress",
+          "value": 68,
+          "format": "percent",
+          "icon": "target"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Scheduled events",
+          "value": 4,
+          "icon": "calendar"
+        },
+        {
+          "type": "bar",
+          "span": 8,
+          "title": "Enrollments by month",
+          "labels": [
+            "Oct",
+            "Nov",
+            "Dec",
+            "Jan",
+            "Feb",
+            "Mar"
+          ],
+          "series": [
+            {
+              "name": "Enrollments",
+              "data": [
+                182,
+                224,
+                268,
+                241,
+                259,
+                294
+              ]
+            }
+          ],
+          "highlight": 5
+        },
+        {
+          "type": "donut",
+          "span": 4,
+          "title": "Members by role",
+          "items": [
+            {
+              "label": "Students",
+              "value": 4
+            },
+            {
+              "label": "Instructors",
+              "value": 2
+            },
+            {
+              "label": "Moderators",
+              "value": 1
+            }
+          ],
+          "center": {
+            "label": "Members",
+            "value": "7"
+          }
+        },
+        {
+          "type": "list",
+          "span": 6,
+          "title": "Top courses",
+          "items": [
+            {
+              "title": "Clinical anatomy essentials",
+              "subtitle": "412 students · Published",
+              "value": 20188,
+              "format": "currency"
+            },
+            {
+              "title": "ECG interpretation",
+              "subtitle": "296 students · Published",
+              "value": 11544,
+              "format": "currency"
+            },
+            {
+              "title": "Pharmacology basics",
+              "subtitle": "188 students · Published",
+              "value": 5452,
+              "format": "currency"
+            }
+          ],
+          "ranked": true
+        },
+        {
+          "type": "donut",
+          "span": 6,
+          "title": "Course catalogue",
+          "items": [
+            {
+              "label": "Published",
+              "value": 3
+            },
+            {
+              "label": "Draft",
+              "value": 2
+            },
+            {
+              "label": "Archived",
+              "value": 1
+            }
+          ],
+          "center": {
+            "label": "Courses",
+            "value": "6"
+          }
+        }
+      ],
+      "subtitle": "Learning and revenue trends"
+    },
+    {
+      "id": "settings",
+      "title": "Settings ⚙️",
+      "icon": "settings",
+      "widgets": [
+        {
+          "type": "settings",
+          "span": 6,
+          "title": "Workspace",
+          "fields": [
+            {
+              "label": "Workspace name",
+              "value": "TechDSolution Med Academy"
+            },
+            {
+              "label": "Support email",
+              "value": "support@techdsolution.com"
+            },
+            {
+              "label": "Timezone",
+              "type": "select",
+              "options": [
+                "Africa/Lagos",
+                "Europe/London",
+                "Asia/Karachi"
+              ],
+              "value": "Africa/Lagos"
+            },
+            {
+              "label": "Currency",
+              "type": "select",
+              "options": [
+                "USD",
+                "EUR",
+                "GBP",
+                "PKR"
+              ],
+              "value": "USD"
+            }
+          ],
+          "save": "Save"
+        },
+        {
+          "type": "settings",
+          "span": 6,
+          "title": "Platform rules",
+          "fields": [
+            {
+              "label": "Open sign-up",
+              "type": "toggle",
+              "value": true
+            },
+            {
+              "label": "Auto-approve instructors",
+              "type": "toggle",
+              "value": false
+            },
+            {
+              "label": "Daily email digest",
+              "type": "toggle",
+              "value": true
+            },
+            {
+              "label": "Require 2FA for staff",
+              "type": "toggle",
+              "value": true
+            },
+            {
+              "label": "Maintenance mode",
+              "type": "toggle",
+              "value": false
+            }
+          ]
+        },
+        {
+          "type": "matrix",
+          "span": 8,
+          "title": "Roles & permissions",
+          "rows": [
+            "Student",
+            "Instructor",
+            "Moderator",
+            "Admin"
+          ],
+          "cols": [
+            "View dashboard",
+            "Manage users",
+            "Create & edit courses",
+            "Publish content",
+            "See payments",
+            "Issue refunds",
+            "Change settings"
+          ],
+          "values": [
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "type": "settings",
+          "span": 4,
+          "title": "Admin profile",
+          "fields": [
+            {
+              "label": "Name",
+              "value": "Clinton Boniface"
+            },
+            {
+              "label": "Email",
+              "value": "clinton@techdsolution.com"
+            }
+          ],
+          "save": "Save"
+        }
+      ],
+      "subtitle": "Workspace, rules, appearance and roles"
+    }
+  ],
+  "brand": {
+    "name": "TechDSolution",
+    "logo": "../../assets/brand/techdsolution-logo.png",
+    "logoDark": "../../assets/brand/techdsolution-logo-dark.png",
+    "logoMark": "../../assets/brand/techdsolution-mark.png",
+    "logoMarkDark": "../../assets/brand/techdsolution-mark-dark.png",
+    "favicon": "../../assets/brand/techdsolution-icon.png"
   }
 }
