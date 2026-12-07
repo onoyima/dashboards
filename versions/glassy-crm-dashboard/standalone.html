@@ -1658,6 +1658,35 @@ html, body { margin: 0; height: 100%; }
 .dk-root[data-skin="forest"] .dk-w-hero .dk-btn, .dk-root[data-skin="forest"] .dk-dark .dk-btn { background: #78bb94; color: #0c2413 !important; }
 .dk-root[data-skin="forest"] .dk-w-bar .dk-bar-b, .dk-root[data-skin="forest"] .dk-bar rect { rx: 20; }
 
+/* ---- src/skins/frame.css ---- */
+/* Skin "frame" (dashboard-v16): grey page framing a light app window, tab navigation inside the window, white r20 cards with dark
+   ink, royal blue / green accents and a lime highlight with blush and mint tints; Inter. */
+.dk-root.dk-root[data-skin="frame"] {
+  --bg: #b0b0b7; --panel: #fff; --panel-solid: #fff; --panel-border: #ececec; --tile: #f5f5f5; --chip: #f5fed8; --nav-bg: transparent;
+  --panel-shadow: 0 1px 2px rgba(0, 0, 0, .04); --text: #2a2a2a; --muted: #7a7a7a; --line: #eeeeee; --track: #efefef; --ink: #2a2a2a; --radius: 20px; --gap: 14px;
+  --accent: #275cf3; --accent-2: #cff95a; --s1: #275cf3; --s2: #cff95a; --s3: #4fae38; --s4: #e5432a; --s5: #f5a524; --s6: #c98b5a; --s7: #b9b9b9;
+  --hero-bg: #cff95a; --hero-ink: #2a2a2a; --dark-card: #2a2a2a; --tab-active: #2a2a2a; --tab-active-ink: #fff; --font: Inter, ui-sans-serif, system-ui, sans-serif;
+  --win: #f3f3f3;
+}
+.dk-root.dk-root[data-skin="frame"][data-mode="dark"] {
+  --bg: #2b2b30; --win: #141416; --panel: #1d1d20; --panel-solid: #1d1d20; --panel-border: rgba(255, 255, 255, .06); --tile: #26262a; --chip: #2a2a2e; --text: #f1f1f1; --muted: #9a9a9f; --line: rgba(255, 255, 255, .07); --track: #2a2a2e; --ink: #f1f1f1;
+  --accent: #5b84ff; --s1: #5b84ff; --tab-active: #cff95a; --tab-active-ink: #1a1a1a;
+}
+.dk-root[data-skin="frame"] { padding: 18px; min-height: 100vh; } .dk-root[data-skin="frame"] .dk-app { margin: 0; background: var(--win); border-radius: 28px; min-height: calc(100vh - 36px); overflow: clip; box-shadow: 0 30px 70px -30px rgba(0, 0, 0, .35); }
+.dk-root[data-skin="frame"] .dk-head { border-bottom: 1px solid var(--line); }
+.dk-root[data-skin="frame"] .dk-nav-i { color: var(--muted); font-weight: 500; }
+.dk-root[data-skin="frame"] .dk-nav-i.on { background: #2a2a2a; color: #fff; }
+.dk-root[data-skin="frame"][data-mode="dark"] .dk-nav-i.on { background: #cff95a; color: #1a1a1a; }
+.dk-root[data-skin="frame"] .dk-head-t h1 { font-size: 28px; font-weight: 600; letter-spacing: -.03em; }
+.dk-root[data-skin="frame"] .dk-search, .dk-root[data-skin="frame"] .dk-icon-btn { background: var(--panel-solid); border: 1px solid var(--line); border-radius: 12px; }
+.dk-root[data-skin="frame"] .dk-btn { border-radius: 12px; background: #275cf3; color: #fff; --accent-ink: #fff; }
+.dk-root[data-skin="frame"] .dk-btn-sec { background: var(--panel-solid); color: var(--text); border: 1px solid var(--line); }
+.dk-root[data-skin="frame"] .dk-w-note { background: #cff95a; color: #2a2a2a; border-color: transparent; }
+.dk-root[data-skin="frame"] .dk-w-note * { color: #2a2a2a; }
+.dk-root[data-skin="frame"] .dk-w-note .dk-btn { background: #2a2a2a; color: #fff !important; }
+.dk-root[data-skin="frame"] .dk-ichip { background: #f5fed8; color: #4a6b00; }
+.dk-root[data-skin="frame"][data-mode="dark"] .dk-ichip { background: #2d3318; color: #cff95a; }
+
 /* ---- src/skins/fusion.css ---- */
 /* Skin "fusion" (dashboard-v55): light grey page with a big white rounded frame, no sidebar: a white brand pill and a white
    pill tab bar (active = black pill) on top, Poppins, white r24 cards with a hairline border, vivid orange accent with

@@ -8,7 +8,7 @@ All widgets also accept: `title`, `subtitle`, `span` (1–12), `rowSpan`, `actio
 |---|---|---|
 | [`actions`](../src/components/actions/) | Grid of quick-action buttons. | 8 versions |
 | [`agenda`](../src/components/agenda/) | Timeline of the day with coloured blocks and attendees. | 23 versions |
-| [`balance`](../src/components/balance/) |  | 4 versions |
+| [`balance`](../src/components/balance/) |  | 5 versions |
 | [`bankcard`](../src/components/bankcard/) | Payment card visual with balance and action buttons. | 2 versions |
 | [`bar`](../src/components/bar/) | Grouped or stacked bar chart with per-bar tooltips. | 37 versions |
 | [`calendar`](../src/components/calendar/) | Month grid with event dots and an upcoming list. | 16 versions |
@@ -21,34 +21,34 @@ All widgets also accept: `title`, `subtitle`, `span` (1–12), `rowSpan`, `actio
 | [`donut`](../src/components/donut/) | Donut chart with centre total and value/percent legend. | 32 versions |
 | [`floor`](../src/components/floor/) |  | 1 versions |
 | [`flows`](../src/components/flows/) |  | 3 versions |
-| [`funnel`](../src/components/funnel/) | Conversion funnel with step-to-step rates. | 13 versions |
+| [`funnel`](../src/components/funnel/) | Conversion funnel with step-to-step rates. | 14 versions |
 | [`gallery`](../src/components/gallery/) | Tiles with gradient artwork (releases, videos, files, team). | 8 versions |
 | [`gauge`](../src/components/gauge/) | Semicircle gauge; optional analog ticks and needle. | 19 versions |
-| [`heatmap`](../src/components/heatmap/) | Grid heatmap (habits, activity by hour). | 20 versions |
+| [`heatmap`](../src/components/heatmap/) | Grid heatmap (habits, activity by hour). | 19 versions |
 | [`hero`](../src/components/hero/) | Gradient banner with headline, text, inline stats and buttons. | 18 versions |
 | [`homes`](../src/components/homes/) |  | 1 versions |
 | [`invoicedoc`](../src/components/invoicedoc/) |  | 1 versions |
 | [`iso`](../src/components/iso/) | Isometric CSS scene of labelled blocks (3D office). | 0 versions |
-| [`kanban`](../src/components/kanban/) | Drag-and-drop board with per-column counts and totals. | 23 versions |
+| [`kanban`](../src/components/kanban/) | Drag-and-drop board with per-column counts and totals. | 22 versions |
 | [`kpi`](../src/components/kpi/) | KPI tile: label, big number, change badge and optional sparkline. | 48 versions |
 | [`kpigrid`](../src/components/kpigrid/) |  | 10 versions |
-| [`line`](../src/components/line/) | Line or area chart with hover crosshair and tooltip. Also registered as type "area". | 32 versions |
-| [`list`](../src/components/list/) | Rows with avatar or icon, title, subtitle, value, badge and meta. Variants for feeds, inboxes and leaderboards. | 46 versions |
+| [`line`](../src/components/line/) | Line or area chart with hover crosshair and tooltip. Also registered as type "area". | 33 versions |
+| [`list`](../src/components/list/) | Rows with avatar or icon, title, subtitle, value, badge and meta. Variants for feeds, inboxes and leaderboards. | 47 versions |
 | [`matrix`](../src/components/matrix/) |  | 5 versions |
 | [`monthgrid`](../src/components/monthgrid/) |  | 11 versions |
-| [`note`](../src/components/note/) | Short insight or tip with optional button. | 9 versions |
+| [`note`](../src/components/note/) | Short insight or tip with optional button. | 10 versions |
 | [`nowplaying`](../src/components/nowplaying/) |  | 1 versions |
 | [`player`](../src/components/player/) |  | 4 versions |
 | [`products`](../src/components/products/) |  | 2 versions |
-| [`profile`](../src/components/profile/) | Person card with avatar, about, tags and stats. | 37 versions |
+| [`profile`](../src/components/profile/) | Person card with avatar, about, tags and stats. | 36 versions |
 | [`progress`](../src/components/progress/) | Labelled progress bars (goals, limits, capacity). | 34 versions |
 | [`projector`](../src/components/projector/) |  | 1 versions |
 | [`quicksend`](../src/components/quicksend/) |  | 2 versions |
 | [`radar`](../src/components/radar/) |  | 1 versions |
 | [`reps`](../src/components/reps/) |  | 3 versions |
 | [`rings`](../src/components/rings/) |  | 11 versions |
-| [`segbar`](../src/components/segbar/) |  | 10 versions |
-| [`settings`](../src/components/settings/) | Settings form with text, select and toggle fields. | 52 versions |
+| [`segbar`](../src/components/segbar/) |  | 11 versions |
+| [`settings`](../src/components/settings/) | Settings form with text, select and toggle fields. | 51 versions |
 | [`slots`](../src/components/slots/) |  | 1 versions |
 | [`spotlight`](../src/components/spotlight/) |  | 4 versions |
 | [`stackcols`](../src/components/stackcols/) |  | 1 versions |

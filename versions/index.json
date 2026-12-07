@@ -442,9 +442,9 @@
   {
     "id": "dashboard-v16",
     "name": "Globe CRM",
-    "category": "CRM (international)",
-    "style": "Clean light, region breakdown, targets",
-    "bestFor": "International sales CRMs: customers by country, deal stats, targets, recent deals.",
+    "category": "Sales CRM (international)",
+    "style": "Grey frame around a light app window, tab navigation inside the window, white cards with dark ink, royal blue / green / lime highlight accents with blush and mint tints; Inter",
+    "bestFor": "International sales teams: revenue, deals won and lost with reasons, sales targets, a sales overview, customers by country, leads today, recent deals, customers, deals, analytics and reports.",
     "source": {
       "name": "Dashboard v16",
       "url": "https://codexrui.com/components/dashboard-v16"
