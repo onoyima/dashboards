@@ -5,40 +5,34 @@
   "currency": "USD",
   "notifications": [
     {
-      "title": "New deal assigned to you",
-      "time": "2 min ago",
-      "from": "Priya Raman"
+      "title": "New booking · Canal House · +$486",
+      "time": "Just now",
+      "from": "Bookings"
     },
     {
-      "title": "Invoice INV-2043 is overdue",
+      "title": "Birch Studios is only 63% booked",
       "time": "1 h ago",
-      "from": "Billing"
+      "from": "Wren"
     },
     {
-      "title": "Noah Fischer mentioned you",
-      "time": "3 h ago",
-      "from": "Noah Fischer"
+      "title": "3 new clients joined today",
+      "time": "Today",
+      "from": "Clients"
     }
   ],
-  "brand": {
-    "name": "TechDSolution",
-    "logo": "../../assets/brand/techdsolution-logo.png",
-    "logoDark": "../../assets/brand/techdsolution-logo-dark.png",
-    "logoMark": "../../assets/brand/techdsolution-mark.png",
-    "logoMarkDark": "../../assets/brand/techdsolution-mark-dark.png",
-    "favicon": "../../assets/brand/techdsolution-icon.png"
-  },
   "user": {
     "name": "Clinton Boniface",
-    "role": "Finance lead"
+    "role": "Super admin"
   },
   "theme": {
-    "preset": "midnight",
-    "accent": "#4c6ef5",
-    "accent2": "#15aabf"
+    "preset": "clean",
+    "skin": "stone",
+    "accent": "#5f7f69",
+    "accent2": "#e5484d",
+    "radius": 24
   },
   "layout": {
-    "nav": "sidebar"
+    "nav": "rail"
   },
   "features": {
     "commandPalette": true,
@@ -53,45 +47,480 @@
     "entrance": true,
     "live": true,
     "sound": true,
-    "undo": true
+    "undo": true,
+    "searchPlaceholder": "Search or ask Wren…",
+    "palettes": [
+      {
+        "name": "Sage",
+        "accent": "#5f7f69",
+        "accent2": "#e5484d"
+      },
+      {
+        "name": "Clay",
+        "accent": "#b4693f",
+        "accent2": "#3f6fb4"
+      },
+      {
+        "name": "Lake",
+        "accent": "#3f7fa0",
+        "accent2": "#e5484d"
+      },
+      {
+        "name": "Plum",
+        "accent": "#7a4f8a",
+        "accent2": "#e0a43a"
+      }
+    ]
   },
   "pages": [
     {
-      "id": "home",
-      "title": "Home",
-      "icon": "home",
+      "id": "dashboard",
+      "title": "Dashboard",
+      "icon": "grid",
       "widgets": [
         {
           "type": "kpi",
+          "span": 3,
+          "label": "Spent this month",
+          "value": 3237.6,
+          "format": "currency",
+          "icon": "card"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "New clients",
+          "value": 93,
+          "icon": "users",
+          "sub": "Activity · live"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Earnings today",
+          "value": 235.05,
+          "format": "currency",
+          "icon": "wallet"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Net profit today",
+          "value": 77.27,
+          "format": "currency",
+          "icon": "chart"
+        },
+        {
+          "type": "balance",
           "span": 4,
-          "label": "Balance",
-          "value": 142800.2,
+          "label": "Balance · on track",
+          "value": 62651,
+          "format": "currency",
+          "delta": 5.47,
+          "deltaLabel": "Saves 39.88%",
+          "actions": [
+            {
+              "label": "New transfer",
+              "icon": "transfer"
+            },
+            {
+              "label": "Monthly",
+              "icon": "calendar"
+            }
+          ]
+        },
+        {
+          "type": "rings",
+          "span": 4,
+          "title": "Earnings",
+          "items": [
+            {
+              "label": "of $21,000 goal",
+              "value": 26
+            }
+          ],
+          "size": 140
+        },
+        {
+          "type": "kpi",
+          "span": 4,
+          "label": "Revenue this month",
+          "value": 5384.83,
           "format": "currency",
           "icon": "wallet",
-          "delta": 3.1,
-          "accent": true
+          "delta": 25,
+          "deltaLabel": "more profit than last month",
+          "trend": [
+            21,
+            23,
+            26,
+            22,
+            23,
+            19,
+            26,
+            31,
+            32,
+            32,
+            27,
+            27,
+            31,
+            35
+          ]
         },
         {
-          "type": "kpi",
+          "type": "cardstack",
           "span": 4,
-          "label": "Earnings",
-          "value": 28400,
+          "title": "Cards in wallet",
+          "action": "Add new card",
+          "items": [
+            {
+              "last4": "4821",
+              "expiry": "08/29",
+              "network": "VISA",
+              "status": "Active"
+            },
+            {
+              "last4": "1102",
+              "expiry": "03/28",
+              "network": "MC",
+              "status": "Active"
+            },
+            {
+              "last4": "7730",
+              "expiry": "11/27",
+              "network": "VISA",
+              "status": "Frozen"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "span": 4,
+          "title": "Your transfers",
+          "items": [
+            {
+              "title": "From Lucas Meyer",
+              "subtitle": "Booking · Canal House · 09:42",
+              "value": 486,
+              "format": "currency"
+            },
+            {
+              "title": "To CleanCo",
+              "subtitle": "Cleaning · Harbour Loft · 08:15",
+              "value": -120,
+              "format": "currency"
+            },
+            {
+              "title": "From Amara Nwosu",
+              "subtitle": "Booking · Harbour Loft · Yesterday",
+              "value": 342.5,
+              "format": "currency"
+            },
+            {
+              "title": "To City Utilities",
+              "subtitle": "Bills · Palm Court · Yesterday",
+              "value": -218.4,
+              "format": "currency"
+            }
+          ],
+          "action": "See all"
+        },
+        {
+          "type": "profile",
+          "span": 4,
+          "name": "Clinton Boniface",
+          "role": "Super admin",
+          "stats": [
+            {
+              "label": "Projects",
+              "value": 26
+            },
+            {
+              "label": "Followers",
+              "value": 356
+            },
+            {
+              "label": "Following",
+              "value": 68
+            }
+          ]
+        },
+        {
+          "type": "chat",
+          "span": 8,
+          "title": "Wren insights",
+          "subtitle": "Answers from your live numbers",
+          "messages": [
+            {
+              "text": "Sales are up 25.7% on last month. Saturday is your best day."
+            },
+            {
+              "text": "Birch Studios is only 63% occupied. A promo could fill it."
+            }
+          ],
+          "suggestions": [
+            "Sales today?",
+            "Top clients?",
+            "Am I on target?",
+            "Best day to sell?"
+          ],
+          "placeholder": "Ask Wren…",
+          "autoReply": "Today you earned $235.05 from 3 bookings; net profit $77.27."
+        },
+        {
+          "type": "hero",
+          "span": 4,
+          "dark": true,
+          "eyebrow": "Keep you safe!",
+          "title": "Two-step sign-in is *off*",
+          "text": "Turn it on so nobody can move money without your phone.",
+          "cta": {
+            "label": "Update your security"
+          }
+        },
+        {
+          "type": "table",
+          "span": 12,
+          "title": "New sign-ups",
+          "columns": [
+            {
+              "key": "name",
+              "label": "Name",
+              "type": "person"
+            },
+            {
+              "key": "prop",
+              "label": "Property"
+            },
+            {
+              "key": "status",
+              "label": "Status",
+              "type": "badge"
+            },
+            {
+              "key": "time",
+              "label": "Joined"
+            }
+          ],
+          "rows": [
+            {
+              "name": "Amara Nwosu",
+              "prop": "Harbour Loft",
+              "status": "Active",
+              "time": "2 min ago"
+            },
+            {
+              "name": "Lucas Meyer",
+              "prop": "Canal House",
+              "status": "Active",
+              "time": "18 min ago"
+            },
+            {
+              "name": "Priya Shah",
+              "prop": "Palm Court",
+              "status": "Pending",
+              "time": "1 h ago"
+            },
+            {
+              "name": "Diego Ramos",
+              "prop": "Sunset Villas",
+              "status": "Active",
+              "time": "3 h ago"
+            },
+            {
+              "name": "Hana Kim",
+              "prop": "Garden Flats",
+              "status": "Active",
+              "time": "Yesterday"
+            }
+          ],
+          "subtitle": "10,626 users · 6,822 active · +93 this month"
+        }
+      ],
+      "subtitle": "Hey, Clinton! Here’s your rentals today.",
+      "actions": [
+        {
+          "label": "Ask Wren"
+        }
+      ]
+    },
+    {
+      "id": "wallet",
+      "title": "Wallet",
+      "icon": "wallet",
+      "widgets": [
+        {
+          "type": "balance",
+          "span": 6,
+          "label": "Available balance",
+          "value": 62650.54,
           "format": "currency",
-          "icon": "analytics",
-          "delta": 9.4
+          "delta": 5.5,
+          "deltaLabel": "last 30 days",
+          "actions": [
+            {
+              "label": "New transfer",
+              "icon": "transfer"
+            },
+            {
+              "label": "Add card",
+              "icon": "card"
+            }
+          ]
         },
         {
           "type": "kpi",
-          "span": 4,
-          "label": "Transfers",
-          "value": 64,
-          "icon": "transfer",
-          "delta": -4
+          "span": 3,
+          "label": "Money in",
+          "value": 9840,
+          "format": "currency",
+          "icon": "down"
         },
         {
-          "type": "line",
-          "span": 7,
-          "title": "Earnings",
+          "type": "kpi",
+          "span": 3,
+          "label": "Money out",
+          "value": 4455,
+          "format": "currency",
+          "icon": "up"
+        },
+        {
+          "type": "cardstack",
+          "span": 4,
+          "title": "Cards in wallet",
+          "items": [
+            {
+              "last4": "4821",
+              "expiry": "08/29",
+              "network": "VISA",
+              "status": "Active"
+            },
+            {
+              "last4": "1102",
+              "expiry": "03/28",
+              "network": "MC",
+              "status": "Active"
+            },
+            {
+              "last4": "7730",
+              "expiry": "11/27",
+              "network": "VISA",
+              "status": "Frozen"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "span": 8,
+          "title": "All transfers",
+          "columns": [
+            {
+              "key": "who",
+              "label": "Counterparty",
+              "type": "strong"
+            },
+            {
+              "key": "what",
+              "label": "Purpose · property"
+            },
+            {
+              "key": "time",
+              "label": "Time"
+            },
+            {
+              "key": "amt",
+              "label": "Amount",
+              "type": "money"
+            }
+          ],
+          "rows": [
+            {
+              "who": "From Lucas Meyer",
+              "what": "Booking · Canal House",
+              "time": "09:42",
+              "amt": 486
+            },
+            {
+              "who": "To CleanCo",
+              "what": "Cleaning · Harbour Loft",
+              "time": "08:15",
+              "amt": -120
+            },
+            {
+              "who": "From Amara Nwosu",
+              "what": "Booking · Harbour Loft",
+              "time": "Yesterday",
+              "amt": 342.5
+            },
+            {
+              "who": "To City Utilities",
+              "what": "Bills · Palm Court",
+              "time": "Yesterday",
+              "amt": -218.4
+            },
+            {
+              "who": "From Diego Ramos",
+              "what": "Booking · Sunset Villas",
+              "time": "Dec 5",
+              "amt": 410
+            }
+          ],
+          "tabs": [
+            "All 10",
+            "In",
+            "Out"
+          ]
+        }
+      ],
+      "subtitle": "Balance, cards and transfers",
+      "actions": [
+        {
+          "label": "New transfer"
+        }
+      ]
+    },
+    {
+      "id": "analytics",
+      "title": "Analytics",
+      "icon": "analytics",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Sales",
+          "value": 5384.83,
+          "format": "currency",
+          "icon": "wallet",
+          "delta": 25.7
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Profit",
+          "value": 2147.23,
+          "format": "currency",
+          "icon": "chart",
+          "sub": "39.9% margin"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Bookings",
+          "value": 62,
+          "icon": "calendar",
+          "sub": "$86.85 avg ticket"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "New users",
+          "value": 93,
+          "icon": "users"
+        },
+        {
+          "type": "bar",
+          "span": 8,
+          "title": "Revenue vs expenses",
           "labels": [
             "Jan",
             "Feb",
@@ -103,364 +532,512 @@
             "Aug",
             "Sep",
             "Oct",
-            "Nov",
-            "Dec"
+            "Nov"
           ],
           "series": [
             {
-              "name": "Earnings",
+              "name": "Revenue",
               "data": [
-                22000,
-                25000,
-                27000,
-                22000,
-                23000,
-                23000,
-                28000,
-                32000,
-                33000,
-                32000,
-                26000,
-                27000
-              ]
-            }
-          ],
-          "format": "currency"
-        },
-        {
-          "type": "chat",
-          "span": 5,
-          "title": "Assistant",
-          "subtitle": "Ask anything about your data",
-          "messages": [
-            {
-              "text": "Why did earnings jump in August?",
-              "me": true
-            },
-            {
-              "text": "Two annual invoices from Halden Group and Cobalt Energy landed in August, adding $11.2k."
-            }
-          ],
-          "suggestions": [
-            "Summarise this week",
-            "Where can I save?",
-            "Forecast next month"
-          ],
-          "autoReply": "Based on your data, spending on subscriptions is up 12% this month. Cancelling two unused plans would save about $34."
-        },
-        {
-          "type": "note",
-          "span": 4,
-          "icon": "sparkle",
-          "title": "Insight",
-          "text": "Cash runway is 14 months at the current burn. Moving $40k to the reserve account earns ~$1.6k/yr."
-        },
-        {
-          "type": "note",
-          "span": 4,
-          "icon": "zap",
-          "title": "Insight",
-          "text": "Software spend rose 18% this quarter. Three tools overlap in features.",
-          "cta": {
-            "label": "Review tools"
-          }
-        },
-        {
-          "type": "note",
-          "span": 4,
-          "icon": "shield",
-          "title": "Insight",
-          "text": "No unusual transactions detected in the last 30 days."
-        }
-      ]
-    },
-    {
-      "id": "transfers",
-      "title": "Transfers",
-      "icon": "transfer",
-      "widgets": [
-        {
-          "type": "table",
-          "span": 12,
-          "title": "Transfers",
-          "columns": [
-            {
-              "key": "title",
-              "label": "Description",
-              "type": "strong"
-            },
-            {
-              "key": "subtitle",
-              "label": "Category"
-            },
-            {
-              "key": "meta",
-              "label": "Date"
-            },
-            {
-              "key": "value",
-              "label": "Amount",
-              "type": "money"
-            }
-          ],
-          "rows": [
-            {
-              "title": "Grocery market",
-              "subtitle": "Food · Card 4821",
-              "value": -84.2,
-              "meta": "Today",
-              "icon": "cart",
-              "format": "currency"
-            },
-            {
-              "title": "Salary",
-              "subtitle": "Income · Transfer",
-              "value": 5400,
-              "meta": "Dec 05",
-              "icon": "wallet",
-              "format": "currency"
-            },
-            {
-              "title": "Streaming plan",
-              "subtitle": "Subscriptions",
-              "value": -15.99,
-              "meta": "Dec 04",
-              "icon": "play",
-              "format": "currency"
-            },
-            {
-              "title": "Coffee corner",
-              "subtitle": "Food · Card 4821",
-              "value": -6.5,
-              "meta": "Dec 04",
-              "icon": "gift",
-              "format": "currency"
-            },
-            {
-              "title": "Electric bill",
-              "subtitle": "Utilities",
-              "value": -112.4,
-              "meta": "Dec 03",
-              "icon": "zap",
-              "format": "currency"
-            },
-            {
-              "title": "Freelance payout",
-              "subtitle": "Income · Transfer",
-              "value": 1250,
-              "meta": "Dec 02",
-              "icon": "briefcase",
-              "format": "currency"
-            },
-            {
-              "title": "Airline ticket",
-              "subtitle": "Travel",
-              "value": -389,
-              "meta": "Nov 30",
-              "icon": "globe",
-              "format": "currency"
-            },
-            {
-              "title": "Gym membership",
-              "subtitle": "Health",
-              "value": -45,
-              "meta": "Nov 29",
-              "icon": "heart",
-              "format": "currency"
-            }
-          ],
-          "searchable": true
-        }
-      ]
-    },
-    {
-      "id": "reports",
-      "title": "Reports",
-      "icon": "chart",
-      "widgets": [
-        {
-          "type": "bar",
-          "span": 8,
-          "title": "Revenue by quarter",
-          "labels": [
-            "Q1",
-            "Q2",
-            "Q3",
-            "Q4"
-          ],
-          "series": [
-            {
-              "name": "2025",
-              "data": [
-                182000,
-                204000,
-                221000,
-                248000
+                3100,
+                3400,
+                3900,
+                4200,
+                4800,
+                5600,
+                6200,
+                5900,
+                5100,
+                4600,
+                4300
               ]
             },
             {
-              "name": "2026",
+              "name": "Expenses",
               "data": [
-                210000,
-                236000,
-                262000,
-                301000
+                1900,
+                2000,
+                2200,
+                2300,
+                2500,
+                2900,
+                3100,
+                3000,
+                2800,
+                2600,
+                2400
               ]
             }
           ],
-          "format": "currency"
+          "format": "currency",
+          "tabs": [
+            "6 months",
+            "12 months"
+          ]
         },
         {
           "type": "donut",
           "span": 4,
-          "title": "Revenue by region",
+          "title": "Sales by channel",
           "items": [
             {
-              "label": "North America",
-              "value": 48
+              "label": "Direct",
+              "value": 38
             },
             {
-              "label": "Europe",
-              "value": 31
+              "label": "StayHub",
+              "value": 29
             },
             {
-              "label": "Asia Pacific",
-              "value": 15
+              "label": "TripBook",
+              "value": 21
             },
             {
-              "label": "Other",
-              "value": 6
+              "label": "Referral",
+              "value": 12
             }
           ],
-          "format": "percent",
-          "center": {
-            "label": "Share",
-            "value": 100
-          }
+          "format": "percent"
         },
         {
-          "type": "heatmap",
-          "span": 12,
-          "title": "Activity by hour",
-          "rows": [
+          "type": "bar",
+          "span": 8,
+          "title": "Revenue by property",
+          "labels": [
+            "Harbour",
+            "Birch",
+            "Palm",
+            "Canal",
+            "Old",
+            "Sunset",
+            "Garden",
+            "Cliffside"
+          ],
+          "series": [
+            {
+              "name": "This month",
+              "data": [
+                1240,
+                610,
+                980,
+                1110,
+                720,
+                860,
+                540,
+                324
+              ]
+            }
+          ],
+          "format": "currency"
+        },
+        {
+          "type": "bar",
+          "span": 4,
+          "title": "Best days to sell",
+          "labels": [
+            "Sun",
             "Mon",
             "Tue",
             "Wed",
             "Thu",
             "Fri",
-            "Sat",
-            "Sun"
+            "Sat"
           ],
-          "cols": [
-            "8",
-            "9",
-            "10",
-            "11",
-            "12",
-            "13",
-            "14",
-            "15",
-            "16",
-            "17",
-            "18"
+          "series": [
+            {
+              "name": "Bookings",
+              "data": [
+                9,
+                6,
+                5,
+                7,
+                8,
+                11,
+                16
+              ]
+            }
           ],
-          "values": [
-            [
-              17,
-              21,
-              23,
-              25,
-              26,
-              28,
-              19,
-              13,
-              13,
-              12,
-              10
-            ],
-            [
-              17,
-              25,
-              29,
-              30,
-              29,
-              20,
-              20,
-              14,
-              7,
-              8,
-              6
-            ],
-            [
-              18,
-              19,
-              26,
-              28,
-              26,
-              27,
-              21,
-              11,
-              8,
-              11,
-              5
-            ],
-            [
-              16,
-              20,
-              24,
-              25,
-              28,
-              25,
-              16,
-              16,
-              14,
-              11,
-              11
-            ],
-            [
-              21,
-              23,
-              28,
-              27,
-              27,
-              23,
-              23,
-              15,
-              8,
-              9,
-              6
-            ],
-            [
-              7,
-              12,
-              10,
-              15,
-              13,
-              13,
-              5,
-              9,
-              3,
-              8,
-              2
-            ],
-            [
-              8,
-              13,
-              8,
-              14,
-              10,
-              9,
-              8,
-              5,
-              7,
-              3,
-              8
-            ]
-          ],
-          "legend": [
-            "Fewer",
-            "More"
+          "subtitle": "Saturday wins"
+        }
+      ],
+      "subtitle": "Month to date vs the same point last month",
+      "actions": [
+        {
+          "label": "Explain with Wren"
+        }
+      ]
+    },
+    {
+      "id": "properties",
+      "title": "Properties",
+      "icon": "building",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Properties",
+          "value": 8,
+          "icon": "building"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Units booked",
+          "value": "104 / 132",
+          "icon": "key"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Occupancy",
+          "value": 79,
+          "format": "percent",
+          "icon": "pie"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Revenue this month",
+          "value": 6384,
+          "format": "currency",
+          "icon": "wallet"
+        },
+        {
+          "type": "cards",
+          "span": 12,
+          "cols": 4,
+          "items": [
+            {
+              "title": "Harbour Loft",
+              "tag": "Lisbon",
+              "progress": 92,
+              "text": "$1,240 this month · units 11/12",
+              "meta": "★ 4.9 · 92% occupied",
+              "status": "Healthy",
+              "actions": [
+                "Ask Wren about it"
+              ]
+            },
+            {
+              "title": "Birch Studios",
+              "tag": "Oslo",
+              "progress": 63,
+              "text": "$610 this month · units 10/16",
+              "meta": "★ 4.6 · 63% occupied",
+              "status": "Needs a promo",
+              "actions": [
+                "Ask Wren about it"
+              ]
+            },
+            {
+              "title": "Palm Court",
+              "tag": "Marrakesh",
+              "progress": 84,
+              "text": "$980 this month · units 21/25",
+              "meta": "★ 4.8 · 84% occupied",
+              "status": "Healthy",
+              "actions": [
+                "Ask Wren about it"
+              ]
+            },
+            {
+              "title": "Canal House",
+              "tag": "Amsterdam",
+              "progress": 88,
+              "text": "$1,110 this month · units 14/16",
+              "meta": "★ 4.9 · 88% occupied",
+              "status": "Healthy",
+              "actions": [
+                "Ask Wren about it"
+              ]
+            },
+            {
+              "title": "Old Town Suites",
+              "tag": "Prague",
+              "progress": 75,
+              "text": "$720 this month · units 15/20",
+              "meta": "★ 4.7 · 75% occupied",
+              "status": "Healthy",
+              "actions": [
+                "Ask Wren about it"
+              ]
+            },
+            {
+              "title": "Sunset Villas",
+              "tag": "Cape Town",
+              "progress": 81,
+              "text": "$860 this month · units 13/16",
+              "meta": "★ 4.8 · 81% occupied",
+              "status": "Healthy",
+              "actions": [
+                "Ask Wren about it"
+              ]
+            },
+            {
+              "title": "Garden Flats",
+              "tag": "Kyoto",
+              "progress": 70,
+              "text": "$540 this month · units 7/10",
+              "meta": "★ 4.7 · 70% occupied",
+              "status": "Healthy",
+              "actions": [
+                "Ask Wren about it"
+              ]
+            },
+            {
+              "title": "Cliffside Cabins",
+              "tag": "Madeira",
+              "progress": 71,
+              "text": "$324 this month · units 13/17",
+              "meta": "★ 4.5 · 71% occupied",
+              "status": "Healthy",
+              "actions": [
+                "Ask Wren about it"
+              ]
+            }
           ]
+        }
+      ],
+      "subtitle": "8 properties in 8 cities",
+      "actions": [
+        {
+          "label": "Add property"
+        }
+      ]
+    },
+    {
+      "id": "clients",
+      "title": "Clients",
+      "icon": "users",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Total users",
+          "value": 10626,
+          "icon": "users"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Active now",
+          "value": 6822,
+          "icon": "activity"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Joined this month",
+          "value": 93,
+          "icon": "user",
+          "delta": 12
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Joined today",
+          "value": 3,
+          "icon": "plus"
+        },
+        {
+          "type": "table",
+          "span": 12,
+          "title": "Recent clients",
+          "columns": [
+            {
+              "key": "name",
+              "label": "Client",
+              "type": "person"
+            },
+            {
+              "key": "prop",
+              "label": "Property"
+            },
+            {
+              "key": "plan",
+              "label": "Plan",
+              "type": "badge"
+            },
+            {
+              "key": "joined",
+              "label": "Joined"
+            },
+            {
+              "key": "spent",
+              "label": "Spent",
+              "type": "money"
+            },
+            {
+              "key": "status",
+              "label": "Status",
+              "type": "badge"
+            }
+          ],
+          "rows": [
+            {
+              "name": "Amara Nwosu",
+              "prop": "Harbour Loft",
+              "plan": "Pro",
+              "joined": "Today",
+              "spent": 2140,
+              "status": "Active"
+            },
+            {
+              "name": "Lucas Meyer",
+              "prop": "Canal House",
+              "plan": "Business",
+              "joined": "Today",
+              "spent": 3820,
+              "status": "Active"
+            },
+            {
+              "name": "Priya Shah",
+              "prop": "Palm Court",
+              "plan": "Basic",
+              "joined": "Dec 6",
+              "spent": 420,
+              "status": "Pending"
+            },
+            {
+              "name": "Diego Ramos",
+              "prop": "Sunset Villas",
+              "plan": "Pro",
+              "joined": "Dec 5",
+              "spent": 1580,
+              "status": "Active"
+            },
+            {
+              "name": "Hana Kim",
+              "prop": "Garden Flats",
+              "plan": "Basic",
+              "joined": "Dec 3",
+              "spent": 610,
+              "status": "Active"
+            },
+            {
+              "name": "Tom Okafor",
+              "prop": "Birch Studios",
+              "plan": "Business",
+              "joined": "Nov 28",
+              "spent": 2950,
+              "status": "Inactive"
+            },
+            {
+              "name": "Sara Novak",
+              "prop": "Old Town Suites",
+              "plan": "Pro",
+              "joined": "Nov 20",
+              "spent": 1230,
+              "status": "Active"
+            }
+          ],
+          "tabs": [
+            "All 40",
+            "Active 30",
+            "Pending 6",
+            "Inactive 4"
+          ],
+          "search": true
+        }
+      ],
+      "subtitle": "10,626 users",
+      "actions": [
+        {
+          "label": "Add client"
+        }
+      ]
+    },
+    {
+      "id": "schedule",
+      "title": "Schedule",
+      "icon": "calendar",
+      "widgets": [
+        {
+          "type": "daystrip",
+          "span": 8,
+          "title": "What’s on today?",
+          "today": "2026-12-07",
+          "note": "5 events",
+          "items": [
+            {
+              "time": "09:00",
+              "title": "Viewing · Canal House",
+              "place": "With Lucas Meyer"
+            },
+            {
+              "time": "11:30",
+              "title": "Owner meeting",
+              "place": "Harbour Loft · video call",
+              "next": true
+            },
+            {
+              "time": "13:00",
+              "title": "Boiler service",
+              "place": "Palm Court · HeatFix"
+            },
+            {
+              "time": "15:30",
+              "title": "Viewing · Old Town Suites",
+              "place": "With Sara Novak"
+            },
+            {
+              "time": "17:00",
+              "title": "Deep clean",
+              "place": "Birch Studios · CleanCo"
+            }
+          ]
+        },
+        {
+          "type": "settings",
+          "span": 4,
+          "title": "Add to today",
+          "fields": [
+            {
+              "label": "Title",
+              "value": ""
+            },
+            {
+              "label": "Time",
+              "value": "18:00"
+            },
+            {
+              "label": "Type",
+              "type": "select",
+              "options": [
+                "Viewing",
+                "Meeting",
+                "Maintenance"
+              ],
+              "value": "Viewing"
+            }
+          ],
+          "save": "Add"
+        },
+        {
+          "type": "stats",
+          "span": 12,
+          "items": [
+            {
+              "label": "Viewings",
+              "value": 2,
+              "icon": "key"
+            },
+            {
+              "label": "Meetings",
+              "value": 1,
+              "icon": "users"
+            },
+            {
+              "label": "Maintenance",
+              "value": 2,
+              "icon": "wrench"
+            }
+          ]
+        }
+      ],
+      "subtitle": "Monday 7 – Sunday 13 December",
+      "actions": [
+        {
+          "label": "Add event"
         }
       ]
     },
@@ -471,65 +1048,97 @@
       "widgets": [
         {
           "type": "settings",
-          "span": 7,
-          "title": "Workspace",
+          "span": 6,
+          "title": "Profile",
           "fields": [
             {
-              "label": "Workspace name",
-              "type": "text",
-              "value": "My workspace"
+              "label": "Name",
+              "value": "Clinton Boniface"
             },
             {
-              "label": "Currency",
+              "label": "Email",
+              "value": "clinton@techdsolution.com"
+            },
+            {
+              "label": "Role",
               "type": "select",
               "options": [
-                "USD",
-                "EUR",
-                "GBP",
-                "NGN"
+                "Super admin",
+                "Admin",
+                "Viewer"
               ],
-              "value": "USD"
-            },
-            {
-              "label": "Email digests",
-              "help": "Weekly summary every Monday",
-              "type": "toggle",
-              "value": true
-            },
-            {
-              "label": "Two-factor sign-in",
-              "type": "toggle",
-              "value": true
-            },
-            {
-              "label": "Compact tables",
-              "type": "toggle",
-              "value": false
+              "value": "Super admin"
             }
           ],
-          "save": "Save changes"
+          "save": "Save profile"
         },
         {
-          "type": "profile",
-          "span": 5,
-          "name": "Maya Okafor",
-          "role": "Owner",
-          "stats": [
+          "type": "settings",
+          "span": 6,
+          "title": "Appearance",
+          "fields": [
             {
-              "label": "Projects",
-              "value": 12
+              "label": "Dark mode",
+              "help": "Spills in like liquid",
+              "type": "toggle",
+              "value": false
             },
             {
-              "label": "Clients",
-              "value": 48
+              "label": "Reduce motion",
+              "type": "toggle",
+              "value": false
             },
             {
-              "label": "Years",
-              "value": 4
+              "label": "Live bookings",
+              "help": "Show new bookings as they happen",
+              "type": "toggle",
+              "value": true
+            }
+          ]
+        },
+        {
+          "type": "settings",
+          "span": 12,
+          "title": "Wren AI",
+          "fields": [
+            {
+              "label": "On-device answers",
+              "help": "No API key; can run commands like “open the clients page”",
+              "type": "toggle",
+              "value": true
+            },
+            {
+              "label": "Speak answers",
+              "type": "toggle",
+              "value": false
+            },
+            {
+              "label": "Voice",
+              "type": "select",
+              "options": [
+                "Calm",
+                "Bright",
+                "Deep"
+              ],
+              "value": "Calm"
             }
           ]
         }
+      ],
+      "subtitle": "Profile, look and assistant",
+      "actions": [
+        {
+          "label": "Save"
+        }
       ]
     }
-  ]
+  ],
+  "brand": {
+    "name": "TechDSolution",
+    "logo": "../../assets/brand/techdsolution-logo.png",
+    "logoDark": "../../assets/brand/techdsolution-logo-dark.png",
+    "logoMark": "../../assets/brand/techdsolution-mark.png",
+    "logoMarkDark": "../../assets/brand/techdsolution-mark-dark.png",
+    "favicon": "../../assets/brand/techdsolution-icon.png"
+  }
 }

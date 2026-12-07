@@ -15,21 +15,21 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
 ```json
 {
   "type": "profile",
-  "span": 5,
-  "name": "Maya Okafor",
-  "role": "Owner",
+  "span": 4,
+  "name": "Clinton Boniface",
+  "role": "Super admin",
   "stats": [
     {
       "label": "Projects",
-      "value": 12
+      "value": 26
     },
     {
-      "label": "Clients",
-      "value": 48
+      "label": "Followers",
+      "value": 356
     },
     {
-      "label": "Years",
-      "value": 4
+      "label": "Following",
+      "value": 68
     }
   ]
 }

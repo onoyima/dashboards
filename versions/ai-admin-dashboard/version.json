@@ -1,12 +1,13 @@
 {
   "id": "ai-admin-dashboard",
   "order": 35,
-  "name": "Copilot Finance",
-  "category": "Fintech with AI assistant",
-  "style": "Midnight dark, assistant panel, insight cards",
-  "bestFor": "Finance apps with an AI helper: balance, earnings, transfers and generated insights.",
+  "name": "Staylane",
+  "category": "Short-stay rentals with an AI assistant",
+  "style": "Warm stone page, slim white icon rail, flat white r24 cards, sage-green accent with mint tints, coral for alerts and sand chips; a friendly AI assistant called Wren; DM Sans",
+  "bestFor": "Short-stay and holiday-rental businesses: earnings, a wallet with cards and transfers, analytics by channel and property, occupancy, clients, a daily schedule and an AI helper that answers from the numbers.",
   "source": {
     "name": "AI Admin Dashboard",
     "url": "https://codexrui.com/components/ai-admin-dashboard"
-  }
+  },
+  "rebuilt": true
 }

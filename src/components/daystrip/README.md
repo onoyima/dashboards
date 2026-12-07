@@ -8,38 +8,43 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
 
 **Files:** `daystrip.css`, `daystrip.js`
 
-**Used in 6 versions:** [dashboard-v18](../../../versions/dashboard-v18/), [dashboard-v22](../../../versions/dashboard-v22/), [dashboard-v26](../../../versions/dashboard-v26/), [dashboard-v29](../../../versions/dashboard-v29/), [dashboard-v60](../../../versions/dashboard-v60/), [dashboard-v63](../../../versions/dashboard-v63/)
+**Used in 7 versions:** [ai-admin-dashboard](../../../versions/ai-admin-dashboard/), [dashboard-v18](../../../versions/dashboard-v18/), [dashboard-v22](../../../versions/dashboard-v22/), [dashboard-v26](../../../versions/dashboard-v26/), [dashboard-v29](../../../versions/dashboard-v29/), [dashboard-v60](../../../versions/dashboard-v60/), [dashboard-v63](../../../versions/dashboard-v63/)
 
-## Example (from `dashboard-v18`)
+## Example (from `ai-admin-dashboard`)
 
 ```json
 {
   "type": "daystrip",
-  "span": 4,
-  "title": "December 2026",
+  "span": 8,
+  "title": "What’s on today?",
   "today": "2026-12-07",
-  "note": "4 on the schedule",
+  "note": "5 events",
   "items": [
     {
-      "time": "12:45",
-      "title": "Breakthrough Brainstorm",
-      "place": "Call · 4 people",
+      "time": "09:00",
+      "title": "Viewing · Canal House",
+      "place": "With Lucas Meyer"
+    },
+    {
+      "time": "11:30",
+      "title": "Owner meeting",
+      "place": "Harbour Loft · video call",
       "next": true
     },
     {
-      "time": "14:30",
-      "title": "Design Sync",
-      "place": "Room B"
+      "time": "13:00",
+      "title": "Boiler service",
+      "place": "Palm Court · HeatFix"
     },
     {
-      "time": "16:00",
-      "title": "Team Retro",
-      "place": "Call"
+      "time": "15:30",
+      "title": "Viewing · Old Town Suites",
+      "place": "With Sara Novak"
     },
     {
-      "time": "17:15",
-      "title": "Client Onboarding",
-      "place": "Call"
+      "time": "17:00",
+      "title": "Deep clean",
+      "place": "Birch Studios · CleanCo"
     }
   ]
 }

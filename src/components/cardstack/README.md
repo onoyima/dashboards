@@ -8,33 +8,31 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
 
 **Files:** `cardstack.css`, `cardstack.js`
 
-**Used in 1 versions:** [dashboard-v64](../../../versions/dashboard-v64/)
+**Used in 2 versions:** [ai-admin-dashboard](../../../versions/ai-admin-dashboard/), [dashboard-v64](../../../versions/dashboard-v64/)
 
-## Example (from `dashboard-v64`)
+## Example (from `ai-admin-dashboard`)
 
 ```json
 {
   "type": "cardstack",
   "span": 4,
-  "title": "My Cards",
-  "action": "+ Add new",
+  "title": "Cards in wallet",
+  "action": "Add new card",
   "items": [
     {
-      "last4": "6782",
-      "expiry": "09/29",
-      "cvv": "611",
-      "network": "MC",
-      "status": "Active"
-    },
-    {
-      "last4": "4410",
-      "expiry": "02/28",
-      "cvv": "208",
+      "last4": "4821",
+      "expiry": "08/29",
       "network": "VISA",
       "status": "Active"
     },
     {
-      "last4": "9031",
+      "last4": "1102",
+      "expiry": "03/28",
+      "network": "MC",
+      "status": "Active"
+    },
+    {
+      "last4": "7730",
       "expiry": "11/27",
       "network": "VISA",
       "status": "Frozen"

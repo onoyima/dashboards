@@ -110,14 +110,13 @@ Each version id matches the dashboard name on the inspiration site, so "Glassy D
 | [`crm-dashboard-v2`](versions/crm-dashboard-v2/) | Contactly | Clean light, staggered entrance, module tabs on top | Straightforward CRMs: deals, contacts, companies, tasks, reports. |
 | [`dashboard-v16`](versions/dashboard-v16/) | Globe CRM | Clean light, region breakdown, targets | International sales CRMs: customers by country, deal stats, targets, recent deals. |
 
-### Finance & banking (11)
+### Finance & banking (10)
 
 | Version | Name | Look | Best for |
 |---|---|---|---|
 | [`glassy-dashboard-v2`](versions/glassy-dashboard-v2/) | Mint Wallet | Dark glass, card-first, ⌘K palette | Banking and wallet apps: balances, transfers, spending, recent activity. |
 | [`dashboard-v28`](versions/dashboard-v28/) | Lender | Pale blue-grey page; a rounded frame whose left side is a green gradient sidebar (white pill active, count chips, goal meter) and right side a light sheet; Montserrat, white r17 cards with green-tinted shadows, folder-shaped loan-file cards and petrol pills | Lending, mortgage servicing and tokenization desks: loan files, minting pipeline, customers, deals, users & access and reports. |
 | [`dashboard-v21`](versions/dashboard-v21/) | Ledger Lite | Soft grey page with the sidebar sitting on it, white r24 cards with no shadow, royal-blue #2f6bff highlights and near-black pills; dot-grid expense chart, savings pockets; Inter | Households and couples tracking money together: income sources, spending, invoices, joint goals, a money calendar, statements, projections and savings pockets. |
-| [`ai-admin-dashboard`](versions/ai-admin-dashboard/) | Copilot Finance | Midnight dark, assistant panel, insight cards | Finance apps with an AI helper: balance, earnings, transfers and generated insights. |
 | [`ai-dashboard-v2`](versions/ai-dashboard-v2/) | Piggy | Clay pastel green, savings goals, assistant | Consumer money apps: balances, income vs expenses, savings goals, friendly AI tips. |
 | [`dashboard-v14`](versions/dashboard-v14/) | Vault | Clean light navy, limits and activity table | Business banking and spend management: balances, transfers, spending limits, activity. |
 | [`dashboard-v12`](versions/dashboard-v12/) | Pocket Bank | Glass dark violet, card + engagement chart | Mobile-style banking dashboards: card, engagement, payment history, goals. |
@@ -161,12 +160,13 @@ Each version id matches the dashboard name on the inspiration site, so "Glassy D
 | [`dashboard-v10`](versions/dashboard-v10/) | Gateway | Glass light, opens on a sign-in screen | Any admin that needs a matching login screen out of the box; client portals. |
 | [`dashboard-v3`](versions/dashboard-v3/) | Homebase | Clean light with pink accent | Simple personal dashboards: projects, details, calendar, inbox. |
 
-### Health, learning & lifestyle (6)
+### Health, learning & lifestyle (7)
 
 | Version | Name | Look | Best for |
 |---|---|---|---|
 | [`glassy-dashboard`](versions/glassy-dashboard/) | Neon Study | Dark neon glass, schedule + assignments | Student portals and course platforms: schedules, assignments, upgrade prompts. |
 | [`dashboard-v62`](versions/dashboard-v62/) | Haven | Greige framed app, white pill icon rail, green accent, hatched highlight bars, slightly tilted cards, code-drawn house art | Property managers and agencies: listings, portfolio, clients, viewings and a maintenance board. |
+| [`ai-admin-dashboard`](versions/ai-admin-dashboard/) | Staylane | Warm stone page, slim white icon rail, flat white r24 cards, sage-green accent with mint tints, coral for alerts and sand chips; a friendly AI assistant called Wren; DM Sans | Short-stay and holiday-rental businesses: earnings, a wallet with cards and transfers, analytics by channel and property, occupancy, clients, a daily schedule and an AI helper that answers from the numbers. |
 | [`dashboard-v17`](versions/dashboard-v17/) | Sunrise | Soft warm, greeting hero, day planning | Personal productivity apps: greeting, focus timer, daily plan, habits. |
 | [`dashboard-v15`](versions/dashboard-v15/) | Lingo | Clay pastel, playful, streaks and friends | Learning apps: courses, homework, performance chart, friends leaderboard, streaks. |
 | [`dashboard-v8`](versions/dashboard-v8/) | Pulse Health | Soft warm, rose accent, habit grid | Health trackers: activity, steps, sleep, habits; wellness and care apps. |

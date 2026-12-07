@@ -1,8 +1,8 @@
-# Copilot Finance · `ai-admin-dashboard`
+# Staylane · `ai-admin-dashboard`
 
-**Fintech with AI assistant.** Midnight dark, assistant panel, insight cards.
+**Short-stay rentals with an AI assistant.** Warm stone page, slim white icon rail, flat white r24 cards, sage-green accent with mint tints, coral for alerts and sand chips; a friendly AI assistant called Wren; DM Sans.
 
-**Best for:** Finance apps with an AI helper: balance, earnings, transfers and generated insights.
+**Best for:** Short-stay and holiday-rental businesses: earnings, a wallet with cards and transfers, analytics by channel and property, occupancy, clients, a daily schedule and an AI helper that answers from the numbers.
 
 Inspired by: [AI Admin Dashboard](https://codexrui.com/components/ai-admin-dashboard) (layout reference only; code, names and data are original).
 
@@ -17,8 +17,8 @@ Inspired by: [AI Admin Dashboard](https://codexrui.com/components/ai-admin-dashb
 
 | | |
 |---|---|
-| Theme | preset `midnight`, accent `#4c6ef5` |
-| Navigation | `sidebar` |
-| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo` |
-| Pages (4) | Home, Transfers, Reports, Settings |
-| Components | [bar](../../src/components/bar/), [chat](../../src/components/chat/), [donut](../../src/components/donut/), [heatmap](../../src/components/heatmap/), [kpi](../../src/components/kpi/), [line](../../src/components/line/), [note](../../src/components/note/), [profile](../../src/components/profile/), [settings](../../src/components/settings/), [table](../../src/components/table/) |
+| Theme | preset `clean`, accent `#5f7f69` |
+| Navigation | `rail` |
+| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo`, `searchPlaceholder`, `palettes` |
+| Pages (7) | Dashboard, Wallet, Analytics, Properties, Clients, Schedule, Settings |
+| Components | [balance](../../src/components/balance/), [bar](../../src/components/bar/), [cards](../../src/components/cards/), [cardstack](../../src/components/cardstack/), [chat](../../src/components/chat/), [daystrip](../../src/components/daystrip/), [donut](../../src/components/donut/), [hero](../../src/components/hero/), [kpi](../../src/components/kpi/), [list](../../src/components/list/), [profile](../../src/components/profile/), [rings](../../src/components/rings/), [settings](../../src/components/settings/), [stats](../../src/components/stats/), [table](../../src/components/table/) |
