@@ -1,8 +1,8 @@
-# Arc Spatial · `glassy-dashboard-v8`
+# Textflow · `glassy-dashboard-v8`
 
-**CRM / marketing.** Spatial glass with curved panels, campaigns focus.
+**SMS / texting CRM (spatial glass).** three curved smoked-glass windows floating in a warm room (side windows turned toward you), radius 40, mint and blue accents, a persistent stats window on the right; Inter.
 
-**Best for:** Marketing + sales hubs: deals, campaigns, top contacts and messages; immersive demos.
+**Best for:** Teams that sell over text: delivery rate, campaigns, top contacts, messages by type and month, a texting inbox, leads, deals, contacts with bulk send, companies with health, tasks, calendar, reports and integrations.
 
 Inspired by: [Glassy Dashboard v8](https://codexrui.com/components/glassy-dashboard-v8) (layout reference only; code, names and data are original).
 
@@ -17,8 +17,8 @@ Inspired by: [Glassy Dashboard v8](https://codexrui.com/components/glassy-dashbo
 
 | | |
 |---|---|
-| Theme | preset `spatial`, accent `#f783ac` |
-| Navigation | `rail` |
-| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo` |
-| Pages (5) | Home, Pipeline, Contacts, Inbox, Settings |
-| Components | [chat](../../src/components/chat/), [kanban](../../src/components/kanban/), [kpi](../../src/components/kpi/), [list](../../src/components/list/), [profile](../../src/components/profile/), [progress](../../src/components/progress/), [settings](../../src/components/settings/), [table](../../src/components/table/) |
+| Theme | preset `glass-dark`, accent `#7de9d8`, mode `dark` |
+| Navigation | `sidebar` |
+| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo`, `searchPlaceholder`, `palettes` |
+| Pages (11) | Overview, Inbox, Leads, Deals, Contacts, Companies, Tasks, Calendar, Reports, Integrations, Settings |
+| Components | [agenda](../../src/components/agenda/), [bar](../../src/components/bar/), [cards](../../src/components/cards/), [chat](../../src/components/chat/), [checklist](../../src/components/checklist/), [donut](../../src/components/donut/), [funnel](../../src/components/funnel/), [gauge](../../src/components/gauge/), [kanban](../../src/components/kanban/), [kpi](../../src/components/kpi/), [list](../../src/components/list/), [note](../../src/components/note/), [progress](../../src/components/progress/), [settings](../../src/components/settings/), [stats](../../src/components/stats/), [table](../../src/components/table/), [weekgrid](../../src/components/weekgrid/) |

@@ -1,12 +1,13 @@
 {
   "id": "glassy-dashboard-v8",
   "order": 8,
-  "name": "Arc Spatial",
-  "category": "CRM / marketing",
-  "style": "Spatial glass with curved panels, campaigns focus",
-  "bestFor": "Marketing + sales hubs: deals, campaigns, top contacts and messages; immersive demos.",
+  "name": "Textflow",
+  "category": "SMS / texting CRM (spatial glass)",
+  "style": "three curved smoked-glass windows floating in a warm room (side windows turned toward you), radius 40, mint and blue accents, a persistent stats window on the right; Inter",
+  "bestFor": "Teams that sell over text: delivery rate, campaigns, top contacts, messages by type and month, a texting inbox, leads, deals, contacts with bulk send, companies with health, tasks, calendar, reports and integrations.",
   "source": {
     "name": "Glassy Dashboard v8",
     "url": "https://codexrui.com/components/glassy-dashboard-v8"
-  }
+  },
+  "rebuilt": true
 }

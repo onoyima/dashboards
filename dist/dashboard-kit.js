@@ -2081,7 +2081,7 @@ window.DashboardKit = window.DashboardKit || {
 
     // pages
     const pagesEl = shell.querySelector('.dk-pages'); const built = {};
-    function buildPage(p) {
+    function buildPage(p, target) {
       const sec = document.createElement('section'); sec.className = 'dk-page'; sec.dataset.page = p.id;
       sec.innerHTML = '<div class="dk-grid">' + (p.widgets || []).map((w) => {
         const fn = W[w.type];
@@ -2092,7 +2092,7 @@ window.DashboardKit = window.DashboardKit || {
         const rs = (w.rowSpan ? ';grid-row:span ' + w.rowSpan : '') + (w.color ? ';--accent:' + esc(w.color) + ';--hero-bg:linear-gradient(135deg,' + esc(w.color) + ',color-mix(in srgb,' + esc(w.color) + ' 70%,#000))' : '');
         return '<section class="' + cls + '" style="--span:' + (w.span || 4) + rs + '">' + head + '<div class="dk-card-b">' + r.html + '</div></section>';
       }).join('') + '</div>';
-      pagesEl.appendChild(sec);
+      (target || pagesEl).appendChild(sec);
       sec.querySelectorAll('[data-draw],[data-spark]').forEach((el) => {
         const k = el.dataset.draw || el.dataset.spark, fn = reg[k];
         if (!fn) return; fn(el);
@@ -2101,6 +2101,8 @@ window.DashboardKit = window.DashboardKit || {
       sec.querySelectorAll('.dk-seg').forEach((seg) => seg.addEventListener('click', (e) => { const b = e.target.closest('button'); if (!b) return; seg.querySelectorAll('button').forEach((x) => x.classList.remove('on')); b.classList.add('on'); }));
       return sec;
     }
+    // layout.aside: [widgets] renders a persistent right-hand column that stays put while pages change
+    if (layout.aside) { const as = document.createElement('aside'); as.className = 'dk-aside'; as.setAttribute('aria-label', 'Summary'); shell.appendChild(as); shell.classList.add('has-aside'); buildPage({ id: '__aside', widgets: layout.aside.map((w) => ({ ...w, span: 12 })) }, as).className = 'dk-aside-page'; }
     if (features.countUp === 'odometer') root.dataset.counter = 'odometer';
     function animateCounts(sec) {
       if (!features.countUp || root.dataset.motion === 'off' || matchMedia('(prefers-reduced-motion: reduce)').matches) return;

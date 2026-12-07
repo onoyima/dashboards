@@ -92,3 +92,8 @@
 .dk-dock-dots { display: flex; gap: 6px; } .dk-dock-dots i { width: 6px; height: 6px; border-radius: 50%; background: var(--muted); opacity: .45; } .dk-dock-dots i.on { width: 18px; border-radius: 99px; opacity: 1; background: var(--text); }
 .dk-root:has(.dk-dock) .dk-main { padding-bottom: 120px; }
 @media (max-width: 760px) { .dk-dock-i span { display: none; } }
+/* layout.aside: persistent right column */
+.dk-aside { position: sticky; top: 0; height: 100vh; overflow-y: auto; padding: 18px 18px 18px 0; scrollbar-width: none; }
+.dk-aside .dk-grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: var(--gap, 16px); }
+.dk-app.has-aside { grid-template-columns: var(--nav-w, 240px) minmax(0, 1fr) var(--aside-w, 300px); }
+@media (max-width: 1180px) { .dk-aside { display: none; } .dk-app.has-aside { grid-template-columns: var(--nav-w, 240px) minmax(0, 1fr); } }
