@@ -1,0 +1,32 @@
+/* Skin "cafe" (glassy-dashboard-v7): warm café-dark room under an amber/coral light wallpaper, smoked glass panes r30 with white rims
+   and no shadow, apricot + coral accents, a 58px icon rail; Poppins. Light mode: latte frosted glass. */
+.dk-root.dk-root[data-skin="cafe"] {
+  --bg: #1c1a19; --bg-image: radial-gradient(42% 50% at 85% 8%, rgba(246, 178, 107, .38), transparent 70%), radial-gradient(40% 50% at 6% 92%, rgba(255, 90, 95, .26), transparent 70%), radial-gradient(70% 70% at 50% 50%, #2b2622, #151312);
+  --panel: rgba(38, 33, 29, .42); --panel-solid: #24201d; --panel-border: rgba(255, 255, 255, .11); --tile: rgba(255, 255, 255, .05); --chip: rgba(255, 255, 255, .08); --nav-bg: rgba(12, 12, 14, .6);
+  --panel-blur: blur(34px) saturate(140%); --panel-shadow: inset 0 1px 0 rgba(255, 255, 255, .08); --text: #fff; --muted: rgba(255, 255, 255, .6); --line: rgba(255, 255, 255, .08); --track: rgba(255, 255, 255, .1); --ink: #fff; --radius: 30px; --gap: 16px;
+  --accent: #f6b26b !important; --accent-2: #ff5a5f; --s1: #f6b26b; --s2: #ff5a5f; --s3: #9bb7a8; --s4: #c9a7ff; --s5: #7cb8ff; --s6: #f2e3c6; --s7: rgba(255, 255, 255, .25);
+  --hero-bg: linear-gradient(135deg, rgba(246, 178, 107, .3), rgba(255, 90, 95, .22)); --hero-ink: #fff; --dark-card: rgba(12, 12, 14, .6); --tab-active: #f6b26b; --tab-active-ink: #1c1a19;
+  --font: Poppins, Inter, ui-sans-serif, system-ui, sans-serif; color-scheme: dark;
+}
+.dk-root.dk-root[data-skin="cafe"][data-mode="light"] {
+  --bg: #efe6dc; --bg-image: radial-gradient(42% 50% at 85% 8%, rgba(246, 178, 107, .5), transparent 70%), radial-gradient(40% 50% at 6% 92%, rgba(255, 90, 95, .3), transparent 70%);
+  --panel: rgba(255, 252, 248, .58); --panel-solid: #fbf6f0; --panel-border: rgba(255, 255, 255, .9); --tile: rgba(255, 255, 255, .5); --chip: rgba(60, 40, 25, .06); --nav-bg: rgba(255, 252, 248, .6);
+  --panel-shadow: inset 0 1px 0 #fff, 0 20px 40px -32px rgba(90, 50, 20, .35); --text: #2a211b; --muted: rgba(42, 33, 27, .6); --line: rgba(42, 33, 27, .08); --track: rgba(42, 33, 27, .08); --ink: #2a211b;
+  --accent: #d9822b !important; --s1: #e8953f; --s2: #e5484d; --hero-bg: linear-gradient(135deg, #f6b26b, #ff7a6b); --tab-active: #2a211b; --tab-active-ink: #fff; color-scheme: light;
+}
+.dk-root[data-skin="cafe"] .dk-app { grid-template-columns: 74px minmax(0, 1fr); padding: 12px; gap: 16px; }
+.dk-root[data-skin="cafe"] .dk-nav { width: 58px; margin: 0 auto; border-radius: 30px; border: 1px solid var(--panel-border); background: var(--nav-bg); backdrop-filter: blur(30px); height: calc(100vh - 24px); top: 12px; padding: 14px 0; }
+.dk-root[data-skin="cafe"] .dk-nav > .dk-brand b { display: none; } .dk-root[data-skin="cafe"] .dk-brand-img { width: 38px; }
+.dk-root[data-skin="cafe"] .dk-nav-i { width: 42px; height: 42px; border-radius: 50%; color: var(--muted); }
+.dk-root[data-skin="cafe"] .dk-nav-i.on { background: #f6b26b; color: #1c1a19; }
+.dk-root[data-skin="cafe"] .dk-nav-i > em { background: #ff5a5f; color: #fff; }
+.dk-root[data-skin="cafe"] .dk-head-t h1 { font-size: 30px; font-weight: 600; letter-spacing: -.02em; }
+.dk-root[data-skin="cafe"] .dk-search, .dk-root[data-skin="cafe"] .dk-icon-btn { background: var(--panel); border: 1px solid var(--panel-border); border-radius: 99px; backdrop-filter: blur(20px); }
+.dk-root[data-skin="cafe"] .dk-btn { border-radius: 99px; background: #f6b26b; color: #1c1a19 !important; --accent-ink: #1c1a19; }
+.dk-root[data-skin="cafe"][data-mode="light"] .dk-btn:not(.dk-btn-sec) { background: #2a211b; color: #fff !important; }
+.dk-root[data-skin="cafe"] .dk-btn-sec { background: var(--panel); color: var(--text) !important; border: 1px solid var(--panel-border); }
+.dk-root[data-skin="cafe"] .dk-w-hero .dk-btn-inv { background: #fff; color: #1c1a19 !important; }
+.dk-root[data-skin="cafe"] .dk-ichip { background: rgba(246, 178, 107, .18); color: #f6b26b; }
+.dk-root[data-skin="cafe"][data-mode="light"] .dk-ichip { color: #b4641c; }
+.dk-root[data-skin="cafe"] .dk-accent .dk-ichip { background: rgba(255, 255, 255, .2); color: #fff; }
+.dk-root[data-skin="cafe"] .dk-ktags > * { color: var(--text) !important; background: var(--chip) !important; }

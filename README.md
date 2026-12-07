@@ -124,21 +124,21 @@ Each version id matches the dashboard name on the inspiration site, so "Glassy D
 | [`dashboard-v5`](versions/dashboard-v5/) | FinOS | Cool off-white page, a black icon rail, white r22 cards with a faint border, a lime accent with sage, cream and sky tints; Plus Jakarta Sans | Banking apps: recent transactions, spending this month vs average, quick transfer to favourites, cards with credit limit, budget curve and a reports menu. |
 | [`dashboard-v1`](versions/dashboard-v1/) | FinSet | Lavender-grey page, a white sidebar, white r22 cards with hairline borders, a violet accent with periwinkle tints and red for expenses; Plus Jakarta Sans | Personal finance apps: balance, income, expense and savings, money flow, budget by category, recent transactions and saving goals, plus wallet, goals, budget and analytics pages. |
 
-### E-commerce (4)
+### E-commerce (5)
 
 | Version | Name | Look | Best for |
 |---|---|---|---|
-| [`glassy-dashboard-v7`](versions/glassy-dashboard-v7/) | Crystal Store | Light glass with mint accent, category donut | Simple store dashboards: sales, orders, customers and category breakdown. |
+| [`glassy-crm-dashboard`](versions/glassy-crm-dashboard/) | Indigo Commerce | near-black room with violet blobs, white-alpha glass panes, indigo gradient hero cards with a glow, a 71px icon rail and emoji page titles; Plus Jakarta Sans | Online store operators: revenue, order dispatch with carriers and hubs, connected integrations, customer intelligence, a CFO-style audit page and warehouse inventory with reorders. |
+| [`glassy-dashboard-v7`](versions/glassy-dashboard-v7/) | Ember Store | warm café-dark room, smoked glass panes r30 with white rims and no shadow, apricot and coral accents, a 58px icon rail; Poppins | Electronics stores that run orders, customers and support in one place: dispatch terminal plus a fulfilment board, all-customers table, inbox with AI-suggested replies, tasks, a meeting week and appearance settings. |
 | [`admin-dashboard-v20`](versions/admin-dashboard-v20/) | Ember Admin | Frosted pale-blue glass on a deep cobalt wallpaper: glass sidebar card with group labels and counts, one long glass top bar, quick-action tiles, revenue bars with an average line, dark navy live feed | Store admins and DTC brands: orders, products, customers, subscriptions, coupons, reviews, goals, support and a roadmap. |
 | [`admin-dashboard-v15`](versions/admin-dashboard-v15/) | Iris | Pale lavender frame with a floating indigo rail, white cards with deep soft shadows, dark indigo radial hero, dark segmented pills and a lime send key | Store admin consoles and marketplaces: users, orders, products, analytics, roles & permissions and a support inbox. |
 | [`admin-dashboard-v7`](versions/admin-dashboard-v7/) | Shopfront | Liquid glass: frosted white cards with a sheen and inset highlight over a deep pine wallpaper, transparent sidebar, green / red tinted change chips, warm sand chips; Plus Jakarta Sans | Shops that sell digital products and subscriptions: orders, products, customers, analytics, plans, coupons, reviews, goals, a roadmap and a launch calendar. |
 
-### Analytics (3)
+### Analytics (2)
 
 | Version | Name | Look | Best for |
 |---|---|---|---|
 | [`glassy-dashboard-v24`](versions/glassy-dashboard-v24/) | Lens | Dock sidebar, rolling counters, glass panels over a deep blurred scene | Showcase analytics for any product: landing-page demos, investor dashboards, status overviews. |
-| [`glassy-crm-dashboard`](versions/glassy-crm-dashboard/) | Obsidian Sales | Dark glass, monthly bars, category donut | Compact dark sales overviews: revenue, orders, customers, category split. |
 | [`glassy-analytics-dashboard`](versions/glassy-analytics-dashboard/) | Arcade Analytics | Neon dark, banner tiles, release gallery | Content and channel analytics: game studios, streamers, creators, media catalogs. |
 
 ### Teams, agencies & operations (12)

@@ -1,12 +1,13 @@
 {
   "id": "glassy-crm-dashboard",
   "order": 7,
-  "name": "Obsidian Sales",
-  "category": "Sales analytics",
-  "style": "Dark glass, monthly bars, category donut",
-  "bestFor": "Compact dark sales overviews: revenue, orders, customers, category split.",
+  "name": "Indigo Commerce",
+  "category": "E-commerce operations (dark glass)",
+  "style": "near-black room with violet blobs, white-alpha glass panes, indigo gradient hero cards with a glow, a 71px icon rail and emoji page titles; Plus Jakarta Sans",
+  "bestFor": "Online store operators: revenue, order dispatch with carriers and hubs, connected integrations, customer intelligence, a CFO-style audit page and warehouse inventory with reorders.",
   "source": {
     "name": "Glassy CRM Dashboard",
     "url": "https://codexrui.com/components/glassy-crm-dashboard"
-  }
+  },
+  "rebuilt": true
 }

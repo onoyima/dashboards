@@ -1,12 +1,13 @@
 {
   "id": "glassy-dashboard-v7",
   "order": 9,
-  "name": "Crystal Store",
-  "category": "E-commerce",
-  "style": "Light glass with mint accent, category donut",
-  "bestFor": "Simple store dashboards: sales, orders, customers and category breakdown.",
+  "name": "Ember Store",
+  "category": "Electronics store CRM (café glass)",
+  "style": "warm café-dark room, smoked glass panes r30 with white rims and no shadow, apricot and coral accents, a 58px icon rail; Poppins",
+  "bestFor": "Electronics stores that run orders, customers and support in one place: dispatch terminal plus a fulfilment board, all-customers table, inbox with AI-suggested replies, tasks, a meeting week and appearance settings.",
   "source": {
     "name": "Glassy Dashboard v7",
     "url": "https://codexrui.com/components/glassy-dashboard-v7"
-  }
+  },
+  "rebuilt": true
 }

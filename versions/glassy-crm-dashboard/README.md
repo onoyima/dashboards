@@ -1,8 +1,8 @@
-# Obsidian Sales · `glassy-crm-dashboard`
+# Indigo Commerce · `glassy-crm-dashboard`
 
-**Sales analytics.** Dark glass, monthly bars, category donut.
+**E-commerce operations (dark glass).** near-black room with violet blobs, white-alpha glass panes, indigo gradient hero cards with a glow, a 71px icon rail and emoji page titles; Plus Jakarta Sans.
 
-**Best for:** Compact dark sales overviews: revenue, orders, customers, category split.
+**Best for:** Online store operators: revenue, order dispatch with carriers and hubs, connected integrations, customer intelligence, a CFO-style audit page and warehouse inventory with reorders.
 
 Inspired by: [Glassy CRM Dashboard](https://codexrui.com/components/glassy-crm-dashboard) (layout reference only; code, names and data are original).
 
@@ -17,8 +17,8 @@ Inspired by: [Glassy CRM Dashboard](https://codexrui.com/components/glassy-crm-d
 
 | | |
 |---|---|
-| Theme | preset `glass-dark`, accent `#20c997` |
+| Theme | preset `glass-dark`, accent `#6366f1`, mode `dark` |
 | Navigation | `rail` |
-| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo` |
-| Pages (4) | Sales, Orders, Customers, Settings |
-| Components | [bar](../../src/components/bar/), [donut](../../src/components/donut/), [kpi](../../src/components/kpi/), [profile](../../src/components/profile/), [settings](../../src/components/settings/), [stats](../../src/components/stats/), [table](../../src/components/table/) |
+| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo`, `searchPlaceholder`, `palettes` |
+| Pages (7) | Analytics 📊, Orders & fulfilment 📦, Connected ecosystem 🔌, Customer intelligence 👥, Performance & audit 📈, Inventory & warehouse 🏬, Settings |
+| Components | [actions](../../src/components/actions/), [bar](../../src/components/bar/), [cards](../../src/components/cards/), [donut](../../src/components/donut/), [gauge](../../src/components/gauge/), [hero](../../src/components/hero/), [kpi](../../src/components/kpi/), [kpigrid](../../src/components/kpigrid/), [line](../../src/components/line/), [list](../../src/components/list/), [progress](../../src/components/progress/), [rings](../../src/components/rings/), [settings](../../src/components/settings/), [spotlight](../../src/components/spotlight/), [stats](../../src/components/stats/), [table](../../src/components/table/) |

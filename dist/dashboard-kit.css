@@ -196,7 +196,7 @@ html, body { margin: 0; height: 100%; }
 .dk-badge { display: inline-block; font-size: 11.5px; font-weight: 600; padding: 2px 9px; border-radius: 99px; background: var(--chip); white-space: nowrap; }
 .dk-badge.good { color: var(--good); background: var(--good-bg); } .dk-badge.bad { color: var(--bad); background: var(--bad-bg); } .dk-badge.warn { color: var(--warn); background: var(--warn-bg); }
 .dk-badge.n0, .dk-badge.n6 { color: var(--s1); background: color-mix(in srgb, var(--s1) 13%, transparent); }
-.dk-badge.n1, .dk-badge.n7 { color: var(--s7); background: color-mix(in srgb, var(--s7) 13%, transparent); }
+.dk-badge.n1, .dk-badge.n7 { color: color-mix(in srgb, var(--s7) 55%, var(--text)); background: color-mix(in srgb, var(--s7) 18%, transparent); }
 .dk-badge.n2, .dk-badge.n5 { color: var(--s3); background: color-mix(in srgb, var(--s3) 14%, transparent); }
 .dk-badge.n3, .dk-badge.n4 { color: var(--s2); background: color-mix(in srgb, var(--s2) 13%, transparent); }
 
@@ -1283,6 +1283,40 @@ html, body { margin: 0; height: 100%; }
 .dk-root[data-skin="amber"] .dk-w-actions { background: none; border: 0; box-shadow: none; padding: 0; backdrop-filter: none; }
 .dk-root[data-skin="amber"] .dk-qactions.v-tiles .dk-qa { background: rgba(255, 250, 243, .6); }
 
+/* ---- src/skins/cafe.css ---- */
+/* Skin "cafe" (glassy-dashboard-v7): warm café-dark room under an amber/coral light wallpaper, smoked glass panes r30 with white rims
+   and no shadow, apricot + coral accents, a 58px icon rail; Poppins. Light mode: latte frosted glass. */
+.dk-root.dk-root[data-skin="cafe"] {
+  --bg: #1c1a19; --bg-image: radial-gradient(42% 50% at 85% 8%, rgba(246, 178, 107, .38), transparent 70%), radial-gradient(40% 50% at 6% 92%, rgba(255, 90, 95, .26), transparent 70%), radial-gradient(70% 70% at 50% 50%, #2b2622, #151312);
+  --panel: rgba(38, 33, 29, .42); --panel-solid: #24201d; --panel-border: rgba(255, 255, 255, .11); --tile: rgba(255, 255, 255, .05); --chip: rgba(255, 255, 255, .08); --nav-bg: rgba(12, 12, 14, .6);
+  --panel-blur: blur(34px) saturate(140%); --panel-shadow: inset 0 1px 0 rgba(255, 255, 255, .08); --text: #fff; --muted: rgba(255, 255, 255, .6); --line: rgba(255, 255, 255, .08); --track: rgba(255, 255, 255, .1); --ink: #fff; --radius: 30px; --gap: 16px;
+  --accent: #f6b26b !important; --accent-2: #ff5a5f; --s1: #f6b26b; --s2: #ff5a5f; --s3: #9bb7a8; --s4: #c9a7ff; --s5: #7cb8ff; --s6: #f2e3c6; --s7: rgba(255, 255, 255, .25);
+  --hero-bg: linear-gradient(135deg, rgba(246, 178, 107, .3), rgba(255, 90, 95, .22)); --hero-ink: #fff; --dark-card: rgba(12, 12, 14, .6); --tab-active: #f6b26b; --tab-active-ink: #1c1a19;
+  --font: Poppins, Inter, ui-sans-serif, system-ui, sans-serif; color-scheme: dark;
+}
+.dk-root.dk-root[data-skin="cafe"][data-mode="light"] {
+  --bg: #efe6dc; --bg-image: radial-gradient(42% 50% at 85% 8%, rgba(246, 178, 107, .5), transparent 70%), radial-gradient(40% 50% at 6% 92%, rgba(255, 90, 95, .3), transparent 70%);
+  --panel: rgba(255, 252, 248, .58); --panel-solid: #fbf6f0; --panel-border: rgba(255, 255, 255, .9); --tile: rgba(255, 255, 255, .5); --chip: rgba(60, 40, 25, .06); --nav-bg: rgba(255, 252, 248, .6);
+  --panel-shadow: inset 0 1px 0 #fff, 0 20px 40px -32px rgba(90, 50, 20, .35); --text: #2a211b; --muted: rgba(42, 33, 27, .6); --line: rgba(42, 33, 27, .08); --track: rgba(42, 33, 27, .08); --ink: #2a211b;
+  --accent: #d9822b !important; --s1: #e8953f; --s2: #e5484d; --hero-bg: linear-gradient(135deg, #f6b26b, #ff7a6b); --tab-active: #2a211b; --tab-active-ink: #fff; color-scheme: light;
+}
+.dk-root[data-skin="cafe"] .dk-app { grid-template-columns: 74px minmax(0, 1fr); padding: 12px; gap: 16px; }
+.dk-root[data-skin="cafe"] .dk-nav { width: 58px; margin: 0 auto; border-radius: 30px; border: 1px solid var(--panel-border); background: var(--nav-bg); backdrop-filter: blur(30px); height: calc(100vh - 24px); top: 12px; padding: 14px 0; }
+.dk-root[data-skin="cafe"] .dk-nav > .dk-brand b { display: none; } .dk-root[data-skin="cafe"] .dk-brand-img { width: 38px; }
+.dk-root[data-skin="cafe"] .dk-nav-i { width: 42px; height: 42px; border-radius: 50%; color: var(--muted); }
+.dk-root[data-skin="cafe"] .dk-nav-i.on { background: #f6b26b; color: #1c1a19; }
+.dk-root[data-skin="cafe"] .dk-nav-i > em { background: #ff5a5f; color: #fff; }
+.dk-root[data-skin="cafe"] .dk-head-t h1 { font-size: 30px; font-weight: 600; letter-spacing: -.02em; }
+.dk-root[data-skin="cafe"] .dk-search, .dk-root[data-skin="cafe"] .dk-icon-btn { background: var(--panel); border: 1px solid var(--panel-border); border-radius: 99px; backdrop-filter: blur(20px); }
+.dk-root[data-skin="cafe"] .dk-btn { border-radius: 99px; background: #f6b26b; color: #1c1a19 !important; --accent-ink: #1c1a19; }
+.dk-root[data-skin="cafe"][data-mode="light"] .dk-btn:not(.dk-btn-sec) { background: #2a211b; color: #fff !important; }
+.dk-root[data-skin="cafe"] .dk-btn-sec { background: var(--panel); color: var(--text) !important; border: 1px solid var(--panel-border); }
+.dk-root[data-skin="cafe"] .dk-w-hero .dk-btn-inv { background: #fff; color: #1c1a19 !important; }
+.dk-root[data-skin="cafe"] .dk-ichip { background: rgba(246, 178, 107, .18); color: #f6b26b; }
+.dk-root[data-skin="cafe"][data-mode="light"] .dk-ichip { color: #b4641c; }
+.dk-root[data-skin="cafe"] .dk-accent .dk-ichip { background: rgba(255, 255, 255, .2); color: #fff; }
+.dk-root[data-skin="cafe"] .dk-ktags > * { color: var(--text) !important; background: var(--chip) !important; }
+
 /* ---- src/skins/candy.css ---- */
 /* Skin "candy" (dashboard-v13): pale sky page, pastel lilac / butter / sky / mint r26 cards (the first with a lilac glow), a black
    pill sidebar and black buttons, emoji in titles; Plus Jakarta Sans. */
@@ -2003,6 +2037,39 @@ html, body { margin: 0; height: 100%; }
 .dk-root[data-skin="hq"] .dk-btn-sec { background: var(--panel-solid); color: var(--text); }
 .dk-root[data-skin="hq"] .dk-card { backdrop-filter: blur(14px); }
 .dk-root[data-skin="hq"] .dk-w-floor { padding: 8px; }
+
+/* ---- src/skins/indigo.css ---- */
+/* Skin "indigo" (glassy-crm-dashboard): near-black room under blurred violet/indigo blobs, white-alpha glass panes (r20), indigo
+   gradient hero cards with a glow and bright top rim, a 71px icon rail; Plus Jakarta Sans. Light mode: lilac frosted room. */
+.dk-root.dk-root[data-skin="indigo"] {
+  --bg: #0b0c10; --bg-image: radial-gradient(40% 45% at 78% 12%, rgba(124, 58, 237, .45), transparent 70%), radial-gradient(38% 45% at 8% 88%, rgba(79, 70, 229, .4), transparent 70%), radial-gradient(30% 35% at 45% 55%, rgba(168, 85, 247, .16), transparent 70%);
+  --panel: rgba(255, 255, 255, .09); --panel-solid: #15151f; --panel-border: rgba(255, 255, 255, .14); --tile: rgba(255, 255, 255, .06); --chip: rgba(255, 255, 255, .09); --nav-bg: rgba(10, 13, 18, .22);
+  --panel-blur: blur(26px) saturate(150%); --panel-shadow: inset 0 1px 0 rgba(255, 255, 255, .14); --text: #f5f5fb; --muted: rgba(245, 245, 251, .6); --line: rgba(255, 255, 255, .08); --track: rgba(255, 255, 255, .1); --ink: #f5f5fb; --radius: 20px; --gap: 16px;
+  --accent: #818cf8 !important; --accent-2: #a78bfa; --s1: #818cf8; --s2: #c084fc; --s3: #22c55e; --s4: #f87171; --s5: #38bdf8; --s6: #fbbf24; --s7: rgba(255, 255, 255, .25);
+  --hero-bg: linear-gradient(135deg, rgba(99, 102, 241, .52), rgba(67, 56, 202, .62)); --hero-ink: #fff; --dark-card: rgba(0, 0, 0, .4); --tab-active: rgba(129, 140, 248, .9); --tab-active-ink: #fff;
+  --font: "Plus Jakarta Sans", Inter, ui-sans-serif, system-ui, sans-serif; color-scheme: dark;
+}
+.dk-root.dk-root[data-skin="indigo"][data-mode="light"] {
+  --bg: #eeedf8; --bg-image: radial-gradient(40% 45% at 78% 12%, rgba(167, 139, 250, .45), transparent 70%), radial-gradient(38% 45% at 8% 88%, rgba(129, 140, 248, .4), transparent 70%);
+  --panel: rgba(255, 255, 255, .58); --panel-solid: #fafaff; --panel-border: rgba(255, 255, 255, .9); --tile: rgba(255, 255, 255, .55); --chip: rgba(30, 27, 75, .06); --nav-bg: rgba(255, 255, 255, .5);
+  --panel-shadow: inset 0 1px 0 #fff, 0 20px 40px -30px rgba(49, 46, 129, .35); --text: #1e1b4b; --muted: rgba(30, 27, 75, .6); --line: rgba(30, 27, 75, .08); --track: rgba(30, 27, 75, .08); --ink: #1e1b4b;
+  --accent: #4f46e5 !important; --s1: #4f46e5; --s2: #9333ea; --s3: #16a34a; --s4: #dc2626; --hero-bg: linear-gradient(135deg, #6366f1, #4338ca); --tab-active: #4f46e5; color-scheme: light;
+}
+.dk-root[data-skin="indigo"] .dk-accent, .dk-root[data-skin="indigo"] .dk-w-hero { border: 1px solid rgba(255, 255, 255, .22); border-top: 1.5px solid rgba(255, 255, 255, .55); box-shadow: rgba(79, 70, 229, .55) 0 20px 45px -10px; }
+.dk-root[data-skin="indigo"] .dk-app { grid-template-columns: 71px minmax(0, 1fr); }
+.dk-root[data-skin="indigo"] .dk-nav { background: var(--nav-bg); border-right: 1px solid var(--line); backdrop-filter: blur(24px); }
+.dk-root[data-skin="indigo"] .dk-nav > .dk-brand b { display: none; }
+.dk-root[data-skin="indigo"] .dk-nav-i { border-radius: 14px; color: var(--muted); }
+.dk-root[data-skin="indigo"] .dk-nav-i.on { background: linear-gradient(135deg, #6366f1, #4338ca); color: #fff; box-shadow: 0 10px 24px -8px rgba(79, 70, 229, .8); }
+.dk-root[data-skin="indigo"] .dk-head-t h1 { font-size: 30px; font-weight: 700; letter-spacing: -.03em; }
+.dk-root[data-skin="indigo"] .dk-search, .dk-root[data-skin="indigo"] .dk-icon-btn { background: var(--panel); border: 1px solid var(--panel-border); border-radius: 14px; backdrop-filter: blur(20px); }
+.dk-root[data-skin="indigo"] .dk-btn { border-radius: 12px; background: linear-gradient(135deg, #6366f1, #4338ca); color: #fff !important; --accent-ink: #fff; }
+.dk-root[data-skin="indigo"] .dk-btn-sec { background: var(--panel); color: var(--text) !important; border: 1px solid var(--panel-border); }
+.dk-root[data-skin="indigo"] .dk-w-hero .dk-btn-inv { background: #fff; color: #312e81 !important; }
+.dk-root[data-skin="indigo"] .dk-ichip { background: rgba(129, 140, 248, .18); color: #a5b4fc; }
+.dk-root[data-skin="indigo"][data-mode="light"] .dk-ichip { color: #4f46e5; }
+.dk-root[data-skin="indigo"] .dk-accent .dk-ichip { background: rgba(255, 255, 255, .2); color: #fff; }
+.dk-root[data-skin="indigo"] .dk-ktags > * { color: var(--text) !important; background: var(--chip) !important; }
 
 /* ---- src/skins/inkorange.css ---- */
 /* Skin "inkorange" (dashboard-v2): cool grey page, a thin white icon rail, white r22 cards with very soft shadows, near-black feature
