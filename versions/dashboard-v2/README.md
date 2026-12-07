@@ -1,8 +1,8 @@
-# Insight · `dashboard-v2`
+# Tickr · `dashboard-v2`
 
-**Finance analytics.** Midnight dark, animated stat chips.
+**Retail investing.** Cool grey page, a thin white icon rail with top tabs, white r22 cards with very soft shadows, near-black feature cards, an orange accent with mint and rose tints; Plus Jakarta Sans.
 
-**Best for:** Fintech analytics: income, active users, transactions; investor-style overviews.
+**Best for:** Investing apps: goal tiles, a live stock quote with buy / sell, portfolio stats, transactions, balance with deposit and withdraw, dividend calendar, analytics, multiple portfolios, settings and a QR connect screen.
 
 Inspired by: [Dashboard v2](https://codexrui.com/components/dashboard-v2) (layout reference only; code, names and data are original).
 
@@ -17,8 +17,8 @@ Inspired by: [Dashboard v2](https://codexrui.com/components/dashboard-v2) (layou
 
 | | |
 |---|---|
-| Theme | preset `midnight`, accent `#fab005` |
-| Navigation | `sidebar` |
-| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo` |
-| Pages (3) | Analytics, Transactions, Settings |
-| Components | [bar](../../src/components/bar/), [donut](../../src/components/donut/), [kpi](../../src/components/kpi/), [profile](../../src/components/profile/), [settings](../../src/components/settings/), [table](../../src/components/table/) |
+| Theme | preset `clean`, accent `#ff5722` |
+| Navigation | `rail` |
+| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo`, `searchPlaceholder`, `palettes` |
+| Pages (6) | Portfolio overview, Financial calendar, Analytics, Portfolios, Settings, QR connect |
+| Components | [balance](../../src/components/balance/), [bar](../../src/components/bar/), [cards](../../src/components/cards/), [kpi](../../src/components/kpi/), [line](../../src/components/line/), [list](../../src/components/list/), [note](../../src/components/note/), [settings](../../src/components/settings/), [stats](../../src/components/stats/), [table](../../src/components/table/) |

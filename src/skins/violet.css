@@ -1,0 +1,23 @@
+/* Skin "violet" (dashboard-v1): lavender-grey page, a white sidebar, white r22 cards with hairline borders and a faint shadow, a violet
+   accent with periwinkle tints and red for expenses; Plus Jakarta Sans. */
+.dk-root.dk-root[data-skin="violet"] {
+  --bg: #eef1f8; --panel: #fff; --panel-solid: #fff; --panel-border: #edf0f7; --tile: #f6f5fe; --chip: #f6f5fe; --nav-bg: #fff;
+  --panel-shadow: 0 2px 10px -6px rgba(40, 40, 90, .12); --text: #111827; --muted: #6b7280; --line: #edf0f7; --track: #eef0f7; --ink: #111827; --radius: 22px; --gap: 16px;
+  --accent: #7064f7; --accent-2: #ef4444; --s1: #7064f7; --s2: #b4aefb; --s3: #dbe0f5; --s4: #ef4444; --s5: #22c55e; --s6: #f59e0b; --s7: #cbd0e0;
+  --hero-bg: linear-gradient(135deg, #7064f7, #9a90fa); --hero-ink: #fff; --dark-card: #1e1b4b; --tab-active: #7064f7; --tab-active-ink: #fff; --font: "Plus Jakarta Sans", Inter, ui-sans-serif, system-ui, sans-serif;
+}
+.dk-root.dk-root[data-skin="violet"][data-mode="dark"] {
+  --bg: #0d0e18; --panel: #161827; --panel-solid: #161827; --panel-border: rgba(255, 255, 255, .06); --tile: #1c1e33; --chip: #24234a; --nav-bg: #12131f; --text: #eef0fb; --muted: #9ea2bd; --line: rgba(255, 255, 255, .07); --track: #232540; --ink: #eef0fb;
+  --accent: #9a90fa; --s1: #9a90fa; --s2: #5a52c9; --s3: #34375a;
+}
+.dk-root[data-skin="violet"] .dk-app { grid-template-columns: 232px minmax(0, 1fr); }
+.dk-root[data-skin="violet"] .dk-nav { background: var(--nav-bg); border-right: 1px solid var(--line); }
+.dk-root[data-skin="violet"] .dk-nav-i { border-radius: 12px; }
+.dk-root[data-skin="violet"] .dk-nav-i.on { background: #f6f5fe; color: #7064f7; box-shadow: inset 3px 0 0 #7064f7; }
+.dk-root[data-skin="violet"][data-mode="dark"] .dk-nav-i.on { background: #24234a; color: #c4befd; }
+.dk-root[data-skin="violet"] .dk-head-t h1 { font-size: 28px; font-weight: 700; letter-spacing: -.02em; }
+.dk-root[data-skin="violet"] .dk-search, .dk-root[data-skin="violet"] .dk-icon-btn { background: var(--panel-solid); border: 1px solid var(--panel-border); border-radius: 12px; }
+.dk-root[data-skin="violet"] .dk-btn { border-radius: 12px; background: #7064f7; color: #fff !important; --accent-ink: #fff; }
+.dk-root[data-skin="violet"] .dk-btn-sec { background: var(--panel-solid); color: var(--text) !important; border: 1px solid var(--panel-border); }
+.dk-root[data-skin="violet"] .dk-ichip { background: #f6f5fe; color: #7064f7; }
+.dk-root[data-skin="violet"][data-mode="dark"] .dk-ichip { background: #24234a; color: #c4befd; }

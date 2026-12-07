@@ -8,12 +8,12 @@ All widgets also accept: `title`, `subtitle`, `span` (1–12), `rowSpan`, `actio
 |---|---|---|
 | [`actions`](../src/components/actions/) | Grid of quick-action buttons. | 9 versions |
 | [`agenda`](../src/components/agenda/) | Timeline of the day with coloured blocks and attendees. | 21 versions |
-| [`balance`](../src/components/balance/) |  | 7 versions |
+| [`balance`](../src/components/balance/) |  | 9 versions |
 | [`bankcard`](../src/components/bankcard/) | Payment card visual with balance and action buttons. | 3 versions |
-| [`bar`](../src/components/bar/) | Grouped or stacked bar chart with per-bar tooltips. | 45 versions |
+| [`bar`](../src/components/bar/) | Grouped or stacked bar chart with per-bar tooltips. | 46 versions |
 | [`calendar`](../src/components/calendar/) | Month grid with event dots and an upcoming list. | 13 versions |
-| [`cards`](../src/components/cards/) |  | 25 versions |
-| [`cardstack`](../src/components/cardstack/) |  | 7 versions |
+| [`cards`](../src/components/cards/) |  | 27 versions |
+| [`cardstack`](../src/components/cardstack/) |  | 8 versions |
 | [`chat`](../src/components/chat/) | Message thread with suggestions and an input (assistant or inbox). | 29 versions |
 | [`checklist`](../src/components/checklist/) | Tickable task list; updates the “x of y done” subtitle. | 17 versions |
 | [`daystrip`](../src/components/daystrip/) |  | 7 versions |
@@ -32,15 +32,15 @@ All widgets also accept: `title`, `subtitle`, `span` (1–12), `rowSpan`, `actio
 | [`kanban`](../src/components/kanban/) | Drag-and-drop board with per-column counts and totals. | 22 versions |
 | [`kpi`](../src/components/kpi/) | KPI tile: label, big number, change badge and optional sparkline. | 50 versions |
 | [`kpigrid`](../src/components/kpigrid/) |  | 10 versions |
-| [`line`](../src/components/line/) | Line or area chart with hover crosshair and tooltip. Also registered as type "area". | 34 versions |
+| [`line`](../src/components/line/) | Line or area chart with hover crosshair and tooltip. Also registered as type "area". | 35 versions |
 | [`list`](../src/components/list/) | Rows with avatar or icon, title, subtitle, value, badge and meta. Variants for feeds, inboxes and leaderboards. | 48 versions |
 | [`matrix`](../src/components/matrix/) |  | 6 versions |
 | [`monthgrid`](../src/components/monthgrid/) |  | 12 versions |
-| [`note`](../src/components/note/) | Short insight or tip with optional button. | 13 versions |
+| [`note`](../src/components/note/) | Short insight or tip with optional button. | 14 versions |
 | [`nowplaying`](../src/components/nowplaying/) |  | 1 versions |
 | [`player`](../src/components/player/) |  | 4 versions |
 | [`products`](../src/components/products/) |  | 2 versions |
-| [`profile`](../src/components/profile/) | Person card with avatar, about, tags and stats. | 28 versions |
+| [`profile`](../src/components/profile/) | Person card with avatar, about, tags and stats. | 26 versions |
 | [`progress`](../src/components/progress/) | Labelled progress bars (goals, limits, capacity). | 34 versions |
 | [`projector`](../src/components/projector/) |  | 1 versions |
 | [`quicksend`](../src/components/quicksend/) |  | 5 versions |
@@ -52,7 +52,7 @@ All widgets also accept: `title`, `subtitle`, `span` (1–12), `rowSpan`, `actio
 | [`slots`](../src/components/slots/) |  | 1 versions |
 | [`spotlight`](../src/components/spotlight/) |  | 5 versions |
 | [`stackcols`](../src/components/stackcols/) |  | 1 versions |
-| [`stats`](../src/components/stats/) | A strip of small stat blocks inside one card. | 13 versions |
+| [`stats`](../src/components/stats/) | A strip of small stat blocks inside one card. | 14 versions |
 | [`sticky`](../src/components/sticky/) |  | 1 versions |
 | [`switchtile`](../src/components/switchtile/) |  | 2 versions |
 | [`table`](../src/components/table/) | Sortable table with optional filter box and typed cells. | 49 versions |

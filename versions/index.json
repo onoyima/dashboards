@@ -539,17 +539,6 @@
     }
   },
   {
-    "id": "dashboard-v2",
-    "name": "Insight",
-    "category": "Finance analytics",
-    "style": "Midnight dark, animated stat chips",
-    "bestFor": "Fintech analytics: income, active users, transactions; investor-style overviews.",
-    "source": {
-      "name": "Dashboard v2",
-      "url": "https://codexrui.com/components/dashboard-v2"
-    }
-  },
-  {
     "id": "dashboard-v5",
     "name": "FinOS",
     "category": "Personal and business banking",
@@ -561,17 +550,6 @@
     }
   },
   {
-    "id": "dashboard-v1",
-    "name": "First Light",
-    "category": "Personal finance",
-    "style": "Clean light indigo, money flow + goals",
-    "bestFor": "Starter personal-finance dashboards: balance, income, expenses, money flow, saving goals.",
-    "source": {
-      "name": "Dashboard v1",
-      "url": "https://codexrui.com/components/dashboard-v1"
-    }
-  },
-  {
     "id": "dashboard-v3",
     "name": "Studio Desk",
     "category": "Freelance designer workspace",
@@ -580,6 +558,28 @@
     "source": {
       "name": "Dashboard v3",
       "url": "https://codexrui.com/components/dashboard-v3"
+    }
+  },
+  {
+    "id": "dashboard-v2",
+    "name": "Tickr",
+    "category": "Retail investing",
+    "style": "Cool grey page, a thin white icon rail with top tabs, white r22 cards with very soft shadows, near-black feature cards, an orange accent with mint and rose tints; Plus Jakarta Sans",
+    "bestFor": "Investing apps: goal tiles, a live stock quote with buy / sell, portfolio stats, transactions, balance with deposit and withdraw, dividend calendar, analytics, multiple portfolios, settings and a QR connect screen.",
+    "source": {
+      "name": "Dashboard v2",
+      "url": "https://codexrui.com/components/dashboard-v2"
+    }
+  },
+  {
+    "id": "dashboard-v1",
+    "name": "FinSet",
+    "category": "Personal finance",
+    "style": "Lavender-grey page, a white sidebar, white r22 cards with hairline borders, a violet accent with periwinkle tints and red for expenses; Plus Jakarta Sans",
+    "bestFor": "Personal finance apps: balance, income, expense and savings, money flow, budget by category, recent transactions and saving goals, plus wallet, goals, budget and analytics pages.",
+    "source": {
+      "name": "Dashboard v1",
+      "url": "https://codexrui.com/components/dashboard-v1"
     }
   }
 ]

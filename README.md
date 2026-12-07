@@ -110,7 +110,7 @@ Each version id matches the dashboard name on the inspiration site, so "Glassy D
 | [`crm-dashboard-v2`](versions/crm-dashboard-v2/) | Contactly | Warm off-white page with a top navigation bar and tab row, white r28 cards with hairlines and long soft shadows, a signature lime hero card, near-black live cards, pastel mint / butter / blush / periwinkle tints and numbered section labels; Geist | B2B SaaS sales teams: pipeline KPIs, sales performance, a live sales floor, funnel, quota, leaderboard, deal board, contacts, companies with health, tasks and reports. |
 | [`dashboard-v16`](versions/dashboard-v16/) | Globe CRM | Grey frame around a light app window, tab navigation inside the window, white cards with dark ink, royal blue / green / lime highlight accents with blush and mint tints; Inter | International sales teams: revenue, deals won and lost with reasons, sales targets, a sales overview, customers by country, leads today, recent deals, customers, deals, analytics and reports. |
 
-### Finance & banking (10)
+### Finance & banking (9)
 
 | Version | Name | Look | Best for |
 |---|---|---|---|
@@ -121,9 +121,8 @@ Each version id matches the dashboard name on the inspiration site, so "Glassy D
 | [`dashboard-v14`](versions/dashboard-v14/) | Vault | Light grey page, white sidebar with two nav groups, near-flat white r22 cards, black balance and payment-card surfaces with translucent overlays, mint positive chips; Inter | Banking and money apps: total balance, multi-currency wallets, cards and controls, activity, rewards programme, reports, bill schedule, invoices with a preview, contacts with quick transfer, savings goals. |
 | [`dashboard-v12`](versions/dashboard-v12/) | Payline | Cool grey page, a grey grouped sidebar with a workspace switcher, white r26 cards with a faint shadow, a dark slate credit card, emerald positive and pink highlight accents; Plus Jakarta Sans | Payment and banking apps: payment goal card, weekly revenue, engagement, balance with send / receive, payment history, credit and mandatory payments, plus reports, documents, contacts, wallet and mail. |
 | [`dashboard-v11`](versions/dashboard-v11/) | Obsidian | A near-black room lit by blurred orange and teal light, glass r24 cards with a warm inner glow and a hairline highlight, teal and amber accents, a slim glass icon rail, emoji page titles; Plus Jakarta Sans | Premium money apps: balances and statistics, top spending sources, savings goals, cards and limits, a crypto portfolio with instant swap, documents and statements, security settings. |
-| [`dashboard-v2`](versions/dashboard-v2/) | Insight | Midnight dark, animated stat chips | Fintech analytics: income, active users, transactions; investor-style overviews. |
 | [`dashboard-v5`](versions/dashboard-v5/) | FinOS | Cool off-white page, a black icon rail, white r22 cards with a faint border, a lime accent with sage, cream and sky tints; Plus Jakarta Sans | Banking apps: recent transactions, spending this month vs average, quick transfer to favourites, cards with credit limit, budget curve and a reports menu. |
-| [`dashboard-v1`](versions/dashboard-v1/) | First Light | Clean light indigo, money flow + goals | Starter personal-finance dashboards: balance, income, expenses, money flow, saving goals. |
+| [`dashboard-v1`](versions/dashboard-v1/) | FinSet | Lavender-grey page, a white sidebar, white r22 cards with hairline borders, a violet accent with periwinkle tints and red for expenses; Plus Jakarta Sans | Personal finance apps: balance, income, expense and savings, money flow, budget by category, recent transactions and saving goals, plus wallet, goals, budget and analytics pages. |
 
 ### E-commerce (4)
 
@@ -161,7 +160,7 @@ Each version id matches the dashboard name on the inspiration site, so "Glassy D
 | [`dashboard-v10`](versions/dashboard-v10/) | Sentinel | Near-black page with faint glass panels and hairline borders, green / amber / sky / violet status tints, a grouped admin sidebar and a range switcher; Inter | Security and auth teams: payments verified by 2FA, OTP success, verification methods, live security log, edge telemetry, an OTP simulator, user credentials, a transaction audit log and keys; includes a sign-in screen. |
 | [`dashboard-v3`](versions/dashboard-v3/) | Studio Desk | Mint-sage page, white cards with pastel cream / sky / pink / grey tiles, a dark glass application dock and a built-in second planner board; Plus Jakarta Sans | Freelancers and studios: revenue and projects, profile and availability, ongoing projects, calendar, invoices, messages, file vault, bookmarks, team hubs, favourites, plus a planner board. |
 
-### Health, learning & lifestyle (6)
+### Health, learning & lifestyle (7)
 
 | Version | Name | Look | Best for |
 |---|---|---|---|
@@ -171,6 +170,7 @@ Each version id matches the dashboard name on the inspiration site, so "Glassy D
 | [`dashboard-v15`](versions/dashboard-v15/) | Speakwell | Periwinkle page with frosted glass panels and a glass sidebar, white r28 cards with an inset highlight and indigo shadow, pastel sky / pink / lilac / mint course cards; Outfit | Language-learning apps: course picker, performance by skill, homework, friends leaderboard, speaking practice with scores, progress and streaks, tutor schedule, flashcard word library and inbox. |
 | [`dashboard-v8`](versions/dashboard-v8/) | Pulse Home | Charcoal page, raised #222 r20 cards with hairlines, royal blue and lime with orange, a glass sidebar with a dashboard switcher and Premium button; system font | Wellness and home apps: steps, calories and activity time, active days, sleep, weight plan, planned activities; plus a smart home with cameras, lighting, climate, energy, devices, security, rooms, automations and family access. |
 | [`dashboard-v7`](versions/dashboard-v7/) | Stride | Full-bleed royal blue page, white r20 cards with soft shadows, a slim dark glass icon rail, orange accent with a peach tint; system font | Fitness and training apps: calories, heart rate, steps and sleep, activity tracking, current workout, diet plan, analytics by muscle group, a drills schedule, an interval stopwatch, a league leaderboard and wearables. |
+| [`dashboard-v2`](versions/dashboard-v2/) | Tickr | Cool grey page, a thin white icon rail with top tabs, white r22 cards with very soft shadows, near-black feature cards, an orange accent with mint and rose tints; Plus Jakarta Sans | Investing apps: goal tiles, a live stock quote with buy / sell, portfolio stats, transactions, balance with deposit and withdraw, dividend calendar, analytics, multiple portfolios, settings and a QR connect screen. |
 
 ## Porting to a framework
 

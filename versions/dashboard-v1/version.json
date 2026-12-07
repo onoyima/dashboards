@@ -1,12 +1,13 @@
 {
   "id": "dashboard-v1",
-  "order": 53,
-  "name": "First Light",
+  "order": 56,
+  "name": "FinSet",
   "category": "Personal finance",
-  "style": "Clean light indigo, money flow + goals",
-  "bestFor": "Starter personal-finance dashboards: balance, income, expenses, money flow, saving goals.",
+  "style": "Lavender-grey page, a white sidebar, white r22 cards with hairline borders, a violet accent with periwinkle tints and red for expenses; Plus Jakarta Sans",
+  "bestFor": "Personal finance apps: balance, income, expense and savings, money flow, budget by category, recent transactions and saving goals, plus wallet, goals, budget and analytics pages.",
   "source": {
     "name": "Dashboard v1",
     "url": "https://codexrui.com/components/dashboard-v1"
-  }
+  },
+  "rebuilt": true
 }

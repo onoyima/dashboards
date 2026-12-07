@@ -1945,6 +1945,36 @@ html, body { margin: 0; height: 100%; }
 .dk-root[data-skin="hq"] .dk-card { backdrop-filter: blur(14px); }
 .dk-root[data-skin="hq"] .dk-w-floor { padding: 8px; }
 
+/* ---- src/skins/inkorange.css ---- */
+/* Skin "inkorange" (dashboard-v2): cool grey page, a thin white icon rail, white r22 cards with very soft shadows, near-black feature
+   cards, an orange accent with mint and rose tints; Plus Jakarta Sans. */
+.dk-root.dk-root[data-skin="inkorange"] {
+  --bg: #e9ebf0; --panel: #fff; --panel-solid: #fff; --panel-border: transparent; --tile: #f4f5f8; --chip: #f1f2f5; --nav-bg: #fff;
+  --panel-shadow: 0 8px 24px -18px rgba(20, 22, 30, .25); --text: #141518; --muted: #6e7280; --line: #eef0f3; --track: #eef0f3; --ink: #141518; --radius: 22px; --gap: 14px;
+  --accent: #ff5722; --accent-2: #141518; --s1: #ff5722; --s2: #141518; --s3: #22c55e; --s4: #f43f5e; --s5: #94a3b8; --s6: #6366f1; --s7: #d4d7de;
+  --hero-bg: #141518; --hero-ink: #fff; --dark-card: #141518; --tab-active: #141518; --tab-active-ink: #fff; --font: "Plus Jakarta Sans", Inter, ui-sans-serif, system-ui, sans-serif;
+}
+.dk-root.dk-root[data-skin="inkorange"][data-mode="dark"] {
+  --bg: #0c0d10; --panel: #16171b; --panel-solid: #16171b; --tile: #1d1f24; --chip: #22242a; --nav-bg: #121317; --text: #f2f3f5; --muted: #9a9ea8; --line: rgba(255, 255, 255, .07); --track: #24262c; --ink: #f2f3f5;
+  --s2: #e5e7eb; --dark-card: #0e0f12; --tab-active: #ff5722; --tab-active-ink: #fff;
+}
+.dk-root[data-skin="inkorange"] .dk-app { grid-template-columns: 76px minmax(0, 1fr); padding: 12px; gap: 16px; }
+.dk-root[data-skin="inkorange"] .dk-nav { width: 58px; margin: 0 auto; border-radius: 22px; background: var(--nav-bg); height: calc(100vh - 24px); top: 12px; border: 0; }
+.dk-root[data-skin="inkorange"] .dk-nav > .dk-brand b { display: none; } .dk-root[data-skin="inkorange"] .dk-brand-img { width: 42px; }
+.dk-root[data-skin="inkorange"] .dk-nav-i { width: 42px; height: 42px; border-radius: 14px; color: var(--muted); }
+.dk-root[data-skin="inkorange"] .dk-nav-i.on { background: #141518; color: #fff; }
+.dk-root[data-skin="inkorange"][data-mode="dark"] .dk-nav-i.on { background: #ff5722; }
+.dk-root[data-skin="inkorange"] .dk-head-t h1 { font-size: 28px; font-weight: 700; letter-spacing: -.03em; }
+.dk-root[data-skin="inkorange"] .dk-search, .dk-root[data-skin="inkorange"] .dk-icon-btn { background: var(--panel-solid); border: 0; border-radius: 99px; }
+.dk-root[data-skin="inkorange"] .dk-btn { border-radius: 99px; background: #ff5722; color: #fff !important; --accent-ink: #fff; }
+.dk-root[data-skin="inkorange"] .dk-btn-sec { background: var(--panel-solid); color: var(--text) !important; border: 0; }
+.dk-root[data-skin="inkorange"] .dk-cd:nth-child(4n+1) { background: #141518; color: #fff; --text: #fff; --muted: rgba(255, 255, 255, .6); }
+.dk-root[data-skin="inkorange"] .dk-cd:nth-child(4n+2) { background: #f0fdf4; } .dk-root[data-skin="inkorange"] .dk-cd:nth-child(4n+3) { background: #ffe4e6; } .dk-root[data-skin="inkorange"] .dk-cd:nth-child(4n+4) { background: #fff3ee; }
+.dk-root[data-skin="inkorange"][data-mode="dark"] .dk-cd:nth-child(n+2) { background: var(--tile); }
+.dk-root[data-skin="inkorange"] .dk-ichip { background: #fff3ee; color: #ff5722; }
+.dk-root[data-skin="inkorange"][data-mode="dark"] .dk-ichip { background: #2a1a14; color: #ff8a5c; }
+.dk-root[data-skin="inkorange"] .dk-dark .dk-btn, .dk-root[data-skin="inkorange"] .dk-dark button.dk-btn-sec { background: rgba(255, 255, 255, .1) !important; color: #fff !important; border: 0; } .dk-root[data-skin="inkorange"] .dk-dark .dk-btn:first-child { background: #ff5722 !important; }
+
 /* ---- src/skins/iris.css ---- */
 /* Skin "iris" (admin-dashboard-v15): pale lavender page in a rounded frame with soft violet / lime glows, a narrow floating
    indigo rail (active = lavender glowing circle with a notch), Geist-style headings, white r24 cards with a deep soft
@@ -2715,3 +2745,28 @@ html, body { margin: 0; height: 100%; }
 .dk-root[data-skin="stone"][data-mode="dark"] .dk-btn:not(.dk-btn-sec) { background: #86a890; color: #121412; }
 .dk-root[data-skin="stone"] .dk-btn-sec { background: var(--panel-solid); color: var(--text); border: 0; }
 .dk-root[data-skin="stone"] .dk-w-hero .dk-btn { background: #fff; color: #1f2120 !important; }
+
+/* ---- src/skins/violet.css ---- */
+/* Skin "violet" (dashboard-v1): lavender-grey page, a white sidebar, white r22 cards with hairline borders and a faint shadow, a violet
+   accent with periwinkle tints and red for expenses; Plus Jakarta Sans. */
+.dk-root.dk-root[data-skin="violet"] {
+  --bg: #eef1f8; --panel: #fff; --panel-solid: #fff; --panel-border: #edf0f7; --tile: #f6f5fe; --chip: #f6f5fe; --nav-bg: #fff;
+  --panel-shadow: 0 2px 10px -6px rgba(40, 40, 90, .12); --text: #111827; --muted: #6b7280; --line: #edf0f7; --track: #eef0f7; --ink: #111827; --radius: 22px; --gap: 16px;
+  --accent: #7064f7; --accent-2: #ef4444; --s1: #7064f7; --s2: #b4aefb; --s3: #dbe0f5; --s4: #ef4444; --s5: #22c55e; --s6: #f59e0b; --s7: #cbd0e0;
+  --hero-bg: linear-gradient(135deg, #7064f7, #9a90fa); --hero-ink: #fff; --dark-card: #1e1b4b; --tab-active: #7064f7; --tab-active-ink: #fff; --font: "Plus Jakarta Sans", Inter, ui-sans-serif, system-ui, sans-serif;
+}
+.dk-root.dk-root[data-skin="violet"][data-mode="dark"] {
+  --bg: #0d0e18; --panel: #161827; --panel-solid: #161827; --panel-border: rgba(255, 255, 255, .06); --tile: #1c1e33; --chip: #24234a; --nav-bg: #12131f; --text: #eef0fb; --muted: #9ea2bd; --line: rgba(255, 255, 255, .07); --track: #232540; --ink: #eef0fb;
+  --accent: #9a90fa; --s1: #9a90fa; --s2: #5a52c9; --s3: #34375a;
+}
+.dk-root[data-skin="violet"] .dk-app { grid-template-columns: 232px minmax(0, 1fr); }
+.dk-root[data-skin="violet"] .dk-nav { background: var(--nav-bg); border-right: 1px solid var(--line); }
+.dk-root[data-skin="violet"] .dk-nav-i { border-radius: 12px; }
+.dk-root[data-skin="violet"] .dk-nav-i.on { background: #f6f5fe; color: #7064f7; box-shadow: inset 3px 0 0 #7064f7; }
+.dk-root[data-skin="violet"][data-mode="dark"] .dk-nav-i.on { background: #24234a; color: #c4befd; }
+.dk-root[data-skin="violet"] .dk-head-t h1 { font-size: 28px; font-weight: 700; letter-spacing: -.02em; }
+.dk-root[data-skin="violet"] .dk-search, .dk-root[data-skin="violet"] .dk-icon-btn { background: var(--panel-solid); border: 1px solid var(--panel-border); border-radius: 12px; }
+.dk-root[data-skin="violet"] .dk-btn { border-radius: 12px; background: #7064f7; color: #fff !important; --accent-ink: #fff; }
+.dk-root[data-skin="violet"] .dk-btn-sec { background: var(--panel-solid); color: var(--text) !important; border: 1px solid var(--panel-border); }
+.dk-root[data-skin="violet"] .dk-ichip { background: #f6f5fe; color: #7064f7; }
+.dk-root[data-skin="violet"][data-mode="dark"] .dk-ichip { background: #24234a; color: #c4befd; }

@@ -8,7 +8,7 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
 
 **Files:** `cardstack.css`, `cardstack.js`
 
-**Used in 7 versions:** [ai-admin-dashboard](../../../versions/ai-admin-dashboard/), [ai-dashboard-v2](../../../versions/ai-dashboard-v2/), [dashboard-v11](../../../versions/dashboard-v11/), [dashboard-v12](../../../versions/dashboard-v12/), [dashboard-v14](../../../versions/dashboard-v14/), [dashboard-v5](../../../versions/dashboard-v5/), [dashboard-v64](../../../versions/dashboard-v64/)
+**Used in 8 versions:** [ai-admin-dashboard](../../../versions/ai-admin-dashboard/), [ai-dashboard-v2](../../../versions/ai-dashboard-v2/), [dashboard-v1](../../../versions/dashboard-v1/), [dashboard-v11](../../../versions/dashboard-v11/), [dashboard-v12](../../../versions/dashboard-v12/), [dashboard-v14](../../../versions/dashboard-v14/), [dashboard-v5](../../../versions/dashboard-v5/), [dashboard-v64](../../../versions/dashboard-v64/)
 
 ## Example (from `ai-admin-dashboard`)
 

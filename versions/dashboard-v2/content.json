@@ -5,422 +5,25 @@
   "currency": "USD",
   "notifications": [
     {
-      "title": "New deal assigned to you",
-      "time": "2 min ago",
-      "from": "Priya Raman"
-    },
-    {
-      "title": "Invoice INV-2043 is overdue",
-      "time": "1 h ago",
-      "from": "Billing"
-    },
-    {
-      "title": "Noah Fischer mentioned you",
-      "time": "3 h ago",
-      "from": "Noah Fischer"
+      "title": "NOVA crossed $115",
+      "time": "5 min ago",
+      "from": "Watchlist"
     }
   ],
-  "brand": {
-    "name": "TechDSolution",
-    "logo": "../../assets/brand/techdsolution-logo.png",
-    "logoDark": "../../assets/brand/techdsolution-logo-dark.png",
-    "logoMark": "../../assets/brand/techdsolution-mark.png",
-    "logoMarkDark": "../../assets/brand/techdsolution-mark-dark.png",
-    "favicon": "../../assets/brand/techdsolution-icon.png"
-  },
   "user": {
     "name": "Clinton Boniface",
-    "role": "Analyst"
+    "role": "Investor"
   },
   "theme": {
-    "preset": "midnight",
-    "accent": "#fab005",
-    "accent2": "#ff922b"
+    "preset": "clean",
+    "skin": "inkorange",
+    "accent": "#ff5722",
+    "accent2": "#141518",
+    "radius": 22
   },
   "layout": {
-    "nav": "sidebar"
+    "nav": "rail"
   },
-  "pages": [
-    {
-      "id": "analytics",
-      "title": "Analytics",
-      "icon": "analytics",
-      "widgets": [
-        {
-          "type": "kpi",
-          "span": 3,
-          "label": "Income",
-          "value": 184200,
-          "format": "currency",
-          "icon": "wallet",
-          "delta": 8.4,
-          "trend": [
-            32,
-            36,
-            35,
-            25,
-            31,
-            32,
-            36,
-            41,
-            40,
-            40
-          ]
-        },
-        {
-          "type": "kpi",
-          "span": 3,
-          "label": "Active users",
-          "value": 28410,
-          "format": "compact",
-          "icon": "users",
-          "delta": 5.2,
-          "trend": [
-            33,
-            34,
-            33,
-            30,
-            33,
-            31,
-            35,
-            46,
-            38,
-            47
-          ]
-        },
-        {
-          "type": "kpi",
-          "span": 3,
-          "label": "Transactions",
-          "value": 94120,
-          "format": "compact",
-          "icon": "transfer",
-          "delta": 11,
-          "trend": [
-            26,
-            39,
-            30,
-            28,
-            30,
-            30,
-            44,
-            42,
-            41,
-            44
-          ]
-        },
-        {
-          "type": "kpi",
-          "span": 3,
-          "label": "Avg ticket",
-          "value": 64.2,
-          "format": "currency",
-          "icon": "tag",
-          "delta": -1.2
-        },
-        {
-          "type": "bar",
-          "span": 8,
-          "title": "Income by month",
-          "labels": [
-            "Jan",
-            "Feb",
-            "Mar",
-            "Apr",
-            "May",
-            "Jun",
-            "Jul",
-            "Aug",
-            "Sep",
-            "Oct",
-            "Nov",
-            "Dec"
-          ],
-          "series": [
-            {
-              "name": "Income",
-              "data": [
-                144000,
-                162000,
-                164000,
-                160000,
-                152000,
-                172000,
-                182000,
-                190000,
-                179000,
-                164000,
-                170000,
-                181000
-              ]
-            }
-          ],
-          "format": "currency"
-        },
-        {
-          "type": "donut",
-          "span": 4,
-          "title": "Users by plan",
-          "items": [
-            {
-              "label": "Free",
-              "value": 18200
-            },
-            {
-              "label": "Plus",
-              "value": 7300
-            },
-            {
-              "label": "Business",
-              "value": 2910
-            }
-          ],
-          "format": "compact"
-        },
-        {
-          "type": "table",
-          "span": 12,
-          "title": "Transactions",
-          "columns": [
-            {
-              "key": "title",
-              "label": "Description",
-              "type": "strong"
-            },
-            {
-              "key": "subtitle",
-              "label": "Category"
-            },
-            {
-              "key": "meta",
-              "label": "Date"
-            },
-            {
-              "key": "value",
-              "label": "Amount",
-              "type": "money"
-            }
-          ],
-          "rows": [
-            {
-              "title": "Grocery market",
-              "subtitle": "Food · Card 4821",
-              "value": -84.2,
-              "meta": "Today",
-              "icon": "cart",
-              "format": "currency"
-            },
-            {
-              "title": "Salary",
-              "subtitle": "Income · Transfer",
-              "value": 5400,
-              "meta": "Dec 05",
-              "icon": "wallet",
-              "format": "currency"
-            },
-            {
-              "title": "Streaming plan",
-              "subtitle": "Subscriptions",
-              "value": -15.99,
-              "meta": "Dec 04",
-              "icon": "play",
-              "format": "currency"
-            },
-            {
-              "title": "Coffee corner",
-              "subtitle": "Food · Card 4821",
-              "value": -6.5,
-              "meta": "Dec 04",
-              "icon": "gift",
-              "format": "currency"
-            },
-            {
-              "title": "Electric bill",
-              "subtitle": "Utilities",
-              "value": -112.4,
-              "meta": "Dec 03",
-              "icon": "zap",
-              "format": "currency"
-            },
-            {
-              "title": "Freelance payout",
-              "subtitle": "Income · Transfer",
-              "value": 1250,
-              "meta": "Dec 02",
-              "icon": "briefcase",
-              "format": "currency"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "transactions",
-      "title": "Transactions",
-      "icon": "transfer",
-      "widgets": [
-        {
-          "type": "table",
-          "span": 12,
-          "title": "Transactions",
-          "columns": [
-            {
-              "key": "title",
-              "label": "Description",
-              "type": "strong"
-            },
-            {
-              "key": "subtitle",
-              "label": "Category"
-            },
-            {
-              "key": "meta",
-              "label": "Date"
-            },
-            {
-              "key": "value",
-              "label": "Amount",
-              "type": "money"
-            }
-          ],
-          "rows": [
-            {
-              "title": "Grocery market",
-              "subtitle": "Food · Card 4821",
-              "value": -84.2,
-              "meta": "Today",
-              "icon": "cart",
-              "format": "currency"
-            },
-            {
-              "title": "Salary",
-              "subtitle": "Income · Transfer",
-              "value": 5400,
-              "meta": "Dec 05",
-              "icon": "wallet",
-              "format": "currency"
-            },
-            {
-              "title": "Streaming plan",
-              "subtitle": "Subscriptions",
-              "value": -15.99,
-              "meta": "Dec 04",
-              "icon": "play",
-              "format": "currency"
-            },
-            {
-              "title": "Coffee corner",
-              "subtitle": "Food · Card 4821",
-              "value": -6.5,
-              "meta": "Dec 04",
-              "icon": "gift",
-              "format": "currency"
-            },
-            {
-              "title": "Electric bill",
-              "subtitle": "Utilities",
-              "value": -112.4,
-              "meta": "Dec 03",
-              "icon": "zap",
-              "format": "currency"
-            },
-            {
-              "title": "Freelance payout",
-              "subtitle": "Income · Transfer",
-              "value": 1250,
-              "meta": "Dec 02",
-              "icon": "briefcase",
-              "format": "currency"
-            },
-            {
-              "title": "Airline ticket",
-              "subtitle": "Travel",
-              "value": -389,
-              "meta": "Nov 30",
-              "icon": "globe",
-              "format": "currency"
-            },
-            {
-              "title": "Gym membership",
-              "subtitle": "Health",
-              "value": -45,
-              "meta": "Nov 29",
-              "icon": "heart",
-              "format": "currency"
-            }
-          ],
-          "searchable": true
-        }
-      ]
-    },
-    {
-      "id": "settings",
-      "title": "Settings",
-      "icon": "settings",
-      "widgets": [
-        {
-          "type": "settings",
-          "span": 7,
-          "title": "Workspace",
-          "fields": [
-            {
-              "label": "Workspace name",
-              "type": "text",
-              "value": "My workspace"
-            },
-            {
-              "label": "Currency",
-              "type": "select",
-              "options": [
-                "USD",
-                "EUR",
-                "GBP",
-                "NGN"
-              ],
-              "value": "USD"
-            },
-            {
-              "label": "Email digests",
-              "help": "Weekly summary every Monday",
-              "type": "toggle",
-              "value": true
-            },
-            {
-              "label": "Two-factor sign-in",
-              "type": "toggle",
-              "value": true
-            },
-            {
-              "label": "Compact tables",
-              "type": "toggle",
-              "value": false
-            }
-          ],
-          "save": "Save changes"
-        },
-        {
-          "type": "profile",
-          "span": 5,
-          "name": "Maya Okafor",
-          "role": "Owner",
-          "stats": [
-            {
-              "label": "Projects",
-              "value": 12
-            },
-            {
-              "label": "Clients",
-              "value": 48
-            },
-            {
-              "label": "Years",
-              "value": 4
-            }
-          ]
-        }
-      ]
-    }
-  ],
   "features": {
     "commandPalette": true,
     "themeToggle": true,
@@ -434,6 +37,745 @@
     "entrance": true,
     "live": true,
     "sound": true,
-    "undo": true
+    "undo": true,
+    "searchPlaceholder": "Search tickers, reports…",
+    "palettes": [
+      {
+        "name": "Orange",
+        "accent": "#ff5722",
+        "accent2": "#141518"
+      },
+      {
+        "name": "Emerald",
+        "accent": "#10b981",
+        "accent2": "#141518"
+      },
+      {
+        "name": "Blue",
+        "accent": "#2563eb",
+        "accent2": "#141518"
+      },
+      {
+        "name": "Rose",
+        "accent": "#e11d48",
+        "accent2": "#141518"
+      }
+    ]
+  },
+  "pages": [
+    {
+      "id": "overview",
+      "title": "Portfolio overview",
+      "icon": "home",
+      "widgets": [
+        {
+          "type": "cards",
+          "span": 12,
+          "cols": 4,
+          "items": [
+            {
+              "title": "Invest for your future",
+              "meta": "$254.32 this month"
+            },
+            {
+              "title": "Early for kids",
+              "meta": "Explore"
+            },
+            {
+              "title": "Balance your budget",
+              "meta": "April"
+            },
+            {
+              "title": "Retire on your terms",
+              "meta": "Explore"
+            }
+          ]
+        },
+        {
+          "type": "stats",
+          "span": 4,
+          "dark": true,
+          "title": "NOVA · current price",
+          "subtitle": "114.72 USD · +1.8% today",
+          "items": [
+            {
+              "label": "Open",
+              "value": 112.9
+            },
+            {
+              "label": "High",
+              "value": 115.4
+            },
+            {
+              "label": "Low",
+              "value": 112.1
+            },
+            {
+              "label": "Vol",
+              "value": "18.2M"
+            },
+            {
+              "label": "P/E",
+              "value": 28.4
+            },
+            {
+              "label": "Mkt cap",
+              "value": "$412B"
+            }
+          ],
+          "action": "Buy"
+        },
+        {
+          "type": "bar",
+          "span": 4,
+          "title": "Active users",
+          "labels": [
+            "Wed",
+            "Thu",
+            "Fri",
+            "Sat",
+            "Sun",
+            "Mon",
+            "Tue"
+          ],
+          "series": [
+            {
+              "name": "Users",
+              "data": [
+                88,
+                102,
+                126.3,
+                74,
+                69,
+                111,
+                118
+              ]
+            }
+          ],
+          "format": "currency",
+          "highlight": 2
+        },
+        {
+          "type": "stats",
+          "span": 4,
+          "title": "Portfolio",
+          "items": [
+            {
+              "label": "Type",
+              "value": "General"
+            },
+            {
+              "label": "Total investment",
+              "value": 4389.8,
+              "format": "currency",
+              "delta": -1.321
+            },
+            {
+              "label": "Net growth score",
+              "value": 7320,
+              "format": "currency"
+            },
+            {
+              "label": "Strategy",
+              "value": "Steady growth"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "span": 8,
+          "title": "Recent transactions",
+          "columns": [
+            {
+              "key": "a",
+              "label": "Activity",
+              "type": "strong"
+            },
+            {
+              "key": "p",
+              "label": "Price",
+              "type": "money"
+            },
+            {
+              "key": "d",
+              "label": "Date · time"
+            },
+            {
+              "key": "n",
+              "label": "Note"
+            },
+            {
+              "key": "st",
+              "label": "Status",
+              "type": "badge"
+            }
+          ],
+          "rows": [
+            {
+              "a": "Bought 12 × NOVA",
+              "p": 1376.64,
+              "d": "Dec 7 · 09:31",
+              "n": "Limit order",
+              "st": "Successful"
+            },
+            {
+              "a": "Dividend · ORBT",
+              "p": 42.1,
+              "d": "Dec 6 · 08:00",
+              "n": "Quarterly",
+              "st": "Successful"
+            },
+            {
+              "a": "Sold 5 × KELP",
+              "p": 610.5,
+              "d": "Dec 5 · 15:12",
+              "n": "Market",
+              "st": "Pending"
+            },
+            {
+              "a": "Auto-invest · index fund",
+              "p": 500,
+              "d": "Dec 1 · 07:00",
+              "n": "Monthly plan",
+              "st": "Successful"
+            },
+            {
+              "a": "Bought 3 × VRDN",
+              "p": 812.7,
+              "d": "Nov 29 · 14:44",
+              "n": "Market",
+              "st": "Failed"
+            }
+          ],
+          "badges": {
+            "Successful": "good",
+            "Pending": "warn",
+            "Failed": "bad",
+            "Confirmed": "good",
+            "Scheduled": "info",
+            "Macro event": "muted",
+            "Earnings": "warn",
+            "Primary": "good",
+            "Verified": "good",
+            "Linked": "info"
+          },
+          "tabs": [
+            "This week",
+            "This month"
+          ],
+          "action": "Filter"
+        },
+        {
+          "type": "balance",
+          "span": 4,
+          "dark": true,
+          "label": "Your balance",
+          "value": 70147.41,
+          "format": "currency",
+          "deltaLabel": "You invested $1,226.30 in the last 30 days",
+          "actions": [
+            {
+              "label": "Deposit",
+              "icon": "down"
+            },
+            {
+              "label": "Withdraw",
+              "icon": "up"
+            },
+            {
+              "label": "Transfer",
+              "icon": "transfer"
+            }
+          ]
+        }
+      ],
+      "subtitle": "Portfolio · activity · key metrics · reports",
+      "tabs": [
+        "Portfolio overview",
+        "Activity",
+        "Key metrics",
+        "Reports"
+      ],
+      "actions": [
+        {
+          "label": "Buy"
+        },
+        {
+          "label": "Sell"
+        }
+      ]
+    },
+    {
+      "id": "calendar",
+      "title": "Financial calendar",
+      "icon": "calendar",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 4,
+          "label": "Next dividend",
+          "value": 42.1,
+          "format": "currency",
+          "icon": "coins",
+          "sub": "ORBT · Dec 18"
+        },
+        {
+          "type": "kpi",
+          "span": 4,
+          "label": "Monthly expected yield",
+          "value": 186.4,
+          "format": "currency",
+          "icon": "chart"
+        },
+        {
+          "type": "kpi",
+          "span": 4,
+          "label": "Scheduled auto-invest",
+          "value": 500,
+          "format": "currency",
+          "icon": "refresh",
+          "sub": "per month"
+        },
+        {
+          "type": "table",
+          "span": 12,
+          "title": "Schedules",
+          "columns": [
+            {
+              "key": "d",
+              "label": "Date",
+              "type": "strong"
+            },
+            {
+              "key": "t",
+              "label": "Event"
+            },
+            {
+              "key": "x",
+              "label": "Detail"
+            },
+            {
+              "key": "st",
+              "label": "Tag",
+              "type": "badge"
+            }
+          ],
+          "rows": [
+            {
+              "d": "Dec 9",
+              "t": "Rate decision",
+              "x": "Central bank meeting",
+              "st": "Macro event"
+            },
+            {
+              "d": "Dec 12",
+              "t": "NOVA earnings",
+              "x": "Q4 results after close",
+              "st": "Earnings"
+            },
+            {
+              "d": "Dec 18",
+              "t": "ORBT dividend",
+              "x": "$0.42 per share",
+              "st": "Confirmed"
+            },
+            {
+              "d": "Jan 1",
+              "t": "Auto-invest",
+              "x": "$500 into the index fund",
+              "st": "Scheduled"
+            }
+          ],
+          "badges": {
+            "Successful": "good",
+            "Pending": "warn",
+            "Failed": "bad",
+            "Confirmed": "good",
+            "Scheduled": "info",
+            "Macro event": "muted",
+            "Earnings": "warn",
+            "Primary": "good",
+            "Verified": "good",
+            "Linked": "info"
+          }
+        }
+      ],
+      "subtitle": "Financial calendar and schedules",
+      "actions": [
+        {
+          "label": "Back to overview"
+        }
+      ]
+    },
+    {
+      "id": "analytics",
+      "title": "Analytics",
+      "icon": "analytics",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 4,
+          "label": "All-time ROI",
+          "value": 34.2,
+          "format": "percent",
+          "icon": "up"
+        },
+        {
+          "type": "kpi",
+          "span": 4,
+          "label": "Sharpe ratio",
+          "value": 2.45,
+          "icon": "target"
+        },
+        {
+          "type": "kpi",
+          "span": 4,
+          "label": "Beta",
+          "value": 0.85,
+          "icon": "activity"
+        },
+        {
+          "type": "bar",
+          "span": 6,
+          "title": "Sector diversification",
+          "labels": [
+            "Technology",
+            "Healthcare",
+            "Energy",
+            "Consumer"
+          ],
+          "series": [
+            {
+              "name": "Weight",
+              "data": [
+                42,
+                24,
+                18,
+                16
+              ]
+            }
+          ],
+          "format": "percent",
+          "highlight": 0
+        },
+        {
+          "type": "list",
+          "span": 6,
+          "title": "Top performers vs laggards",
+          "items": [
+            {
+              "title": "NOVA · Nova Systems",
+              "value": "+48.2%",
+              "badge": "Top"
+            },
+            {
+              "title": "ORBT · Orbit Health",
+              "value": "+22.6%",
+              "badge": "Top"
+            },
+            {
+              "title": "KELP · Kelp Foods",
+              "value": "-6.1%",
+              "badge": "Lag"
+            },
+            {
+              "title": "VRDN · Verdant Energy",
+              "value": "-11.4%",
+              "badge": "Lag"
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "span": 12,
+          "title": "Portfolio value",
+          "labels": [
+            "Jul",
+            "Aug",
+            "Sep",
+            "Oct",
+            "Nov",
+            "Dec"
+          ],
+          "series": [
+            {
+              "name": "Value",
+              "data": [
+                62840,
+                65085,
+                67287,
+                63321,
+                66406,
+                68418
+              ]
+            }
+          ],
+          "format": "currency"
+        }
+      ],
+      "subtitle": "In-depth portfolio analytics",
+      "actions": [
+        {
+          "label": "Back to overview"
+        }
+      ]
+    },
+    {
+      "id": "vaults",
+      "title": "Portfolios",
+      "icon": "briefcase",
+      "widgets": [
+        {
+          "type": "cards",
+          "span": 12,
+          "cols": 3,
+          "items": [
+            {
+              "title": "Core growth",
+              "text": "$41,280 · YTD +18.4%",
+              "meta": "12 holdings",
+              "actions": [
+                "Open"
+              ]
+            },
+            {
+              "title": "Retirement",
+              "text": "$22,910 · YTD +9.2%",
+              "meta": "8 holdings",
+              "actions": [
+                "Open"
+              ]
+            },
+            {
+              "title": "Innovation",
+              "text": "$5,957 · YTD +31.7%",
+              "meta": "5 holdings",
+              "actions": [
+                "Open"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "span": 12,
+          "title": "Holdings",
+          "columns": [
+            {
+              "key": "t",
+              "label": "Ticker",
+              "type": "mono"
+            },
+            {
+              "key": "n",
+              "label": "Name",
+              "type": "strong"
+            },
+            {
+              "key": "s",
+              "label": "Shares",
+              "type": "number"
+            },
+            {
+              "key": "b",
+              "label": "Avg buy",
+              "type": "money"
+            },
+            {
+              "key": "c",
+              "label": "Current",
+              "type": "money"
+            },
+            {
+              "key": "r",
+              "label": "Total return",
+              "type": "delta"
+            }
+          ],
+          "rows": [
+            {
+              "t": "NOVA",
+              "n": "Nova Systems",
+              "s": 120,
+              "b": 77.4,
+              "c": 114.72,
+              "r": 48.2
+            },
+            {
+              "t": "ORBT",
+              "n": "Orbit Health",
+              "s": 80,
+              "b": 52.1,
+              "c": 63.9,
+              "r": 22.6
+            },
+            {
+              "t": "KELP",
+              "n": "Kelp Foods",
+              "s": 60,
+              "b": 41.2,
+              "c": 38.7,
+              "r": -6.1
+            },
+            {
+              "t": "VRDN",
+              "n": "Verdant Energy",
+              "s": 40,
+              "b": 30.8,
+              "c": 27.3,
+              "r": -11.4
+            }
+          ]
+        }
+      ],
+      "subtitle": "Multi-portfolio asset vaults",
+      "actions": [
+        {
+          "label": "Back to overview"
+        }
+      ]
+    },
+    {
+      "id": "settings",
+      "title": "Settings",
+      "icon": "settings",
+      "widgets": [
+        {
+          "type": "settings",
+          "span": 6,
+          "title": "Personal & tax info",
+          "fields": [
+            {
+              "label": "Name",
+              "value": "Clinton Boniface"
+            },
+            {
+              "label": "Email",
+              "value": "clinton@techdsolution.com"
+            },
+            {
+              "label": "Tax ID",
+              "value": "•••-••-4821"
+            },
+            {
+              "label": "Base currency",
+              "type": "select",
+              "options": [
+                "USD",
+                "EUR",
+                "GBP",
+                "NGN"
+              ],
+              "value": "USD"
+            }
+          ],
+          "save": "Save"
+        },
+        {
+          "type": "settings",
+          "span": 6,
+          "title": "Security & trading",
+          "fields": [
+            {
+              "label": "Two-factor authentication",
+              "type": "toggle",
+              "value": true
+            },
+            {
+              "label": "Biometric login",
+              "type": "toggle",
+              "value": true
+            },
+            {
+              "label": "Auto-rebalance",
+              "type": "toggle",
+              "value": false
+            },
+            {
+              "label": "Dividend reinvestment",
+              "type": "toggle",
+              "value": true
+            }
+          ],
+          "save": "Update security"
+        },
+        {
+          "type": "list",
+          "span": 12,
+          "title": "Linked institutions",
+          "items": [
+            {
+              "title": "Harbor Bank ••4821",
+              "badge": "Primary",
+              "icon": "building"
+            },
+            {
+              "title": "Northline Credit Union ••1190",
+              "badge": "Verified",
+              "icon": "building"
+            },
+            {
+              "title": "Summit Brokerage",
+              "badge": "Linked",
+              "icon": "building"
+            }
+          ]
+        }
+      ],
+      "subtitle": "Settings and preferences",
+      "actions": [
+        {
+          "label": "Back to overview"
+        }
+      ]
+    },
+    {
+      "id": "connect",
+      "title": "QR connect",
+      "icon": "grid",
+      "widgets": [
+        {
+          "type": "note",
+          "span": 6,
+          "title": "QR terminal & hardware connect",
+          "text": "Scan to link your hardware wallet. Address: 0xA1b2…9F3e (demo).",
+          "icon": "grid",
+          "cta": {
+            "label": "Copy address"
+          }
+        },
+        {
+          "type": "list",
+          "span": 6,
+          "title": "Paired devices",
+          "items": [
+            {
+              "title": "Desktop · Lagos",
+              "subtitle": "Last used today",
+              "icon": "phone"
+            },
+            {
+              "title": "Phone",
+              "subtitle": "Last used yesterday",
+              "icon": "phone"
+            }
+          ]
+        }
+      ],
+      "subtitle": "Scan QR and connect",
+      "actions": [
+        {
+          "label": "Back to overview"
+        }
+      ]
+    }
+  ],
+  "brand": {
+    "name": "TechDSolution",
+    "logo": "../../assets/brand/techdsolution-logo.png",
+    "logoDark": "../../assets/brand/techdsolution-logo-dark.png",
+    "logoMark": "../../assets/brand/techdsolution-mark.png",
+    "logoMarkDark": "../../assets/brand/techdsolution-mark-dark.png",
+    "favicon": "../../assets/brand/techdsolution-icon.png"
   }
 }
