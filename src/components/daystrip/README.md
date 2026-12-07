@@ -8,9 +8,9 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
 
 **Files:** `daystrip.css`, `daystrip.js`
 
-**Used in 4 versions:** [dashboard-v26](../../../versions/dashboard-v26/), [dashboard-v29](../../../versions/dashboard-v29/), [dashboard-v60](../../../versions/dashboard-v60/), [dashboard-v63](../../../versions/dashboard-v63/)
+**Used in 5 versions:** [dashboard-v22](../../../versions/dashboard-v22/), [dashboard-v26](../../../versions/dashboard-v26/), [dashboard-v29](../../../versions/dashboard-v29/), [dashboard-v60](../../../versions/dashboard-v60/), [dashboard-v63](../../../versions/dashboard-v63/)
 
-## Example (from `dashboard-v26`)
+## Example (from `dashboard-v22`)
 
 ```json
 {
@@ -18,23 +18,28 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
   "span": 4,
   "title": "December 2026",
   "today": "2026-12-07",
-  "note": "3 events",
+  "note": "4 on the schedule",
   "items": [
     {
-      "time": "09:30",
-      "title": "Pipeline stand-up",
-      "place": "Room 2"
-    },
-    {
-      "time": "11:00",
-      "title": "Discovery call · Lumen Labs",
-      "place": "Zoom",
+      "time": "12:45",
+      "title": "Breakthrough Brainstorm",
+      "place": "Call · 4 people",
       "next": true
     },
     {
+      "time": "14:30",
+      "title": "Design Sync",
+      "place": "Room B"
+    },
+    {
       "time": "16:00",
-      "title": "Board meeting",
-      "place": "4th floor"
+      "title": "Team Retro",
+      "place": "Call"
+    },
+    {
+      "time": "17:15",
+      "title": "Client Onboarding",
+      "place": "Call"
     }
   ]
 }

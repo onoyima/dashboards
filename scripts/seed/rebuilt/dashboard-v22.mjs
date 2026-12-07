@@ -1,0 +1,59 @@
+// dashboard-v22 rebuilt from its full preview (docs/captures/dashboard-v22.md). Skin: grove (deep-green pill rail, mint keys).
+import { kpi, bar, donut, list, table, prog, s, page, line, wave, version, USER_NAME } from '../lib.mjs';
+
+const TEAM = ['Amina Yusuf', 'Daniel Osei', 'Mei Tanaka', 'Rafael Costa', 'Leah Brennan', 'Kofi Mensah'];
+const VIDS = [['Cranial approach · step by step', 'Surgery', '14:22', 'Dr. Amina Yusuf'], ['Spinal fusion planning', 'Surgery', '11:08', 'Dr. Daniel Osei'], ['Neuro-anatomy refresher', 'Lectures', '18:40', 'Mei Tanaka'], ['Microscope set-up checklist', 'Uploads', '06:15', 'Rafael Costa'], ['Case review · tumour resection', 'Surgery', '09:52', 'Dr. Amina Yusuf'], ['Ward rounds handover', 'Lectures', '07:30', 'Leah Brennan'], ['Suturing masterclass', 'Lectures', '04:44', 'Kofi Mensah'], ['Post-op imaging walkthrough', 'Uploads', '03:20', 'Mei Tanaka']];
+
+export default version({ id: 'dashboard-v22', order: 28, name: 'Crew', category: 'Team video workspace', style: 'Mint-to-sand gradient frame, deep-green pill icon rail with a mint active circle, dark-green radial hero cards, white r24 cards, mint keys and odometer numbers; Geist type', bestFor: 'Teams that share a video library and meet on calls: members, focus hours, a video player, saved items, cloud storage, chat, calls and settings.', source: { name: 'Dashboard v22', url: 'https://codexrui.com/components/dashboard-v22' }, rebuilt: true }, {
+  user: { name: 'x', role: 'Team lead' },
+  theme: { preset: 'clean', skin: 'grove', accent: '#0e8f6e', accent2: '#8fe0c0', radius: 24 },
+  layout: { nav: 'rail' },
+  features: { commandPalette: true, searchPlaceholder: 'Search videos, people, files', palettes: [{ name: 'Grove', accent: '#0e8f6e', accent2: '#8fe0c0' }, { name: 'Lagoon', accent: '#0e7490', accent2: '#7dd3fc' }, { name: 'Moss', accent: '#4d7c0f', accent2: '#bef264' }, { name: 'Plum', accent: '#7e22ce', accent2: '#d8b4fe' }] },
+  notifications: [{ title: 'Breakthrough Brainstorm starts in 5 min', time: 'Now', from: 'Calls' }, { title: 'Mei commented on “Neuro-anatomy refresher”', time: '18 min ago', from: 'Mei Tanaka' }, { title: 'Kofi joined the workspace', time: '2 h ago', from: 'Members' }],
+  pages: [
+    page('videos', 'Videos', 'play', [
+      kpi('Videos', 8, { icon: 'video', delta: 2 }), kpi('Minutes', 76, { icon: 'clock', delta: 12.5 }), kpi('Views', 75, { icon: 'activity', delta: 8.4 }), kpi('Comments', 118, { icon: 'message', delta: 21 }),
+      { type: 'player', span: 8, title: VIDS[0][0], meta: VIDS[0][3] + ' · Surgery · 1,204 views', length: 862, chapters: [{ t: 0, label: 'Positioning' }, { t: 140, label: 'Incision' }, { t: 390, label: 'Approach' }, { t: 610, label: 'Closure' }, { t: 790, label: 'Notes' }] },
+      list('Up next', VIDS.slice(1, 6).map(([title, tag, len, by]) => ({ title, subtitle: by + ' · ' + tag, meta: len, icon: 'play' })), { span: 4, action: 'Autoplay on' }),
+      { type: 'gallery', span: 12, cols: 4, title: 'All videos', tabs: ['All', 'Surgery', 'Lectures', 'Uploads'], items: VIDS.map(([title, tag, len, by], i) => ({ title, subtitle: by, icon: 'play', tone: i, badge: tag, meta: len })) }
+    ], { subtitle: 'Library', actions: [{ label: 'Upload video' }] }),
+    page('dashboard', 'Dashboard', 'grid', [
+      { type: 'hero', span: 8, eyebrow: '6 members · 3 online', title: 'Work’s always better *together*', text: 'Your team’s videos, calls and files in one calm space.', avatars: TEAM, cta: { label: 'Add member' }, secondary: { label: 'Invite link' }, stats: [{ label: 'deep work today', value: '10.4h' }, { label: 'tasks done', value: '49/83' }, { label: 'projects live', value: '16' }] },
+      { type: 'daystrip', span: 4, title: 'December 2026', today: '2026-12-07', note: '4 on the schedule', items: [{ time: '12:45', title: 'Breakthrough Brainstorm', place: 'Call · 4 people', next: true }, { time: '14:30', title: 'Design Sync', place: 'Room B' }, { time: '16:00', title: 'Team Retro', place: 'Call' }, { time: '17:15', title: 'Client Onboarding', place: 'Call' }] },
+      { type: 'segbar', span: 6, title: 'Data', subtitle: '10.4h tracked today', items: [{ label: 'Deep work · 6h 14m', value: 6.23 }, { label: 'Meetings · 2h 54m', value: 2.9 }, { label: 'Admin · 74m', value: 1.23 }], max: 12, usedLabel: 'h tracked of', caption: 'Deep work 60% · Meetings 28% · Admin 12% · 12h day' },
+      { type: 'stats', span: 6, title: 'Impact', items: [{ label: 'Focus time', value: 18, format: 'percent', icon: 'target', delta: 18 }, { label: 'Videos watched', value: 56, format: 'percent', icon: 'play', delta: 56 }, { label: 'Replies on time', value: 34, format: 'percent', icon: 'message', delta: 34 }] },
+      bar('Statistics', ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'], [s('Tasks done', [9, 12, 14, 8, 11, 3, 2]), s('In progress', [4, 5, 3, 6, 4, 1, 1])], { span: 8, tabs: ['Weekly', 'Monthly'], subtitle: '49 / 83 tasks · 23 projects complete · 16 in progress' }),
+      { type: 'hero', span: 4, dark: true, eyebrow: 'Pro plan', title: 'Unleash your *potential*', text: 'Unlimited team · 1 TB storage · 4K videos', cta: { label: 'Upgrade plan' } },
+      list('Last videos', VIDS.slice(0, 4).map(([title, tag, len, by]) => ({ title, subtitle: by, meta: len, icon: 'play' })), { span: 4, action: 'See all' }),
+      list('Notifications', [['Mei commented on your video', '18 min ago', 'message'], ['Kofi joined the workspace', '2 h ago', 'user'], ['Storage is 68% full', 'Yesterday', 'folder'], ['Weekly digest is ready', 'Mon 08:00', 'mail']].map(([title, subtitle, icon]) => ({ title, subtitle, icon })), { span: 4, action: 'Mark all read' }),
+      list('Members', TEAM.map((title, i) => ({ title, subtitle: ['Neurosurgeon', 'Spine surgeon', 'Researcher', 'Video producer', 'Nurse lead', 'Resident'][i], badge: i % 3 === 2 ? 'Away' : 'Online' })), { span: 4, action: 'Add member' })
+    ], { subtitle: 'Monday, 7 December', actions: [{ label: 'Add member' }] }),
+    page('saved', 'Saved', 'star', [
+      { type: 'cards', span: 8, cols: 3, filters: ['All', 'Videos', 'Docs', 'Links'], items: [['Cranial approach · step by step', 'Videos', '14:22 · saved today'], ['Theatre checklist v3', 'Docs', 'PDF · 2 pages'], ['Imaging atlas', 'Links', 'atlas.example.org'], ['Spinal fusion planning', 'Videos', '11:08 · saved yesterday'], ['Consent form template', 'Docs', 'DOCX · 1 page'], ['Suturing masterclass', 'Videos', '04:44 · saved Dec 2']].map(([title, tag, meta], i) => ({ title, tag, text: 'Saved by ' + TEAM[i % 6], meta, pinned: i < 2, actions: ['Open', 'Remove'] })) },
+      list('Collections', [['Neurosurgery reference', 24], ['Design inspiration', 41], ['Team onboarding', 9], ['Read later', 17]].map(([title, n]) => ({ title, subtitle: n + ' items', icon: 'folder', value: n })), { span: 4, subtitle: '7 items saved right now', action: 'New collection' })
+    ], { subtitle: '91 saved items', actions: [{ label: 'Restore all' }] }),
+    page('cloud', 'Cloud', 'folder', [
+      { type: 'segbar', span: 8, title: 'Storage', subtitle: '68.4 of 100 GB used', max: 100, usedLabel: 'used', items: [{ label: 'Videos', value: 38.2 }, { label: 'Images', value: 14.6 }, { label: 'Documents', value: 9.8 }, { label: 'Other', value: 5.8 }], format: 'number' },
+      { type: 'hero', span: 4, dark: true, eyebrow: 'Running low?', title: 'Get *1 TB* with Pro', text: '4K uploads and unlimited version history.', cta: { label: 'Upgrade' } },
+      { type: 'gallery', span: 12, cols: 4, title: 'Folders', items: [['Surgery footage', '128 files · 31 GB'], ['Lecture slides', '64 files · 4 GB'], ['Brand assets', '212 files · 9 GB'], ['Team recordings', '40 files · 18 GB']].map(([title, subtitle], i) => ({ title, subtitle, icon: 'folder', tone: i })) },
+      table('Recent files', [{ key: 'name', label: 'Name', type: 'strong' }, { key: 'size', label: 'Size' }, { key: 'mod', label: 'Modified' }, { key: 'who', label: 'Shared with', type: 'person' }], [['cranial-approach-4k.mp4', '2.4 GB', 'Today 09:12', 0], ['ward-rounds.pdf', '1.1 MB', 'Today 08:40', 4], ['imaging-set-12.zip', '640 MB', 'Yesterday', 2], ['brand-kit-2026.fig', '84 MB', 'Dec 4', 3], ['retro-notes.docx', '32 KB', 'Dec 3', 1]].map(([name, size, mod, w]) => ({ name, size, mod, who: TEAM[w] })))
+    ], { subtitle: '68.4 / 100 GB', actions: [{ label: 'Upload' }, { label: 'New folder' }] }),
+    page('messages', 'Messages', 'message', [
+      list('Conversations', TEAM.map((title, i) => ({ title, subtitle: ['Can you share the 4K cut?', 'Retro moved to 4 pm', 'Thanks for the notes!', 'Uploading now', 'See you on the call', 'Joined the workspace 👋'][i], meta: ['09:41', '09:12', 'Yesterday', 'Yesterday', 'Dec 5', 'Dec 4'][i], unread: i < 2 })), { span: 4 }),
+      { type: 'chat', span: 8, title: TEAM[0], subtitle: 'Online now', messages: [{ text: 'Morning! Can you share the 4K cut of the cranial approach?' }, { text: 'Sure, uploading it to Surgery footage now.', me: true }, { text: 'Perfect, I want it for the residents’ session at 12:45.' }], suggestions: ['On it', 'Shared ✔'], placeholder: 'Message Amina…' }
+    ], { subtitle: '2 unread', actions: [{ label: 'New message' }] }),
+    page('calls', 'Calls', 'phone', [
+      { type: 'hero', span: 8, dark: true, eyebrow: 'Starts in 5 min', title: 'Breakthrough *Brainstorm*', text: '4 teammates invited · 12:45–13:30', avatars: TEAM.slice(0, 4), cta: { label: 'Start call' }, secondary: { label: 'Copy link' } },
+      bar('This week', ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'], [s('Minutes', [86, 102, 148, 94, 88, 32, 24])], { span: 4, subtitle: '574 min of calls', tabs: ['Overview', 'Shared', 'Comments'] }),
+      list('Upcoming', [['Breakthrough Brainstorm', 'Today 12:45 · 4 people'], ['Design Sync', 'Today 14:30 · 3 people'], ['Team Retro', 'Today 16:00 · 6 people'], ['Client Onboarding', 'Today 17:15 · 2 people']].map(([title, subtitle]) => ({ title, subtitle, icon: 'video', badge: 'Join' })), { span: 6, subtitle: '4 scheduled' }),
+      list('Recent', [[TEAM[1], 'Incoming · 12 min', 'Answered'], [TEAM[2], 'Outgoing · 34 min', 'Answered'], [TEAM[3], 'Missed · 09:02', 'Missed'], [TEAM[4], 'Outgoing · 6 min', 'Answered']].map(([title, subtitle, badge]) => ({ title, subtitle, badge })), { span: 6, subtitle: '1 missed', action: 'Call back' })
+    ], { subtitle: 'Overview', actions: [{ label: 'New call' }] }),
+    page('settings', 'Settings', 'settings', [
+      { type: 'settings', span: 6, title: 'Account', fields: [{ label: 'Name', value: USER_NAME }, { label: 'Role', value: 'Team lead' }, { label: 'Email', value: 'clinton@techdsolution.com' }], save: 'Save changes' },
+      { type: 'settings', span: 6, title: 'Notifications', fields: [['Call invites', true], ['Comments', true], ['New members', false], ['Weekly digest', true]].map(([label, value]) => ({ label, type: 'toggle', value })) },
+      { type: 'settings', span: 6, title: 'Preferences', fields: [{ label: 'Appearance', help: 'Press T to switch', type: 'select', options: ['Day', 'Night', 'System'], value: 'Day' }, { label: 'Language', type: 'select', options: ['English', 'Urdu', 'Arabic'], value: 'English' }, { label: 'Week starts on', type: 'select', options: ['Monday', 'Sunday'], value: 'Monday' }, { label: 'Autoplay videos', type: 'toggle', value: true }, { label: 'Reduce motion', type: 'toggle', value: false }] },
+      { type: 'settings', span: 6, title: 'Security', fields: [{ label: 'Two-factor authentication', help: 'Authenticator app', type: 'toggle', value: true }] },
+      list('Active sessions', [['MacBook Pro · Lagos', 'This device'], ['iPhone · Lagos', '2 h ago'], ['Windows PC · Abuja', 'Dec 3']].map(([title, subtitle]) => ({ title, subtitle, icon: 'lock' })), { span: 6, action: 'Sign out all' })
+    ], { subtitle: 'Account and preferences', actions: [{ label: 'Save changes' }] })
+  ]
+});

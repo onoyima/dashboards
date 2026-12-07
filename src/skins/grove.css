@@ -1,0 +1,39 @@
+/* Skin "grove" (dashboard-v22): soft mint-to-sand page, white frame; deep-green pill icon rail with a mint active circle,
+   dark-green radial hero cards, white r24 cards, mint keys with dark ink; Geist type. */
+.dk-root.dk-root[data-skin="grove"] {
+  --bg: linear-gradient(135deg, #dff3ea, #f3ede0); --frame: #f3f6f4; --panel: #fff; --panel-solid: #fff; --panel-border: rgba(14, 80, 60, .06); --tile: #eef6f2; --chip: #e7f4ee;
+  --panel-shadow: 0 16px 36px -30px rgba(10, 60, 45, .35); --text: #10231d; --muted: #6c7f78; --line: #e4ece8; --track: #e2efe9; --ink: #10231d; --radius: 24px; --gap: 16px;
+  --accent: #0e8f6e; --accent-2: #8fe0c0; --s1: #0e8f6e; --s2: #8fe0c0; --s3: #124236; --s4: #e5b45a; --s5: #5aa9e6; --s6: #c96a4b;
+  --hero-bg: radial-gradient(90% 120% at 85% 0%, #1d6a55, transparent 60%), linear-gradient(135deg, #124236, #0a2a23); --hero-ink: #fff; --dark-card: #0f3a2f;
+  --tab-active: #124236; --tab-active-ink: #fff; --font: Geist, Inter, ui-sans-serif, system-ui, sans-serif;
+}
+.dk-root.dk-root[data-skin="grove"][data-mode="dark"] {
+  --bg: linear-gradient(135deg, #07140f, #121410); --frame: #0c1713; --panel: #13221d; --panel-solid: #13221d; --tile: #182c25; --chip: #1b3029; --text: #e8f4ef; --muted: #93a8a0;
+  --line: rgba(255, 255, 255, .07); --track: #1f362e; --ink: #e8f4ef; --dark-card: #0a2a23; --s3: #5fc7a4; --s7: #a7c4ff; --tab-active: #8fe0c0; --tab-active-ink: #0a2a23; --panel-shadow: 0 16px 36px -30px #000;
+}
+.dk-root[data-skin="grove"] { background: var(--bg); }
+.dk-root[data-skin="grove"] .dk-app { grid-template-columns: 64px minmax(0, 1fr); gap: 24px; margin: 18px; padding: 16px 26px 30px 16px; background: var(--frame); border-radius: 34px; min-height: calc(100vh - 36px); }
+.dk-root[data-skin="grove"] .dk-main { padding: 4px 0 0; }
+.dk-root[data-skin="grove"] .dk-nav { position: sticky; top: 16px; height: calc(100vh - 68px); width: 64px; padding: 12px 0; gap: 6px; align-items: center; border-radius: 40px; background: #124236; border: 0; }
+.dk-root[data-skin="grove"] .dk-nav > .dk-brand { padding: 0 0 10px; justify-content: center; }
+.dk-root[data-skin="grove"] .dk-nav > .dk-brand b, .dk-root[data-skin="grove"] .dk-nav-i > span, .dk-root[data-skin="grove"] .dk-nav-g, .dk-root[data-skin="grove"] .dk-promo, .dk-root[data-skin="grove"] .dk-collapse { display: none; }
+.dk-root[data-skin="grove"] .dk-brand-img { width: 44px; height: 44px; border-radius: 50%; background: #fff; display: grid; place-items: center; overflow: hidden; } .dk-root[data-skin="grove"] .dk-brand-img .dk-logo-i { width: 34px; height: auto; }
+.dk-root[data-skin="grove"][data-mode="dark"] .dk-nav .dk-brand-img .dk-logo-i:not(.dk-logo-d) { display: block !important; } .dk-root[data-skin="grove"] .dk-nav .dk-brand-img .dk-logo-d { display: none !important; }
+.dk-root[data-skin="grove"] .dk-nav-list { gap: 4px; align-items: center; } .dk-root[data-skin="grove"] .dk-nav-end { align-items: center; gap: 4px; }
+.dk-root[data-skin="grove"] .dk-nav-i { width: 44px; height: 44px; padding: 0; border-radius: 50%; justify-content: center; color: rgba(255, 255, 255, .66); position: relative; flex: none; }
+.dk-root[data-skin="grove"] .dk-nav-i:hover { background: rgba(255, 255, 255, .1); color: #fff; }
+.dk-root[data-skin="grove"] .dk-nav-i.on { background: #8fe0c0; color: #0a2a23; }
+.dk-root[data-skin="grove"] .dk-nav-i em { position: absolute; top: -2px; right: -3px; min-width: 15px; height: 15px; line-height: 15px; padding: 0 4px; font-size: 9px; background: #8fe0c0; color: #0a2a23; border-radius: 99px; font-style: normal; }
+.dk-root[data-skin="grove"] .dk-nav-user .dk-avatar { outline: 2px solid #8fe0c0; } .dk-root[data-skin="grove"] .dk-nav-user div { display: none; }
+.dk-root[data-skin="grove"] .dk-head { flex-wrap: nowrap; } .dk-root[data-skin="grove"] .dk-head-t { flex: 1; min-width: 0; }
+.dk-root[data-skin="grove"] .dk-head-t h1 { font-size: 32px; font-weight: 600; letter-spacing: -.03em; }
+.dk-root[data-skin="grove"] .dk-head-a { flex-wrap: nowrap; gap: 8px; }
+.dk-root[data-skin="grove"] .dk-search { width: 280px; height: 44px; border-radius: 99px; background: var(--panel-solid); border: 0; }
+.dk-root[data-skin="grove"] .dk-icon-btn { width: 44px; height: 44px; border-radius: 50%; background: var(--panel-solid); border: 0; }
+.dk-root[data-skin="grove"] .dk-head-user div { display: none; }
+.dk-root[data-skin="grove"] .dk-btn { border-radius: 99px; background: #8fe0c0; --accent-ink: #0a2a23; color: #0a2a23; }
+.dk-root[data-skin="grove"] .dk-btn-sec { background: var(--chip); color: var(--text); border: 0; }
+.dk-root[data-skin="grove"] .dk-seg button.on { background: #124236; color: #fff; } .dk-root[data-skin="grove"][data-mode="dark"] .dk-seg button.on { background: #8fe0c0; color: #0a2a23; }
+.dk-root[data-skin="grove"] .dk-card.dk-dark { background: var(--hero-bg); color: #fff; }
+.dk-root[data-skin="grove"] .dk-w-hero .dk-btn, .dk-root[data-skin="grove"] .dk-dark .dk-btn { background: #8fe0c0; color: #0a2a23 !important; }
+.dk-root[data-skin="grove"] .dk-segbar i:first-child { background: #0e8f6e; }

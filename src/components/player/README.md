@@ -8,41 +8,38 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
 
 **Files:** `player.css`, `player.js`
 
-**Used in 2 versions:** [dashboard-v29](../../../versions/dashboard-v29/), [dashboard-v60](../../../versions/dashboard-v60/)
+**Used in 3 versions:** [dashboard-v22](../../../versions/dashboard-v22/), [dashboard-v29](../../../versions/dashboard-v29/), [dashboard-v60](../../../versions/dashboard-v60/)
 
-## Example (from `dashboard-v29`)
+## Example (from `dashboard-v22`)
 
 ```json
 {
   "type": "player",
   "span": 8,
-  "title": "Zenith Retail — discovery call",
-  "host": "Amara Osei",
-  "guest": "Ana Ruiz",
-  "meta": "Recorded Dec 2 · 32 min",
-  "length": 1920,
+  "title": "Cranial approach · step by step",
+  "meta": "Dr. Amina Yusuf · Surgery · 1,204 views",
+  "length": 862,
   "chapters": [
     {
       "t": 0,
-      "label": "Intro"
+      "label": "Positioning"
     },
     {
-      "t": 260,
-      "label": "Pain points"
+      "t": 140,
+      "label": "Incision"
     },
     {
-      "t": 1040,
-      "label": "Pricing"
+      "t": 390,
+      "label": "Approach"
     },
     {
-      "t": 1610,
-      "label": "Next steps"
+      "t": 610,
+      "label": "Closure"
+    },
+    {
+      "t": 790,
+      "label": "Notes"
     }
-  ],
-  "tabs": [
-    "Sales calls",
-    "Demos",
-    "Training"
   ]
 }
 ```

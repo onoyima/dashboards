@@ -5,587 +5,35 @@
   "currency": "USD",
   "notifications": [
     {
-      "title": "New deal assigned to you",
-      "time": "2 min ago",
-      "from": "Priya Raman"
+      "title": "Breakthrough Brainstorm starts in 5 min",
+      "time": "Now",
+      "from": "Calls"
     },
     {
-      "title": "Invoice INV-2043 is overdue",
-      "time": "1 h ago",
-      "from": "Billing"
+      "title": "Mei commented on “Neuro-anatomy refresher”",
+      "time": "18 min ago",
+      "from": "Mei Tanaka"
     },
     {
-      "title": "Noah Fischer mentioned you",
-      "time": "3 h ago",
-      "from": "Noah Fischer"
+      "title": "Kofi joined the workspace",
+      "time": "2 h ago",
+      "from": "Members"
     }
   ],
-  "brand": {
-    "name": "TechDSolution",
-    "logo": "../../assets/brand/techdsolution-logo.png",
-    "logoDark": "../../assets/brand/techdsolution-logo-dark.png",
-    "logoMark": "../../assets/brand/techdsolution-mark.png",
-    "logoMarkDark": "../../assets/brand/techdsolution-mark-dark.png",
-    "favicon": "../../assets/brand/techdsolution-icon.png"
-  },
   "user": {
     "name": "Clinton Boniface",
     "role": "Team lead"
   },
   "theme": {
     "preset": "clean",
-    "accent": "#f0643c",
-    "accent2": "#ffa94d",
-    "radius": 20
+    "skin": "grove",
+    "accent": "#0e8f6e",
+    "accent2": "#8fe0c0",
+    "radius": 24
   },
   "layout": {
-    "nav": "sidebar"
+    "nav": "rail"
   },
-  "pages": [
-    {
-      "id": "workspace",
-      "title": "Workspace",
-      "icon": "grid",
-      "widgets": [
-        {
-          "type": "list",
-          "span": 4,
-          "title": "Members",
-          "items": [
-            {
-              "title": "Maya Okafor",
-              "subtitle": "Product designer",
-              "badge": "Online"
-            },
-            {
-              "title": "Leo Brandt",
-              "subtitle": "Frontend engineer",
-              "badge": "Away"
-            },
-            {
-              "title": "Priya Raman",
-              "subtitle": "Account executive",
-              "badge": "Online"
-            },
-            {
-              "title": "Tomás Ruiz",
-              "subtitle": "Data analyst",
-              "badge": "Online"
-            },
-            {
-              "title": "Hana Sato",
-              "subtitle": "Support lead",
-              "badge": "Away"
-            }
-          ]
-        },
-        {
-          "type": "bar",
-          "span": 4,
-          "title": "Hours logged",
-          "labels": [
-            "Mon",
-            "Tue",
-            "Wed",
-            "Thu",
-            "Fri"
-          ],
-          "series": [
-            {
-              "name": "Hours",
-              "data": [
-                38,
-                41,
-                36,
-                44,
-                32
-              ]
-            }
-          ],
-          "height": 180,
-          "highlight": 3
-        },
-        {
-          "type": "stats",
-          "span": 4,
-          "title": "Statistics",
-          "items": [
-            {
-              "label": "Tasks done",
-              "value": 128
-            },
-            {
-              "label": "On time",
-              "value": 94,
-              "format": "percent"
-            },
-            {
-              "label": "Projects",
-              "value": 7
-            },
-            {
-              "label": "Hours",
-              "value": 191
-            }
-          ]
-        },
-        {
-          "type": "gallery",
-          "span": 8,
-          "title": "Training videos",
-          "cols": 3,
-          "items": [
-            {
-              "title": "Onboarding 101",
-              "subtitle": "12 min",
-              "icon": "video"
-            },
-            {
-              "title": "Async writing",
-              "subtitle": "18 min",
-              "icon": "video"
-            },
-            {
-              "title": "Giving feedback",
-              "subtitle": "9 min",
-              "icon": "video"
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "span": 4,
-          "title": "Notifications",
-          "items": [
-            {
-              "title": "Maya Okafor closed a deal",
-              "subtitle": "Brightline Labs · $48,200",
-              "meta": "5m",
-              "icon": "trophy"
-            },
-            {
-              "title": "Priya Raman commented on Q4 plan",
-              "subtitle": "“Let’s align on targets Friday”",
-              "meta": "22m",
-              "icon": "message"
-            },
-            {
-              "title": "New lead from website",
-              "subtitle": "Atlas Dental requested a demo",
-              "meta": "1h",
-              "icon": "zap"
-            },
-            {
-              "title": "Noah Fischer uploaded 3 files",
-              "subtitle": "Brand guidelines v2",
-              "meta": "3h",
-              "icon": "file"
-            }
-          ],
-          "variant": "feed"
-        },
-        {
-          "type": "calendar",
-          "span": 12,
-          "title": "Team calendar",
-          "today": "2026-12-07",
-          "events": [
-            {
-              "date": "2026-12-03",
-              "title": "Team sync",
-              "time": "10:00"
-            },
-            {
-              "date": "2026-12-07",
-              "title": "Client demo",
-              "time": "14:30"
-            },
-            {
-              "date": "2026-12-09",
-              "title": "Design review",
-              "time": "11:00"
-            },
-            {
-              "date": "2026-12-12",
-              "title": "Quarterly review",
-              "time": "09:00"
-            },
-            {
-              "date": "2026-12-15",
-              "title": "Launch day",
-              "time": "All day"
-            },
-            {
-              "date": "2026-12-18",
-              "title": "Board meeting",
-              "time": "16:00"
-            },
-            {
-              "date": "2026-12-22",
-              "title": "Holiday party",
-              "time": "18:00"
-            },
-            {
-              "date": "2026-12-28",
-              "title": "Year-end close",
-              "time": "12:00"
-            }
-          ],
-          "upcoming": 3
-        }
-      ]
-    },
-    {
-      "id": "team",
-      "title": "Team",
-      "icon": "users",
-      "widgets": [
-        {
-          "type": "list",
-          "span": 6,
-          "title": "Members",
-          "items": [
-            {
-              "title": "Maya Okafor",
-              "subtitle": "Product designer",
-              "badge": "Online"
-            },
-            {
-              "title": "Leo Brandt",
-              "subtitle": "Frontend engineer",
-              "badge": "Away"
-            },
-            {
-              "title": "Priya Raman",
-              "subtitle": "Account executive",
-              "badge": "Online"
-            },
-            {
-              "title": "Tomás Ruiz",
-              "subtitle": "Data analyst",
-              "badge": "Online"
-            },
-            {
-              "title": "Hana Sato",
-              "subtitle": "Support lead",
-              "badge": "Away"
-            },
-            {
-              "title": "Noah Fischer",
-              "subtitle": "Project manager",
-              "badge": "Online"
-            },
-            {
-              "title": "Amara Diallo",
-              "subtitle": "Backend engineer",
-              "badge": "Online"
-            },
-            {
-              "title": "Ivan Petrov",
-              "subtitle": "Marketing lead",
-              "badge": "Away"
-            }
-          ]
-        },
-        {
-          "type": "progress",
-          "span": 6,
-          "title": "Capacity this week",
-          "items": [
-            {
-              "label": "Maya Okafor",
-              "value": 32,
-              "max": 40,
-              "format": "number",
-              "meta": "hours booked"
-            },
-            {
-              "label": "Leo Brandt",
-              "value": 38,
-              "max": 40,
-              "format": "number",
-              "meta": "hours booked"
-            },
-            {
-              "label": "Priya Raman",
-              "value": 24,
-              "max": 40,
-              "format": "number",
-              "meta": "hours booked"
-            },
-            {
-              "label": "Tomás Ruiz",
-              "value": 40,
-              "max": 40,
-              "format": "number",
-              "meta": "hours booked"
-            },
-            {
-              "label": "Hana Sato",
-              "value": 29,
-              "max": 40,
-              "format": "number",
-              "meta": "hours booked"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "calendar",
-      "title": "Calendar",
-      "icon": "calendar",
-      "widgets": [
-        {
-          "type": "calendar",
-          "span": 5,
-          "title": "December",
-          "today": "2026-12-07",
-          "events": [
-            {
-              "date": "2026-12-03",
-              "title": "Team sync",
-              "time": "10:00"
-            },
-            {
-              "date": "2026-12-07",
-              "title": "Client demo",
-              "time": "14:30"
-            },
-            {
-              "date": "2026-12-09",
-              "title": "Design review",
-              "time": "11:00"
-            },
-            {
-              "date": "2026-12-12",
-              "title": "Quarterly review",
-              "time": "09:00"
-            },
-            {
-              "date": "2026-12-15",
-              "title": "Launch day",
-              "time": "All day"
-            },
-            {
-              "date": "2026-12-18",
-              "title": "Board meeting",
-              "time": "16:00"
-            },
-            {
-              "date": "2026-12-22",
-              "title": "Holiday party",
-              "time": "18:00"
-            },
-            {
-              "date": "2026-12-28",
-              "title": "Year-end close",
-              "time": "12:00"
-            }
-          ],
-          "upcoming": 4
-        },
-        {
-          "type": "agenda",
-          "span": 7,
-          "title": "Today",
-          "items": [
-            {
-              "time": "09:00",
-              "title": "Stand-up",
-              "subtitle": "Daily sync · 15 min"
-            },
-            {
-              "time": "10:30",
-              "title": "Discovery call",
-              "subtitle": "Kestrel Foods",
-              "people": [
-                "Leo Brandt",
-                "Tomás Ruiz"
-              ]
-            },
-            {
-              "time": "13:00",
-              "title": "Lunch & learn",
-              "subtitle": "Pricing strategy"
-            },
-            {
-              "time": "15:00",
-              "title": "Contract review",
-              "subtitle": "Northpeak Media",
-              "people": [
-                "Tomás Ruiz",
-                "Noah Fischer"
-              ]
-            },
-            {
-              "time": "17:30",
-              "title": "Wrap-up notes",
-              "subtitle": "Personal"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "tasks",
-      "title": "Tasks",
-      "icon": "check",
-      "widgets": [
-        {
-          "type": "checklist",
-          "span": 7,
-          "title": "My tasks",
-          "subtitle": "2 of 6 done",
-          "items": [
-            {
-              "title": "Send proposal to Halden Group",
-              "done": false,
-              "tag": "Sales",
-              "due": "Today"
-            },
-            {
-              "title": "Prepare Q1 forecast",
-              "done": true,
-              "tag": "Finance",
-              "due": "Done"
-            },
-            {
-              "title": "Follow up with Hana Sato",
-              "done": false,
-              "tag": "Sales",
-              "due": "Tomorrow"
-            },
-            {
-              "title": "Review onboarding flow",
-              "done": false,
-              "tag": "Product",
-              "due": "Fri"
-            },
-            {
-              "title": "Update pricing page copy",
-              "done": true,
-              "tag": "Marketing",
-              "due": "Done"
-            },
-            {
-              "title": "Book venue for offsite",
-              "done": false,
-              "tag": "Ops",
-              "due": "Next wk"
-            }
-          ]
-        },
-        {
-          "type": "agenda",
-          "span": 5,
-          "title": "Today",
-          "items": [
-            {
-              "time": "09:00",
-              "title": "Stand-up",
-              "subtitle": "Daily sync · 15 min"
-            },
-            {
-              "time": "10:30",
-              "title": "Discovery call",
-              "subtitle": "Kestrel Foods",
-              "people": [
-                "Leo Brandt",
-                "Tomás Ruiz"
-              ]
-            },
-            {
-              "time": "13:00",
-              "title": "Lunch & learn",
-              "subtitle": "Pricing strategy"
-            },
-            {
-              "time": "15:00",
-              "title": "Contract review",
-              "subtitle": "Northpeak Media",
-              "people": [
-                "Tomás Ruiz",
-                "Noah Fischer"
-              ]
-            },
-            {
-              "time": "17:30",
-              "title": "Wrap-up notes",
-              "subtitle": "Personal"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "settings",
-      "title": "Settings",
-      "icon": "settings",
-      "widgets": [
-        {
-          "type": "settings",
-          "span": 7,
-          "title": "Workspace",
-          "fields": [
-            {
-              "label": "Workspace name",
-              "type": "text",
-              "value": "My workspace"
-            },
-            {
-              "label": "Currency",
-              "type": "select",
-              "options": [
-                "USD",
-                "EUR",
-                "GBP",
-                "NGN"
-              ],
-              "value": "USD"
-            },
-            {
-              "label": "Email digests",
-              "help": "Weekly summary every Monday",
-              "type": "toggle",
-              "value": true
-            },
-            {
-              "label": "Two-factor sign-in",
-              "type": "toggle",
-              "value": true
-            },
-            {
-              "label": "Compact tables",
-              "type": "toggle",
-              "value": false
-            }
-          ],
-          "save": "Save changes"
-        },
-        {
-          "type": "profile",
-          "span": 5,
-          "name": "Maya Okafor",
-          "role": "Owner",
-          "stats": [
-            {
-              "label": "Projects",
-              "value": 12
-            },
-            {
-              "label": "Clients",
-              "value": 48
-            },
-            {
-              "label": "Years",
-              "value": 4
-            }
-          ]
-        }
-      ]
-    }
-  ],
   "features": {
     "commandPalette": true,
     "themeToggle": true,
@@ -599,6 +47,1130 @@
     "entrance": true,
     "live": true,
     "sound": true,
-    "undo": true
+    "undo": true,
+    "searchPlaceholder": "Search videos, people, files",
+    "palettes": [
+      {
+        "name": "Grove",
+        "accent": "#0e8f6e",
+        "accent2": "#8fe0c0"
+      },
+      {
+        "name": "Lagoon",
+        "accent": "#0e7490",
+        "accent2": "#7dd3fc"
+      },
+      {
+        "name": "Moss",
+        "accent": "#4d7c0f",
+        "accent2": "#bef264"
+      },
+      {
+        "name": "Plum",
+        "accent": "#7e22ce",
+        "accent2": "#d8b4fe"
+      }
+    ]
+  },
+  "pages": [
+    {
+      "id": "videos",
+      "title": "Videos",
+      "icon": "play",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Videos",
+          "value": 8,
+          "icon": "video",
+          "delta": 2
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Minutes",
+          "value": 76,
+          "icon": "clock",
+          "delta": 12.5
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Views",
+          "value": 75,
+          "icon": "activity",
+          "delta": 8.4
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Comments",
+          "value": 118,
+          "icon": "message",
+          "delta": 21
+        },
+        {
+          "type": "player",
+          "span": 8,
+          "title": "Cranial approach · step by step",
+          "meta": "Dr. Amina Yusuf · Surgery · 1,204 views",
+          "length": 862,
+          "chapters": [
+            {
+              "t": 0,
+              "label": "Positioning"
+            },
+            {
+              "t": 140,
+              "label": "Incision"
+            },
+            {
+              "t": 390,
+              "label": "Approach"
+            },
+            {
+              "t": 610,
+              "label": "Closure"
+            },
+            {
+              "t": 790,
+              "label": "Notes"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "span": 4,
+          "title": "Up next",
+          "items": [
+            {
+              "title": "Spinal fusion planning",
+              "subtitle": "Dr. Daniel Osei · Surgery",
+              "meta": "11:08",
+              "icon": "play"
+            },
+            {
+              "title": "Neuro-anatomy refresher",
+              "subtitle": "Mei Tanaka · Lectures",
+              "meta": "18:40",
+              "icon": "play"
+            },
+            {
+              "title": "Microscope set-up checklist",
+              "subtitle": "Rafael Costa · Uploads",
+              "meta": "06:15",
+              "icon": "play"
+            },
+            {
+              "title": "Case review · tumour resection",
+              "subtitle": "Dr. Amina Yusuf · Surgery",
+              "meta": "09:52",
+              "icon": "play"
+            },
+            {
+              "title": "Ward rounds handover",
+              "subtitle": "Leah Brennan · Lectures",
+              "meta": "07:30",
+              "icon": "play"
+            }
+          ],
+          "action": "Autoplay on"
+        },
+        {
+          "type": "gallery",
+          "span": 12,
+          "cols": 4,
+          "title": "All videos",
+          "tabs": [
+            "All",
+            "Surgery",
+            "Lectures",
+            "Uploads"
+          ],
+          "items": [
+            {
+              "title": "Cranial approach · step by step",
+              "subtitle": "Dr. Amina Yusuf",
+              "icon": "play",
+              "tone": 0,
+              "badge": "Surgery",
+              "meta": "14:22"
+            },
+            {
+              "title": "Spinal fusion planning",
+              "subtitle": "Dr. Daniel Osei",
+              "icon": "play",
+              "tone": 1,
+              "badge": "Surgery",
+              "meta": "11:08"
+            },
+            {
+              "title": "Neuro-anatomy refresher",
+              "subtitle": "Mei Tanaka",
+              "icon": "play",
+              "tone": 2,
+              "badge": "Lectures",
+              "meta": "18:40"
+            },
+            {
+              "title": "Microscope set-up checklist",
+              "subtitle": "Rafael Costa",
+              "icon": "play",
+              "tone": 3,
+              "badge": "Uploads",
+              "meta": "06:15"
+            },
+            {
+              "title": "Case review · tumour resection",
+              "subtitle": "Dr. Amina Yusuf",
+              "icon": "play",
+              "tone": 4,
+              "badge": "Surgery",
+              "meta": "09:52"
+            },
+            {
+              "title": "Ward rounds handover",
+              "subtitle": "Leah Brennan",
+              "icon": "play",
+              "tone": 5,
+              "badge": "Lectures",
+              "meta": "07:30"
+            },
+            {
+              "title": "Suturing masterclass",
+              "subtitle": "Kofi Mensah",
+              "icon": "play",
+              "tone": 6,
+              "badge": "Lectures",
+              "meta": "04:44"
+            },
+            {
+              "title": "Post-op imaging walkthrough",
+              "subtitle": "Mei Tanaka",
+              "icon": "play",
+              "tone": 7,
+              "badge": "Uploads",
+              "meta": "03:20"
+            }
+          ]
+        }
+      ],
+      "subtitle": "Library",
+      "actions": [
+        {
+          "label": "Upload video"
+        }
+      ]
+    },
+    {
+      "id": "dashboard",
+      "title": "Dashboard",
+      "icon": "grid",
+      "widgets": [
+        {
+          "type": "hero",
+          "span": 8,
+          "eyebrow": "6 members · 3 online",
+          "title": "Work’s always better *together*",
+          "text": "Your team’s videos, calls and files in one calm space.",
+          "avatars": [
+            "Amina Yusuf",
+            "Daniel Osei",
+            "Mei Tanaka",
+            "Rafael Costa",
+            "Leah Brennan",
+            "Kofi Mensah"
+          ],
+          "cta": {
+            "label": "Add member"
+          },
+          "secondary": {
+            "label": "Invite link"
+          },
+          "stats": [
+            {
+              "label": "deep work today",
+              "value": "10.4h"
+            },
+            {
+              "label": "tasks done",
+              "value": "49/83"
+            },
+            {
+              "label": "projects live",
+              "value": "16"
+            }
+          ]
+        },
+        {
+          "type": "daystrip",
+          "span": 4,
+          "title": "December 2026",
+          "today": "2026-12-07",
+          "note": "4 on the schedule",
+          "items": [
+            {
+              "time": "12:45",
+              "title": "Breakthrough Brainstorm",
+              "place": "Call · 4 people",
+              "next": true
+            },
+            {
+              "time": "14:30",
+              "title": "Design Sync",
+              "place": "Room B"
+            },
+            {
+              "time": "16:00",
+              "title": "Team Retro",
+              "place": "Call"
+            },
+            {
+              "time": "17:15",
+              "title": "Client Onboarding",
+              "place": "Call"
+            }
+          ]
+        },
+        {
+          "type": "segbar",
+          "span": 6,
+          "title": "Data",
+          "subtitle": "10.4h tracked today",
+          "items": [
+            {
+              "label": "Deep work · 6h 14m",
+              "value": 6.23
+            },
+            {
+              "label": "Meetings · 2h 54m",
+              "value": 2.9
+            },
+            {
+              "label": "Admin · 74m",
+              "value": 1.23
+            }
+          ],
+          "max": 12,
+          "usedLabel": "h tracked of",
+          "caption": "Deep work 60% · Meetings 28% · Admin 12% · 12h day"
+        },
+        {
+          "type": "stats",
+          "span": 6,
+          "title": "Impact",
+          "items": [
+            {
+              "label": "Focus time",
+              "value": 18,
+              "format": "percent",
+              "icon": "target",
+              "delta": 18
+            },
+            {
+              "label": "Videos watched",
+              "value": 56,
+              "format": "percent",
+              "icon": "play",
+              "delta": 56
+            },
+            {
+              "label": "Replies on time",
+              "value": 34,
+              "format": "percent",
+              "icon": "message",
+              "delta": 34
+            }
+          ]
+        },
+        {
+          "type": "bar",
+          "span": 8,
+          "title": "Statistics",
+          "labels": [
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri",
+            "Sat",
+            "Sun"
+          ],
+          "series": [
+            {
+              "name": "Tasks done",
+              "data": [
+                9,
+                12,
+                14,
+                8,
+                11,
+                3,
+                2
+              ]
+            },
+            {
+              "name": "In progress",
+              "data": [
+                4,
+                5,
+                3,
+                6,
+                4,
+                1,
+                1
+              ]
+            }
+          ],
+          "tabs": [
+            "Weekly",
+            "Monthly"
+          ],
+          "subtitle": "49 / 83 tasks · 23 projects complete · 16 in progress"
+        },
+        {
+          "type": "hero",
+          "span": 4,
+          "dark": true,
+          "eyebrow": "Pro plan",
+          "title": "Unleash your *potential*",
+          "text": "Unlimited team · 1 TB storage · 4K videos",
+          "cta": {
+            "label": "Upgrade plan"
+          }
+        },
+        {
+          "type": "list",
+          "span": 4,
+          "title": "Last videos",
+          "items": [
+            {
+              "title": "Cranial approach · step by step",
+              "subtitle": "Dr. Amina Yusuf",
+              "meta": "14:22",
+              "icon": "play"
+            },
+            {
+              "title": "Spinal fusion planning",
+              "subtitle": "Dr. Daniel Osei",
+              "meta": "11:08",
+              "icon": "play"
+            },
+            {
+              "title": "Neuro-anatomy refresher",
+              "subtitle": "Mei Tanaka",
+              "meta": "18:40",
+              "icon": "play"
+            },
+            {
+              "title": "Microscope set-up checklist",
+              "subtitle": "Rafael Costa",
+              "meta": "06:15",
+              "icon": "play"
+            }
+          ],
+          "action": "See all"
+        },
+        {
+          "type": "list",
+          "span": 4,
+          "title": "Notifications",
+          "items": [
+            {
+              "title": "Mei commented on your video",
+              "subtitle": "18 min ago",
+              "icon": "message"
+            },
+            {
+              "title": "Kofi joined the workspace",
+              "subtitle": "2 h ago",
+              "icon": "user"
+            },
+            {
+              "title": "Storage is 68% full",
+              "subtitle": "Yesterday",
+              "icon": "folder"
+            },
+            {
+              "title": "Weekly digest is ready",
+              "subtitle": "Mon 08:00",
+              "icon": "mail"
+            }
+          ],
+          "action": "Mark all read"
+        },
+        {
+          "type": "list",
+          "span": 4,
+          "title": "Members",
+          "items": [
+            {
+              "title": "Amina Yusuf",
+              "subtitle": "Neurosurgeon",
+              "badge": "Online"
+            },
+            {
+              "title": "Daniel Osei",
+              "subtitle": "Spine surgeon",
+              "badge": "Online"
+            },
+            {
+              "title": "Mei Tanaka",
+              "subtitle": "Researcher",
+              "badge": "Away"
+            },
+            {
+              "title": "Rafael Costa",
+              "subtitle": "Video producer",
+              "badge": "Online"
+            },
+            {
+              "title": "Leah Brennan",
+              "subtitle": "Nurse lead",
+              "badge": "Online"
+            },
+            {
+              "title": "Kofi Mensah",
+              "subtitle": "Resident",
+              "badge": "Away"
+            }
+          ],
+          "action": "Add member"
+        }
+      ],
+      "subtitle": "Monday, 7 December",
+      "actions": [
+        {
+          "label": "Add member"
+        }
+      ]
+    },
+    {
+      "id": "saved",
+      "title": "Saved",
+      "icon": "star",
+      "widgets": [
+        {
+          "type": "cards",
+          "span": 8,
+          "cols": 3,
+          "filters": [
+            "All",
+            "Videos",
+            "Docs",
+            "Links"
+          ],
+          "items": [
+            {
+              "title": "Cranial approach · step by step",
+              "tag": "Videos",
+              "text": "Saved by Amina Yusuf",
+              "meta": "14:22 · saved today",
+              "pinned": true,
+              "actions": [
+                "Open",
+                "Remove"
+              ]
+            },
+            {
+              "title": "Theatre checklist v3",
+              "tag": "Docs",
+              "text": "Saved by Daniel Osei",
+              "meta": "PDF · 2 pages",
+              "pinned": true,
+              "actions": [
+                "Open",
+                "Remove"
+              ]
+            },
+            {
+              "title": "Imaging atlas",
+              "tag": "Links",
+              "text": "Saved by Mei Tanaka",
+              "meta": "atlas.example.org",
+              "pinned": false,
+              "actions": [
+                "Open",
+                "Remove"
+              ]
+            },
+            {
+              "title": "Spinal fusion planning",
+              "tag": "Videos",
+              "text": "Saved by Rafael Costa",
+              "meta": "11:08 · saved yesterday",
+              "pinned": false,
+              "actions": [
+                "Open",
+                "Remove"
+              ]
+            },
+            {
+              "title": "Consent form template",
+              "tag": "Docs",
+              "text": "Saved by Leah Brennan",
+              "meta": "DOCX · 1 page",
+              "pinned": false,
+              "actions": [
+                "Open",
+                "Remove"
+              ]
+            },
+            {
+              "title": "Suturing masterclass",
+              "tag": "Videos",
+              "text": "Saved by Kofi Mensah",
+              "meta": "04:44 · saved Dec 2",
+              "pinned": false,
+              "actions": [
+                "Open",
+                "Remove"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "span": 4,
+          "title": "Collections",
+          "items": [
+            {
+              "title": "Neurosurgery reference",
+              "subtitle": "24 items",
+              "icon": "folder",
+              "value": 24
+            },
+            {
+              "title": "Design inspiration",
+              "subtitle": "41 items",
+              "icon": "folder",
+              "value": 41
+            },
+            {
+              "title": "Team onboarding",
+              "subtitle": "9 items",
+              "icon": "folder",
+              "value": 9
+            },
+            {
+              "title": "Read later",
+              "subtitle": "17 items",
+              "icon": "folder",
+              "value": 17
+            }
+          ],
+          "subtitle": "7 items saved right now",
+          "action": "New collection"
+        }
+      ],
+      "subtitle": "91 saved items",
+      "actions": [
+        {
+          "label": "Restore all"
+        }
+      ]
+    },
+    {
+      "id": "cloud",
+      "title": "Cloud",
+      "icon": "folder",
+      "widgets": [
+        {
+          "type": "segbar",
+          "span": 8,
+          "title": "Storage",
+          "subtitle": "68.4 of 100 GB used",
+          "max": 100,
+          "usedLabel": "used",
+          "items": [
+            {
+              "label": "Videos",
+              "value": 38.2
+            },
+            {
+              "label": "Images",
+              "value": 14.6
+            },
+            {
+              "label": "Documents",
+              "value": 9.8
+            },
+            {
+              "label": "Other",
+              "value": 5.8
+            }
+          ],
+          "format": "number"
+        },
+        {
+          "type": "hero",
+          "span": 4,
+          "dark": true,
+          "eyebrow": "Running low?",
+          "title": "Get *1 TB* with Pro",
+          "text": "4K uploads and unlimited version history.",
+          "cta": {
+            "label": "Upgrade"
+          }
+        },
+        {
+          "type": "gallery",
+          "span": 12,
+          "cols": 4,
+          "title": "Folders",
+          "items": [
+            {
+              "title": "Surgery footage",
+              "subtitle": "128 files · 31 GB",
+              "icon": "folder",
+              "tone": 0
+            },
+            {
+              "title": "Lecture slides",
+              "subtitle": "64 files · 4 GB",
+              "icon": "folder",
+              "tone": 1
+            },
+            {
+              "title": "Brand assets",
+              "subtitle": "212 files · 9 GB",
+              "icon": "folder",
+              "tone": 2
+            },
+            {
+              "title": "Team recordings",
+              "subtitle": "40 files · 18 GB",
+              "icon": "folder",
+              "tone": 3
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "span": 12,
+          "title": "Recent files",
+          "columns": [
+            {
+              "key": "name",
+              "label": "Name",
+              "type": "strong"
+            },
+            {
+              "key": "size",
+              "label": "Size"
+            },
+            {
+              "key": "mod",
+              "label": "Modified"
+            },
+            {
+              "key": "who",
+              "label": "Shared with",
+              "type": "person"
+            }
+          ],
+          "rows": [
+            {
+              "name": "cranial-approach-4k.mp4",
+              "size": "2.4 GB",
+              "mod": "Today 09:12",
+              "who": "Amina Yusuf"
+            },
+            {
+              "name": "ward-rounds.pdf",
+              "size": "1.1 MB",
+              "mod": "Today 08:40",
+              "who": "Leah Brennan"
+            },
+            {
+              "name": "imaging-set-12.zip",
+              "size": "640 MB",
+              "mod": "Yesterday",
+              "who": "Mei Tanaka"
+            },
+            {
+              "name": "brand-kit-2026.fig",
+              "size": "84 MB",
+              "mod": "Dec 4",
+              "who": "Rafael Costa"
+            },
+            {
+              "name": "retro-notes.docx",
+              "size": "32 KB",
+              "mod": "Dec 3",
+              "who": "Daniel Osei"
+            }
+          ]
+        }
+      ],
+      "subtitle": "68.4 / 100 GB",
+      "actions": [
+        {
+          "label": "Upload"
+        },
+        {
+          "label": "New folder"
+        }
+      ]
+    },
+    {
+      "id": "messages",
+      "title": "Messages",
+      "icon": "message",
+      "widgets": [
+        {
+          "type": "list",
+          "span": 4,
+          "title": "Conversations",
+          "items": [
+            {
+              "title": "Amina Yusuf",
+              "subtitle": "Can you share the 4K cut?",
+              "meta": "09:41",
+              "unread": true
+            },
+            {
+              "title": "Daniel Osei",
+              "subtitle": "Retro moved to 4 pm",
+              "meta": "09:12",
+              "unread": true
+            },
+            {
+              "title": "Mei Tanaka",
+              "subtitle": "Thanks for the notes!",
+              "meta": "Yesterday",
+              "unread": false
+            },
+            {
+              "title": "Rafael Costa",
+              "subtitle": "Uploading now",
+              "meta": "Yesterday",
+              "unread": false
+            },
+            {
+              "title": "Leah Brennan",
+              "subtitle": "See you on the call",
+              "meta": "Dec 5",
+              "unread": false
+            },
+            {
+              "title": "Kofi Mensah",
+              "subtitle": "Joined the workspace 👋",
+              "meta": "Dec 4",
+              "unread": false
+            }
+          ]
+        },
+        {
+          "type": "chat",
+          "span": 8,
+          "title": "Amina Yusuf",
+          "subtitle": "Online now",
+          "messages": [
+            {
+              "text": "Morning! Can you share the 4K cut of the cranial approach?"
+            },
+            {
+              "text": "Sure, uploading it to Surgery footage now.",
+              "me": true
+            },
+            {
+              "text": "Perfect, I want it for the residents’ session at 12:45."
+            }
+          ],
+          "suggestions": [
+            "On it",
+            "Shared ✔"
+          ],
+          "placeholder": "Message Amina…"
+        }
+      ],
+      "subtitle": "2 unread",
+      "actions": [
+        {
+          "label": "New message"
+        }
+      ]
+    },
+    {
+      "id": "calls",
+      "title": "Calls",
+      "icon": "phone",
+      "widgets": [
+        {
+          "type": "hero",
+          "span": 8,
+          "dark": true,
+          "eyebrow": "Starts in 5 min",
+          "title": "Breakthrough *Brainstorm*",
+          "text": "4 teammates invited · 12:45–13:30",
+          "avatars": [
+            "Amina Yusuf",
+            "Daniel Osei",
+            "Mei Tanaka",
+            "Rafael Costa"
+          ],
+          "cta": {
+            "label": "Start call"
+          },
+          "secondary": {
+            "label": "Copy link"
+          }
+        },
+        {
+          "type": "bar",
+          "span": 4,
+          "title": "This week",
+          "labels": [
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri",
+            "Sat",
+            "Sun"
+          ],
+          "series": [
+            {
+              "name": "Minutes",
+              "data": [
+                86,
+                102,
+                148,
+                94,
+                88,
+                32,
+                24
+              ]
+            }
+          ],
+          "subtitle": "574 min of calls",
+          "tabs": [
+            "Overview",
+            "Shared",
+            "Comments"
+          ]
+        },
+        {
+          "type": "list",
+          "span": 6,
+          "title": "Upcoming",
+          "items": [
+            {
+              "title": "Breakthrough Brainstorm",
+              "subtitle": "Today 12:45 · 4 people",
+              "icon": "video",
+              "badge": "Join"
+            },
+            {
+              "title": "Design Sync",
+              "subtitle": "Today 14:30 · 3 people",
+              "icon": "video",
+              "badge": "Join"
+            },
+            {
+              "title": "Team Retro",
+              "subtitle": "Today 16:00 · 6 people",
+              "icon": "video",
+              "badge": "Join"
+            },
+            {
+              "title": "Client Onboarding",
+              "subtitle": "Today 17:15 · 2 people",
+              "icon": "video",
+              "badge": "Join"
+            }
+          ],
+          "subtitle": "4 scheduled"
+        },
+        {
+          "type": "list",
+          "span": 6,
+          "title": "Recent",
+          "items": [
+            {
+              "title": "Daniel Osei",
+              "subtitle": "Incoming · 12 min",
+              "badge": "Answered"
+            },
+            {
+              "title": "Mei Tanaka",
+              "subtitle": "Outgoing · 34 min",
+              "badge": "Answered"
+            },
+            {
+              "title": "Rafael Costa",
+              "subtitle": "Missed · 09:02",
+              "badge": "Missed"
+            },
+            {
+              "title": "Leah Brennan",
+              "subtitle": "Outgoing · 6 min",
+              "badge": "Answered"
+            }
+          ],
+          "subtitle": "1 missed",
+          "action": "Call back"
+        }
+      ],
+      "subtitle": "Overview",
+      "actions": [
+        {
+          "label": "New call"
+        }
+      ]
+    },
+    {
+      "id": "settings",
+      "title": "Settings",
+      "icon": "settings",
+      "widgets": [
+        {
+          "type": "settings",
+          "span": 6,
+          "title": "Account",
+          "fields": [
+            {
+              "label": "Name",
+              "value": "Clinton Boniface"
+            },
+            {
+              "label": "Role",
+              "value": "Team lead"
+            },
+            {
+              "label": "Email",
+              "value": "clinton@techdsolution.com"
+            }
+          ],
+          "save": "Save changes"
+        },
+        {
+          "type": "settings",
+          "span": 6,
+          "title": "Notifications",
+          "fields": [
+            {
+              "label": "Call invites",
+              "type": "toggle",
+              "value": true
+            },
+            {
+              "label": "Comments",
+              "type": "toggle",
+              "value": true
+            },
+            {
+              "label": "New members",
+              "type": "toggle",
+              "value": false
+            },
+            {
+              "label": "Weekly digest",
+              "type": "toggle",
+              "value": true
+            }
+          ]
+        },
+        {
+          "type": "settings",
+          "span": 6,
+          "title": "Preferences",
+          "fields": [
+            {
+              "label": "Appearance",
+              "help": "Press T to switch",
+              "type": "select",
+              "options": [
+                "Day",
+                "Night",
+                "System"
+              ],
+              "value": "Day"
+            },
+            {
+              "label": "Language",
+              "type": "select",
+              "options": [
+                "English",
+                "Urdu",
+                "Arabic"
+              ],
+              "value": "English"
+            },
+            {
+              "label": "Week starts on",
+              "type": "select",
+              "options": [
+                "Monday",
+                "Sunday"
+              ],
+              "value": "Monday"
+            },
+            {
+              "label": "Autoplay videos",
+              "type": "toggle",
+              "value": true
+            },
+            {
+              "label": "Reduce motion",
+              "type": "toggle",
+              "value": false
+            }
+          ]
+        },
+        {
+          "type": "settings",
+          "span": 6,
+          "title": "Security",
+          "fields": [
+            {
+              "label": "Two-factor authentication",
+              "help": "Authenticator app",
+              "type": "toggle",
+              "value": true
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "span": 6,
+          "title": "Active sessions",
+          "items": [
+            {
+              "title": "MacBook Pro · Lagos",
+              "subtitle": "This device",
+              "icon": "lock"
+            },
+            {
+              "title": "iPhone · Lagos",
+              "subtitle": "2 h ago",
+              "icon": "lock"
+            },
+            {
+              "title": "Windows PC · Abuja",
+              "subtitle": "Dec 3",
+              "icon": "lock"
+            }
+          ],
+          "action": "Sign out all"
+        }
+      ],
+      "subtitle": "Account and preferences",
+      "actions": [
+        {
+          "label": "Save changes"
+        }
+      ]
+    }
+  ],
+  "brand": {
+    "name": "TechDSolution",
+    "logo": "../../assets/brand/techdsolution-logo.png",
+    "logoDark": "../../assets/brand/techdsolution-logo-dark.png",
+    "logoMark": "../../assets/brand/techdsolution-mark.png",
+    "logoMarkDark": "../../assets/brand/techdsolution-mark-dark.png",
+    "favicon": "../../assets/brand/techdsolution-icon.png"
   }
 }

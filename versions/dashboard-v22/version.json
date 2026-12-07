@@ -2,11 +2,12 @@
   "id": "dashboard-v22",
   "order": 28,
   "name": "Crew",
-  "category": "Team workspace",
-  "style": "Clean light, coral accent, team-first",
-  "bestFor": "Team and HR spaces: members, hours, stats, training videos, notifications.",
+  "category": "Team video workspace",
+  "style": "Mint-to-sand gradient frame, deep-green pill icon rail with a mint active circle, dark-green radial hero cards, white r24 cards, mint keys and odometer numbers; Geist type",
+  "bestFor": "Teams that share a video library and meet on calls: members, focus hours, a video player, saved items, cloud storage, chat, calls and settings.",
   "source": {
     "name": "Dashboard v22",
     "url": "https://codexrui.com/components/dashboard-v22"
-  }
+  },
+  "rebuilt": true
 }

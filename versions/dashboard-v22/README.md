@@ -1,8 +1,8 @@
 # Crew · `dashboard-v22`
 
-**Team workspace.** Clean light, coral accent, team-first.
+**Team video workspace.** Mint-to-sand gradient frame, deep-green pill icon rail with a mint active circle, dark-green radial hero cards, white r24 cards, mint keys and odometer numbers; Geist type.
 
-**Best for:** Team and HR spaces: members, hours, stats, training videos, notifications.
+**Best for:** Teams that share a video library and meet on calls: members, focus hours, a video player, saved items, cloud storage, chat, calls and settings.
 
 Inspired by: [Dashboard v22](https://codexrui.com/components/dashboard-v22) (layout reference only; code, names and data are original).
 
@@ -17,8 +17,8 @@ Inspired by: [Dashboard v22](https://codexrui.com/components/dashboard-v22) (lay
 
 | | |
 |---|---|
-| Theme | preset `clean`, accent `#f0643c` |
-| Navigation | `sidebar` |
-| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo` |
-| Pages (5) | Workspace, Team, Calendar, Tasks, Settings |
-| Components | [agenda](../../src/components/agenda/), [bar](../../src/components/bar/), [calendar](../../src/components/calendar/), [checklist](../../src/components/checklist/), [gallery](../../src/components/gallery/), [list](../../src/components/list/), [profile](../../src/components/profile/), [progress](../../src/components/progress/), [settings](../../src/components/settings/), [stats](../../src/components/stats/) |
+| Theme | preset `clean`, accent `#0e8f6e` |
+| Navigation | `rail` |
+| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo`, `searchPlaceholder`, `palettes` |
+| Pages (7) | Videos, Dashboard, Saved, Cloud, Messages, Calls, Settings |
+| Components | [bar](../../src/components/bar/), [cards](../../src/components/cards/), [chat](../../src/components/chat/), [daystrip](../../src/components/daystrip/), [gallery](../../src/components/gallery/), [hero](../../src/components/hero/), [kpi](../../src/components/kpi/), [list](../../src/components/list/), [player](../../src/components/player/), [segbar](../../src/components/segbar/), [settings](../../src/components/settings/), [stats](../../src/components/stats/), [table](../../src/components/table/) |
