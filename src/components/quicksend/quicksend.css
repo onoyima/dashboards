@@ -1,0 +1,15 @@
+/* Component: quicksend. */
+.dk-qs { display: flex; flex-direction: column; gap: 12px; }
+.dk-qs-ppl { display: flex; gap: 10px; overflow-x: auto; padding-bottom: 2px; }
+.dk-qs-ppl button { display: flex; flex-direction: column; align-items: center; gap: 4px; background: none; border: 0; padding: 2px; color: var(--muted); cursor: pointer; font: inherit; }
+.dk-qs-ppl button .dk-avatar { outline: 2px solid transparent; outline-offset: 2px; transition: outline-color .2s; }
+.dk-qs-ppl button.on .dk-avatar { outline-color: var(--accent); } .dk-qs-ppl button.on small { color: var(--text); font-weight: 600; }
+.dk-qs-ppl small { font-size: 11.5px; }
+.dk-qs-new .dk-avatar { background: var(--tile); color: var(--muted); border: 1px dashed var(--line); display: grid; place-items: center; }
+.dk-qs-to { margin: 0; color: var(--muted); font-size: 13px; } .dk-qs-to b { color: var(--text); }
+.dk-qs-a { display: flex; flex-wrap: wrap; gap: 8px; } .dk-qs-a .dk-chip { cursor: pointer; border: 1px solid var(--line); padding: 7px 12px; }
+.dk-qs-a .dk-chip.on { background: var(--accent); color: var(--accent-ink, #fff); border-color: transparent; }
+.dk-qs-row { display: flex; gap: 8px; } .dk-qs-row input { flex: 1; min-width: 0; } .dk-qs-row .dk-btn { white-space: nowrap; }
+.dk-qs-n { margin: 0; font-size: 12px; color: var(--muted); }
+.dk-qs-row input { font: inherit; font-size: 14px; color: var(--text); background: var(--chip); border: 1px solid var(--line); border-radius: 99px; padding: 9px 14px; }
+.dk-qs-row input:focus { outline: 2px solid var(--accent); outline-offset: 0; }

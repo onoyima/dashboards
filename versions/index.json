@@ -255,9 +255,9 @@
   {
     "id": "dashboard-v40",
     "name": "Closer",
-    "category": "CRM",
-    "style": "Clean light, green accent, won vs lost focus",
-    "bestFor": "Classic B2B sales CRMs with 10+ modules: deals, contacts, companies, quotes, activities.",
+    "category": "Sales CRM",
+    "style": "Framed light-grey app with a white pill header (brand, Overview/Deals/Pipeline/Accounts/Campaigns tabs, user pill), a round-key tool rail, white cards, a blue-violet gradient KPI tile and black pill buttons",
+    "bestFor": "Sales teams that run several pipelines: deals, kanban, key accounts, campaigns, goals, invoices and a calendar of touchpoints.",
     "source": {
       "name": "Dashboard v40",
       "url": "https://codexrui.com/components/dashboard-v40"

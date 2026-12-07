@@ -1,6 +1,6 @@
 # Dashboard Kit
 
-53 ready-made frontend dashboard **versions**, built from 49 reusable components and 11 themes. Every version is driven by a CMS-style `content.json`, so you pick a version per project and tell your coding agent to use it.
+53 ready-made frontend dashboard **versions**, built from 51 reusable components and 11 themes. Every version is driven by a CMS-style `content.json`, so you pick a version per project and tell your coding agent to use it.
 
 The layouts are original recreations inspired by the dashboard catalogue at codexrui.com/components (one version per dashboard listed there as of December 2026). All code, copy and sample data are original; no assets were copied. Every version is branded **TechDSolution** (logo files in `assets/brand/`) with **Clinton Boniface** as the signed-in demo user.
 
@@ -47,7 +47,7 @@ dashboard-kit/
 │   ├── components/               one folder per reusable widget
 │   │   ├── kpi/                  kpi.js · kpi.css · README.md
 │   │   ├── kanban/               kanban.js · kanban.css · README.md
-│   │   └── …                     49 in total (see docs/COMPONENTS.md)
+│   │   └── …                     51 in total (see docs/COMPONENTS.md)
 │   └── styles/
 │       ├── tokens.css            all design tokens (CSS variables)
 │       ├── base.css · layout.css · ui.css · charts.css · overlays.css · responsive.css
@@ -103,7 +103,7 @@ Each version id matches the dashboard name on the inspiration site, so "Glassy D
 | [`admin-dashboard-v25`](versions/admin-dashboard-v25/) | Nova | Dark smoked-glass device over a warm blurred backdrop: pill rail of round keys, voice search, switch tiles, a deal "now playing" tile, live radar and a floating bottom dock | Touch-first or tablet CRMs and sales cockpits that should feel like a premium device; demos that need a futuristic feel. |
 | [`dashboard-v60`](versions/dashboard-v60/) | Claret | Rosy frosted glass over a blurred burgundy room: thin wine rail, claret gradient hero with an orbiting-avatar quota ring, hatched capsule columns, dark spotlight cards, dialer, recordings player | Sales CRMs and agency workspaces with many modules (14 pages): pipeline, leads, calls, meetings, projects, notes, files and recordings. |
 | [`dashboard-v55`](versions/dashboard-v55/) | Fusion | Light frame with a white pill tab bar (no sidebar), Poppins, vivid orange accent, hatched bars with an orange highlight, dotted meeting-slot grid and dark floating meeting cards | Agency and studio CRMs: project deals, quotes, meeting scheduling and client accounts in one top-navigation app. |
-| [`dashboard-v40`](versions/dashboard-v40/) | Closer | Clean light, green accent, won vs lost focus | Classic B2B sales CRMs with 10+ modules: deals, contacts, companies, quotes, activities. |
+| [`dashboard-v40`](versions/dashboard-v40/) | Closer | Framed light-grey app with a white pill header (brand, Overview/Deals/Pipeline/Accounts/Campaigns tabs, user pill), a round-key tool rail, white cards, a blue-violet gradient KPI tile and black pill buttons | Sales teams that run several pipelines: deals, kanban, key accounts, campaigns, goals, invoices and a calendar of touchpoints. |
 | [`dashboard-v29`](versions/dashboard-v29/) | Quota | Soft warm light, quarter target hero, leaderboard | Sales team homepages: rep dashboards, SDR tools, daily selling cockpits. |
 | [`dashboard-v26`](versions/dashboard-v26/) | Daybook | Light with lavender accent, plans-first layout | Personal CRMs and day planners for freelancers, consultants and account managers. |
 | [`dashboard-v20`](versions/dashboard-v20/) | Puffy CRM | Claymorphism: pastel, puffy shadows, illustrated hero | Friendly CRMs for small businesses, education or consumer-facing teams. |

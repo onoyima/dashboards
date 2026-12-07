@@ -488,6 +488,23 @@ html, body { margin: 0; height: 100%; }
 .dk-li-art { width: 64px; height: 64px; border-radius: 14px; overflow: hidden; flex: none; } .dk-li-art .dk-art { width: 100%; height: 100%; display: block; }
 .dk-list.compact .dk-li-art { width: 42px; height: 42px; border-radius: 10px; }
 
+/* ---- src/components/invoicedoc/invoicedoc.css ---- */
+/* Component: invoicedoc. */
+.dk-inv { display: flex; flex-direction: column; gap: 14px; font-size: 13.5px; }
+.dk-inv header { display: flex; justify-content: space-between; align-items: flex-start; }
+.dk-inv header small, .dk-inv-parties small { display: block; color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: .06em; }
+.dk-inv header b { font-size: 20px; letter-spacing: -.01em; }
+.dk-inv-st.good { background: color-mix(in srgb, #16a34a 16%, transparent); color: #15803d; }
+.dk-inv-parties { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; padding: 12px; border-radius: calc(var(--radius) * .6); background: var(--tile); }
+.dk-inv-parties b { display: block; } .dk-inv-parties span { color: var(--muted); font-size: 12px; word-break: break-word; }
+.dk-inv-t { width: 100%; border-collapse: collapse; } .dk-inv-t th { text-align: left; font-size: 11px; color: var(--muted); font-weight: 500; padding: 6px 0; border-bottom: 1px solid var(--line); }
+.dk-inv-t td { padding: 8px 0; border-bottom: 1px solid var(--line); } .dk-inv-t td:not(:first-child), .dk-inv-t th:not(:first-child) { text-align: right; }
+.dk-inv-sum { display: grid; grid-template-columns: 1fr auto; gap: 6px 18px; margin: 0 0 0 auto; min-width: 220px; } .dk-inv-sum dt { color: var(--muted); } .dk-inv-sum dd { margin: 0; text-align: right; }
+.dk-inv-sum .tot { color: var(--text); font-weight: 700; font-size: 16px; padding-top: 6px; border-top: 1px solid var(--line); }
+.dk-inv-steps { display: flex; gap: 6px; list-style: none; margin: 0; padding: 0; } .dk-inv-steps li { flex: 1; text-align: center; font-size: 11.5px; padding: 6px 4px; border-radius: 99px; background: var(--tile); color: var(--muted); }
+.dk-inv-steps li.done { background: color-mix(in srgb, var(--accent) 18%, transparent); color: var(--text); } .dk-inv-steps li.now { background: var(--accent); color: var(--accent-ink, #fff); }
+.dk-inv-a { display: flex; gap: 8px; flex-wrap: wrap; }
+
 /* ---- src/components/iso/iso.css ---- */
 /* Component: iso. */
 .dk-iso { height: 300px; display: grid; place-items: center; perspective: 1200px; overflow: hidden; }
@@ -653,6 +670,21 @@ html, body { margin: 0; height: 100%; }
 .dk-bar-t.hatch { background: repeating-linear-gradient(-45deg, var(--track) 0 2px, transparent 2px 5px); }
 .dk-prog-h .dk-dot { width: 8px; height: 8px; border-radius: 50%; flex: none; }
 .dk-cnt { font-style: normal; font-size: 11px; background: var(--chip); border-radius: 6px; padding: 1px 6px; margin-left: 4px; color: var(--muted); }
+
+/* ---- src/components/quicksend/quicksend.css ---- */
+/* Component: quicksend. */
+.dk-qs { display: flex; flex-direction: column; gap: 12px; }
+.dk-qs-ppl { display: flex; gap: 10px; overflow-x: auto; padding-bottom: 2px; }
+.dk-qs-ppl button { display: flex; flex-direction: column; align-items: center; gap: 4px; background: none; border: 0; padding: 2px; color: var(--muted); cursor: pointer; font: inherit; }
+.dk-qs-ppl button .dk-avatar { outline: 2px solid transparent; outline-offset: 2px; transition: outline-color .2s; }
+.dk-qs-ppl button.on .dk-avatar { outline-color: var(--accent); } .dk-qs-ppl button.on small { color: var(--text); font-weight: 600; }
+.dk-qs-ppl small { font-size: 11.5px; }
+.dk-qs-new .dk-avatar { background: var(--tile); color: var(--muted); border: 1px dashed var(--line); display: grid; place-items: center; }
+.dk-qs-to { margin: 0; color: var(--muted); font-size: 13px; } .dk-qs-to b { color: var(--text); }
+.dk-qs-a { display: flex; flex-wrap: wrap; gap: 8px; } .dk-qs-a .dk-chip { cursor: pointer; border: 1px solid var(--line); padding: 7px 12px; }
+.dk-qs-a .dk-chip.on { background: var(--accent); color: var(--accent-ink, #fff); border-color: transparent; }
+.dk-qs-row { display: flex; gap: 8px; } .dk-qs-row input { flex: 1; min-width: 0; } .dk-qs-row .dk-btn { white-space: nowrap; }
+.dk-qs-n { margin: 0; font-size: 12px; color: var(--muted); }
 
 /* ---- src/components/radar/radar.css ---- */
 /* Component: radar. */

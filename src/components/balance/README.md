@@ -8,68 +8,74 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
 
 **Files:** `balance.css`, `balance.js`
 
-**Used in 1 versions:** [dashboard-v64](../../../versions/dashboard-v64/)
+**Used in 2 versions:** [dashboard-v40](../../../versions/dashboard-v40/), [dashboard-v64](../../../versions/dashboard-v64/)
 
-## Example (from `dashboard-v64`)
+## Example (from `dashboard-v40`)
 
 ```json
 {
   "type": "balance",
   "span": 4,
-  "rowSpan": 1,
-  "label": "Total Balance",
-  "value": 689372,
+  "label": "Pipeline Value",
+  "value": 445747.87,
   "currency": "USD",
   "flag": "🇺🇸",
-  "delta": 5,
+  "delta": 8,
   "actions": [
     {
-      "label": "Transfer",
-      "icon": "transfer"
+      "label": "New Deal",
+      "icon": "plus"
     },
     {
-      "label": "Request",
-      "icon": "transfer"
+      "label": "Add Lead",
+      "icon": "user"
     }
   ],
   "wallets": {
-    "title": "Wallets",
-    "subtitle": "Total 6 wallets",
+    "title": "Pipelines",
+    "subtitle": "6 pipelines · 27 open deals",
     "items": [
       {
-        "code": "USD",
-        "flag": "🇺🇸",
-        "value": "$22,678.00",
-        "limit": "Limit is $10k a month",
+        "code": "Inbound",
+        "flag": "◎",
+        "value": "$148,200",
+        "limit": "6 deals · target $180k",
         "status": "Active"
       },
       {
-        "code": "EUR",
-        "flag": "🇪🇺",
-        "value": "€18,345.00",
-        "limit": "Limit is €8k a month",
+        "code": "Enterprise",
+        "flag": "◎",
+        "value": "$121,400",
+        "limit": "3 deals · target $150k",
         "status": "Active"
       },
       {
-        "code": "GBP",
-        "flag": "🇬🇧",
-        "value": "£15,000.00",
-        "limit": "Limit is £7.5k a month",
-        "status": "Inactive"
-      },
-      {
-        "code": "JPY",
-        "flag": "🇯🇵",
-        "value": "¥125,000",
-        "limit": "Limit is ¥1.2m a month",
+        "code": "Partners",
+        "flag": "◎",
+        "value": "$64,800",
+        "limit": "4 deals · target $90k",
         "status": "Active"
       },
       {
-        "code": "NGN",
-        "flag": "🇳🇬",
-        "value": "₦4,820,000",
-        "limit": "Limit is ₦3m a month",
+        "code": "Renewals",
+        "flag": "◎",
+        "value": "$52,300",
+        "limit": "5 deals · target $60k",
+        "status": "Paused"
+      },
+      {
+        "code": "SMB",
+        "flag": "◎",
+        "value": "$38,900",
+        "limit": "7 deals · target $50k",
         "status": "Active"
+      },
+      {
+        "code": "Outbound",
+        "flag": "◎",
+        "value": "$20,100",
+        "limit": "2 deals · target $40k",
+        "status": "Paused"
       }
     ]
   }

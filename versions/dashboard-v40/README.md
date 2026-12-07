@@ -1,8 +1,8 @@
 # Closer · `dashboard-v40`
 
-**CRM.** Clean light, green accent, won vs lost focus.
+**Sales CRM.** Framed light-grey app with a white pill header (brand, Overview/Deals/Pipeline/Accounts/Campaigns tabs, user pill), a round-key tool rail, white cards, a blue-violet gradient KPI tile and black pill buttons.
 
-**Best for:** Classic B2B sales CRMs with 10+ modules: deals, contacts, companies, quotes, activities.
+**Best for:** Sales teams that run several pipelines: deals, kanban, key accounts, campaigns, goals, invoices and a calendar of touchpoints.
 
 Inspired by: [Dashboard v40](https://codexrui.com/components/dashboard-v40) (layout reference only; code, names and data are original).
 
@@ -17,8 +17,8 @@ Inspired by: [Dashboard v40](https://codexrui.com/components/dashboard-v40) (lay
 
 | | |
 |---|---|
-| Theme | preset `clean`, accent `#16a34a` |
-| Navigation | `sidebar` |
-| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo` |
-| Pages (14) | Dashboard, Pipeline, Contacts, Companies, Tasks, Calendar, Inbox, Invoices, Reports, Team, Quotes, Automations, Insights, Settings |
-| Components | [agenda](../../src/components/agenda/), [bar](../../src/components/bar/), [calendar](../../src/components/calendar/), [chat](../../src/components/chat/), [checklist](../../src/components/checklist/), [donut](../../src/components/donut/), [funnel](../../src/components/funnel/), [heatmap](../../src/components/heatmap/), [kanban](../../src/components/kanban/), [kpi](../../src/components/kpi/), [line](../../src/components/line/), [list](../../src/components/list/), [note](../../src/components/note/), [profile](../../src/components/profile/), [progress](../../src/components/progress/), [settings](../../src/components/settings/), [table](../../src/components/table/) |
+| Theme | preset `clean`, accent `#5b5ff5` |
+| Navigation | `rail` |
+| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo`, `palettes`, `searchPlaceholder` |
+| Pages (12) | Overview, Deals, Pipeline, Accounts, Campaigns, Reports, Calendar, Inbox, Invoices, Contacts, Sales Goals, Settings |
+| Components | [agenda](../../src/components/agenda/), [balance](../../src/components/balance/), [bar](../../src/components/bar/), [cards](../../src/components/cards/), [chat](../../src/components/chat/), [checklist](../../src/components/checklist/), [gauge](../../src/components/gauge/), [hero](../../src/components/hero/), [invoicedoc](../../src/components/invoicedoc/), [kanban](../../src/components/kanban/), [kpi](../../src/components/kpi/), [kpigrid](../../src/components/kpigrid/), [line](../../src/components/line/), [list](../../src/components/list/), [monthgrid](../../src/components/monthgrid/), [quicksend](../../src/components/quicksend/), [settings](../../src/components/settings/), [switchtile](../../src/components/switchtile/), [table](../../src/components/table/) |
