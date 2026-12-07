@@ -1,0 +1,26 @@
+/* Skin "slatepay" (dashboard-v12): cool grey page, a grey grouped sidebar with a workspace switcher, white r26 cards with a faint
+   shadow, a dark slate credit card, emerald positives and a pink highlight; Plus Jakarta Sans. */
+.dk-root.dk-root[data-skin="slatepay"] {
+  --bg: #eceef2; --panel: #fff; --panel-solid: #fff; --panel-border: #e5e7eb; --tile: #f8fafc; --chip: #f1f5f9; --nav-bg: #f3f4f6;
+  --panel-shadow: 0 4px 18px -10px rgba(15, 23, 42, .12); --text: #111827; --muted: #6b7280; --line: #e5e7eb; --track: #eef0f3; --ink: #111827; --radius: 26px; --gap: 16px;
+  --accent: #111827; --accent-2: #ea4c89; --s1: #111827; --s2: #ea4c89; --s3: #0d8253; --s4: #94a3b8; --s5: #f59e0b; --s6: #6366f1; --s7: #cbd5e1;
+  --hero-bg: rgba(15, 23, 42, .92); --hero-ink: #fff; --dark-card: #0f172a; --tab-active: #111827; --tab-active-ink: #fff; --font: "Plus Jakarta Sans", Inter, ui-sans-serif, system-ui, sans-serif;
+}
+.dk-root.dk-root[data-skin="slatepay"][data-mode="dark"] {
+  --bg: #0b0f17; --panel: #131925; --panel-solid: #131925; --panel-border: rgba(255, 255, 255, .06); --tile: #182031; --chip: #1c2436; --nav-bg: #0f141f; --text: #f1f5f9; --muted: #94a3b8; --line: rgba(255, 255, 255, .07); --track: #1e293b; --ink: #f1f5f9;
+  --accent: #f1f5f9 !important; --s1: #e2e8f0; --s4: #475569; --tab-active: #f1f5f9; --tab-active-ink: #0b0f17;
+}
+.dk-root[data-skin="slatepay"] .dk-nav { background: var(--nav-bg); border-right: 1px solid var(--line); }
+.dk-root[data-skin="slatepay"] .dk-nav-g { text-transform: uppercase; letter-spacing: .08em; font-size: 10.5px; }
+.dk-root[data-skin="slatepay"] .dk-nav-i { border-radius: 12px; }
+.dk-root[data-skin="slatepay"] .dk-nav-i.on { background: #fff; color: #111827; box-shadow: 0 2px 8px rgba(15, 23, 42, .08); }
+.dk-root[data-skin="slatepay"][data-mode="dark"] .dk-nav-i.on { background: #1c2436; color: #fff; }
+.dk-root[data-skin="slatepay"] .dk-nav-i > em { background: #ea4c89; color: #fff; }
+.dk-root[data-skin="slatepay"] .dk-head-t h1 { font-size: 28px; font-weight: 700; letter-spacing: -.03em; }
+.dk-root[data-skin="slatepay"] .dk-search, .dk-root[data-skin="slatepay"] .dk-icon-btn { background: var(--panel-solid); border: 1px solid var(--line); border-radius: 14px; }
+.dk-root[data-skin="slatepay"] .dk-btn { border-radius: 14px; background: #111827; color: #fff; --accent-ink: #fff; }
+.dk-root[data-skin="slatepay"][data-mode="dark"] .dk-btn:not(.dk-btn-sec) { background: #f1f5f9; color: #0b0f17 !important; }
+.dk-root[data-skin="slatepay"] .dk-btn-sec { background: var(--panel-solid); color: var(--text); border: 1px solid var(--line); }
+.dk-root[data-skin="slatepay"] .dk-ichip { background: #fdeaf2; color: #ea4c89; }
+.dk-root[data-skin="slatepay"][data-mode="dark"] .dk-ichip { background: #3a1a2a; color: #f58bb3; }
+.dk-root[data-skin="slatepay"] .dk-promo .dk-btn { background: #fff !important; color: #111827 !important; }

@@ -16,24 +16,20 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
 {
   "type": "bankcard",
   "span": 4,
-  "label": "Main card",
-  "balance": 6240.18,
-  "last4": "3318",
-  "holder": "CLINTON BONIFACE",
-  "expiry": "08/29",
+  "label": "Payment goal",
+  "balance": 78989.09,
+  "last4": "4092",
+  "holder": "Clinton Boniface",
+  "expiry": "11/29",
   "network": "VISA",
   "actions": [
     {
-      "label": "Pay",
-      "icon": "send"
+      "label": "Send",
+      "icon": "up"
     },
     {
-      "label": "Top up",
-      "icon": "plus"
-    },
-    {
-      "label": "Freeze",
-      "icon": "lock"
+      "label": "Receive",
+      "icon": "down"
     }
   ]
 }

@@ -485,10 +485,10 @@
   },
   {
     "id": "dashboard-v12",
-    "name": "Pocket Bank",
-    "category": "Consumer banking",
-    "style": "Glass dark violet, card + engagement chart",
-    "bestFor": "Mobile-style banking dashboards: card, engagement, payment history, goals.",
+    "name": "Payline",
+    "category": "Banking and payments",
+    "style": "Cool grey page, a grey grouped sidebar with a workspace switcher, white r26 cards with a faint shadow, a dark slate credit card, emerald positive and pink highlight accents; Plus Jakarta Sans",
+    "bestFor": "Payment and banking apps: payment goal card, weekly revenue, engagement, balance with send / receive, payment history, credit and mandatory payments, plus reports, documents, contacts, wallet and mail.",
     "source": {
       "name": "Dashboard v12",
       "url": "https://codexrui.com/components/dashboard-v12"
