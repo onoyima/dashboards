@@ -23,10 +23,10 @@
   },
   {
     "id": "glassy-dashboard-v42",
-    "name": "Lounge CRM",
-    "category": "CRM",
-    "style": "Frosted glass over warm interior gradient, KPI cards with graphs",
-    "bestFor": "Mid-size CRMs that need a premium look: real estate, hospitality sales, interior/design firms.",
+    "name": "Dune CRM",
+    "category": "Sales CRM (light glass)",
+    "style": "white frosted glass (r34, no shadow) over a warm sand wallpaper, amber tint, black pills, ink #141210; Inter",
+    "bestFor": "Sales teams that want one calm page: goal chips, Q4 pipeline, revenue overview, deals won and win rate, pipeline performance, 14-day activity, a meeting week, plus a lead inbox, drag-and-drop deals, contact cards and sales reports.",
     "source": {
       "name": "Glassy Dashboard v42",
       "url": "https://codexrui.com/components/glassy-dashboard-v42"

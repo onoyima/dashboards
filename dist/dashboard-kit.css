@@ -1589,6 +1589,34 @@ html, body { margin: 0; height: 100%; }
 .dk-root[data-skin="crimson"] .dk-promo .dk-btn { background: #fff; color: #121417 !important; }
 .dk-root[data-skin="crimson"][data-mode="dark"] .dk-btn-sec { background: rgba(255, 255, 255, .08); color: var(--text); border-color: rgba(255, 255, 255, .12); }
 
+/* ---- src/skins/dune.css ---- */
+/* Skin "dune" (glassy-dashboard-v42): white frosted glass (r34, no shadow) over a warm sand wallpaper, amber tint, black pills, ink #141210; Inter.
+   Dark mode: night-sand glass. */
+.dk-root.dk-root[data-skin="dune"] {
+  --bg: #d6cdc1; --bg-image: radial-gradient(50% 55% at 88% 8%, rgba(240, 196, 120, .7), transparent 70%), radial-gradient(45% 55% at 4% 96%, rgba(176, 152, 124, .7), transparent 70%), linear-gradient(180deg, #ddd3c6, #cbbfae);
+  --panel: rgba(255, 255, 255, .56); --panel-solid: #faf7f2; --panel-border: rgba(255, 255, 255, .75); --tile: rgba(255, 255, 255, .6); --chip: rgba(40, 30, 20, .06); --nav-bg: rgba(255, 255, 255, .5);
+  --panel-blur: blur(26px) saturate(140%); --panel-shadow: none; --text: #141210; --muted: rgba(20, 18, 16, .56); --line: rgba(40, 30, 20, .07); --track: rgba(40, 30, 20, .08); --ink: #141210; --radius: 34px; --gap: 16px;
+  --accent: #171411; --accent-2: #d69628; --s1: #171411; --s2: #d69628; --s3: #b8ab98; --s4: #c8714a; --s5: #6f8f9e; --s6: #8a9a4b; --s7: #7d6f5f;
+  --hero-bg: #171411; --hero-ink: #fff; --dark-card: #171411; --tab-active: #171411; --tab-active-ink: #fff; --font: Inter, ui-sans-serif, system-ui, sans-serif;
+}
+.dk-root.dk-root[data-skin="dune"][data-mode="dark"] {
+  --bg: #15120f; --bg-image: radial-gradient(50% 55% at 88% 8%, rgba(214, 150, 40, .22), transparent 70%), radial-gradient(45% 55% at 4% 96%, rgba(120, 100, 80, .3), transparent 70%);
+  --panel: rgba(40, 35, 30, .55); --panel-solid: #221e1a; --panel-border: rgba(255, 255, 255, .09); --tile: rgba(255, 255, 255, .05); --chip: rgba(255, 255, 255, .07); --nav-bg: rgba(30, 26, 22, .6);
+  --text: #f6f1ea; --muted: rgba(246, 241, 234, .58); --line: rgba(255, 255, 255, .07); --track: rgba(255, 255, 255, .08); --ink: #f6f1ea;
+  --accent: #e2a640 !important; --s1: #e2a640; --s2: #f6f1ea; --s7: #b8ab98; --hero-bg: #2a241e; --tab-active: #e2a640; --tab-active-ink: #15120f; color-scheme: dark;
+}
+.dk-root[data-skin="dune"] .dk-head-t h1 { font-size: 34px; font-weight: 600; letter-spacing: -.035em; }
+.dk-root[data-skin="dune"] .dk-search, .dk-root[data-skin="dune"] .dk-icon-btn { background: var(--panel); border: 1px solid var(--panel-border); border-radius: 99px; backdrop-filter: blur(20px); }
+.dk-root[data-skin="dune"] .dk-btn { border-radius: 99px; background: #171411; color: #fff !important; --accent-ink: #fff; }
+.dk-root[data-skin="dune"][data-mode="dark"] .dk-btn:not(.dk-btn-sec) { background: #e2a640; color: #15120f !important; }
+.dk-root[data-skin="dune"] .dk-btn-sec { background: var(--panel); color: var(--text) !important; border: 1px solid var(--panel-border); }
+.dk-root[data-skin="dune"] .dk-ichip { background: rgba(214, 150, 40, .17); color: #8a5a10; }
+.dk-root[data-skin="dune"][data-mode="dark"] .dk-ichip { color: #e2a640; }
+.dk-root[data-skin="dune"] .dk-nav-i { border-radius: 99px; }
+.dk-root[data-skin="dune"] .dk-nav-i.on { background: #171411; color: #fff; }
+.dk-root[data-skin="dune"][data-mode="dark"] .dk-nav-i.on { background: #e2a640; color: #15120f; }
+.dk-root[data-skin="dune"] .dk-ktags > * { color: var(--text) !important; background: var(--chip) !important; }
+
 /* ---- src/skins/dusk.css ---- */
 /* Skin "dusk" (glassy-dashboard-v5): near-black room under a blue-violet dusk wallpaper, smoked glass panels (r30) with white rims and
    heavy blur, a transparent 156px sidebar, sky + coral accents; Poppins. Light mode: frosted milk glass. */
