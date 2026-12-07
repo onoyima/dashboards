@@ -2710,6 +2710,45 @@ html, body { margin: 0; height: 100%; }
 .dk-root[data-skin="railime"][data-mode="dark"] .dk-ichip { background: #2a3320; color: #cbf22f; }
 .dk-root[data-skin="railime"] .dk-nav .dk-brand-img .dk-logo-i { width: 40px; height: auto; } .dk-root[data-skin="railime"] .dk-nav > .dk-brand { justify-content: center; padding-left: 0; padding-right: 0; }
 
+/* ---- src/skins/refract.css ---- */
+/* Skin "refract" (glassy-dashboard-v31): near-black room with large drifting brand type behind faint glass (r28), deep shadows and a chromatic
+   rainbow rim; coral, blue, lavender, cream accents; Inter Tight. Light mode: pale frosted glass over light type. */
+.dk-root.dk-root[data-skin="refract"] {
+  --bg: #050507; --bg-image: radial-gradient(40% 45% at 85% 10%, rgba(242, 104, 63, .22), transparent 70%), radial-gradient(40% 45% at 10% 90%, rgba(64, 169, 240, .2), transparent 70%);
+  --panel: rgba(255, 255, 255, .06); --panel-solid: #111115; --panel-border: rgba(255, 255, 255, .12); --tile: rgba(255, 255, 255, .05); --chip: rgba(255, 255, 255, .08); --nav-bg: transparent;
+  --panel-blur: blur(30px) saturate(160%); --panel-shadow: 0 34px 60px -38px rgba(0, 0, 0, .85), inset 0 1px 0 rgba(255, 255, 255, .1); --text: #f6f4f2; --muted: rgba(246, 244, 242, .55); --line: rgba(255, 255, 255, .07); --track: rgba(255, 255, 255, .1); --ink: #f6f4f2; --radius: 28px; --gap: 16px;
+  --accent: #f2683f !important; --accent-2: #40a9f0; --s1: #f2683f; --s2: #40a9f0; --s3: #b9b4d2; --s4: #f3e1d1; --s5: #5fd3a0; --s6: #f472b6; --s7: #8b8a99;
+  --hero-bg: rgba(255, 255, 255, .08); --hero-ink: #fff; --dark-card: rgba(0, 0, 0, .5); --tab-active: #f6f4f2; --tab-active-ink: #050507;
+  --font: "Inter Tight", Inter, ui-sans-serif, system-ui, sans-serif; color-scheme: dark;
+}
+.dk-root.dk-root[data-skin="refract"][data-mode="light"] {
+  --bg: #f1f0f3; --bg-image: radial-gradient(40% 45% at 85% 10%, rgba(242, 104, 63, .2), transparent 70%), radial-gradient(40% 45% at 10% 90%, rgba(64, 169, 240, .2), transparent 70%);
+  --panel: rgba(255, 255, 255, .62); --panel-solid: #fff; --panel-border: rgba(255, 255, 255, .9); --tile: rgba(255, 255, 255, .6); --chip: rgba(10, 10, 20, .05);
+  --panel-shadow: 0 30px 50px -40px rgba(20, 20, 40, .4), inset 0 1px 0 #fff; --text: #111114; --muted: rgba(17, 17, 20, .55); --line: rgba(17, 17, 20, .07); --track: rgba(17, 17, 20, .08); --ink: #111114;
+  --accent: #e0552c !important; --s1: #e0552c; --s2: #1f8fd8; --s3: #7d76a6; --s4: #c9a98c; --tab-active: #111114; --tab-active-ink: #fff; color-scheme: light;
+}
+.dk-root[data-skin="refract"]::before { content: "REFRACT"; position: fixed; inset: auto 0 6vh -4vw; font: 800 26vw/1 "Inter Tight", Inter, sans-serif; letter-spacing: -.06em; color: rgba(255, 255, 255, .045); pointer-events: none; white-space: nowrap; animation: dk-refract-drift 60s linear infinite alternate; z-index: 0; }
+.dk-root[data-skin="refract"][data-mode="light"]::before { color: rgba(0, 0, 0, .05); }
+@keyframes dk-refract-drift { to { transform: translateX(-30vw); } }
+@media (prefers-reduced-motion: reduce) { .dk-root[data-skin="refract"]::before { animation: none; } }
+.dk-root[data-skin="refract"] .dk-card { position: relative; }
+.dk-root[data-skin="refract"] .dk-card::after { content: ""; position: absolute; inset: 0; border-radius: inherit; padding: 1px; background: linear-gradient(120deg, rgba(242, 104, 63, .5), rgba(243, 225, 209, .15) 25%, transparent 45%, rgba(64, 169, 240, .15) 75%, rgba(185, 180, 210, .5)); -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; pointer-events: none; }
+.dk-root[data-skin="refract"] .dk-app { grid-template-columns: 236px minmax(0, 1fr); position: relative; z-index: 1; }
+.dk-root[data-skin="refract"] .dk-nav { background: transparent; border: 0; }
+.dk-root[data-skin="refract"] .dk-nav-i { border-radius: 14px; color: var(--muted); }
+.dk-root[data-skin="refract"] .dk-nav-i.on { background: var(--panel); color: var(--text); box-shadow: inset 0 0 0 1px var(--panel-border); }
+.dk-root[data-skin="refract"] .dk-nav-i > em { background: #f2683f; color: #fff; }
+.dk-root[data-skin="refract"] .dk-head-t h1 { font-size: 34px; font-weight: 600; letter-spacing: -.04em; }
+.dk-root[data-skin="refract"] .dk-search, .dk-root[data-skin="refract"] .dk-icon-btn { background: var(--panel); border: 1px solid var(--panel-border); border-radius: 99px; backdrop-filter: blur(20px); }
+.dk-root[data-skin="refract"] .dk-btn { border-radius: 99px; background: #f6f4f2; color: #050507 !important; --accent-ink: #050507; }
+.dk-root[data-skin="refract"][data-mode="light"] .dk-btn:not(.dk-btn-sec) { background: #111114; color: #fff !important; }
+.dk-root[data-skin="refract"] .dk-btn-sec { background: var(--panel); color: var(--text) !important; border: 1px solid var(--panel-border); }
+.dk-root[data-skin="refract"] .dk-ichip { background: rgba(242, 104, 63, .14); color: #f58a68; }
+.dk-root[data-skin="refract"][data-mode="light"] .dk-ichip { color: #c94a24; }
+.dk-root[data-skin="refract"] .dk-promo { background: var(--panel); border: 1px solid var(--panel-border); color: var(--text); }
+.dk-root[data-skin="refract"] .dk-ktags > * { color: var(--text) !important; background: var(--chip) !important; }
+.dk-root[data-skin="refract"] .dk-nav > .dk-brand b { font-size: 15px; }
+
 /* ---- src/skins/sage.css ---- */
 /* Skin "sage" (dashboard-v3): mint-sage page, white cards with pastel cream / sky / pink / grey tiles, a dark glass application
    dock; Plus Jakarta Sans. */

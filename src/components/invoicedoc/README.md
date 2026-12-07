@@ -8,7 +8,7 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
 
 **Files:** `invoicedoc.css`, `invoicedoc.js`
 
-**Used in 4 versions:** [dashboard-v14](../../../versions/dashboard-v14/), [dashboard-v40](../../../versions/dashboard-v40/), [glassy-dashboard-v5](../../../versions/glassy-dashboard-v5/), [glassy-dashboard-v57](../../../versions/glassy-dashboard-v57/)
+**Used in 5 versions:** [dashboard-v14](../../../versions/dashboard-v14/), [dashboard-v40](../../../versions/dashboard-v40/), [glassy-dashboard-v31](../../../versions/glassy-dashboard-v31/), [glassy-dashboard-v5](../../../versions/glassy-dashboard-v5/), [glassy-dashboard-v57](../../../versions/glassy-dashboard-v57/)
 
 ## Example (from `dashboard-v14`)
 

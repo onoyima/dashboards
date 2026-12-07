@@ -1,8 +1,8 @@
-# Tide CRM · `glassy-dashboard-v31`
+# Refract CRM · `glassy-dashboard-v31`
 
-**CRM (calling-first).** Liquid glass, teal accent, call desk + quotes.
+**Sales CRM (black refractive glass).** near-black room with large drifting type behind faint glass panes (r28), a chromatic rainbow rim, deep shadows, coral/blue/lavender/cream accents; Inter Tight.
 
-**Best for:** Inside-sales and call-centre CRMs: dialer-first workflows, leads queues, quoting.
+**Best for:** Sales teams that live in their CRM: overview with an up-next call, hot deals and leaderboard, inbox, week calendar, tasks linked to deals, pipeline board, leads, contacts, companies with health, quotes and invoices, and reports with a sell-time heatmap.
 
 Inspired by: [Glassy Dashboard v31](https://codexrui.com/components/glassy-dashboard-v31) (layout reference only; code, names and data are original).
 
@@ -17,8 +17,8 @@ Inspired by: [Glassy Dashboard v31](https://codexrui.com/components/glassy-dashb
 
 | | |
 |---|---|
-| Theme | preset `glass`, accent `#0c8599` |
+| Theme | preset `glass-dark`, accent `#f2683f`, mode `dark` |
 | Navigation | `sidebar` |
-| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo` |
-| Pages (11) | Call desk, Pipeline, Leads, Quotes, Tasks, Calendar, Inbox, Reports, Team, Companies, Settings |
-| Components | [agenda](../../src/components/agenda/), [bar](../../src/components/bar/), [calendar](../../src/components/calendar/), [chat](../../src/components/chat/), [checklist](../../src/components/checklist/), [dialer](../../src/components/dialer/), [donut](../../src/components/donut/), [heatmap](../../src/components/heatmap/), [kanban](../../src/components/kanban/), [kpi](../../src/components/kpi/), [list](../../src/components/list/), [profile](../../src/components/profile/), [progress](../../src/components/progress/), [settings](../../src/components/settings/), [table](../../src/components/table/) |
+| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo`, `searchPlaceholder`, `palettes` |
+| Pages (11) | Overview, Inbox, Calendar, Tasks, Pipeline, Leads, Contacts, Companies, Quotes & invoices, Reports, Settings |
+| Components | [bar](../../src/components/bar/), [chat](../../src/components/chat/), [checklist](../../src/components/checklist/), [donut](../../src/components/donut/), [funnel](../../src/components/funnel/), [heatmap](../../src/components/heatmap/), [invoicedoc](../../src/components/invoicedoc/), [kanban](../../src/components/kanban/), [kpi](../../src/components/kpi/), [kpigrid](../../src/components/kpigrid/), [line](../../src/components/line/), [list](../../src/components/list/), [progress](../../src/components/progress/), [settings](../../src/components/settings/), [spotlight](../../src/components/spotlight/), [stats](../../src/components/stats/), [table](../../src/components/table/), [weekgrid](../../src/components/weekgrid/) |

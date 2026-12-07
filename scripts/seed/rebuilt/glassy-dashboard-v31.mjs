@@ -1,0 +1,63 @@
+// glassy-dashboard-v31 rebuilt from its full preview (docs/captures/glassy-dashboard-v31.md). Skin: refract (black, faint glass, chromatic rim, drifting brand type).
+import { version } from '../lib.mjs';
+import { CO, PP, REPS, B, kanban, inbox, calendar, contacts, revenueVsTarget, funnel, sources, kpi, bar, list, table, s, page, line, wave, MONTHS } from '../shared/glasscrm.mjs';
+
+const hot = [[CO[7], 'Negotiation', 64800, 'Dec 12'], [CO[2], 'Proposal', 41200, 'Dec 15'], [CO[4], 'Negotiation', 38800, 'Dec 18'], [CO[0], 'Proposal', 28800, 'Dec 20'], [CO[9], 'Qualified', 22100, 'Jan 8']];
+
+export default version({ id: 'glassy-dashboard-v31', order: 4, name: 'Refract CRM', category: 'Sales CRM (black refractive glass)', style: 'near-black room with large drifting type behind faint glass panes (r28), a chromatic rainbow rim, deep shadows, coral/blue/lavender/cream accents; Inter Tight', bestFor: 'Sales teams that live in their CRM: overview with an up-next call, hot deals and leaderboard, inbox, week calendar, tasks linked to deals, pipeline board, leads, contacts, companies with health, quotes and invoices, and reports with a sell-time heatmap.', source: { name: 'Glassy Dashboard v31', url: 'https://codexrui.com/components/glassy-dashboard-v31' }, rebuilt: true }, {
+  user: { name: 'x', role: 'Account executive' },
+  theme: { preset: 'glass-dark', skin: 'refract', accent: '#f2683f', accent2: '#40a9f0', radius: 28, mode: 'dark' },
+  layout: { nav: 'sidebar', promo: { title: 'Hot deals', text: hot.slice(0, 3).map((h) => h[0]).join(' · '), cta: 'New deal' } },
+  features: { commandPalette: true, undo: true, searchPlaceholder: 'Search deals, people, companies…', palettes: [{ name: 'Coral', accent: '#f2683f', accent2: '#40a9f0' }, { name: 'Blue', accent: '#40a9f0', accent2: '#f2683f' }, { name: 'Lavender', accent: '#b9b4d2', accent2: '#f3e1d1' }, { name: 'Cream', accent: '#f3e1d1', accent2: '#b9b4d2' }] },
+  notifications: [{ title: CO[7] + ' moved to negotiation', time: '6 min ago', from: 'Pipeline' }, { title: PP[0] + ' replied', time: '4 min ago', from: 'Inbox' }, { title: 'Quote Q-2041 was viewed', time: '1 h ago', from: 'Quotes' }],
+  pages: [
+    page('overview', 'Overview', 'grid', [
+      kpi('Won this month', 229000, { format: 'currency', icon: 'trophy', delta: 14.8 }), kpi('Open pipeline', 846000, { format: 'currency', icon: 'briefcase', sub: '18 open deals' }), kpi('Win rate', 36, { format: 'percent', icon: 'target', sub: '4 won · 18 open' }), kpi('Leads this week', 14, { icon: 'users', delta: 7 }),
+      line('Revenue · closed won vs target', MONTHS, [s('Closed won', wave(300000, 40000, 12, 4000, 111)), s('Target', Array(12).fill(296000), { dashed: true })], { span: 8, format: 'currency', area: true, smooth: true, tabs: ['7D', '30D', '12M'], subtitle: '$3.62M vs $3.55M target' }),
+      { type: 'spotlight', span: 4, eyebrow: 'Up next · 10:30', title: PP[2], subtitle: 'CFO · ' + CO[2] + ' · Proposal $41,200', chip: '0 of 5 prep done', facts: [{ label: 'Deal', value: '$41.2k' }, { label: 'Stage', value: 'Proposal' }, { label: 'Close', value: 'Dec 15' }], actions: ['Call now', 'Open deal'] },
+      table('Hot deals', [{ key: 'c', label: 'Company', type: 'person' }, { key: 'st', label: 'Stage', type: 'badge' }, { key: 'v', label: 'Value', type: 'money' }, { key: 'd', label: 'Close' }], hot.map(([c, st, v, d]) => ({ c, st, v, d })), { span: 6, badges: B, action: 'Open pipeline' }),
+      { type: 'checklist', span: 6, title: 'Today', subtitle: '1 of 6 done', action: 'Add task', items: [['Prep ' + CO[2] + ' call', 'Call', '10:30', true], ['Send quote to ' + CO[4], 'Quote', '12:00'], ['Follow up ' + CO[0], 'Email', '14:00'], ['Update ' + CO[7] + ' terms', 'Deal', '15:30'], ['Log notes from demo', 'Admin', '17:00'], ['Plan next week', 'Admin', '18:00']].map(([title, tag, due, done]) => ({ title, tag, due, done: !!done })) },
+      list('Live activity', [[REPS[1] + ' moved ' + CO[7], 'to Negotiation · 6m', 'kanban'], [PP[0] + ' replied', CO[0] + ' · 4m', 'mail'], [REPS[2] + ' won ' + CO[5], '$18,500 · 1h', 'trophy'], ['Quote Q-2041 viewed', CO[3] + ' · 1h', 'file']].map(([title, subtitle, icon]) => ({ title, subtitle, icon })), { span: 4, variant: 'feed', live: true }),
+      { type: 'progress', span: 4, title: 'Leaderboard · quota', items: REPS.map((label, i) => ({ label, value: [132, 118, 104, 92, 86, 71][i], max: 140, meta: '$' + [312, 268, 241, 198, 176, 144][i] + 'k' })) },
+      bar('Pipeline by stage', ['Lead', 'Qualified', 'Proposal', 'Negotiation', 'Won'], [s('Value', [188000, 242000, 196000, 142000, 78000])], { span: 4, format: 'currency', subtitle: '22 deals' })
+    ], { greeting: 'Good morning, *{name}*', subtitle: 'Monday, 7 December', actions: [{ label: 'New deal' }] }),
+    inbox(),
+    calendar(),
+    page('tasks', 'Tasks', 'check', [
+      { type: 'checklist', span: 8, title: 'Tasks', tabs: ['Mine', 'Team'], action: 'Show done', items: [['Contract redlines · ' + CO[7], 'Overdue', 'Fri'], ['Send pricing · ' + CO[4], 'Overdue', 'Yesterday'], ['Prep ' + CO[2] + ' call', 'Today', '10:30', true], ['Send quote · ' + CO[4], 'Today', '12:00'], ['Follow up · ' + CO[0], 'Today', '14:00'], ['QBR deck · ' + CO[5], 'Upcoming', 'Wed'], ['Renewal call · ' + CO[8], 'Upcoming', 'Thu']].map(([title, tag, due, done]) => ({ title, tag, due, done: !!done })) },
+      { type: 'settings', span: 4, title: 'New task', fields: [{ label: 'Task', value: 'Call back ' + CO[3] }, { label: 'When', type: 'select', options: ['Today', 'Tomorrow', 'Next week'], value: 'Today' }, { label: 'Priority', type: 'select', options: ['Low', 'Med', 'High'], value: 'Med' }, { label: 'Linked deal', type: 'select', options: CO.slice(0, 5), value: CO[3] }], save: 'Add task' },
+      bar('This week · 10% done', ['Mon', 'Tue', 'Wed', 'Thu', 'Fri'], [s('Done', [1, 0, 0, 0, 0]), s('Open', [5, 3, 4, 2, 3])], { span: 12, stacked: true, subtitle: 'Tuesday is your lightest day, good for prospecting' })
+    ], { subtitle: '7 open · 2 overdue', badge: '7', actions: [{ label: 'New task' }] }),
+    page('pipeline', 'Pipeline', 'kanban', [
+      kpi('Open', 846000, { format: 'currency', icon: 'briefcase' }), kpi('Weighted forecast', 412000, { format: 'currency', icon: 'target' }), kpi('Won this quarter', 612000, { format: 'currency', icon: 'trophy', delta: 18 }), kpi('Average deal', 26400, { format: 'currency', icon: 'wallet' }),
+      kanban('Drag deals between stages')
+    ], { subtitle: '22 deals', actions: [{ label: 'New deal' }] }),
+    page('leads', 'Leads', 'users', [
+      { type: 'kpigrid', span: 12, cols: 5, items: [{ label: 'Open', value: 64 }, { label: 'New today', value: 6 }, { label: 'Average first reply (min)', value: 38 }, { label: 'Lead → deal', value: 24, format: 'percent' }, { label: 'Value in play', value: 318000, format: 'currency' }] },
+      table('Leads', [{ key: 'n', label: 'Name', type: 'person' }, { key: 't', label: 'Title · company' }, { key: 'i', label: 'Interest' }, { key: 'src', label: 'Source · age' }, { key: 'sc', label: 'Score', type: 'progress' }, { key: 'st', label: 'Status', type: 'badge' }], PP.slice(6, 12).map((n, i) => ({ n, t: ['VP Ops', 'CTO', 'Buyer', 'Founder', 'CFO', 'Head of IT'][i] + ' · ' + CO[i + 3], i: ['Platform', 'Analytics', 'Seats', 'Platform', 'Renewal', 'Analytics'][i], src: ['Website · 2h', 'Referral · 5h', 'Events · 1d', 'Outbound · 2d', 'Website · 3d', 'Partners · 4d'][i], sc: [91, 78, 64, 55, 47, 33][i], st: ['Hot', 'Hot', 'Warm', 'Warm', 'Cold', 'Cold'][i] })), { span: 8, badges: B, tabs: ['Open', 'New', 'Converted', 'All'], searchable: true, action: 'Convert' }),
+      sources(4)
+    ], { subtitle: '6 new today', badge: '6', actions: [{ label: 'Add lead' }] }),
+    contacts(),
+    page('companies', 'Companies', 'building', [
+      { type: 'kpigrid', span: 12, cols: 5, items: [{ label: 'Accounts', value: 186 }, { label: 'Customers', value: 124 }, { label: 'Yearly revenue', value: 3620000, format: 'currency' }, { label: 'Average health', value: 82, format: 'percent' }, { label: 'Renewals in 90 days', value: 14 }] },
+      table('Companies', [{ key: 'c', label: 'Company', type: 'person' }, { key: 'ind', label: 'Industry · city' }, { key: 'p', label: 'Pipeline', type: 'money' }, { key: 'r', label: 'Revenue', type: 'money' }, { key: 'h', label: 'Health', type: 'progress' }], CO.slice(0, 7).map((c, i) => ({ c, ind: ['SaaS · Lagos', 'Food · Accra', 'Holding · London', 'Media · Berlin', 'Logistics · Lisbon', 'Software · Oslo', 'Dental · Toronto'][i], p: [41200, 0, 64800, 18500, 38800, 12000, 9600][i], r: [184000, 42000, 312000, 96000, 128000, 58000, 31000][i], h: [92, 64, 88, 71, 95, 48, 77][i] })), { span: 8, tabs: ['All', 'Customers', 'Prospects'], searchable: true }),
+      { type: 'spotlight', span: 4, eyebrow: 'Customer since 2022', title: CO[2], subtitle: 'Holding · 420 people · London', chip: 'Renewal in 44 days', facts: [{ label: 'Health', value: '88%' }, { label: 'Revenue', value: '$312k' }, { label: 'Pipeline', value: '$64.8k' }], actions: ['New deal', 'Meet'] }
+    ], { subtitle: '186 accounts', actions: [{ label: 'Add company' }] }),
+    page('quotes', 'Quotes & invoices', 'invoice', [
+      { type: 'kpigrid', span: 12, cols: 5, items: [{ label: 'Outstanding', value: 142000, format: 'currency' }, { label: 'Paid this month', value: 96000, format: 'currency' }, { label: 'Overdue', value: 18400, format: 'currency' }, { label: 'Quote win rate', value: 58, format: 'percent' }, { label: 'Average days to pay', value: 21 }] },
+      table('Quotes', [{ key: 'id', label: 'Quote', type: 'mono' }, { key: 'c', label: 'Company · deal' }, { key: 'st', label: 'Status', type: 'badge' }, { key: 'v', label: 'Amount', type: 'money' }], [['Q-2041', 3, 'Viewed', 18400], ['Q-2040', 4, 'Sent', 38800], ['Q-2039', 5, 'Accepted', 18500], ['Q-2038', 0, 'Draft', 28800], ['Q-2037', 1, 'Paid', 12400], ['Q-2036', 6, 'Overdue', 9600]].map(([id, i, st, v]) => ({ id, c: CO[i] + ' · Platform', st, v })), { span: 6, badges: B, tabs: ['All', 'Open', 'Drafts', 'Overdue', 'Paid'] }),
+      { type: 'invoicedoc', span: 6, number: 'Q-2041', status: 'Viewed', from: { name: 'TechDSolution', sub: 'Sales · Lagos' }, to: { name: CO[3], sub: 'Accounts payable · Berlin' }, issued: 'Dec 2', due: 'Dec 16', items: [{ label: 'Platform licence · 12 months', qty: 1, price: 12000 }, { label: 'Analytics add-on', qty: 20, price: 180 }, { label: 'Onboarding', qty: 1, price: 2437 }], tax: 8 },
+      { type: 'stats', span: 12, title: 'Q-2041 status', items: [['Draft', '✓ Dec 2'], ['Sent', '✓ Dec 2'], ['Viewed', '✓ Dec 4'], ['Accepted', 'Waiting'], ['Paid', '—']].map(([label, value]) => ({ label, value })) }
+    ], { subtitle: '6 open quotes', actions: [{ label: 'Remind' }, { label: 'Mark paid' }] }),
+    page('reports', 'Reports', 'pie', [
+      kpi('Revenue this year', 3620000, { format: 'currency', icon: 'wallet', delta: 18.2 }), kpi('Average deal', 26400, { format: 'currency', icon: 'briefcase' }), kpi('Sales cycle', 31, { unit: ' days', icon: 'clock', delta: -5, invert: true }), kpi('Lead → win', 6.1, { format: 'percent', icon: 'target' }),
+      revenueVsTarget({ seed: 112 }), funnel(4),
+      { type: 'progress', span: 4, title: 'Win rate by rep', items: REPS.map((label, i) => ({ label, value: [44, 39, 36, 31, 28, 22][i] })) }, sources(4),
+      { type: 'heatmap', span: 4, title: 'When your team sells', rows: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri'], cols: ['8a', '10a', '12p', '2p', '4p', '6p'], values: [[2, 5, 3, 6, 4, 1], [3, 7, 4, 8, 5, 2], [2, 6, 5, 9, 6, 2], [3, 8, 4, 7, 5, 1], [1, 4, 3, 5, 3, 1]], legend: ['Fewer wins', 'Peak Wed 2 pm'] }
+    ], { subtitle: 'This year' }),
+    page('settings', 'Settings', 'settings', [
+      { type: 'settings', span: 6, title: 'Glass', fields: [{ label: 'Material', type: 'select', options: ['Frosted', 'Balanced', 'Crystal'], value: 'Balanced' }, { label: 'Rainbow at the edges', type: 'select', options: ['0%', '40%', '70%', '100%'], value: '70%' }, { label: 'Background brightness', type: 'select', options: ['20%', '40%', '60%'], value: '40%' }, { label: 'Ripples on click', type: 'toggle', value: true }, { label: 'Smooth scrolling', type: 'toggle', value: true }], save: 'Apply' },
+      { type: 'settings', span: 6, title: 'Notifications', fields: [{ label: 'Deal movements', type: 'toggle', value: true }, { label: 'Replies & mentions', type: 'toggle', value: true }, { label: 'Morning digest', type: 'toggle', value: false }, { label: 'Sounds', type: 'toggle', value: true }], save: 'Reset demo' }
+    ], { subtitle: 'Glass, profile and notifications' })
+  ].map((p) => p.id === 'contacts' ? { ...p, icon: 'user' } : p)
+});

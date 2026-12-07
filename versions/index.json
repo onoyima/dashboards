@@ -34,10 +34,10 @@
   },
   {
     "id": "glassy-dashboard-v31",
-    "name": "Tide CRM",
-    "category": "CRM (calling-first)",
-    "style": "Liquid glass, teal accent, call desk + quotes",
-    "bestFor": "Inside-sales and call-centre CRMs: dialer-first workflows, leads queues, quoting.",
+    "name": "Refract CRM",
+    "category": "Sales CRM (black refractive glass)",
+    "style": "near-black room with large drifting type behind faint glass panes (r28), a chromatic rainbow rim, deep shadows, coral/blue/lavender/cream accents; Inter Tight",
+    "bestFor": "Sales teams that live in their CRM: overview with an up-next call, hot deals and leaderboard, inbox, week calendar, tasks linked to deals, pipeline board, leads, contacts, companies with health, quotes and invoices, and reports with a sell-time heatmap.",
     "source": {
       "name": "Glassy Dashboard v31",
       "url": "https://codexrui.com/components/glassy-dashboard-v31"
