@@ -2,11 +2,12 @@
   "id": "dashboard-v21",
   "order": 29,
   "name": "Ledger Lite",
-  "category": "Personal finance",
-  "style": "Mono editorial black & white, dot-style expenses",
-  "bestFor": "Minimal finance trackers: expenses, balances, income sources, monthly report.",
+  "category": "Personal & couples finance",
+  "style": "Soft grey page with the sidebar sitting on it, white r24 cards with no shadow, royal-blue #2f6bff highlights and near-black pills; dot-grid expense chart, savings pockets; Inter",
+  "bestFor": "Households and couples tracking money together: income sources, spending, invoices, joint goals, a money calendar, statements, projections and savings pockets.",
   "source": {
     "name": "Dashboard v21",
     "url": "https://codexrui.com/components/dashboard-v21"
-  }
+  },
+  "rebuilt": true
 }

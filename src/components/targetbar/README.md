@@ -8,30 +8,25 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
 
 **Files:** `targetbar.css`, `targetbar.js`
 
-**Used in 2 versions:** [dashboard-v29](../../../versions/dashboard-v29/), [dashboard-v60](../../../versions/dashboard-v60/)
+**Used in 3 versions:** [dashboard-v21](../../../versions/dashboard-v21/), [dashboard-v29](../../../versions/dashboard-v29/), [dashboard-v60](../../../versions/dashboard-v60/)
 
-## Example (from `dashboard-v29`)
+## Example (from `dashboard-v21`)
 
 ```json
 {
   "type": "targetbar",
-  "span": 6,
-  "title": "Quarter target",
-  "headline": "Close the quarter *stronger*",
-  "value": 559000,
-  "target": 500000,
-  "format": "compactCurrency",
-  "chip": "+112% of target",
-  "label": "Won this quarter",
+  "span": 8,
+  "headline": "Saved *together*",
+  "value": 47900,
+  "target": 111000,
+  "format": "currency",
+  "label": "You & Ada · 4 shared goals",
+  "chip": "43% of $111K",
   "avatars": [
-    "Amara Osei",
-    "Jonah Pike",
-    "Lucia Ferraro",
-    "Ravi Menon",
-    "Elif Kaya",
-    "Noah Brandt"
+    "Clinton Boniface",
+    "Ada Boniface"
   ],
-  "online": 5,
-  "cta": "New deal"
+  "online": 2,
+  "cta": "Add money"
 }
 ```

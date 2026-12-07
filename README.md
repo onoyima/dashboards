@@ -1,6 +1,6 @@
 # Dashboard Kit
 
-53 ready-made frontend dashboard **versions**, built from 51 reusable components and 11 themes. Every version is driven by a CMS-style `content.json`, so you pick a version per project and tell your coding agent to use it.
+53 ready-made frontend dashboard **versions**, built from 52 reusable components and 11 themes. Every version is driven by a CMS-style `content.json`, so you pick a version per project and tell your coding agent to use it.
 
 The layouts are original recreations inspired by the dashboard catalogue at codexrui.com/components (one version per dashboard listed there as of December 2026). All code, copy and sample data are original; no assets were copied. Every version is branded **TechDSolution** (logo files in `assets/brand/`) with **Clinton Boniface** as the signed-in demo user.
 
@@ -47,7 +47,7 @@ dashboard-kit/
 │   ├── components/               one folder per reusable widget
 │   │   ├── kpi/                  kpi.js · kpi.css · README.md
 │   │   ├── kanban/               kanban.js · kanban.css · README.md
-│   │   └── …                     51 in total (see docs/COMPONENTS.md)
+│   │   └── …                     52 in total (see docs/COMPONENTS.md)
 │   └── styles/
 │       ├── tokens.css            all design tokens (CSS variables)
 │       ├── base.css · layout.css · ui.css · charts.css · overlays.css · responsive.css
@@ -117,7 +117,7 @@ Each version id matches the dashboard name on the inspiration site, so "Glassy D
 |---|---|---|---|
 | [`glassy-dashboard-v2`](versions/glassy-dashboard-v2/) | Mint Wallet | Dark glass, card-first, ⌘K palette | Banking and wallet apps: balances, transfers, spending, recent activity. |
 | [`dashboard-v28`](versions/dashboard-v28/) | Lender | Pale blue-grey page; a rounded frame whose left side is a green gradient sidebar (white pill active, count chips, goal meter) and right side a light sheet; Montserrat, white r17 cards with green-tinted shadows, folder-shaped loan-file cards and petrol pills | Lending, mortgage servicing and tokenization desks: loan files, minting pipeline, customers, deals, users & access and reports. |
-| [`dashboard-v21`](versions/dashboard-v21/) | Ledger Lite | Mono editorial black & white, dot-style expenses | Minimal finance trackers: expenses, balances, income sources, monthly report. |
+| [`dashboard-v21`](versions/dashboard-v21/) | Ledger Lite | Soft grey page with the sidebar sitting on it, white r24 cards with no shadow, royal-blue #2f6bff highlights and near-black pills; dot-grid expense chart, savings pockets; Inter | Households and couples tracking money together: income sources, spending, invoices, joint goals, a money calendar, statements, projections and savings pockets. |
 | [`ai-admin-dashboard`](versions/ai-admin-dashboard/) | Copilot Finance | Midnight dark, assistant panel, insight cards | Finance apps with an AI helper: balance, earnings, transfers and generated insights. |
 | [`ai-dashboard-v2`](versions/ai-dashboard-v2/) | Piggy | Clay pastel green, savings goals, assistant | Consumer money apps: balances, income vs expenses, savings goals, friendly AI tips. |
 | [`dashboard-v14`](versions/dashboard-v14/) | Vault | Clean light navy, limits and activity table | Business banking and spend management: balances, transfers, spending limits, activity. |

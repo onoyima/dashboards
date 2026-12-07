@@ -5,360 +5,40 @@
   "currency": "USD",
   "notifications": [
     {
-      "title": "New deal assigned to you",
-      "time": "2 min ago",
-      "from": "Priya Raman"
+      "title": "Salary received · +$4,200",
+      "time": "Yesterday",
+      "from": "Checking"
     },
     {
-      "title": "Invoice INV-2043 is overdue",
-      "time": "1 h ago",
-      "from": "Billing"
+      "title": "Ada added $150 to Dream Wedding",
+      "time": "2 h ago",
+      "from": "Ada Boniface"
     },
     {
-      "title": "Noah Fischer mentioned you",
-      "time": "3 h ago",
-      "from": "Noah Fischer"
+      "title": "Invoice INV-1043 is overdue",
+      "time": "Today",
+      "from": "Invoices"
     }
   ],
-  "brand": {
-    "name": "TechDSolution",
-    "logo": "../../assets/brand/techdsolution-logo.png",
-    "logoDark": "../../assets/brand/techdsolution-logo-dark.png",
-    "logoMark": "../../assets/brand/techdsolution-mark.png",
-    "logoMarkDark": "../../assets/brand/techdsolution-mark-dark.png",
-    "favicon": "../../assets/brand/techdsolution-icon.png"
-  },
   "user": {
     "name": "Clinton Boniface",
-    "role": "Personal"
+    "role": "Personal plan"
   },
   "theme": {
-    "preset": "mono",
-    "accent": "#0d0d0d",
-    "accent2": "#4d4d4d"
+    "preset": "clean",
+    "skin": "cobalt",
+    "accent": "#2f6bff",
+    "accent2": "#161616",
+    "radius": 24
   },
   "layout": {
-    "nav": "sidebar"
-  },
-  "pages": [
-    {
-      "id": "money",
-      "title": "Money",
-      "icon": "wallet",
-      "widgets": [
-        {
-          "type": "kpi",
-          "span": 4,
-          "label": "Balance",
-          "value": 18240.5,
-          "format": "currency",
-          "icon": "wallet",
-          "delta": 3.4
-        },
-        {
-          "type": "kpi",
-          "span": 4,
-          "label": "Income",
-          "value": 6200,
-          "format": "currency",
-          "icon": "download",
-          "delta": 0
-        },
-        {
-          "type": "kpi",
-          "span": 4,
-          "label": "Expenses",
-          "value": 3890,
-          "format": "currency",
-          "icon": "card",
-          "delta": 6.1,
-          "invert": true
-        },
-        {
-          "type": "bar",
-          "span": 8,
-          "title": "Expenses",
-          "labels": [
-            "Jan",
-            "Feb",
-            "Mar",
-            "Apr",
-            "May",
-            "Jun",
-            "Jul",
-            "Aug",
-            "Sep",
-            "Oct",
-            "Nov",
-            "Dec"
-          ],
-          "series": [
-            {
-              "name": "Expenses",
-              "data": [
-                3372,
-                3449,
-                3557,
-                3304,
-                3339,
-                3144,
-                3529,
-                3955,
-                3810,
-                3973,
-                3125,
-                3158
-              ]
-            }
-          ],
-          "format": "currency"
-        },
-        {
-          "type": "donut",
-          "span": 4,
-          "title": "Income sources",
-          "items": [
-            {
-              "label": "Salary",
-              "value": 5000
-            },
-            {
-              "label": "Freelance",
-              "value": 900
-            },
-            {
-              "label": "Dividends",
-              "value": 300
-            }
-          ],
-          "format": "currency"
-        },
-        {
-          "type": "note",
-          "span": 4,
-          "icon": "file",
-          "title": "Monthly report",
-          "text": "November report is ready: you saved 21% of income, 4 points better than October.",
-          "cta": {
-            "label": "Download PDF"
-          }
-        },
-        {
-          "type": "list",
-          "span": 8,
-          "title": "Recent",
-          "items": [
-            {
-              "title": "Grocery market",
-              "subtitle": "Food · Card 4821",
-              "value": -84.2,
-              "meta": "Today",
-              "icon": "cart",
-              "format": "currency"
-            },
-            {
-              "title": "Salary",
-              "subtitle": "Income · Transfer",
-              "value": 5400,
-              "meta": "Dec 05",
-              "icon": "wallet",
-              "format": "currency"
-            },
-            {
-              "title": "Streaming plan",
-              "subtitle": "Subscriptions",
-              "value": -15.99,
-              "meta": "Dec 04",
-              "icon": "play",
-              "format": "currency"
-            },
-            {
-              "title": "Coffee corner",
-              "subtitle": "Food · Card 4821",
-              "value": -6.5,
-              "meta": "Dec 04",
-              "icon": "gift",
-              "format": "currency"
-            },
-            {
-              "title": "Electric bill",
-              "subtitle": "Utilities",
-              "value": -112.4,
-              "meta": "Dec 03",
-              "icon": "zap",
-              "format": "currency"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "transactions",
-      "title": "Transactions",
-      "icon": "transfer",
-      "widgets": [
-        {
-          "type": "table",
-          "span": 12,
-          "title": "Transactions",
-          "columns": [
-            {
-              "key": "title",
-              "label": "Description",
-              "type": "strong"
-            },
-            {
-              "key": "subtitle",
-              "label": "Category"
-            },
-            {
-              "key": "meta",
-              "label": "Date"
-            },
-            {
-              "key": "value",
-              "label": "Amount",
-              "type": "money"
-            }
-          ],
-          "rows": [
-            {
-              "title": "Grocery market",
-              "subtitle": "Food · Card 4821",
-              "value": -84.2,
-              "meta": "Today",
-              "icon": "cart",
-              "format": "currency"
-            },
-            {
-              "title": "Salary",
-              "subtitle": "Income · Transfer",
-              "value": 5400,
-              "meta": "Dec 05",
-              "icon": "wallet",
-              "format": "currency"
-            },
-            {
-              "title": "Streaming plan",
-              "subtitle": "Subscriptions",
-              "value": -15.99,
-              "meta": "Dec 04",
-              "icon": "play",
-              "format": "currency"
-            },
-            {
-              "title": "Coffee corner",
-              "subtitle": "Food · Card 4821",
-              "value": -6.5,
-              "meta": "Dec 04",
-              "icon": "gift",
-              "format": "currency"
-            },
-            {
-              "title": "Electric bill",
-              "subtitle": "Utilities",
-              "value": -112.4,
-              "meta": "Dec 03",
-              "icon": "zap",
-              "format": "currency"
-            },
-            {
-              "title": "Freelance payout",
-              "subtitle": "Income · Transfer",
-              "value": 1250,
-              "meta": "Dec 02",
-              "icon": "briefcase",
-              "format": "currency"
-            },
-            {
-              "title": "Airline ticket",
-              "subtitle": "Travel",
-              "value": -389,
-              "meta": "Nov 30",
-              "icon": "globe",
-              "format": "currency"
-            },
-            {
-              "title": "Gym membership",
-              "subtitle": "Health",
-              "value": -45,
-              "meta": "Nov 29",
-              "icon": "heart",
-              "format": "currency"
-            }
-          ],
-          "searchable": true
-        }
-      ]
-    },
-    {
-      "id": "settings",
-      "title": "Settings",
-      "icon": "settings",
-      "widgets": [
-        {
-          "type": "settings",
-          "span": 7,
-          "title": "Workspace",
-          "fields": [
-            {
-              "label": "Workspace name",
-              "type": "text",
-              "value": "My workspace"
-            },
-            {
-              "label": "Currency",
-              "type": "select",
-              "options": [
-                "USD",
-                "EUR",
-                "GBP",
-                "NGN"
-              ],
-              "value": "USD"
-            },
-            {
-              "label": "Email digests",
-              "help": "Weekly summary every Monday",
-              "type": "toggle",
-              "value": true
-            },
-            {
-              "label": "Two-factor sign-in",
-              "type": "toggle",
-              "value": true
-            },
-            {
-              "label": "Compact tables",
-              "type": "toggle",
-              "value": false
-            }
-          ],
-          "save": "Save changes"
-        },
-        {
-          "type": "profile",
-          "span": 5,
-          "name": "Maya Okafor",
-          "role": "Owner",
-          "stats": [
-            {
-              "label": "Projects",
-              "value": 12
-            },
-            {
-              "label": "Clients",
-              "value": 48
-            },
-            {
-              "label": "Years",
-              "value": 4
-            }
-          ]
-        }
-      ]
+    "nav": "sidebar",
+    "promo": {
+      "title": "14 day free-trial",
+      "text": "Unlock the full version: unlimited pockets, statements and projections.",
+      "cta": "Unlock full version"
     }
-  ],
+  },
   "features": {
     "commandPalette": true,
     "themeToggle": true,
@@ -372,6 +52,1376 @@
     "entrance": true,
     "live": true,
     "sound": true,
-    "undo": true
+    "undo": true,
+    "searchPlaceholder": "Search transactions",
+    "palettes": [
+      {
+        "name": "Cobalt",
+        "accent": "#2f6bff",
+        "accent2": "#161616"
+      },
+      {
+        "name": "Emerald",
+        "accent": "#059669",
+        "accent2": "#161616"
+      },
+      {
+        "name": "Sunset",
+        "accent": "#f97316",
+        "accent2": "#161616"
+      },
+      {
+        "name": "Grape",
+        "accent": "#7c3aed",
+        "accent2": "#161616"
+      }
+    ]
+  },
+  "pages": [
+    {
+      "id": "dashboard",
+      "title": "Dashboard",
+      "icon": "grid",
+      "widgets": [
+        {
+          "type": "heatmap",
+          "span": 8,
+          "title": "Expense breakdown",
+          "subtitle": "Weekly · $17.2K",
+          "tabs": [
+            "Groceries",
+            "Fashion",
+            "Electronics"
+          ],
+          "cols": [
+            "Sat",
+            "Sun",
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri"
+          ],
+          "rows": [
+            ">$300",
+            "$100–300",
+            "$1–100",
+            "None"
+          ],
+          "values": [
+            [
+              1,
+              0,
+              2,
+              0,
+              3,
+              1,
+              4
+            ],
+            [
+              3,
+              2,
+              4,
+              1,
+              2,
+              3,
+              2
+            ],
+            [
+              6,
+              5,
+              7,
+              4,
+              6,
+              5,
+              8
+            ],
+            [
+              0,
+              1,
+              0,
+              2,
+              0,
+              1,
+              0
+            ]
+          ],
+          "legend": [
+            "Less",
+            "More"
+          ]
+        },
+        {
+          "type": "hero",
+          "span": 4,
+          "eyebrow": "+15% member discount",
+          "title": "Financial *Class* Mastery",
+          "text": "Six live sessions on budgeting, investing and planning together.",
+          "cta": {
+            "label": "Join class"
+          }
+        },
+        {
+          "type": "kpi",
+          "span": 4,
+          "label": "Today received",
+          "value": 530140,
+          "format": "currency",
+          "icon": "down",
+          "delta": 12,
+          "live": true,
+          "sub": "Track and print report",
+          "trend": [
+            390,
+            459,
+            441,
+            391,
+            363,
+            407,
+            403,
+            519,
+            529,
+            505,
+            481,
+            426,
+            503,
+            605,
+            574,
+            598
+          ]
+        },
+        {
+          "type": "bar",
+          "span": 8,
+          "title": "Income sources",
+          "labels": [
+            "Salary",
+            "Bonus",
+            "Freelance",
+            "Another job"
+          ],
+          "series": [
+            {
+              "name": "Last 30 days",
+              "data": [
+                7700,
+                5600,
+                12000,
+                8100
+              ]
+            }
+          ],
+          "format": "currency",
+          "subtitle": "30 days · $7.68K avg · +73.2% better than last month",
+          "tabs": [
+            "Month",
+            "Quarter",
+            "Year"
+          ]
+        },
+        {
+          "type": "line",
+          "span": 8,
+          "title": "Financial balance",
+          "labels": [
+            "Dec",
+            "Jan",
+            "Feb",
+            "Mar",
+            "Apr",
+            "May",
+            "Jun",
+            "Jul",
+            "Aug",
+            "Sep",
+            "Oct",
+            "Nov"
+          ],
+          "series": [
+            {
+              "name": "Total",
+              "data": [
+                43260,
+                45877,
+                48431,
+                41732,
+                45610,
+                47877,
+                52147,
+                51627,
+                55593,
+                58420,
+                53403,
+                55317
+              ]
+            },
+            {
+              "name": "Profit",
+              "data": [
+                12946,
+                13126,
+                13781,
+                15498,
+                13268,
+                13405,
+                15658,
+                17218,
+                17158,
+                18119,
+                17161,
+                17298
+              ]
+            }
+          ],
+          "format": "currency",
+          "tabs": [
+            "Total",
+            "Profit today",
+            "For week"
+          ],
+          "subtitle": "22% from yesterday · +14% vs last week"
+        },
+        {
+          "type": "list",
+          "span": 4,
+          "title": "Recent",
+          "items": [
+            {
+              "title": "Fresh Market",
+              "subtitle": "Groceries · Visa ••4821",
+              "meta": "Dec 7",
+              "value": -84.2,
+              "format": "currency",
+              "icon": "card"
+            },
+            {
+              "title": "Salary · TechDSolution",
+              "subtitle": "Income · Checking",
+              "meta": "Dec 6",
+              "value": 4200,
+              "format": "currency",
+              "icon": "down"
+            },
+            {
+              "title": "Threadline Store",
+              "subtitle": "Fashion · Visa ••4821",
+              "meta": "Dec 6",
+              "value": -129,
+              "format": "currency",
+              "icon": "card"
+            },
+            {
+              "title": "Voltix Electronics",
+              "subtitle": "Electronics · Visa ••4821",
+              "meta": "Dec 5",
+              "value": -349.99,
+              "format": "currency",
+              "icon": "card"
+            }
+          ],
+          "action": "Show all"
+        }
+      ],
+      "group": "Main",
+      "subtitle": "Welcome back, Clinton!",
+      "actions": [
+        {
+          "label": "Export"
+        },
+        {
+          "label": "Unlock full version"
+        }
+      ]
+    },
+    {
+      "id": "analytics",
+      "title": "Analytics",
+      "icon": "analytics",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Total income",
+          "value": 117200,
+          "format": "currency",
+          "icon": "down",
+          "delta": 8.2
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Expenses",
+          "value": 82900,
+          "format": "currency",
+          "icon": "card",
+          "delta": 3.1,
+          "invert": true
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Net saved",
+          "value": 34300,
+          "format": "currency",
+          "icon": "wallet",
+          "delta": 14
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Savings rate",
+          "value": 29.3,
+          "format": "percent",
+          "icon": "target",
+          "delta": 2.4
+        },
+        {
+          "type": "bar",
+          "span": 8,
+          "title": "Cash flow",
+          "labels": [
+            "Dec",
+            "Jan",
+            "Feb",
+            "Mar",
+            "Apr",
+            "May",
+            "Jun",
+            "Jul",
+            "Aug",
+            "Sep",
+            "Oct",
+            "Nov"
+          ],
+          "series": [
+            {
+              "name": "Income",
+              "data": [
+                9200,
+                9400,
+                9100,
+                9800,
+                9600,
+                10100,
+                9900,
+                9700,
+                10200,
+                9800,
+                10400,
+                9940
+              ]
+            },
+            {
+              "name": "Expenses",
+              "data": [
+                7100,
+                6800,
+                6500,
+                7200,
+                6900,
+                7300,
+                6600,
+                7000,
+                6800,
+                6700,
+                7100,
+                6900
+              ]
+            }
+          ],
+          "format": "currency",
+          "tabs": [
+            "3M",
+            "6M",
+            "12M"
+          ]
+        },
+        {
+          "type": "donut",
+          "span": 4,
+          "title": "Spending",
+          "items": [
+            {
+              "label": "Housing",
+              "value": 36
+            },
+            {
+              "label": "Groceries",
+              "value": 24
+            },
+            {
+              "label": "Fashion",
+              "value": 14
+            },
+            {
+              "label": "Electronics",
+              "value": 11
+            },
+            {
+              "label": "Transport",
+              "value": 7
+            },
+            {
+              "label": "Other",
+              "value": 9
+            }
+          ],
+          "centerLabel": "$6.01K",
+          "format": "percent"
+        },
+        {
+          "type": "table",
+          "span": 12,
+          "title": "Transactions",
+          "columns": [
+            {
+              "key": "title",
+              "label": "Merchant",
+              "type": "strong"
+            },
+            {
+              "key": "subtitle",
+              "label": "Category · card"
+            },
+            {
+              "key": "meta",
+              "label": "Date"
+            },
+            {
+              "key": "value",
+              "label": "Amount",
+              "type": "money"
+            }
+          ],
+          "rows": [
+            {
+              "title": "Fresh Market",
+              "subtitle": "Groceries · Visa ••4821",
+              "meta": "Dec 7",
+              "value": -84.2
+            },
+            {
+              "title": "Salary · TechDSolution",
+              "subtitle": "Income · Checking",
+              "meta": "Dec 6",
+              "value": 4200
+            },
+            {
+              "title": "Threadline Store",
+              "subtitle": "Fashion · Visa ••4821",
+              "meta": "Dec 6",
+              "value": -129
+            },
+            {
+              "title": "Voltix Electronics",
+              "subtitle": "Electronics · Visa ••4821",
+              "meta": "Dec 5",
+              "value": -349.99
+            },
+            {
+              "title": "City Transit",
+              "subtitle": "Transport · Debit ••1102",
+              "meta": "Dec 5",
+              "value": -32
+            },
+            {
+              "title": "Freelance payout",
+              "subtitle": "Income · Checking",
+              "meta": "Dec 4",
+              "value": 1250
+            },
+            {
+              "title": "Harbor Rent Co",
+              "subtitle": "Housing · Checking",
+              "meta": "Dec 1",
+              "value": -1850
+            },
+            {
+              "title": "Corner Café",
+              "subtitle": "Other · Debit ••1102",
+              "meta": "Dec 1",
+              "value": -12.5
+            }
+          ],
+          "search": true
+        }
+      ],
+      "subtitle": "Last 12 months",
+      "actions": [
+        {
+          "label": "Export"
+        }
+      ]
+    },
+    {
+      "id": "invoice",
+      "title": "Invoice",
+      "icon": "invoice",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Outstanding",
+          "value": 12000,
+          "format": "currency",
+          "icon": "clock",
+          "sub": "3 invoices"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Overdue",
+          "value": 6200,
+          "format": "currency",
+          "icon": "bell",
+          "sub": "1 invoice"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Paid",
+          "value": 17600,
+          "format": "currency",
+          "icon": "check",
+          "sub": "3 invoices"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Drafts",
+          "value": 1,
+          "icon": "file"
+        },
+        {
+          "type": "table",
+          "span": 12,
+          "title": "Invoices",
+          "columns": [
+            {
+              "key": "client",
+              "label": "Client",
+              "type": "person"
+            },
+            {
+              "key": "inv",
+              "label": "Invoice"
+            },
+            {
+              "key": "due",
+              "label": "Due"
+            },
+            {
+              "key": "amount",
+              "label": "Amount",
+              "type": "money"
+            },
+            {
+              "key": "status",
+              "label": "Status",
+              "type": "badge"
+            }
+          ],
+          "rows": [
+            {
+              "client": "Lumen Labs",
+              "inv": "INV-1047 · Brand refresh",
+              "due": "Dec 18",
+              "amount": 4800,
+              "status": "Pending"
+            },
+            {
+              "client": "Orbit Foods",
+              "inv": "INV-1046 · Menu photos",
+              "due": "Dec 15",
+              "amount": 2400,
+              "status": "Pending"
+            },
+            {
+              "client": "Kite Studio",
+              "inv": "INV-1045 · Consulting",
+              "due": "Dec 12",
+              "amount": 4800,
+              "status": "Pending"
+            },
+            {
+              "client": "Granite Works",
+              "inv": "INV-1043 · Site audit",
+              "due": "Dec 2",
+              "amount": 6200,
+              "status": "Overdue"
+            },
+            {
+              "client": "Fernway Bank",
+              "inv": "INV-1042 · Workshop",
+              "due": "Nov 28",
+              "amount": 7600,
+              "status": "Paid"
+            },
+            {
+              "client": "Atlas Freight",
+              "inv": "INV-1041 · Report",
+              "due": "Nov 20",
+              "amount": 5200,
+              "status": "Paid"
+            },
+            {
+              "client": "Saffron Hotels",
+              "inv": "INV-1040 · Retainer",
+              "due": "Nov 14",
+              "amount": 4800,
+              "status": "Paid"
+            },
+            {
+              "client": "Pixel Forge",
+              "inv": "INV-1048 · Draft",
+              "due": "—",
+              "amount": 1800,
+              "status": "Draft"
+            }
+          ],
+          "tabs": [
+            "All 7",
+            "Paid 3",
+            "Pending 2",
+            "Overdue 1",
+            "Draft 1"
+          ],
+          "search": true
+        }
+      ],
+      "subtitle": "Newest first",
+      "actions": [
+        {
+          "label": "Export"
+        },
+        {
+          "label": "New invoice"
+        }
+      ]
+    },
+    {
+      "id": "joint",
+      "title": "Joint Savings",
+      "icon": "heart",
+      "widgets": [
+        {
+          "type": "targetbar",
+          "span": 8,
+          "headline": "Saved *together*",
+          "value": 47900,
+          "target": 111000,
+          "format": "currency",
+          "label": "You & Ada · 4 shared goals",
+          "chip": "43% of $111K",
+          "avatars": [
+            "Clinton Boniface",
+            "Ada Boniface"
+          ],
+          "online": 2,
+          "cta": "Add money"
+        },
+        {
+          "type": "list",
+          "span": 4,
+          "title": "Activity",
+          "items": [
+            {
+              "title": "Ada added $150",
+              "subtitle": "Dream Wedding · 2 h ago",
+              "icon": "plus",
+              "badge": "Live"
+            },
+            {
+              "title": "You added $300",
+              "subtitle": "New Home Deposit · Yesterday",
+              "icon": "plus",
+              "badge": "Live"
+            },
+            {
+              "title": "Auto-save $120",
+              "subtitle": "Honeymoon · Mon",
+              "icon": "refresh",
+              "badge": "Live"
+            },
+            {
+              "title": "Ada added $80",
+              "subtitle": "Family Car · Sun",
+              "icon": "plus",
+              "badge": "Live"
+            }
+          ],
+          "subtitle": "Live"
+        },
+        {
+          "type": "segbar",
+          "span": 12,
+          "title": "Who saved what",
+          "max": 111000,
+          "usedLabel": "saved of",
+          "items": [
+            {
+              "label": "You · 57%",
+              "value": 27303
+            },
+            {
+              "label": "Ada · 43%",
+              "value": 20597
+            }
+          ],
+          "format": "currency"
+        },
+        {
+          "type": "cards",
+          "span": 12,
+          "cols": 4,
+          "items": [
+            {
+              "title": "Dream Wedding",
+              "progress": 67,
+              "text": "$16.8K of $25K",
+              "meta": "7 months left · You 55% / Ada 45%",
+              "tag": "Shared goal",
+              "actions": [
+                "Add money"
+              ]
+            },
+            {
+              "title": "New Home Deposit",
+              "progress": 36,
+              "text": "$18K of $50K",
+              "meta": "20 months left · You 55% / Ada 45%",
+              "tag": "Shared goal",
+              "actions": [
+                "Add money"
+              ]
+            },
+            {
+              "title": "Honeymoon",
+              "progress": 68,
+              "text": "$8.2K of $12K",
+              "meta": "5 months left · You 55% / Ada 45%",
+              "tag": "Shared goal",
+              "actions": [
+                "Add money"
+              ]
+            },
+            {
+              "title": "Family Car",
+              "progress": 23,
+              "text": "$5.5K of $24K",
+              "meta": "18 months left · You 55% / Ada 45%",
+              "tag": "Shared goal",
+              "actions": [
+                "Add money"
+              ]
+            }
+          ]
+        }
+      ],
+      "subtitle": "You & partner · 4 shared goals",
+      "actions": [
+        {
+          "label": "New shared goal"
+        }
+      ]
+    },
+    {
+      "id": "calendar",
+      "title": "Calendar",
+      "icon": "calendar",
+      "widgets": [
+        {
+          "type": "monthgrid",
+          "span": 8,
+          "month": "2026-12",
+          "today": "2026-12-07",
+          "filters": true,
+          "note": "Double-click a day to add",
+          "kinds": {
+            "Income": "#16a34a",
+            "Bill": "#ef4444",
+            "Saving": "#2f6bff",
+            "Reminder": "#f59e0b"
+          },
+          "events": [
+            {
+              "date": "2026-12-01",
+              "title": "Rent",
+              "kind": "Bill"
+            },
+            {
+              "date": "2026-12-04",
+              "title": "Freelance payout",
+              "kind": "Income"
+            },
+            {
+              "date": "2026-12-06",
+              "title": "Salary",
+              "kind": "Income"
+            },
+            {
+              "date": "2026-12-07",
+              "title": "Wedding pocket",
+              "kind": "Saving"
+            },
+            {
+              "date": "2026-12-10",
+              "title": "Electricity",
+              "kind": "Bill"
+            },
+            {
+              "date": "2026-12-12",
+              "title": "Car insurance",
+              "kind": "Bill"
+            },
+            {
+              "date": "2026-12-14",
+              "title": "Honeymoon pocket",
+              "kind": "Saving"
+            },
+            {
+              "date": "2026-12-15",
+              "title": "Check budget",
+              "kind": "Reminder"
+            },
+            {
+              "date": "2026-12-18",
+              "title": "Invoice due · Lumen",
+              "kind": "Income"
+            },
+            {
+              "date": "2026-12-20",
+              "title": "Phone plan",
+              "kind": "Bill"
+            },
+            {
+              "date": "2026-12-21",
+              "title": "Emergency fund",
+              "kind": "Saving"
+            },
+            {
+              "date": "2026-12-24",
+              "title": "Gift budget",
+              "kind": "Reminder"
+            },
+            {
+              "date": "2026-12-28",
+              "title": "Bonus",
+              "kind": "Income"
+            },
+            {
+              "date": "2026-12-31",
+              "title": "Year review",
+              "kind": "Reminder"
+            }
+          ]
+        },
+        {
+          "type": "stats",
+          "span": 4,
+          "title": "This month",
+          "items": [
+            {
+              "label": "Money in",
+              "value": 9240,
+              "format": "currency",
+              "icon": "down"
+            },
+            {
+              "label": "Bills",
+              "value": 3788,
+              "format": "currency",
+              "icon": "invoice"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "span": 4,
+          "title": "Upcoming",
+          "items": [
+            {
+              "title": "Electricity",
+              "subtitle": "Bill · Dec 10",
+              "value": -142,
+              "format": "currency",
+              "icon": "calendar"
+            },
+            {
+              "title": "Car insurance",
+              "subtitle": "Bill · Dec 12",
+              "value": -96,
+              "format": "currency",
+              "icon": "calendar"
+            },
+            {
+              "title": "Honeymoon pocket",
+              "subtitle": "Saving · Dec 14",
+              "value": -120,
+              "format": "currency",
+              "icon": "calendar"
+            },
+            {
+              "title": "Invoice due · Lumen",
+              "subtitle": "Income · Dec 18",
+              "value": 4800,
+              "format": "currency",
+              "icon": "down"
+            }
+          ],
+          "subtitle": "10 this month"
+        }
+      ],
+      "subtitle": "Money calendar",
+      "actions": [
+        {
+          "label": "Add event"
+        }
+      ]
+    },
+    {
+      "id": "statement",
+      "title": "Legacy Statement",
+      "icon": "file",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Opening",
+          "value": 16240.5,
+          "format": "currency",
+          "icon": "wallet",
+          "sub": "Everyday Checking · Visa ••4821"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Money in",
+          "value": 10020,
+          "format": "currency",
+          "icon": "down"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Money out",
+          "value": 3738.12,
+          "format": "currency",
+          "icon": "up"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Closing",
+          "value": 22522.38,
+          "format": "currency",
+          "icon": "check"
+        },
+        {
+          "type": "table",
+          "span": 12,
+          "title": "Ledger · last 30 days",
+          "columns": [
+            {
+              "key": "date",
+              "label": "Date"
+            },
+            {
+              "key": "title",
+              "label": "Description",
+              "type": "strong"
+            },
+            {
+              "key": "cat",
+              "label": "Category"
+            },
+            {
+              "key": "value",
+              "label": "Amount",
+              "type": "money"
+            },
+            {
+              "key": "bal",
+              "label": "Balance",
+              "type": "money"
+            }
+          ],
+          "rows": [
+            {
+              "date": "Dec 7",
+              "title": "Fresh Market",
+              "cat": "Groceries",
+              "value": -84.2,
+              "bal": 22522.38
+            },
+            {
+              "date": "Dec 6",
+              "title": "Salary · TechDSolution",
+              "cat": "Income",
+              "value": 4200,
+              "bal": 22606.58
+            },
+            {
+              "date": "Dec 6",
+              "title": "Threadline Store",
+              "cat": "Fashion",
+              "value": -129,
+              "bal": 18406.58
+            },
+            {
+              "date": "Dec 5",
+              "title": "Voltix Electronics",
+              "cat": "Electronics",
+              "value": -349.99,
+              "bal": 18535.58
+            },
+            {
+              "date": "Dec 5",
+              "title": "City Transit",
+              "cat": "Transport",
+              "value": -32,
+              "bal": 18885.57
+            },
+            {
+              "date": "Dec 4",
+              "title": "Freelance payout",
+              "cat": "Income",
+              "value": 1250,
+              "bal": 18917.57
+            },
+            {
+              "date": "Dec 1",
+              "title": "Harbor Rent Co",
+              "cat": "Housing",
+              "value": -1850,
+              "bal": 17667.57
+            },
+            {
+              "date": "Dec 1",
+              "title": "Corner Café",
+              "cat": "Other",
+              "value": -12.5,
+              "bal": 19517.57
+            }
+          ],
+          "tabs": [
+            "All",
+            "Money in",
+            "Money out"
+          ],
+          "search": true
+        }
+      ],
+      "group": "Overview",
+      "subtitle": "Everyday Checking",
+      "actions": [
+        {
+          "label": "CSV"
+        },
+        {
+          "label": "Print report"
+        }
+      ]
+    },
+    {
+      "id": "projection",
+      "title": "Financial Projection",
+      "icon": "chart",
+      "widgets": [
+        {
+          "type": "projector",
+          "span": 12,
+          "title": "Projection",
+          "start": 12000,
+          "monthly": 800,
+          "rate": 7,
+          "years": 15,
+          "fromYear": 2026,
+          "presets": [
+            {
+              "label": "Conservative",
+              "rate": 4,
+              "monthly": 600
+            },
+            {
+              "label": "Balanced",
+              "rate": 7,
+              "monthly": 800
+            },
+            {
+              "label": "Aggressive",
+              "rate": 10,
+              "monthly": 1000
+            }
+          ],
+          "milestones": [
+            100000,
+            250000,
+            500000,
+            1000000
+          ]
+        }
+      ],
+      "subtitle": "What if you keep saving?",
+      "actions": [
+        {
+          "label": "Save scenario"
+        }
+      ]
+    },
+    {
+      "id": "married",
+      "title": "Married Savings",
+      "icon": "heart",
+      "widgets": [
+        {
+          "type": "rings",
+          "span": 4,
+          "title": "Goal",
+          "items": [
+            {
+              "label": "of goal",
+              "value": 62
+            }
+          ],
+          "size": 150
+        },
+        {
+          "type": "targetbar",
+          "span": 8,
+          "headline": "Pocket *balance*",
+          "value": 18450,
+          "target": 30000,
+          "format": "currency",
+          "chip": "62% of goal",
+          "label": "$11,550 to go · about 77 weeks at $150/week",
+          "avatars": [
+            "Clinton Boniface",
+            "Ada Boniface"
+          ],
+          "online": 2,
+          "cta": "Add money"
+        },
+        {
+          "type": "settings",
+          "span": 6,
+          "title": "Auto-save",
+          "fields": [
+            {
+              "label": "Auto-save on",
+              "help": "Next on Mon, Dec 14",
+              "type": "toggle",
+              "value": true
+            },
+            {
+              "label": "Amount per week",
+              "value": "$150"
+            },
+            {
+              "label": "From",
+              "type": "select",
+              "options": [
+                "Everyday Checking ••4821",
+                "Savings ••7730"
+              ],
+              "value": "Everyday Checking ••4821"
+            }
+          ],
+          "save": "Save"
+        },
+        {
+          "type": "stats",
+          "span": 6,
+          "title": "This year",
+          "items": [
+            {
+              "label": "Added",
+              "value": 6200,
+              "format": "currency",
+              "icon": "plus"
+            },
+            {
+              "label": "Taken out",
+              "value": 400,
+              "format": "currency",
+              "icon": "down"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "span": 12,
+          "title": "History",
+          "items": [
+            {
+              "title": "Auto-save",
+              "subtitle": "Dec 7 · Everyday Checking",
+              "value": 150,
+              "format": "currency",
+              "icon": "plus"
+            },
+            {
+              "title": "Ada added",
+              "subtitle": "Dec 5",
+              "value": 200,
+              "format": "currency",
+              "icon": "plus"
+            },
+            {
+              "title": "Withdrawal · anniversary",
+              "subtitle": "Nov 29",
+              "value": -400,
+              "format": "currency",
+              "icon": "down"
+            },
+            {
+              "title": "Auto-save",
+              "subtitle": "Nov 30",
+              "value": 150,
+              "format": "currency",
+              "icon": "plus"
+            }
+          ],
+          "action": "Show all"
+        }
+      ],
+      "subtitle": "Pocket",
+      "actions": [
+        {
+          "label": "Withdraw"
+        },
+        {
+          "label": "Add money"
+        }
+      ],
+      "group": "Pockets"
+    },
+    {
+      "id": "emergency",
+      "title": "Emergency Funds",
+      "icon": "shield",
+      "widgets": [
+        {
+          "type": "rings",
+          "span": 4,
+          "title": "Goal",
+          "items": [
+            {
+              "label": "of goal",
+              "value": 49
+            }
+          ],
+          "size": 150
+        },
+        {
+          "type": "targetbar",
+          "span": 8,
+          "headline": "Pocket *balance*",
+          "value": 7300,
+          "target": 15000,
+          "format": "currency",
+          "chip": "49% of goal",
+          "label": "$7,700 to go · about 77 weeks at $100/week",
+          "avatars": [
+            "Clinton Boniface",
+            "Ada Boniface"
+          ],
+          "online": 2,
+          "cta": "Add money"
+        },
+        {
+          "type": "settings",
+          "span": 6,
+          "title": "Auto-save",
+          "fields": [
+            {
+              "label": "Auto-save on",
+              "help": "Next on Mon, Dec 14",
+              "type": "toggle",
+              "value": true
+            },
+            {
+              "label": "Amount per week",
+              "value": "$100"
+            },
+            {
+              "label": "From",
+              "type": "select",
+              "options": [
+                "Everyday Checking ••4821",
+                "Savings ••7730"
+              ],
+              "value": "Everyday Checking ••4821"
+            }
+          ],
+          "save": "Save"
+        },
+        {
+          "type": "stats",
+          "span": 6,
+          "title": "This year",
+          "items": [
+            {
+              "label": "Added",
+              "value": 3100,
+              "format": "currency",
+              "icon": "plus"
+            },
+            {
+              "label": "Taken out",
+              "value": 0,
+              "format": "currency",
+              "icon": "down"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "span": 12,
+          "title": "History",
+          "items": [
+            {
+              "title": "Auto-save",
+              "subtitle": "Dec 7 · Everyday Checking",
+              "value": 100,
+              "format": "currency",
+              "icon": "plus"
+            },
+            {
+              "title": "Bonus top-up",
+              "subtitle": "Nov 28",
+              "value": 500,
+              "format": "currency",
+              "icon": "plus"
+            },
+            {
+              "title": "Auto-save",
+              "subtitle": "Nov 30",
+              "value": 100,
+              "format": "currency",
+              "icon": "plus"
+            }
+          ],
+          "action": "Show all"
+        }
+      ],
+      "subtitle": "Pocket",
+      "actions": [
+        {
+          "label": "Withdraw"
+        },
+        {
+          "label": "Add money"
+        }
+      ]
+    }
+  ],
+  "brand": {
+    "name": "TechDSolution",
+    "logo": "../../assets/brand/techdsolution-logo.png",
+    "logoDark": "../../assets/brand/techdsolution-logo-dark.png",
+    "logoMark": "../../assets/brand/techdsolution-mark.png",
+    "logoMarkDark": "../../assets/brand/techdsolution-mark-dark.png",
+    "favicon": "../../assets/brand/techdsolution-icon.png"
   }
 }

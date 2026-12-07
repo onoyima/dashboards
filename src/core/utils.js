@@ -36,7 +36,7 @@
   const avatar = (name, size) => '<span class="dk-avatar t' + hashTone(name) + '" style="--sz:' + (size || 32) + 'px">' + esc(initials(name)) + '</span>';
 
   function delta(d, invert, label) {
-    if (d == null) return '';
+    if (d == null) return label ? '<span class="dk-delta-l">' + esc(label) + '</span>' : '';
     const up = d >= 0, good = invert ? !up : up;
     return '<span class="dk-delta ' + (good ? 'good' : 'bad') + '">' + I(up ? 'up' : 'down', 14) + Math.abs(d) + '%</span>' + (label ? '<span class="dk-delta-l">' + esc(label) + '</span>' : '');
   }

@@ -671,6 +671,29 @@ html, body { margin: 0; height: 100%; }
 .dk-prog-h .dk-dot { width: 8px; height: 8px; border-radius: 50%; flex: none; }
 .dk-cnt { font-style: normal; font-size: 11px; background: var(--chip); border-radius: 6px; padding: 1px 6px; margin-left: 4px; color: var(--muted); }
 
+/* ---- src/components/projector/projector.css ---- */
+/* Component: projector. */
+.dk-pj { display: grid; grid-template-columns: minmax(220px, 300px) minmax(0, 1fr); gap: 26px; }
+@media (max-width: 760px) { .dk-pj { grid-template-columns: 1fr; } }
+.dk-pj-side { display: flex; flex-direction: column; gap: 16px; }
+.dk-pj-pre { display: flex; gap: 6px; flex-wrap: wrap; } .dk-pj-pre .dk-chip { cursor: pointer; border: 0; font: inherit; font-size: 12.5px; }
+.dk-pj-pre .dk-chip.on { background: var(--text); color: var(--panel-solid); }
+.dk-pj-s { display: flex; flex-direction: column; gap: 8px; font-size: 13px; color: var(--muted); }
+.dk-pj-s span { display: flex; justify-content: space-between; } .dk-pj-s output { color: var(--text); font-weight: 600; }
+.dk-pj-s input { width: 100%; accent-color: var(--accent); }
+.dk-pj-act { display: flex; gap: 8px; } .dk-pj-act .dk-btn { flex: 1; justify-content: center; }
+.dk-pj-y { margin: 0; color: var(--muted); font-size: 13px; }
+.dk-pj-h { display: flex; align-items: center; gap: 12px; margin: 4px 0 10px; } .dk-pj-v { font-size: 34px; letter-spacing: -.03em; font-variant-numeric: tabular-nums; }
+.dk-pj-svg { width: 100%; height: 190px; overflow: visible; }
+.dk-pj-svg .g { fill: color-mix(in srgb, var(--accent) 22%, transparent); } .dk-pj-svg .c { fill: color-mix(in srgb, var(--text) 10%, transparent); }
+.dk-pj-svg .l { fill: none; stroke: var(--accent); stroke-width: 2; vector-effect: non-scaling-stroke; } .dk-pj-svg text { font-size: 11px; fill: var(--muted); text-anchor: middle; }
+.dk-pj-leg { display: flex; gap: 18px; font-size: 12.5px; color: var(--muted); margin-top: 6px; } .dk-pj-leg b { color: var(--text); margin-left: 4px; }
+.dk-pj-leg i { display: inline-block; width: 9px; height: 9px; border-radius: 3px; margin-right: 6px; background: color-mix(in srgb, var(--text) 25%, transparent); } .dk-pj-gr i { background: var(--accent); }
+.dk-pj-mt { margin: 16px 0 8px; font-weight: 600; font-size: 13px; }
+.dk-pj-ms { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.dk-pj-ms li { padding: 10px 12px; border-radius: 14px; background: var(--tile); display: flex; flex-direction: column; gap: 2px; font-size: 12px; color: var(--muted); }
+.dk-pj-ms li b { color: var(--text); font-size: 15px; } .dk-pj-ms li.hit { box-shadow: inset 0 0 0 1.5px var(--accent); }
+
 /* ---- src/components/quicksend/quicksend.css ---- */
 /* Component: quicksend. */
 .dk-qs { display: flex; flex-direction: column; gap: 12px; }
@@ -1279,6 +1302,40 @@ html, body { margin: 0; height: 100%; }
 .dk-root[data-skin="claret"] .dk-accent p { color: inherit; opacity: .85; }
 .dk-root[data-skin="claret"] .dk-dark .dk-btn { background: #fff; --accent-ink: #2a1419; } .dk-root[data-skin="claret"] .dk-dark .dk-btn-sec { background: rgba(255, 255, 255, .1); --accent-ink: #fff; border-color: rgba(255, 255, 255, .15); }
 .dk-root[data-skin="claret"] .dk-dark .dk-chip { background: rgba(255, 255, 255, .12); color: #fff; }
+
+/* ---- src/skins/cobalt.css ---- */
+/* Skin "cobalt" (dashboard-v21): soft grey page with the sidebar sitting on it, light panel strips, white r24 cards with no
+   shadow, royal-blue highlights and near-black pills; Inter. */
+.dk-root.dk-root[data-skin="cobalt"] {
+  --bg: #e8e8e8; --panel: #fff; --panel-solid: #fff; --panel-border: transparent; --tile: #f2f2f2; --chip: #f0f0f0;
+  --panel-shadow: none; --text: #161616; --muted: #737373; --line: #ececec; --track: #e9f0ff; --ink: #161616; --radius: 24px; --gap: 14px;
+  --accent: #2f6bff; --accent-2: #161616; --s1: #2f6bff; --s2: #161616; --s3: #93b4ff; --s4: #f59e0b; --s5: #10b981; --s6: #ef4444; --s7: #8b5cf6;
+  --hero-bg: radial-gradient(80% 120% at 100% 0%, rgba(47, 107, 255, .55), transparent 60%), #161616; --hero-ink: #fff; --dark-card: #161616;
+  --tab-active: #161616; --tab-active-ink: #fff; --font: Inter, ui-sans-serif, system-ui, sans-serif;
+}
+.dk-root.dk-root[data-skin="cobalt"][data-mode="dark"] {
+  --bg: #0b0b0c; --panel: #171718; --panel-solid: #171718; --tile: #1f1f21; --chip: #232326; --text: #f3f3f3; --muted: #9a9a9e; --line: rgba(255, 255, 255, .07);
+  --track: #1b2547; --ink: #f3f3f3; --s2: #e5e5e5; --tab-active: #2f6bff; --tab-active-ink: #fff;
+}
+.dk-root[data-skin="cobalt"] .dk-app { grid-template-columns: 236px minmax(0, 1fr); gap: 18px; padding: 14px 22px 28px 14px; }
+.dk-root[data-skin="cobalt"] .dk-nav { background: transparent; border: 0; box-shadow: none; padding: 10px 6px; }
+.dk-root[data-skin="cobalt"] .dk-nav-i { border-radius: 14px; color: var(--muted); }
+.dk-root[data-skin="cobalt"] .dk-nav-i:hover { background: rgba(255, 255, 255, .6); color: var(--text); }
+.dk-root[data-skin="cobalt"][data-mode="dark"] .dk-nav-i:hover { background: rgba(255, 255, 255, .06); }
+.dk-root[data-skin="cobalt"] .dk-nav-i.on { background: var(--panel-solid); color: var(--text); font-weight: 600; box-shadow: none; }
+.dk-root[data-skin="cobalt"] .dk-nav-i.on svg { color: var(--accent); }
+.dk-root[data-skin="cobalt"] .dk-nav-g { text-transform: none; letter-spacing: 0; font-size: 12px; }
+.dk-root[data-skin="cobalt"] .dk-promo { background: #161616; color: #fff; border-radius: 20px; }
+.dk-root[data-skin="cobalt"] .dk-promo .dk-btn { background: #2f6bff; color: #fff; }
+.dk-root[data-skin="cobalt"] .dk-head-t h1 { font-size: 30px; font-weight: 600; letter-spacing: -.03em; }
+.dk-root[data-skin="cobalt"] .dk-search, .dk-root[data-skin="cobalt"] .dk-icon-btn { background: var(--panel-solid); border: 0; border-radius: 99px; }
+.dk-root[data-skin="cobalt"] .dk-btn { border-radius: 99px; background: #161616; --accent-ink: #fff; color: #fff; }
+.dk-root[data-skin="cobalt"][data-mode="dark"] .dk-btn { background: #2f6bff; }
+.dk-root[data-skin="cobalt"] .dk-btn-sec { background: var(--panel-solid); color: var(--text); border: 0; }
+.dk-root[data-skin="cobalt"] .dk-seg button.on { background: #161616; color: #fff; } .dk-root[data-skin="cobalt"][data-mode="dark"] .dk-seg button.on { background: #2f6bff; }
+.dk-root[data-skin="cobalt"] .dk-w-hero .dk-btn { background: #fff; color: #161616 !important; }
+.dk-root[data-skin="cobalt"] .dk-heat i { border-radius: 50%; aspect-ratio: 1; background: color-mix(in srgb, var(--accent) var(--a), var(--tile)); }
+.dk-root[data-skin="cobalt"] .dk-search { width: 260px; }
 
 /* ---- src/skins/coral.css ---- */
 /* Skin "coral" (dashboard-v29): light-grey page, big off-white frame (r40), narrow black pill rail with a coral logo tile and a

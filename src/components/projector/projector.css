@@ -1,0 +1,21 @@
+/* Component: projector. */
+.dk-pj { display: grid; grid-template-columns: minmax(220px, 300px) minmax(0, 1fr); gap: 26px; }
+@media (max-width: 760px) { .dk-pj { grid-template-columns: 1fr; } }
+.dk-pj-side { display: flex; flex-direction: column; gap: 16px; }
+.dk-pj-pre { display: flex; gap: 6px; flex-wrap: wrap; } .dk-pj-pre .dk-chip { cursor: pointer; border: 0; font: inherit; font-size: 12.5px; }
+.dk-pj-pre .dk-chip.on { background: var(--text); color: var(--panel-solid); }
+.dk-pj-s { display: flex; flex-direction: column; gap: 8px; font-size: 13px; color: var(--muted); }
+.dk-pj-s span { display: flex; justify-content: space-between; } .dk-pj-s output { color: var(--text); font-weight: 600; }
+.dk-pj-s input { width: 100%; accent-color: var(--accent); }
+.dk-pj-act { display: flex; gap: 8px; } .dk-pj-act .dk-btn { flex: 1; justify-content: center; }
+.dk-pj-y { margin: 0; color: var(--muted); font-size: 13px; }
+.dk-pj-h { display: flex; align-items: center; gap: 12px; margin: 4px 0 10px; } .dk-pj-v { font-size: 34px; letter-spacing: -.03em; font-variant-numeric: tabular-nums; }
+.dk-pj-svg { width: 100%; height: 190px; overflow: visible; }
+.dk-pj-svg .g { fill: color-mix(in srgb, var(--accent) 22%, transparent); } .dk-pj-svg .c { fill: color-mix(in srgb, var(--text) 10%, transparent); }
+.dk-pj-svg .l { fill: none; stroke: var(--accent); stroke-width: 2; vector-effect: non-scaling-stroke; } .dk-pj-svg text { font-size: 11px; fill: var(--muted); text-anchor: middle; }
+.dk-pj-leg { display: flex; gap: 18px; font-size: 12.5px; color: var(--muted); margin-top: 6px; } .dk-pj-leg b { color: var(--text); margin-left: 4px; }
+.dk-pj-leg i { display: inline-block; width: 9px; height: 9px; border-radius: 3px; margin-right: 6px; background: color-mix(in srgb, var(--text) 25%, transparent); } .dk-pj-gr i { background: var(--accent); }
+.dk-pj-mt { margin: 16px 0 8px; font-weight: 600; font-size: 13px; }
+.dk-pj-ms { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.dk-pj-ms li { padding: 10px 12px; border-radius: 14px; background: var(--tile); display: flex; flex-direction: column; gap: 2px; font-size: 12px; color: var(--muted); }
+.dk-pj-ms li b { color: var(--text); font-size: 15px; } .dk-pj-ms li.hit { box-shadow: inset 0 0 0 1.5px var(--accent); }
