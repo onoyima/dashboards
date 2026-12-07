@@ -1,0 +1,44 @@
+/* Skin "planora" (dashboard-v26): lavender-grey page, big white frame (r36); a violet rail that flows into the frame's top-left
+   with a wave, white rounded active key; header bar with tabs (underlined active), search, light/dark pill, black
+   "Add new board"; Plus Jakarta Sans, white r28 cards with violet-tinted deep shadows. */
+.dk-root.dk-root[data-skin="planora"] {
+  --bg: #e7e8f3; --frame: #fff; --panel: #fff; --panel-solid: #fff; --panel-border: rgba(106, 92, 245, .06); --tile: #f5f4fe; --chip: #f1effe;
+  --panel-shadow: 0 24px 50px -34px rgba(76, 60, 200, .35); --text: #181634; --muted: #77759a; --line: #eceaf6; --track: #eeecfb; --ink: #181634; --radius: 28px; --gap: 18px;
+  --accent: #6a5cf5; --accent-2: #f59e0b; --s1: #6a5cf5; --s2: #f59e0b; --s3: #ec4899; --s4: #14b8a6; --s5: #0ea5e9; --s6: #181634;
+  --hero-bg: radial-gradient(60% 90% at 90% 0%, rgba(255, 255, 255, .25), transparent 60%), linear-gradient(135deg, #7b6df8, #5a4be6); --hero-ink: #fff; --dark-card: #181634;
+  --tab-active: #6a5cf5; --tab-active-ink: #fff; --font: "Plus Jakarta Sans", Inter, ui-sans-serif, system-ui, sans-serif;
+}
+.dk-root.dk-root[data-skin="planora"][data-mode="dark"] {
+  --bg: #0c0b18; --frame: #13122a; --panel: #1a1934; --panel-solid: #1a1934; --tile: #22204a; --chip: #252350; --text: #eeedff; --muted: #a09ec8; --line: #2a2852; --track: #2a2852; --ink: #eeedff; --panel-shadow: 0 24px 50px -34px #000;
+}
+.dk-root[data-skin="planora"] .dk-app { grid-template-columns: 78px minmax(0, 1fr); gap: 0; margin: 20px; background: var(--frame); border-radius: 36px; min-height: calc(100vh - 40px); overflow: hidden; }
+.dk-root[data-skin="planora"] .dk-main { padding: 18px 28px 30px 26px; }
+.dk-root[data-skin="planora"] .dk-nav { position: sticky; top: 0; height: calc(100vh - 40px); width: 78px; padding: 18px 0; align-items: center; gap: 6px; background: linear-gradient(#6a5cf5, #5747e4); border: 0; border-radius: 36px 0 0 36px; }
+.dk-root[data-skin="planora"] .dk-nav::after { content: ""; position: absolute; top: 0; right: -36px; width: 36px; height: 36px; background: radial-gradient(circle at 100% 100%, transparent 35px, #6a5cf5 36px); }
+.dk-root[data-skin="planora"] .dk-nav > .dk-brand { padding: 0 0 12px; justify-content: center; }
+.dk-root[data-skin="planora"] .dk-nav > .dk-brand b, .dk-root[data-skin="planora"] .dk-nav-i > span, .dk-root[data-skin="planora"] .dk-nav-g, .dk-root[data-skin="planora"] .dk-promo, .dk-root[data-skin="planora"] .dk-collapse { display: none; }
+.dk-root[data-skin="planora"] .dk-brand-img { width: 42px; height: 42px; border-radius: 14px; background: #fff; display: grid; place-items: center; overflow: hidden; } .dk-root[data-skin="planora"] .dk-brand-img .dk-logo-i { width: 34px; height: auto; }
+.dk-root[data-skin="planora"] .dk-nav-list, .dk-root[data-skin="planora"] .dk-nav-end { align-items: center; gap: 6px; }
+.dk-root[data-skin="planora"] .dk-nav-i { width: 46px; height: 46px; padding: 0; border-radius: 15px; justify-content: center; color: rgba(255, 255, 255, .78); position: relative; }
+.dk-root[data-skin="planora"] .dk-nav-i:hover { background: rgba(255, 255, 255, .14); color: #fff; }
+.dk-root[data-skin="planora"] .dk-nav-i.on { background: #fff; color: #6a5cf5; box-shadow: 0 10px 20px -10px rgba(20, 10, 80, .5); }
+.dk-root[data-skin="planora"] .dk-nav-i em { position: absolute; top: -3px; right: -5px; min-width: 16px; height: 16px; line-height: 16px; padding: 0 4px; font-size: 9px; background: #f59e0b; color: #fff; border-radius: 99px; font-style: normal; }
+.dk-root[data-skin="planora"] .dk-nav-user .dk-avatar { outline: 2px solid rgba(255, 255, 255, .6); }
+.dk-root[data-skin="planora"] .dk-head { display: grid; grid-template-columns: minmax(0, 1fr) auto; row-gap: 22px; align-items: center; }
+.dk-root[data-skin="planora"] .dk-head-bar { grid-row: 1; grid-column: 1; } .dk-root[data-skin="planora"] .dk-head-a { grid-row: 1; grid-column: 2; flex-wrap: nowrap; gap: 8px; } .dk-root[data-skin="planora"] .dk-head-t { grid-row: 2; grid-column: 1 / -1; }
+.dk-root[data-skin="planora"] .dk-head-bar .dk-brand-pill { display: none; }
+.dk-root[data-skin="planora"] .dk-tabs { background: none; box-shadow: none; padding: 0; gap: 22px; }
+.dk-root[data-skin="planora"] .dk-tabs::before { display: none; }
+.dk-root[data-skin="planora"] .dk-tab { padding: 10px 0; border-radius: 0; background: none !important; color: var(--muted) !important; font-weight: 600; border-bottom: 2.5px solid transparent; }
+.dk-root[data-skin="planora"] .dk-tab.on { color: var(--text) !important; border-bottom-color: var(--accent); }
+.dk-root[data-skin="planora"] .dk-head-t h1 { font-size: 36px; font-weight: 800; letter-spacing: -.03em; }
+.dk-root[data-skin="planora"] .dk-search { width: 260px; height: 44px; border-radius: 14px; background: var(--tile); border: 0; }
+.dk-root[data-skin="planora"] .dk-icon-btn { width: 44px; height: 44px; border-radius: 14px; background: var(--tile); border: 0; }
+.dk-root[data-skin="planora"] .dk-head-user div { display: none; }
+.dk-root[data-skin="planora"] .dk-btn { border-radius: 14px; }
+.dk-root[data-skin="planora"] .dk-page-actions .dk-btn:last-child { background: #181634; color: #fff !important; }
+.dk-root[data-skin="planora"][data-mode="dark"] .dk-page-actions .dk-btn:last-child { background: #fff; color: #181634 !important; }
+.dk-root[data-skin="planora"] .dk-seg button.on { background: var(--accent); color: #fff; }
+.dk-root[data-skin="planora"] .dk-w-hero .dk-btn-inv { background: #fff; color: #5a4be6 !important; }
+.dk-root[data-skin="planora"] .dk-accent .dk-btn { background: #fff; color: #5a4be6 !important; } .dk-root[data-skin="planora"] .dk-accent p { color: inherit; opacity: .85; }
+.dk-root[data-skin="planora"][data-mode="dark"] .dk-nav .dk-brand-img .dk-logo-i:not(.dk-logo-d) { display: block !important; } .dk-root[data-skin="planora"] .dk-nav .dk-brand-img .dk-logo-d { display: none !important; }

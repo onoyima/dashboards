@@ -288,9 +288,9 @@
   {
     "id": "dashboard-v26",
     "name": "Daybook",
-    "category": "CRM / personal sales",
-    "style": "Light with lavender accent, plans-first layout",
-    "bestFor": "Personal CRMs and day planners for freelancers, consultants and account managers.",
+    "category": "CRM workspace",
+    "style": "Lavender page, big white frame; a violet rail that flows into the frame with a wave, top tabs Dashboard / Workflows / Integrations, Light/Dark pill, black \"Add new board\" key; Plus Jakarta Sans, white r28 cards with violet-tinted shadows and line-art onboarding cards",
+    "bestFor": "Small sales teams that want a friendly CRM: deals, contacts, analytics, an activity timeline, calendar, inbox, task board, chat, automations and integrations.",
     "source": {
       "name": "Dashboard v26",
       "url": "https://codexrui.com/components/dashboard-v26"

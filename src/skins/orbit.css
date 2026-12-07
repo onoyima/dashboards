@@ -39,3 +39,4 @@
 .dk-root[data-skin="orbit"] .dk-cd::before { content: ""; position: absolute; top: -10px; left: 0; width: 42%; height: 12px; border-radius: 10px 14px 0 0; background: inherit; box-shadow: inherit; }
 .dk-root[data-skin="orbit"] .dk-nav > .dk-brand .dk-brand-img { width: 40px; height: 40px; display: grid; place-items: center; overflow: hidden; } .dk-root[data-skin="orbit"] .dk-nav > .dk-brand .dk-logo-i { width: 34px; height: auto; }
 .dk-root[data-skin="orbit"] .dk-nav-user * { color: #fff !important; opacity: .95; }
+.dk-root[data-skin="orbit"][data-mode="dark"] .dk-nav .dk-brand-img .dk-logo-i:not(.dk-logo-d) { display: block !important; } .dk-root[data-skin="orbit"] .dk-nav .dk-brand-img .dk-logo-d { display: none !important; }

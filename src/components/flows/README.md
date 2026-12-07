@@ -8,7 +8,7 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
 
 **Files:** `flows.css`, `flows.js`
 
-**Used in 1 versions:** [admin-dashboard-v25](../../../versions/admin-dashboard-v25/)
+**Used in 2 versions:** [admin-dashboard-v25](../../../versions/admin-dashboard-v25/), [dashboard-v26](../../../versions/dashboard-v26/)
 
 ## Example (from `admin-dashboard-v25`)
 

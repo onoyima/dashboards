@@ -8,33 +8,33 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
 
 **Files:** `daystrip.css`, `daystrip.js`
 
-**Used in 3 versions:** [dashboard-v29](../../../versions/dashboard-v29/), [dashboard-v60](../../../versions/dashboard-v60/), [dashboard-v63](../../../versions/dashboard-v63/)
+**Used in 4 versions:** [dashboard-v26](../../../versions/dashboard-v26/), [dashboard-v29](../../../versions/dashboard-v29/), [dashboard-v60](../../../versions/dashboard-v60/), [dashboard-v63](../../../versions/dashboard-v63/)
 
-## Example (from `dashboard-v29`)
+## Example (from `dashboard-v26`)
 
 ```json
 {
   "type": "daystrip",
   "span": 4,
-  "title": "Today",
+  "title": "December 2026",
   "today": "2026-12-07",
-  "note": "3 meetings",
+  "note": "3 events",
   "items": [
     {
-      "time": "10:00",
-      "title": "Zenith Retail · final terms",
-      "place": "Google Meet",
-      "next": true
-    },
-    {
-      "time": "13:30",
-      "title": "Pipeline review",
+      "time": "09:30",
+      "title": "Pipeline stand-up",
       "place": "Room 2"
     },
     {
+      "time": "11:00",
+      "title": "Discovery call · Lumen Labs",
+      "place": "Zoom",
+      "next": true
+    },
+    {
       "time": "16:00",
-      "title": "Bloom & Co demo",
-      "place": "Zoom"
+      "title": "Board meeting",
+      "place": "4th floor"
     }
   ]
 }
