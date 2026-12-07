@@ -1,8 +1,8 @@
 # Huddle · `dashboard-v18`
 
-**Team workspace.** Midnight dark, teal accent, team stats.
+**Team video workspace.** White page, slim black-gradient icon rail with a white active pill, soft lavender highlight cards (r24, no shadow) and pastel peach / salmon / steel-blue accents; Inter.
 
-**Best for:** Dark-mode team hubs: members, hours, statistics, videos, notifications.
+**Best for:** The same team video workspace as Crew in a calmer pastel look: members, focus hours, videos, saved items, cloud, chat, calls and settings.
 
 Inspired by: [Dashboard v18](https://codexrui.com/components/dashboard-v18) (layout reference only; code, names and data are original).
 
@@ -17,8 +17,8 @@ Inspired by: [Dashboard v18](https://codexrui.com/components/dashboard-v18) (lay
 
 | | |
 |---|---|
-| Theme | preset `midnight`, accent `#20c997` |
+| Theme | preset `clean`, accent `#8b7fd0` |
 | Navigation | `rail` |
-| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo` |
-| Pages (4) | Team, Calendar, Tasks, Settings |
-| Components | [agenda](../../src/components/agenda/), [calendar](../../src/components/calendar/), [checklist](../../src/components/checklist/), [gallery](../../src/components/gallery/), [kpi](../../src/components/kpi/), [line](../../src/components/line/), [list](../../src/components/list/), [profile](../../src/components/profile/), [settings](../../src/components/settings/) |
+| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo`, `searchPlaceholder`, `palettes` |
+| Pages (7) | Videos, Dashboard, Saved, Cloud, Messages, Calls, Settings |
+| Components | [bar](../../src/components/bar/), [cards](../../src/components/cards/), [chat](../../src/components/chat/), [daystrip](../../src/components/daystrip/), [gallery](../../src/components/gallery/), [hero](../../src/components/hero/), [kpi](../../src/components/kpi/), [list](../../src/components/list/), [player](../../src/components/player/), [segbar](../../src/components/segbar/), [settings](../../src/components/settings/), [stats](../../src/components/stats/), [table](../../src/components/table/) |

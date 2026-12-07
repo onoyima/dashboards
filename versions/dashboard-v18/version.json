@@ -2,11 +2,12 @@
   "id": "dashboard-v18",
   "order": 39,
   "name": "Huddle",
-  "category": "Team workspace",
-  "style": "Midnight dark, teal accent, team stats",
-  "bestFor": "Dark-mode team hubs: members, hours, statistics, videos, notifications.",
+  "category": "Team video workspace",
+  "style": "White page, slim black-gradient icon rail with a white active pill, soft lavender highlight cards (r24, no shadow) and pastel peach / salmon / steel-blue accents; Inter",
+  "bestFor": "The same team video workspace as Crew in a calmer pastel look: members, focus hours, videos, saved items, cloud, chat, calls and settings.",
   "source": {
     "name": "Dashboard v18",
     "url": "https://codexrui.com/components/dashboard-v18"
-  }
+  },
+  "rebuilt": true
 }

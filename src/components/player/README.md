@@ -8,9 +8,9 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
 
 **Files:** `player.css`, `player.js`
 
-**Used in 3 versions:** [dashboard-v22](../../../versions/dashboard-v22/), [dashboard-v29](../../../versions/dashboard-v29/), [dashboard-v60](../../../versions/dashboard-v60/)
+**Used in 4 versions:** [dashboard-v18](../../../versions/dashboard-v18/), [dashboard-v22](../../../versions/dashboard-v22/), [dashboard-v29](../../../versions/dashboard-v29/), [dashboard-v60](../../../versions/dashboard-v60/)
 
-## Example (from `dashboard-v22`)
+## Example (from `dashboard-v18`)
 
 ```json
 {

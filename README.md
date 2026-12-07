@@ -156,7 +156,7 @@ Each version id matches the dashboard name on the inspiration site, so "Glassy D
 | [`3d-dashboard`](versions/3d-dashboard/) | Isometric Office | CSS isometric office scene + dashboard panels | Gamified or showcase dashboards: virtual offices, team presence, demo-day wow factor. |
 | [`admin-dashboard-v5`](versions/admin-dashboard-v5/) | Studio Desk | Clean with violet accent, team spotlight + performance gauge | Agency and studio admins: team spotlight, performance, reports, analytics. |
 | [`ai-dashboard-v5`](versions/ai-dashboard-v5/) | Buddy Projects | Soft warm, mascot assistant, time tracker | Project and productivity apps: reminders, collaboration, progress and time tracking with an AI buddy. |
-| [`dashboard-v18`](versions/dashboard-v18/) | Huddle | Midnight dark, teal accent, team stats | Dark-mode team hubs: members, hours, statistics, videos, notifications. |
+| [`dashboard-v18`](versions/dashboard-v18/) | Huddle | White page, slim black-gradient icon rail with a white active pill, soft lavender highlight cards (r24, no shadow) and pastel peach / salmon / steel-blue accents; Inter | The same team video workspace as Crew in a calmer pastel look: members, focus hours, videos, saved items, cloud, chat, calls and settings. |
 | [`dashboard-v13`](versions/dashboard-v13/) | Campus Control | Clean light green, approvals queue | Course and school administration: approvals, admin desk, learner progress. |
 | [`dashboard-v10`](versions/dashboard-v10/) | Gateway | Glass light, opens on a sign-in screen | Any admin that needs a matching login screen out of the box; client portals. |
 | [`dashboard-v3`](versions/dashboard-v3/) | Homebase | Clean light with pink accent | Simple personal dashboards: projects, details, calendar, inbox. |
