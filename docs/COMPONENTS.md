@@ -24,7 +24,7 @@ All widgets also accept: `title`, `subtitle`, `span` (1–12), `rowSpan`, `actio
 | [`funnel`](../src/components/funnel/) | Conversion funnel with step-to-step rates. | 14 versions |
 | [`gallery`](../src/components/gallery/) | Tiles with gradient artwork (releases, videos, files, team). | 8 versions |
 | [`gauge`](../src/components/gauge/) | Semicircle gauge; optional analog ticks and needle. | 19 versions |
-| [`heatmap`](../src/components/heatmap/) | Grid heatmap (habits, activity by hour). | 21 versions |
+| [`heatmap`](../src/components/heatmap/) | Grid heatmap (habits, activity by hour). | 20 versions |
 | [`hero`](../src/components/hero/) | Gradient banner with headline, text, inline stats and buttons. | 18 versions |
 | [`homes`](../src/components/homes/) |  | 1 versions |
 | [`invoicedoc`](../src/components/invoicedoc/) |  | 2 versions |
@@ -40,8 +40,8 @@ All widgets also accept: `title`, `subtitle`, `span` (1–12), `rowSpan`, `actio
 | [`nowplaying`](../src/components/nowplaying/) |  | 1 versions |
 | [`player`](../src/components/player/) |  | 4 versions |
 | [`products`](../src/components/products/) |  | 2 versions |
-| [`profile`](../src/components/profile/) | Person card with avatar, about, tags and stats. | 31 versions |
-| [`progress`](../src/components/progress/) | Labelled progress bars (goals, limits, capacity). | 32 versions |
+| [`profile`](../src/components/profile/) | Person card with avatar, about, tags and stats. | 30 versions |
+| [`progress`](../src/components/progress/) | Labelled progress bars (goals, limits, capacity). | 33 versions |
 | [`projector`](../src/components/projector/) |  | 1 versions |
 | [`quicksend`](../src/components/quicksend/) |  | 4 versions |
 | [`radar`](../src/components/radar/) |  | 1 versions |
@@ -52,7 +52,7 @@ All widgets also accept: `title`, `subtitle`, `span` (1–12), `rowSpan`, `actio
 | [`slots`](../src/components/slots/) |  | 1 versions |
 | [`spotlight`](../src/components/spotlight/) |  | 5 versions |
 | [`stackcols`](../src/components/stackcols/) |  | 1 versions |
-| [`stats`](../src/components/stats/) | A strip of small stat blocks inside one card. | 11 versions |
+| [`stats`](../src/components/stats/) | A strip of small stat blocks inside one card. | 12 versions |
 | [`sticky`](../src/components/sticky/) |  | 1 versions |
 | [`switchtile`](../src/components/switchtile/) |  | 1 versions |
 | [`table`](../src/components/table/) | Sortable table with optional filter box and typed cells. | 46 versions |

@@ -5,37 +5,32 @@
   "currency": "USD",
   "notifications": [
     {
-      "title": "New deal assigned to you",
-      "time": "2 min ago",
-      "from": "Priya Raman"
+      "title": "TX-90409 failed SMS OTP",
+      "time": "now",
+      "from": "Verification"
     },
     {
-      "title": "Invoice INV-2043 is overdue",
-      "time": "1 h ago",
-      "from": "Billing"
+      "title": "Blocked 214 suspicious requests",
+      "time": "3 min ago",
+      "from": "Shield"
     },
     {
-      "title": "Noah Fischer mentioned you",
-      "time": "3 h ago",
-      "from": "Noah Fischer"
+      "title": "Webhook secret rotated",
+      "time": "18 min ago",
+      "from": "Keys"
     }
   ],
-  "brand": {
-    "name": "TechDSolution",
-    "logo": "../../assets/brand/techdsolution-logo.png",
-    "logoDark": "../../assets/brand/techdsolution-logo-dark.png",
-    "logoMark": "../../assets/brand/techdsolution-mark.png",
-    "logoMarkDark": "../../assets/brand/techdsolution-mark-dark.png",
-    "favicon": "../../assets/brand/techdsolution-icon.png"
-  },
   "user": {
     "name": "Clinton Boniface",
-    "role": "Admin"
+    "role": "Super administrator"
   },
   "theme": {
-    "preset": "glass",
-    "accent": "#1098ad",
-    "accent2": "#7048e8"
+    "preset": "midnight",
+    "skin": "onyx",
+    "accent": "#38bdf8",
+    "accent2": "#a78bfa",
+    "radius": 18,
+    "mode": "dark"
   },
   "layout": {
     "nav": "sidebar"
@@ -54,57 +49,76 @@
     "live": true,
     "sound": true,
     "undo": true,
-    "signIn": {
-      "title": "Welcome back",
-      "subtitle": "Sign in to TechDSolution",
-      "email": "admin@example.com"
-    }
+    "searchPlaceholder": "Search users, TX ids, IPs…",
+    "palettes": [
+      {
+        "name": "Sky",
+        "accent": "#38bdf8",
+        "accent2": "#a78bfa"
+      },
+      {
+        "name": "Green",
+        "accent": "#22c55e",
+        "accent2": "#38bdf8"
+      },
+      {
+        "name": "Violet",
+        "accent": "#a78bfa",
+        "accent2": "#38bdf8"
+      },
+      {
+        "name": "Amber",
+        "accent": "#f59e0b",
+        "accent2": "#38bdf8"
+      }
+    ]
   },
   "pages": [
     {
-      "id": "home",
-      "title": "Home",
-      "icon": "home",
+      "id": "overview",
+      "title": "Overview",
+      "icon": "grid",
       "widgets": [
         {
           "type": "kpi",
           "span": 3,
-          "label": "Users",
-          "value": 12840,
-          "icon": "users",
-          "delta": 4.1
-        },
-        {
-          "type": "kpi",
-          "span": 3,
-          "label": "Sessions",
-          "value": 48210,
-          "format": "compact",
-          "icon": "activity",
-          "delta": 7.9
-        },
-        {
-          "type": "kpi",
-          "span": 3,
-          "label": "Revenue",
-          "value": 84200,
+          "label": "Total processed",
+          "value": 128430,
           "format": "currency",
           "icon": "wallet",
-          "delta": 5.2
+          "delta": 14.6
         },
         {
           "type": "kpi",
           "span": 3,
-          "label": "Tickets",
-          "value": 23,
-          "icon": "message",
-          "delta": -12,
+          "label": "Active users",
+          "value": 42890,
+          "icon": "users",
+          "delta": 3.1
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "OTP success rate",
+          "value": 99.4,
+          "format": "percent",
+          "icon": "check",
+          "sub": "34,120 verified"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Auth velocity",
+          "value": 1.42,
+          "icon": "zap",
+          "unit": "s",
+          "delta": -6.2,
           "invert": true
         },
         {
           "type": "line",
           "span": 8,
-          "title": "Sessions",
+          "title": "Performance & velocity",
           "labels": [
             "Jan",
             "Feb",
@@ -115,462 +129,884 @@
             "Jul",
             "Aug",
             "Sep",
-            "Oct",
-            "Nov",
-            "Dec"
+            "Oct"
           ],
           "series": [
             {
-              "name": "Sessions",
+              "name": "Revenue",
               "data": [
-                40000,
-                44000,
-                42000,
-                35000,
-                39000,
-                40000,
-                49000,
-                47000,
-                53000,
-                47000,
-                47000,
-                47000
+                9493,
+                11225,
+                10150,
+                10751,
+                10988,
+                12409,
+                14280,
+                14786,
+                15655,
+                15427
               ]
             }
           ],
-          "format": "compact"
+          "format": "currency",
+          "tabs": [
+            "Revenue",
+            "Users",
+            "Verifications"
+          ]
+        },
+        {
+          "type": "donut",
+          "span": 4,
+          "title": "Verification distribution",
+          "items": [
+            {
+              "label": "SMS OTP",
+              "value": 54
+            },
+            {
+              "label": "Biometric",
+              "value": 28
+            },
+            {
+              "label": "Authenticator",
+              "value": 18
+            }
+          ],
+          "format": "percent",
+          "center": {
+            "label": "Verified",
+            "value": "34.1K"
+          }
+        },
+        {
+          "type": "table",
+          "span": 8,
+          "title": "Recent verification challenges",
+          "columns": [
+            {
+              "key": "u",
+              "label": "User · TX",
+              "type": "person"
+            },
+            {
+              "key": "m",
+              "label": "Method"
+            },
+            {
+              "key": "ip",
+              "label": "IP",
+              "type": "mono"
+            },
+            {
+              "key": "st",
+              "label": "Status",
+              "type": "badge"
+            },
+            {
+              "key": "t",
+              "label": "Time",
+              "type": "mono"
+            }
+          ],
+          "rows": [
+            {
+              "u": "Ava Moreno · TX-90412",
+              "m": "SMS OTP",
+              "ip": "102.89.14.6",
+              "st": "Success",
+              "t": "12:41:08"
+            },
+            {
+              "u": "Kofi Mensah · TX-90411",
+              "m": "Biometric",
+              "ip": "41.58.200.3",
+              "st": "Success",
+              "t": "12:40:51"
+            },
+            {
+              "u": "Lena Fox · TX-90410",
+              "m": "Authenticator",
+              "ip": "84.17.33.90",
+              "st": "Pending",
+              "t": "12:40:12"
+            },
+            {
+              "u": "Diego Alves · TX-90409",
+              "m": "SMS OTP",
+              "ip": "177.38.9.21",
+              "st": "Failed",
+              "t": "12:39:47"
+            },
+            {
+              "u": "Grace Kim · TX-90408",
+              "m": "Biometric",
+              "ip": "211.45.6.88",
+              "st": "Success",
+              "t": "12:39:02"
+            }
+          ],
+          "badges": {
+            "Success": "good",
+            "Pending": "warn",
+            "Failed": "bad",
+            "Active": "good",
+            "Pending 2FA": "warn",
+            "Suspended": "bad",
+            "Authorized": "good",
+            "Challenged": "warn",
+            "Declined": "bad",
+            "Optimal": "good",
+            "Degraded": "warn"
+          },
+          "tabs": [
+            "All",
+            "Success",
+            "Pending",
+            "Failed"
+          ]
         },
         {
           "type": "list",
           "span": 4,
-          "title": "Activity",
+          "title": "Live security log",
           "items": [
             {
-              "title": "Maya Okafor closed a deal",
-              "subtitle": "Brightline Labs · $48,200",
-              "meta": "5m",
-              "icon": "trophy"
+              "title": "2FA rule “High value” triggered",
+              "subtitle": "TX-90409 · $4,200 · challenged",
+              "meta": "now",
+              "icon": "shield"
             },
             {
-              "title": "Priya Raman commented on Q4 plan",
-              "subtitle": "“Let’s align on targets Friday”",
-              "meta": "22m",
-              "icon": "message"
+              "title": "New device for Lena Fox",
+              "subtitle": "Chrome · Berlin",
+              "meta": "1m",
+              "icon": "phone"
             },
             {
-              "title": "New lead from website",
-              "subtitle": "Atlas Dental requested a demo",
-              "meta": "1h",
-              "icon": "zap"
+              "title": "Blocked 214 requests",
+              "subtitle": "IP reputation shield · 177.38.0.0/16",
+              "meta": "3m",
+              "icon": "lock"
             },
             {
-              "title": "Noah Fischer uploaded 3 files",
-              "subtitle": "Brand guidelines v2",
-              "meta": "3h",
-              "icon": "file"
-            },
-            {
-              "title": "Invoice INV-2043 is overdue",
-              "subtitle": "Reminder sent to Atlas Dental",
-              "meta": "5h",
-              "icon": "bell"
+              "title": "Key rotated",
+              "subtitle": "Webhook signing secret",
+              "meta": "18m",
+              "icon": "key"
             }
           ],
-          "variant": "feed"
+          "variant": "feed",
+          "live": [
+            {
+              "title": "OTP verified",
+              "subtitle": "Ava Moreno · SMS",
+              "meta": "now",
+              "icon": "check"
+            }
+          ]
+        }
+      ],
+      "group": "Admin center menu",
+      "subtitle": "Payments verified by 2FA, in real time",
+      "tabs": [
+        "Today",
+        "7D",
+        "30D",
+        "1Y"
+      ],
+      "actions": [
+        {
+          "label": "New 2FA rule"
         }
       ]
     },
     {
-      "id": "contacts",
-      "title": "Users",
+      "id": "analytics",
+      "title": "Analytics",
+      "icon": "analytics",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Peak auth TPS",
+          "value": 1840,
+          "icon": "zap"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Global edge latency",
+          "value": 28.4,
+          "icon": "globe",
+          "unit": " ms"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Protocol velocity",
+          "value": 99.92,
+          "format": "percent",
+          "icon": "activity"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Threat interceptions",
+          "value": 14820,
+          "icon": "shield",
+          "sub": "0 breaches"
+        },
+        {
+          "type": "line",
+          "span": 8,
+          "title": "Global ingestion & anomaly waveform",
+          "labels": [
+            "0:00",
+            "1:00",
+            "2:00",
+            "3:00",
+            "4:00",
+            "5:00",
+            "6:00",
+            "7:00",
+            "8:00",
+            "9:00",
+            "10:00",
+            "11:00",
+            "12:00",
+            "13:00",
+            "14:00",
+            "15:00",
+            "16:00",
+            "17:00",
+            "18:00",
+            "19:00",
+            "20:00",
+            "21:00",
+            "22:00",
+            "23:00"
+          ],
+          "series": [
+            {
+              "name": "Success",
+              "data": [
+                1480,
+                1728,
+                1580,
+                1289,
+                1327,
+                1460,
+                1643,
+                1566,
+                1782,
+                1782,
+                1321,
+                1547,
+                1455,
+                1594,
+                1716,
+                1720,
+                1620,
+                1624,
+                1327,
+                1358,
+                1454,
+                1866,
+                1762,
+                1629
+              ]
+            },
+            {
+              "name": "Mitigated attacks",
+              "data": [
+                123,
+                130,
+                104,
+                102,
+                73,
+                86,
+                138,
+                165,
+                183,
+                161,
+                155,
+                95,
+                58,
+                114,
+                150,
+                151,
+                190,
+                95,
+                111,
+                80,
+                103,
+                164,
+                163,
+                140
+              ],
+              "dashed": true
+            }
+          ],
+          "tabs": [
+            "24H",
+            "7D",
+            "30D"
+          ],
+          "subtitle": "Live 1,612 req/s"
+        },
+        {
+          "type": "progress",
+          "span": 4,
+          "title": "Edge datacenter latency",
+          "subtitle": "Target under 50 ms",
+          "items": [
+            {
+              "label": "Frankfurt · 18 ms",
+              "value": 18,
+              "max": 50
+            },
+            {
+              "label": "Lagos · 34 ms",
+              "value": 34,
+              "max": 50
+            },
+            {
+              "label": "Virginia · 22 ms",
+              "value": 22,
+              "max": 50
+            },
+            {
+              "label": "Singapore · 41 ms",
+              "value": 41,
+              "max": 50
+            },
+            {
+              "label": "São Paulo · 47 ms",
+              "value": 47,
+              "max": 50
+            }
+          ]
+        },
+        {
+          "type": "bar",
+          "span": 6,
+          "title": "Auth protocol distribution",
+          "labels": [
+            "SMS OTP",
+            "Biometric",
+            "Authenticator",
+            "Hardware key",
+            "Email link"
+          ],
+          "series": [
+            {
+              "name": "Share",
+              "data": [
+                54,
+                28,
+                12,
+                4,
+                2
+              ]
+            }
+          ],
+          "format": "percent",
+          "highlight": 0
+        },
+        {
+          "type": "donut",
+          "span": 3,
+          "title": "Client platforms",
+          "items": [
+            {
+              "label": "iOS",
+              "value": 41
+            },
+            {
+              "label": "Android",
+              "value": 37
+            },
+            {
+              "label": "Web",
+              "value": 22
+            }
+          ],
+          "format": "percent"
+        },
+        {
+          "type": "list",
+          "span": 3,
+          "title": "Top geographic hubs",
+          "items": [
+            {
+              "title": "Lagos",
+              "value": "8.4K",
+              "icon": "globe"
+            },
+            {
+              "title": "London",
+              "value": "6.1K",
+              "icon": "globe"
+            },
+            {
+              "title": "New York",
+              "value": "5.8K",
+              "icon": "globe"
+            },
+            {
+              "title": "Berlin",
+              "value": "4.2K",
+              "icon": "globe"
+            }
+          ]
+        },
+        {
+          "type": "stats",
+          "span": 12,
+          "title": "Infrastructure cluster telemetry",
+          "items": [
+            {
+              "label": "CPU",
+              "value": 38,
+              "format": "percent"
+            },
+            {
+              "label": "Cache hit",
+              "value": 97.2,
+              "format": "percent"
+            },
+            {
+              "label": "WS streamers",
+              "value": 1204
+            },
+            {
+              "label": "Threat DB",
+              "value": "v2026.12.7"
+            }
+          ]
+        }
+      ],
+      "group": "Admin center menu",
+      "subtitle": "Edge telemetry and threats",
+      "badge": "Live"
+    },
+    {
+      "id": "otp",
+      "title": "OTP station",
+      "icon": "phone",
+      "widgets": [
+        {
+          "type": "settings",
+          "span": 6,
+          "title": "Live OTP challenge simulator",
+          "fields": [
+            {
+              "label": "Target mobile number",
+              "value": "+234 800 000 0000"
+            },
+            {
+              "label": "Channel",
+              "type": "select",
+              "options": [
+                "SMS",
+                "Voice",
+                "WhatsApp"
+              ],
+              "value": "SMS"
+            },
+            {
+              "label": "Code length",
+              "type": "select",
+              "options": [
+                "4",
+                "6",
+                "8"
+              ],
+              "value": "6"
+            }
+          ],
+          "save": "Send test OTP token"
+        },
+        {
+          "type": "table",
+          "span": 6,
+          "title": "Telecom provider health",
+          "columns": [
+            {
+              "key": "p",
+              "label": "Provider",
+              "type": "strong"
+            },
+            {
+              "key": "r",
+              "label": "Region"
+            },
+            {
+              "key": "l",
+              "label": "Latency"
+            },
+            {
+              "key": "st",
+              "label": "Status",
+              "type": "badge"
+            }
+          ],
+          "rows": [
+            {
+              "p": "Carrier A",
+              "r": "West Africa",
+              "l": "1.1s",
+              "st": "Optimal"
+            },
+            {
+              "p": "Carrier B",
+              "r": "Europe",
+              "l": "0.8s",
+              "st": "Optimal"
+            },
+            {
+              "p": "Carrier C",
+              "r": "North America",
+              "l": "1.4s",
+              "st": "Optimal"
+            },
+            {
+              "p": "Carrier D",
+              "r": "Asia",
+              "l": "2.9s",
+              "st": "Degraded"
+            }
+          ],
+          "badges": {
+            "Success": "good",
+            "Pending": "warn",
+            "Failed": "bad",
+            "Active": "good",
+            "Pending 2FA": "warn",
+            "Suspended": "bad",
+            "Authorized": "good",
+            "Challenged": "warn",
+            "Declined": "bad",
+            "Optimal": "good",
+            "Degraded": "warn"
+          }
+        }
+      ],
+      "group": "Admin center menu",
+      "subtitle": "Test OTP delivery end to end"
+    },
+    {
+      "id": "users",
+      "title": "Users & auth",
       "icon": "users",
       "widgets": [
         {
           "type": "table",
           "span": 12,
-          "title": "Users",
+          "title": "Users & credential directory",
           "columns": [
             {
-              "key": "name",
-              "label": "Name",
+              "key": "n",
+              "label": "Profile",
               "type": "person"
             },
             {
-              "key": "company",
-              "label": "Company"
+              "key": "r",
+              "label": "Role"
             },
             {
-              "key": "email",
-              "label": "Email"
+              "key": "m",
+              "label": "Primary 2FA"
             },
             {
-              "key": "status",
+              "key": "st",
               "label": "Status",
               "type": "badge"
             },
             {
-              "key": "last",
-              "label": "Last touch"
-            },
-            {
-              "key": "value",
-              "label": "Lifetime value",
-              "type": "money"
+              "key": "a",
+              "label": "Actions"
             }
           ],
           "rows": [
             {
-              "name": "Maya Okafor",
-              "company": "Brightline Labs",
-              "email": "maya.okafor@example.com",
-              "status": "Active",
-              "value": 24000,
-              "last": "2h ago"
+              "n": "Ava Moreno",
+              "r": "Finance admin",
+              "m": "Hardware key",
+              "st": "Active",
+              "a": "Reset 2FA · Logs"
             },
             {
-              "name": "Leo Brandt",
-              "company": "Kestrel Foods",
-              "email": "leo.brandt@example.com",
-              "status": "Lead",
-              "value": 8000,
-              "last": "Yesterday"
+              "n": "Kofi Mensah",
+              "r": "Support",
+              "m": "Biometric",
+              "st": "Active",
+              "a": "Reset 2FA · Logs"
             },
             {
-              "name": "Priya Raman",
-              "company": "Halden Group",
-              "email": "priya.raman@example.com",
-              "status": "Active",
-              "value": 52000,
-              "last": "3d ago"
+              "n": "Lena Fox",
+              "r": "Developer",
+              "m": "Authenticator",
+              "st": "Pending 2FA",
+              "a": "Reset 2FA · Logs"
             },
             {
-              "name": "Tomás Ruiz",
-              "company": "Northpeak Media",
-              "email": "tom.s.ruiz@example.com",
-              "status": "Away",
-              "value": 3100,
-              "last": "Today"
+              "n": "Diego Alves",
+              "r": "Analyst",
+              "m": "SMS OTP",
+              "st": "Suspended",
+              "a": "Reset 2FA · Logs"
             },
             {
-              "name": "Hana Sato",
-              "company": "Verde Logistics",
-              "email": "hana.sato@example.com",
-              "status": "Lead",
-              "value": 12800,
-              "last": "1w ago"
-            },
-            {
-              "name": "Noah Fischer",
-              "company": "Quillstone",
-              "email": "noah.fischer@example.com",
-              "status": "Active",
-              "value": 41000,
-              "last": "Today"
-            },
-            {
-              "name": "Amara Diallo",
-              "company": "Atlas Dental",
-              "email": "amara.diallo@example.com",
-              "status": "Churned",
-              "value": 0,
-              "last": "2mo ago"
-            },
-            {
-              "name": "Ivan Petrov",
-              "company": "Bluefin Studio",
-              "email": "ivan.petrov@example.com",
-              "status": "Active",
-              "value": 18500,
-              "last": "4d ago"
-            },
-            {
-              "name": "Sofia Marin",
-              "company": "Cobalt Energy",
-              "email": "sofia.marin@example.com",
-              "status": "Active",
-              "value": 24000,
-              "last": "2h ago"
-            },
-            {
-              "name": "Ethan Clarke",
-              "company": "Marigold Retail",
-              "email": "ethan.clarke@example.com",
-              "status": "Lead",
-              "value": 8000,
-              "last": "Yesterday"
+              "n": "Grace Kim",
+              "r": "Security",
+              "m": "Hardware key",
+              "st": "Active",
+              "a": "Reset 2FA · Logs"
             }
           ],
+          "badges": {
+            "Success": "good",
+            "Pending": "warn",
+            "Failed": "bad",
+            "Active": "good",
+            "Pending 2FA": "warn",
+            "Suspended": "bad",
+            "Authorized": "good",
+            "Challenged": "warn",
+            "Declined": "bad",
+            "Optimal": "good",
+            "Degraded": "warn"
+          },
           "searchable": true
         }
       ],
-      "subtitle": "10 people · 8 companies",
+      "group": "Admin center menu",
+      "subtitle": "Who can sign in, and how",
       "actions": [
         {
-          "label": "Add contact"
-        },
-        {
-          "label": "Import CSV",
-          "icon": "download"
+          "label": "Invite new user"
         }
       ]
     },
     {
-      "id": "reports",
-      "title": "Reports",
-      "icon": "chart",
+      "id": "transactions",
+      "title": "Transactions",
+      "icon": "transfer",
       "widgets": [
         {
-          "type": "bar",
-          "span": 8,
-          "title": "Revenue by quarter",
-          "labels": [
-            "Q1",
-            "Q2",
-            "Q3",
-            "Q4"
-          ],
-          "series": [
-            {
-              "name": "2025",
-              "data": [
-                182000,
-                204000,
-                221000,
-                248000
-              ]
-            },
-            {
-              "name": "2026",
-              "data": [
-                210000,
-                236000,
-                262000,
-                301000
-              ]
-            }
-          ],
-          "format": "currency"
-        },
-        {
-          "type": "donut",
-          "span": 4,
-          "title": "Revenue by region",
-          "items": [
-            {
-              "label": "North America",
-              "value": 48
-            },
-            {
-              "label": "Europe",
-              "value": 31
-            },
-            {
-              "label": "Asia Pacific",
-              "value": 15
-            },
-            {
-              "label": "Other",
-              "value": 6
-            }
-          ],
-          "format": "percent",
-          "center": {
-            "label": "Share",
-            "value": 100
-          }
-        },
-        {
-          "type": "heatmap",
+          "type": "table",
           "span": 12,
-          "title": "Activity by hour",
+          "title": "Transactions & verification audit log",
+          "columns": [
+            {
+              "key": "tx",
+              "label": "TX id",
+              "type": "mono"
+            },
+            {
+              "key": "u",
+              "label": "User",
+              "type": "person"
+            },
+            {
+              "key": "a",
+              "label": "Amount",
+              "type": "money"
+            },
+            {
+              "key": "p",
+              "label": "Protocol"
+            },
+            {
+              "key": "ip",
+              "label": "Origin IP",
+              "type": "mono"
+            },
+            {
+              "key": "st",
+              "label": "Status",
+              "type": "badge"
+            },
+            {
+              "key": "t",
+              "label": "Timestamp",
+              "type": "mono"
+            }
+          ],
           "rows": [
-            "Mon",
-            "Tue",
-            "Wed",
-            "Thu",
-            "Fri",
-            "Sat",
-            "Sun"
+            {
+              "tx": "TX-90412",
+              "u": "Ava Moreno",
+              "a": 1240,
+              "p": "SMS OTP",
+              "ip": "102.89.14.6",
+              "st": "Authorized",
+              "t": "2026-12-07 12:41:00"
+            },
+            {
+              "tx": "TX-90411",
+              "u": "Kofi Mensah",
+              "a": 86,
+              "p": "Biometric",
+              "ip": "41.58.200.3",
+              "st": "Authorized",
+              "t": "2026-12-07 12:40:01"
+            },
+            {
+              "tx": "TX-90410",
+              "u": "Lena Fox",
+              "a": 2900,
+              "p": "Authenticator",
+              "ip": "84.17.33.90",
+              "st": "Challenged",
+              "t": "2026-12-07 12:40:02"
+            },
+            {
+              "tx": "TX-90409",
+              "u": "Diego Alves",
+              "a": 4200,
+              "p": "SMS OTP",
+              "ip": "177.38.9.21",
+              "st": "Declined",
+              "t": "2026-12-07 12:40:03"
+            },
+            {
+              "tx": "TX-90408",
+              "u": "Grace Kim",
+              "a": 640,
+              "p": "Biometric",
+              "ip": "211.45.6.88",
+              "st": "Authorized",
+              "t": "2026-12-07 12:40:04"
+            }
           ],
-          "cols": [
-            "8",
-            "9",
-            "10",
-            "11",
-            "12",
-            "13",
-            "14",
-            "15",
-            "16",
-            "17",
-            "18"
-          ],
-          "values": [
-            [
-              18,
-              21,
-              24,
-              24,
-              24,
-              21,
-              20,
-              12,
-              12,
-              5,
-              10
-            ],
-            [
-              18,
-              22,
-              23,
-              30,
-              30,
-              21,
-              21,
-              18,
-              14,
-              6,
-              6
-            ],
-            [
-              14,
-              22,
-              26,
-              28,
-              29,
-              24,
-              22,
-              12,
-              12,
-              5,
-              9
-            ],
-            [
-              14,
-              21,
-              29,
-              29,
-              24,
-              23,
-              17,
-              12,
-              9,
-              5,
-              10
-            ],
-            [
-              15,
-              24,
-              28,
-              29,
-              23,
-              27,
-              17,
-              16,
-              12,
-              5,
-              12
-            ],
-            [
-              5,
-              12,
-              9,
-              13,
-              11,
-              9,
-              7,
-              9,
-              9,
-              8,
-              8
-            ],
-            [
-              6,
-              10,
-              12,
-              10,
-              10,
-              9,
-              11,
-              9,
-              4,
-              9,
-              9
-            ]
-          ],
-          "legend": [
-            "Fewer",
-            "More"
-          ]
+          "badges": {
+            "Success": "good",
+            "Pending": "warn",
+            "Failed": "bad",
+            "Active": "good",
+            "Pending 2FA": "warn",
+            "Suspended": "bad",
+            "Authorized": "good",
+            "Challenged": "warn",
+            "Declined": "bad",
+            "Optimal": "good",
+            "Degraded": "warn"
+          },
+          "searchable": true
+        }
+      ],
+      "group": "Admin center menu",
+      "subtitle": "Every verification, auditable",
+      "actions": [
+        {
+          "label": "Download CSV audit"
         }
       ]
     },
     {
-      "id": "settings",
-      "title": "Settings",
-      "icon": "settings",
+      "id": "security",
+      "title": "Security & keys",
+      "icon": "key",
       "widgets": [
         {
           "type": "settings",
-          "span": 7,
-          "title": "Workspace",
+          "span": 6,
+          "title": "Production secret key",
           "fields": [
             {
-              "label": "Workspace name",
-              "type": "text",
-              "value": "My workspace"
+              "label": "Secret key",
+              "value": "sk_demo_••••••••••••••••3f9a"
             },
             {
-              "label": "Currency",
-              "type": "select",
-              "options": [
-                "USD",
-                "EUR",
-                "GBP",
-                "NGN"
-              ],
-              "value": "USD"
-            },
-            {
-              "label": "Email digests",
-              "help": "Weekly summary every Monday",
-              "type": "toggle",
-              "value": true
-            },
-            {
-              "label": "Two-factor sign-in",
-              "type": "toggle",
-              "value": true
-            },
-            {
-              "label": "Compact tables",
-              "type": "toggle",
-              "value": false
+              "label": "Webhook alert endpoint",
+              "value": "https://hooks.example.com/sentinel"
             }
           ],
-          "save": "Save changes"
+          "save": "Rotate key"
         },
         {
-          "type": "profile",
-          "span": 5,
-          "name": "Maya Okafor",
-          "role": "Owner",
-          "stats": [
+          "type": "settings",
+          "span": 6,
+          "title": "Policies",
+          "fields": [
             {
-              "label": "Projects",
-              "value": 12
+              "label": "Mandatory 2FA",
+              "type": "toggle",
+              "value": true
             },
             {
-              "label": "Clients",
-              "value": 48
+              "label": "Geofencing & IP reputation shield",
+              "type": "toggle",
+              "value": true
             },
             {
-              "label": "Years",
-              "value": 4
+              "label": "15-minute session timeout",
+              "type": "toggle",
+              "value": true
             }
           ]
         }
-      ]
+      ],
+      "group": "System",
+      "subtitle": "Keys, policies and webhooks"
+    },
+    {
+      "id": "signin",
+      "title": "Sign out",
+      "icon": "logout",
+      "widgets": [
+        {
+          "type": "settings",
+          "span": 6,
+          "title": "Welcome back!",
+          "subtitle": "Sign in to the admin center",
+          "fields": [
+            {
+              "label": "Username",
+              "value": "Clinton Boniface"
+            },
+            {
+              "label": "Password",
+              "value": "••••••••"
+            }
+          ],
+          "save": "Sign in →"
+        },
+        {
+          "type": "settings",
+          "span": 6,
+          "title": "Hello, friend!",
+          "subtitle": "New here? Create an account",
+          "fields": [
+            {
+              "label": "Full name",
+              "value": ""
+            },
+            {
+              "label": "Work email",
+              "value": ""
+            },
+            {
+              "label": "Create password",
+              "value": ""
+            }
+          ],
+          "save": "Create account →"
+        }
+      ],
+      "group": "System",
+      "subtitle": "Sign in or create an account"
     }
-  ]
+  ],
+  "brand": {
+    "name": "TechDSolution",
+    "logo": "../../assets/brand/techdsolution-logo.png",
+    "logoDark": "../../assets/brand/techdsolution-logo-dark.png",
+    "logoMark": "../../assets/brand/techdsolution-mark.png",
+    "logoMarkDark": "../../assets/brand/techdsolution-mark-dark.png",
+    "favicon": "../../assets/brand/techdsolution-icon.png"
+  }
 }

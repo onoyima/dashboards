@@ -507,10 +507,10 @@
   },
   {
     "id": "dashboard-v10",
-    "name": "Gateway",
-    "category": "Admin with sign-in",
-    "style": "Glass light, opens on a sign-in screen",
-    "bestFor": "Any admin that needs a matching login screen out of the box; client portals.",
+    "name": "Sentinel",
+    "category": "Auth and OTP security admin",
+    "style": "Near-black page with faint glass panels and hairline borders, green / amber / sky / violet status tints, a grouped admin sidebar and a range switcher; Inter",
+    "bestFor": "Security and auth teams: payments verified by 2FA, OTP success, verification methods, live security log, edge telemetry, an OTP simulator, user credentials, a transaction audit log and keys; includes a sign-in screen.",
     "source": {
       "name": "Dashboard v10",
       "url": "https://codexrui.com/components/dashboard-v10"
