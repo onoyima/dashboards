@@ -45,10 +45,10 @@
   },
   {
     "id": "glassy-dashboard-v30",
-    "name": "Halo Admin",
-    "category": "Admin + CRM hybrid",
-    "style": "Glass, sidebar with groups, 12 screens",
-    "bestFor": "Business admins that blend store and sales: orders, products, deals, inbox, invoices.",
+    "name": "Haven Commerce",
+    "category": "Commerce + CRM (smoked glass)",
+    "style": "mid-grey room behind smoked glass cards (white .07, r30) with an inset highlight, deep shadow and hairline rim, blue accent, a 79px icon rail; Lexend",
+    "bestFor": "Teams that sell online and through reps: four dashboard lenses (overview, sales, marketing, support), orders, products, customers, deal pipeline, inbox, calendar, reports with retention, invoices and an admin console with roles and audit log.",
     "source": {
       "name": "Glassy Dashboard v30",
       "url": "https://codexrui.com/components/glassy-dashboard-v30"

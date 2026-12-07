@@ -5,40 +5,44 @@
   "currency": "USD",
   "notifications": [
     {
-      "title": "New deal assigned to you",
-      "time": "2 min ago",
-      "from": "Priya Raman"
+      "title": "4 approvals waiting",
+      "time": "Now",
+      "from": "Approvals"
     },
     {
-      "title": "Invoice INV-2043 is overdue",
+      "title": "Order #10524 paid",
+      "time": "12 min ago",
+      "from": "Orders"
+    },
+    {
+      "title": "Ticket escalated by Northpeak Media",
       "time": "1 h ago",
-      "from": "Billing"
-    },
-    {
-      "title": "Noah Fischer mentioned you",
-      "time": "3 h ago",
-      "from": "Noah Fischer"
+      "from": "Support"
     }
   ],
-  "brand": {
-    "name": "TechDSolution",
-    "logo": "../../assets/brand/techdsolution-logo.png",
-    "logoDark": "../../assets/brand/techdsolution-logo-dark.png",
-    "logoMark": "../../assets/brand/techdsolution-mark.png",
-    "logoMarkDark": "../../assets/brand/techdsolution-mark-dark.png",
-    "favicon": "../../assets/brand/techdsolution-icon.png"
-  },
   "user": {
     "name": "Clinton Boniface",
-    "role": "Admin"
+    "role": "Revenue lead"
   },
   "theme": {
-    "preset": "glass",
-    "accent": "#6741d9",
-    "accent2": "#f06595"
+    "preset": "glass-dark",
+    "skin": "smokeglass",
+    "accent": "#4ea3ff",
+    "accent2": "#a78bfa",
+    "radius": 30,
+    "mode": "dark"
   },
   "layout": {
-    "nav": "sidebar"
+    "nav": "rail",
+    "tabs": [
+      "dashboard",
+      "sales",
+      "marketing",
+      "support"
+    ],
+    "railAlso": [
+      "dashboard"
+    ]
   },
   "features": {
     "commandPalette": true,
@@ -53,77 +57,155 @@
     "entrance": true,
     "live": true,
     "sound": true,
-    "undo": true
+    "undo": true,
+    "intro": {
+      "subtitle": "Smoked-glass commerce CRM"
+    },
+    "searchPlaceholder": "Search orders, customers, deals…",
+    "palettes": [
+      {
+        "name": "Blue",
+        "accent": "#4ea3ff",
+        "accent2": "#a78bfa"
+      },
+      {
+        "name": "Mint",
+        "accent": "#34d399",
+        "accent2": "#4ea3ff"
+      },
+      {
+        "name": "Amber",
+        "accent": "#fbbf24",
+        "accent2": "#f472b6"
+      },
+      {
+        "name": "Rose",
+        "accent": "#fb7185",
+        "accent2": "#4ea3ff"
+      }
+    ]
   },
   "pages": [
     {
       "id": "dashboard",
-      "title": "Dashboard",
-      "icon": "home",
+      "title": "Overview",
+      "icon": "grid",
       "widgets": [
         {
-          "type": "kpi",
-          "span": 3,
-          "label": "Revenue",
-          "value": 96200,
-          "format": "currency",
-          "icon": "wallet",
-          "delta": 7.4,
-          "trend": [
-            33,
-            37,
-            34,
-            25,
-            26,
-            33,
-            35,
-            39,
-            47,
-            39
+          "type": "stats",
+          "span": 4,
+          "title": "Team",
+          "items": [
+            {
+              "label": "Online",
+              "value": "4"
+            },
+            {
+              "label": "In calls",
+              "value": "2"
+            },
+            {
+              "label": "Away",
+              "value": "3"
+            },
+            {
+              "label": "Offline",
+              "value": "1"
+            }
           ]
         },
         {
-          "type": "kpi",
-          "span": 3,
-          "label": "Orders",
-          "value": 842,
-          "icon": "cart",
-          "delta": 4.9,
-          "trend": [
-            26,
-            40,
-            30,
-            30,
-            25,
-            33,
-            33,
-            43,
-            44,
-            35
-          ]
-        },
-        {
-          "type": "kpi",
-          "span": 3,
-          "label": "Deals won",
-          "value": 23,
-          "icon": "trophy",
-          "delta": 12
-        },
-        {
-          "type": "kpi",
-          "span": 3,
-          "label": "Unread",
-          "value": 14,
-          "icon": "inbox",
-          "delta": -5,
-          "invert": true
+          "type": "gauge",
+          "span": 4,
+          "title": "Quarterly target",
+          "value": 64,
+          "max": 100,
+          "format": "percent",
+          "caption": "$412k of $640k · forecast 82%"
         },
         {
           "type": "bar",
-          "span": 8,
-          "title": "Orders vs deals",
+          "span": 4,
+          "title": "Revenue today vs target",
           "labels": [
+            "9a",
+            "10a",
+            "11a",
+            "12p",
+            "1p",
+            "2p",
+            "3p",
+            "4p"
+          ],
+          "series": [
+            {
+              "name": "Revenue",
+              "data": [
+                1200,
+                2100,
+                2600,
+                1800,
+                2400,
+                3100,
+                2900,
+                2300
+              ]
+            }
+          ],
+          "tabs": [
+            "Today",
+            "Week",
+            "Month"
+          ],
+          "subtitle": "$18.4k today · target $22k"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "New leads",
+          "value": 1284,
+          "format": "number",
+          "delta": 18.2,
+          "icon": "users"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Customers",
+          "value": 2846,
+          "format": "number",
+          "delta": 4.1,
+          "icon": "wallet"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Pipeline",
+          "value": 1240000,
+          "format": "currency",
+          "delta": 9.6,
+          "icon": "check"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Active users · live",
+          "value": 311,
+          "format": "number",
+          "delta": 2.4,
+          "icon": "activity"
+        },
+        {
+          "type": "line",
+          "span": 8,
+          "title": "Sales",
+          "labels": [
+            "Jan",
+            "Feb",
+            "Mar",
+            "Apr",
+            "May",
+            "Jun",
             "Jul",
             "Aug",
             "Sep",
@@ -133,172 +215,1035 @@
           ],
           "series": [
             {
-              "name": "Orders",
+              "name": "Revenue",
               "data": [
-                612,
-                688,
-                702,
-                760,
-                810,
-                842
+                100676,
+                105718,
+                102297,
+                89698,
+                91195,
+                100457,
+                103207,
+                108804,
+                121000,
+                109190,
+                101724,
+                106325
               ]
+            }
+          ],
+          "format": "currency",
+          "area": true,
+          "smooth": true
+        },
+        {
+          "type": "list",
+          "span": 4,
+          "title": "Approvals · 4 pending",
+          "items": [
+            {
+              "title": "Discount · Halden Group",
+              "subtitle": "$4,800 · 15% off",
+              "icon": "tag",
+              "badge": "Pending"
             },
             {
-              "name": "Deals",
+              "title": "Refund · Quillstone",
+              "subtitle": "$1,200 · damaged item",
+              "icon": "refresh",
+              "badge": "Pending"
+            },
+            {
+              "title": "Discount · Bluefin Studio",
+              "subtitle": "$2,100 · 10% off",
+              "icon": "tag",
+              "badge": "Pending"
+            },
+            {
+              "title": "Credit terms · Brightline Labs",
+              "subtitle": "Net 60",
+              "icon": "wallet",
+              "badge": "Pending"
+            }
+          ],
+          "action": "Approve all"
+        },
+        {
+          "type": "bar",
+          "span": 4,
+          "title": "Sales (k$)",
+          "labels": [
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri",
+            "Sat",
+            "Sun"
+          ],
+          "series": [
+            {
+              "name": "Sales",
               "data": [
-                140,
-                162,
-                158,
-                171,
-                190,
-                214
+                42,
+                51,
+                48,
+                63,
+                71,
+                38,
+                29
               ]
+            }
+          ],
+          "tabs": [
+            "Week",
+            "Month",
+            "Year"
+          ],
+          "format": "number"
+        },
+        {
+          "type": "segbar",
+          "span": 4,
+          "title": "Pipeline · $1.24M",
+          "items": [
+            {
+              "label": "Lead 34%",
+              "value": 34
+            },
+            {
+              "label": "Qualified 28%",
+              "value": 28
+            },
+            {
+              "label": "Proposal 22%",
+              "value": 22
+            },
+            {
+              "label": "Won 16%",
+              "value": 16
+            }
+          ],
+          "max": 100,
+          "usedLabel": "% of total",
+          "caption": "18 open tickets"
+        },
+        {
+          "type": "spotlight",
+          "span": 4,
+          "eyebrow": "Discovery call · live",
+          "title": "Verde Logistics",
+          "subtitle": "Tomás Ruiz with Elena Varga · 12:48",
+          "chip": "Sentiment positive",
+          "facts": [
+            {
+              "label": "Talk ratio",
+              "value": "42%"
+            },
+            {
+              "label": "Next step",
+              "value": "Demo"
+            },
+            {
+              "label": "Value",
+              "value": "$38.8k"
+            }
+          ],
+          "actions": [
+            "1×",
+            "Notes"
+          ]
+        }
+      ],
+      "greeting": "Hello, *{name}*",
+      "subtitle": "Overview lens",
+      "actions": [
+        {
+          "label": "New deal"
+        },
+        {
+          "label": "Quick actions"
+        }
+      ]
+    },
+    {
+      "id": "sales",
+      "title": "Sales",
+      "icon": "grid",
+      "widgets": [
+        {
+          "type": "stats",
+          "span": 4,
+          "title": "Team",
+          "items": [
+            {
+              "label": "Online",
+              "value": "4"
+            },
+            {
+              "label": "In calls",
+              "value": "2"
+            },
+            {
+              "label": "Away",
+              "value": "3"
+            },
+            {
+              "label": "Offline",
+              "value": "1"
             }
           ]
         },
         {
-          "type": "donut",
+          "type": "gauge",
           "span": 4,
-          "title": "Sales by category",
+          "title": "Sales quota",
+          "value": 71,
+          "max": 100,
+          "format": "percent",
+          "caption": "$454k of $640k"
+        },
+        {
+          "type": "bar",
+          "span": 4,
+          "title": "Calls today vs target",
+          "labels": [
+            "9a",
+            "10a",
+            "11a",
+            "12p",
+            "1p",
+            "2p",
+            "3p",
+            "4p"
+          ],
+          "series": [
+            {
+              "name": "Calls",
+              "data": [
+                4,
+                6,
+                7,
+                3,
+                5,
+                6,
+                4,
+                3
+              ]
+            }
+          ],
+          "tabs": [
+            "Today",
+            "Week",
+            "Month"
+          ],
+          "subtitle": "38 calls today · target 50"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Bookings",
+          "value": 412000,
+          "format": "currency",
+          "delta": 11.2,
+          "icon": "users"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Deals won",
+          "value": 46,
+          "format": "number",
+          "delta": 8,
+          "icon": "wallet"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Open deals",
+          "value": 128,
+          "format": "number",
+          "delta": 3,
+          "icon": "check"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Quotes sent",
+          "value": 22,
+          "format": "number",
+          "delta": 15,
+          "icon": "activity"
+        },
+        {
+          "type": "bar",
+          "span": 8,
+          "title": "Bookings by rep",
+          "labels": [
+            "Elena Varga",
+            "Marcus Lee",
+            "Nia Okoro",
+            "Sam Whitfield",
+            "Yara Haddad",
+            "Diego Alves"
+          ],
+          "series": [
+            {
+              "name": "Bookings",
+              "data": [
+                96000,
+                84000,
+                71000,
+                66000,
+                52000,
+                43000
+              ]
+            }
+          ],
+          "format": "currency"
+        },
+        {
+          "type": "list",
+          "span": 4,
+          "title": "Approvals · 4 pending",
           "items": [
             {
-              "label": "Apparel",
-              "value": 38
+              "title": "Discount · Halden Group",
+              "subtitle": "$4,800 · 15% off",
+              "icon": "tag",
+              "badge": "Pending"
             },
             {
-              "label": "Home",
+              "title": "Refund · Quillstone",
+              "subtitle": "$1,200 · damaged item",
+              "icon": "refresh",
+              "badge": "Pending"
+            },
+            {
+              "title": "Discount · Bluefin Studio",
+              "subtitle": "$2,100 · 10% off",
+              "icon": "tag",
+              "badge": "Pending"
+            },
+            {
+              "title": "Credit terms · Brightline Labs",
+              "subtitle": "Net 60",
+              "icon": "wallet",
+              "badge": "Pending"
+            }
+          ],
+          "action": "Approve all"
+        },
+        {
+          "type": "bar",
+          "span": 4,
+          "title": "Deals won",
+          "labels": [
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri",
+            "Sat",
+            "Sun"
+          ],
+          "series": [
+            {
+              "name": "Won",
+              "data": [
+                6,
+                8,
+                7,
+                9,
+                11,
+                3,
+                2
+              ]
+            }
+          ],
+          "tabs": [
+            "Week",
+            "Month",
+            "Year"
+          ],
+          "format": "number"
+        },
+        {
+          "type": "segbar",
+          "span": 4,
+          "title": "Open deals by stage",
+          "items": [
+            {
+              "label": "Lead 30%",
+              "value": 30
+            },
+            {
+              "label": "Qualified 30%",
+              "value": 30
+            },
+            {
+              "label": "Proposal 24%",
+              "value": 24
+            },
+            {
+              "label": "Negotiation 16%",
+              "value": 16
+            }
+          ],
+          "max": 100,
+          "usedLabel": "% of total",
+          "caption": "128 open deals"
+        },
+        {
+          "type": "spotlight",
+          "span": 4,
+          "eyebrow": "Negotiation call",
+          "title": "Bluefin Studio",
+          "subtitle": "Noah Fischer with Marcus Lee · 08:12",
+          "chip": "Pricing objection",
+          "facts": [
+            {
+              "label": "Talk ratio",
+              "value": "55%"
+            },
+            {
+              "label": "Next step",
+              "value": "Legal"
+            },
+            {
+              "label": "Value",
+              "value": "$64.8k"
+            }
+          ],
+          "actions": [
+            "1×",
+            "Notes"
+          ]
+        }
+      ],
+      "greeting": "Hello, *{name}*",
+      "subtitle": "Sales lens",
+      "actions": [
+        {
+          "label": "New deal"
+        },
+        {
+          "label": "Quick actions"
+        }
+      ]
+    },
+    {
+      "id": "marketing",
+      "title": "Marketing",
+      "icon": "grid",
+      "widgets": [
+        {
+          "type": "stats",
+          "span": 4,
+          "title": "Team",
+          "items": [
+            {
+              "label": "Online",
+              "value": "4"
+            },
+            {
+              "label": "In calls",
+              "value": "2"
+            },
+            {
+              "label": "Away",
+              "value": "3"
+            },
+            {
+              "label": "Offline",
+              "value": "1"
+            }
+          ]
+        },
+        {
+          "type": "gauge",
+          "span": 4,
+          "title": "Campaign goal",
+          "value": 58,
+          "max": 100,
+          "format": "percent",
+          "caption": "2,320 of 4,000 signups"
+        },
+        {
+          "type": "bar",
+          "span": 4,
+          "title": "Clicks today vs target",
+          "labels": [
+            "9a",
+            "10a",
+            "11a",
+            "12p",
+            "1p",
+            "2p",
+            "3p",
+            "4p"
+          ],
+          "series": [
+            {
+              "name": "Clicks",
+              "data": [
+                180,
+                240,
+                310,
+                220,
+                260,
+                290,
+                250,
+                190
+              ]
+            }
+          ],
+          "tabs": [
+            "Today",
+            "Week",
+            "Month"
+          ],
+          "subtitle": "1,940 clicks today"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Leads",
+          "value": 1284,
+          "format": "number",
+          "delta": 18.2,
+          "icon": "users"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "MQLs",
+          "value": 486,
+          "format": "number",
+          "delta": 9.1,
+          "icon": "wallet"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Signups",
+          "value": 2320,
+          "format": "number",
+          "delta": 12.4,
+          "icon": "check"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Ad return",
+          "value": 4.2,
+          "format": "number",
+          "delta": 0.6,
+          "icon": "activity"
+        },
+        {
+          "type": "funnel",
+          "title": "Visits → SQL",
+          "stages": [
+            {
+              "label": "Visits",
+              "value": 48200
+            },
+            {
+              "label": "Signups",
+              "value": 2320
+            },
+            {
+              "label": "MQL",
+              "value": 486
+            },
+            {
+              "label": "SQL",
+              "value": 212
+            }
+          ],
+          "span": 8
+        },
+        {
+          "type": "list",
+          "span": 4,
+          "title": "Campaigns",
+          "items": [
+            {
+              "title": "Winter launch",
+              "subtitle": "Email · 38% open",
+              "icon": "mail"
+            },
+            {
+              "title": "Retargeting",
+              "subtitle": "Ads · 4.8× return",
+              "icon": "target"
+            },
+            {
+              "title": "Webinar series",
+              "subtitle": "Events · 612 signups",
+              "icon": "video"
+            },
+            {
+              "title": "Referral push",
+              "subtitle": "Partners · 182 leads",
+              "icon": "users"
+            }
+          ]
+        },
+        {
+          "type": "bar",
+          "span": 4,
+          "title": "Site visitors (k)",
+          "labels": [
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri",
+            "Sat",
+            "Sun"
+          ],
+          "series": [
+            {
+              "name": "Visitors",
+              "data": [
+                6.2,
+                7.1,
+                6.8,
+                7.9,
+                8.4,
+                5.1,
+                4.6
+              ]
+            }
+          ],
+          "tabs": [
+            "Week",
+            "Month",
+            "Year"
+          ],
+          "format": "number"
+        },
+        {
+          "type": "segbar",
+          "span": 4,
+          "title": "Leads by channel",
+          "items": [
+            {
+              "label": "Search 36%",
+              "value": 36
+            },
+            {
+              "label": "Social 26%",
               "value": 26
             },
             {
-              "label": "Kitchen",
-              "value": 21
+              "label": "Email 22%",
+              "value": 22
             },
             {
-              "label": "Other",
-              "value": 15
+              "label": "Referral 16%",
+              "value": 16
             }
           ],
+          "max": 100,
+          "usedLabel": "% of total",
+          "caption": "1,284 leads"
+        },
+        {
+          "type": "spotlight",
+          "span": 4,
+          "eyebrow": "Top campaign",
+          "title": "Winter launch",
+          "subtitle": "Email + ads · running 12 days",
+          "chip": "4.8× return",
+          "facts": [
+            {
+              "label": "Spend",
+              "value": "$8.2k"
+            },
+            {
+              "label": "Leads",
+              "value": "418"
+            },
+            {
+              "label": "CPL",
+              "value": "$19.6"
+            }
+          ],
+          "actions": [
+            "1×",
+            "Notes"
+          ]
+        }
+      ],
+      "greeting": "Hello, *{name}*",
+      "subtitle": "Marketing lens",
+      "actions": [
+        {
+          "label": "New deal"
+        },
+        {
+          "label": "Quick actions"
+        }
+      ]
+    },
+    {
+      "id": "support",
+      "title": "Support",
+      "icon": "grid",
+      "widgets": [
+        {
+          "type": "stats",
+          "span": 4,
+          "title": "Team",
+          "items": [
+            {
+              "label": "Online",
+              "value": "4"
+            },
+            {
+              "label": "In calls",
+              "value": "2"
+            },
+            {
+              "label": "Away",
+              "value": "3"
+            },
+            {
+              "label": "Offline",
+              "value": "1"
+            }
+          ]
+        },
+        {
+          "type": "gauge",
+          "span": 4,
+          "title": "SLA target",
+          "value": 93,
+          "max": 100,
           "format": "percent",
-          "center": {
-            "label": "Share",
-            "value": 100
-          }
+          "caption": "93% answered within 2 h"
+        },
+        {
+          "type": "bar",
+          "span": 4,
+          "title": "Replies today vs target",
+          "labels": [
+            "9a",
+            "10a",
+            "11a",
+            "12p",
+            "1p",
+            "2p",
+            "3p",
+            "4p"
+          ],
+          "series": [
+            {
+              "name": "Replies",
+              "data": [
+                14,
+                22,
+                25,
+                16,
+                19,
+                21,
+                17,
+                12
+              ]
+            }
+          ],
+          "tabs": [
+            "Today",
+            "Week",
+            "Month"
+          ],
+          "subtitle": "146 replies today"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Solved",
+          "value": 312,
+          "format": "number",
+          "delta": 6.4,
+          "icon": "users"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Replies",
+          "value": 1146,
+          "format": "number",
+          "delta": 3.2,
+          "icon": "wallet"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "CSAT",
+          "value": 94,
+          "format": "percent",
+          "delta": 1.1,
+          "icon": "check"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Calls",
+          "value": 88,
+          "format": "number",
+          "delta": -4,
+          "icon": "activity"
         },
         {
           "type": "table",
-          "span": 12,
-          "title": "Latest orders",
+          "span": 8,
+          "title": "Ticket queue",
           "columns": [
             {
-              "key": "id",
-              "label": "Order",
-              "type": "mono"
+              "key": "t",
+              "label": "Ticket",
+              "type": "strong"
             },
             {
-              "key": "customer",
-              "label": "Customer",
-              "type": "person"
+              "key": "c",
+              "label": "Customer"
             },
             {
-              "key": "product",
-              "label": "Product"
-            },
-            {
-              "key": "date",
-              "label": "Date"
-            },
-            {
-              "key": "status",
+              "key": "st",
               "label": "Status",
               "type": "badge"
             },
             {
-              "key": "total",
-              "label": "Total",
-              "type": "money"
+              "key": "a",
+              "label": "Agent"
             }
           ],
           "rows": [
             {
-              "id": "#10482",
-              "customer": "Hana Sato",
-              "product": "Linen overshirt",
-              "date": "Dec 07",
-              "total": 128,
-              "status": "Processing"
+              "t": "Login loop on mobile",
+              "c": "Brightline Labs",
+              "st": "New",
+              "a": "Elena Varga"
             },
             {
-              "id": "#10489",
-              "customer": "Noah Fischer",
-              "product": "Ceramic pour-over",
-              "date": "Dec 07",
-              "total": 46,
-              "status": "Delivered"
+              "t": "Refund not received",
+              "c": "Quillstone",
+              "st": "Pending",
+              "a": "Marcus Lee"
             },
             {
-              "id": "#10496",
-              "customer": "Amara Diallo",
-              "product": "Trail runner 2",
-              "date": "Dec 06",
-              "total": 189,
-              "status": "Pending"
+              "t": "Bulk import fails",
+              "c": "Northpeak Media",
+              "st": "Escalated",
+              "a": "Nia Okoro"
             },
             {
-              "id": "#10503",
-              "customer": "Ivan Petrov",
-              "product": "Wool beanie",
-              "date": "Dec 06",
-              "total": 32,
-              "status": "Delivered"
-            },
-            {
-              "id": "#10510",
-              "customer": "Sofia Marin",
-              "product": "Desk lamp mini",
-              "date": "Dec 05",
-              "total": 74,
-              "status": "Refunded"
+              "t": "Invoice address change",
+              "c": "Kestrel Foods",
+              "st": "Solved",
+              "a": "Sam Whitfield"
             }
+          ],
+          "badges": {
+            "Lead": "muted",
+            "Qualified": "info",
+            "Proposal": "warn",
+            "Negotiation": "info",
+            "Won": "good",
+            "Customer": "good",
+            "At risk": "bad",
+            "Prospect": "info",
+            "Viewed": "info",
+            "Sent": "warn",
+            "Accepted": "good",
+            "Draft": "muted",
+            "Paid": "good",
+            "Overdue": "bad",
+            "Pending": "warn",
+            "Unfulfilled": "warn",
+            "Fulfilled": "good",
+            "Refunded": "bad",
+            "In stock": "good",
+            "Low stock": "warn",
+            "Out of stock": "bad",
+            "New": "info",
+            "Hot": "bad",
+            "Warm": "warn",
+            "Cold": "info",
+            "Escalated": "bad",
+            "Solved": "good"
+          }
+        },
+        {
+          "type": "list",
+          "span": 4,
+          "title": "Agents online",
+          "items": [
+            {
+              "title": "Elena Varga",
+              "subtitle": "3 open · 41 solved",
+              "icon": "user"
+            },
+            {
+              "title": "Marcus Lee",
+              "subtitle": "5 open · 36 solved",
+              "icon": "user"
+            },
+            {
+              "title": "Nia Okoro",
+              "subtitle": "2 open · 29 solved",
+              "icon": "user"
+            },
+            {
+              "title": "Sam Whitfield",
+              "subtitle": "4 open · 22 solved",
+              "icon": "user"
+            }
+          ]
+        },
+        {
+          "type": "bar",
+          "span": 4,
+          "title": "Tickets solved",
+          "labels": [
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri",
+            "Sat",
+            "Sun"
+          ],
+          "series": [
+            {
+              "name": "Solved",
+              "data": [
+                48,
+                52,
+                46,
+                55,
+                61,
+                28,
+                22
+              ]
+            }
+          ],
+          "tabs": [
+            "Week",
+            "Month",
+            "Year"
+          ],
+          "format": "number"
+        },
+        {
+          "type": "segbar",
+          "span": 4,
+          "title": "Queue",
+          "items": [
+            {
+              "label": "New 22%",
+              "value": 22
+            },
+            {
+              "label": "Pending 39%",
+              "value": 39
+            },
+            {
+              "label": "Escalated 11%",
+              "value": 11
+            },
+            {
+              "label": "Solved 28%",
+              "value": 28
+            }
+          ],
+          "max": 100,
+          "usedLabel": "% of total",
+          "caption": "18 open tickets"
+        },
+        {
+          "type": "spotlight",
+          "span": 4,
+          "eyebrow": "Support call · live",
+          "title": "Northpeak Media",
+          "subtitle": "Sofia Marin with Nia Okoro · 04:31",
+          "chip": "Escalated",
+          "facts": [
+            {
+              "label": "Wait",
+              "value": "1m 12s"
+            },
+            {
+              "label": "Tier",
+              "value": "Gold"
+            },
+            {
+              "label": "CSAT",
+              "value": "4.6"
+            }
+          ],
+          "actions": [
+            "1×",
+            "Notes"
           ]
         }
       ],
-      "group": "Main"
+      "greeting": "Hello, *{name}*",
+      "subtitle": "Support lens",
+      "actions": [
+        {
+          "label": "New deal"
+        },
+        {
+          "label": "Quick actions"
+        }
+      ]
     },
     {
       "id": "orders",
       "title": "Orders",
-      "icon": "cart",
+      "icon": "bag",
       "widgets": [
         {
-          "type": "stats",
-          "span": 12,
-          "items": [
-            {
-              "label": "New",
-              "value": 48,
-              "icon": "plus"
-            },
-            {
-              "label": "Processing",
-              "value": 23,
-              "icon": "clock"
-            },
-            {
-              "label": "Shipped",
-              "value": 112,
-              "icon": "truck"
-            },
-            {
-              "label": "Refunds",
-              "value": 3,
-              "icon": "undo"
-            }
-          ]
+          "type": "kpi",
+          "span": 3,
+          "label": "Orders",
+          "value": 1846,
+          "icon": "bag",
+          "delta": 8.2
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Revenue",
+          "value": 214600,
+          "format": "currency",
+          "icon": "wallet",
+          "delta": 11.4
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Average order",
+          "value": 116.3,
+          "format": "currency",
+          "icon": "tag"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "To fulfil",
+          "value": 64,
+          "icon": "truck"
         },
         {
           "type": "table",
           "span": 12,
-          "title": "All orders",
+          "title": "Orders",
           "columns": [
             {
               "key": "id",
@@ -306,117 +1251,167 @@
               "type": "mono"
             },
             {
-              "key": "customer",
-              "label": "Customer",
+              "key": "ch",
+              "label": "Channel"
+            },
+            {
+              "key": "cu",
+              "label": "Customer · company",
               "type": "person"
             },
             {
-              "key": "product",
-              "label": "Product"
+              "key": "pl",
+              "label": "Placed"
             },
             {
-              "key": "date",
-              "label": "Date"
+              "key": "it",
+              "label": "Items"
             },
             {
-              "key": "status",
-              "label": "Status",
+              "key": "p",
+              "label": "Payment",
               "type": "badge"
             },
             {
-              "key": "total",
+              "key": "f",
+              "label": "Fulfilment",
+              "type": "badge"
+            },
+            {
+              "key": "t",
               "label": "Total",
               "type": "money"
             }
           ],
           "rows": [
             {
-              "id": "#10482",
-              "customer": "Hana Sato",
-              "product": "Linen overshirt",
-              "date": "Dec 07",
-              "total": 128,
-              "status": "Processing"
+              "id": "#10524",
+              "ch": "Online store",
+              "cu": "Maya Okafor · Brightline Labs",
+              "pl": "Today 10:12",
+              "it": 2,
+              "p": "Paid",
+              "f": "Unfulfilled",
+              "t": 148
             },
             {
-              "id": "#10489",
-              "customer": "Noah Fischer",
-              "product": "Ceramic pour-over",
-              "date": "Dec 07",
-              "total": 46,
-              "status": "Delivered"
+              "id": "#10521",
+              "ch": "Sales rep",
+              "cu": "Leo Brandt · Kestrel Foods",
+              "pl": "Today 09:40",
+              "it": 14,
+              "p": "Pending",
+              "f": "Unfulfilled",
+              "t": 2240
             },
             {
-              "id": "#10496",
-              "customer": "Amara Diallo",
-              "product": "Trail runner 2",
-              "date": "Dec 06",
-              "total": 189,
-              "status": "Pending"
+              "id": "#10518",
+              "ch": "Marketplace",
+              "cu": "Priya Raman · Halden Group",
+              "pl": "Yesterday",
+              "it": 1,
+              "p": "Paid",
+              "f": "Fulfilled",
+              "t": 59
+            },
+            {
+              "id": "#10515",
+              "ch": "Online store",
+              "cu": "Tomás Ruiz · Northpeak Media",
+              "pl": "Yesterday",
+              "it": 3,
+              "p": "Paid",
+              "f": "Fulfilled",
+              "t": 312
+            },
+            {
+              "id": "#10512",
+              "ch": "Sales rep",
+              "cu": "Hana Sato · Verde Logistics",
+              "pl": "Dec 5",
+              "it": 40,
+              "p": "Pending",
+              "f": "Unfulfilled",
+              "t": 6400
+            },
+            {
+              "id": "#10509",
+              "ch": "Online store",
+              "cu": "Noah Fischer · Quillstone",
+              "pl": "Dec 5",
+              "it": 1,
+              "p": "Refunded",
+              "f": "Refunded",
+              "t": 89
+            },
+            {
+              "id": "#10506",
+              "ch": "Marketplace",
+              "cu": "Amara Diallo · Atlas Dental",
+              "pl": "Dec 4",
+              "it": 2,
+              "p": "Paid",
+              "f": "Fulfilled",
+              "t": 174
             },
             {
               "id": "#10503",
-              "customer": "Ivan Petrov",
-              "product": "Wool beanie",
-              "date": "Dec 06",
-              "total": 32,
-              "status": "Delivered"
-            },
-            {
-              "id": "#10510",
-              "customer": "Sofia Marin",
-              "product": "Desk lamp mini",
-              "date": "Dec 05",
-              "total": 74,
-              "status": "Refunded"
-            },
-            {
-              "id": "#10517",
-              "customer": "Ethan Clarke",
-              "product": "Canvas tote",
-              "date": "Dec 05",
-              "total": 28,
-              "status": "Delivered"
-            },
-            {
-              "id": "#10524",
-              "customer": "Zara Haddad",
-              "product": "Bamboo cutlery set",
-              "date": "Dec 04",
-              "total": 22,
-              "status": "Processing"
-            },
-            {
-              "id": "#10531",
-              "customer": "Kenji Mori",
-              "product": "Weekender bag",
-              "date": "Dec 04",
-              "total": 240,
-              "status": "Cancelled"
-            },
-            {
-              "id": "#10538",
-              "customer": "Lucia Romano",
-              "product": "Glass water bottle",
-              "date": "Dec 07",
-              "total": 128,
-              "status": "Processing"
-            },
-            {
-              "id": "#10545",
-              "customer": "Omar Haidari",
-              "product": "Merino socks (3)",
-              "date": "Dec 07",
-              "total": 46,
-              "status": "Delivered"
+              "ch": "Sales rep",
+              "cu": "Ivan Petrov · Bluefin Studio",
+              "pl": "Dec 3",
+              "it": 8,
+              "p": "Paid",
+              "f": "Fulfilled",
+              "t": 1120
             }
           ],
-          "searchable": true
+          "badges": {
+            "Lead": "muted",
+            "Qualified": "info",
+            "Proposal": "warn",
+            "Negotiation": "info",
+            "Won": "good",
+            "Customer": "good",
+            "At risk": "bad",
+            "Prospect": "info",
+            "Viewed": "info",
+            "Sent": "warn",
+            "Accepted": "good",
+            "Draft": "muted",
+            "Paid": "good",
+            "Overdue": "bad",
+            "Pending": "warn",
+            "Unfulfilled": "warn",
+            "Fulfilled": "good",
+            "Refunded": "bad",
+            "In stock": "good",
+            "Low stock": "warn",
+            "Out of stock": "bad",
+            "New": "info",
+            "Hot": "bad",
+            "Warm": "warn",
+            "Cold": "info"
+          },
+          "tabs": [
+            "All",
+            "Unfulfilled",
+            "Paid",
+            "Pending",
+            "Refunded"
+          ],
+          "searchable": true,
+          "action": "Export"
         }
       ],
-      "subtitle": "Track fulfilment",
-      "badge": "12",
-      "group": "Commerce"
+      "subtitle": "Last 30 days",
+      "actions": [
+        {
+          "label": "7d"
+        },
+        {
+          "label": "30d"
+        }
+      ]
     },
     {
       "id": "products",
@@ -424,209 +1419,425 @@
       "icon": "box",
       "widgets": [
         {
-          "type": "table",
+          "type": "kpi",
+          "span": 3,
+          "label": "Products",
+          "value": 248,
+          "icon": "box"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Inventory value",
+          "value": 412000,
+          "format": "currency",
+          "icon": "wallet"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Low stock",
+          "value": 12,
+          "icon": "clock"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Out of stock",
+          "value": 3,
+          "icon": "x"
+        },
+        {
+          "type": "products",
           "span": 12,
-          "title": "Catalog",
-          "columns": [
-            {
-              "key": "name",
-              "label": "Product",
-              "type": "strong"
-            },
-            {
-              "key": "sku",
-              "label": "SKU",
-              "type": "mono"
-            },
-            {
-              "key": "category",
-              "label": "Category"
-            },
-            {
-              "key": "stock",
-              "label": "Stock",
-              "type": "number"
-            },
-            {
-              "key": "status",
-              "label": "Status",
-              "type": "badge"
-            },
-            {
-              "key": "price",
-              "label": "Price",
-              "type": "money"
-            }
+          "cols": 4,
+          "categories": [
+            "Software",
+            "Hardware",
+            "Services",
+            "Add-ons"
           ],
-          "rows": [
+          "items": [
             {
-              "name": "Linen overshirt",
-              "sku": "SKU-3100",
-              "category": "Apparel",
-              "stock": 124,
-              "price": 68,
-              "status": "In stock"
+              "name": "Team plan · annual",
+              "price": 1200,
+              "stock": 999,
+              "max": 999,
+              "category": "Software",
+              "status": "In stock",
+              "sold": 412,
+              "kind": "box",
+              "tone": 0
             },
             {
-              "name": "Ceramic pour-over",
-              "sku": "SKU-3113",
-              "category": "Kitchen",
+              "name": "Desk hub",
+              "price": 189,
               "stock": 18,
-              "price": 42,
-              "status": "Low stock"
+              "max": 120,
+              "category": "Hardware",
+              "status": "Low stock",
+              "sold": 236,
+              "kind": "box",
+              "tone": 1
             },
             {
-              "name": "Trail runner 2",
-              "sku": "SKU-3126",
-              "category": "Footwear",
+              "name": "Onboarding session",
+              "price": 450,
+              "stock": 40,
+              "max": 40,
+              "category": "Services",
+              "status": "",
+              "sold": 98,
+              "kind": "bag",
+              "tone": 2
+            },
+            {
+              "name": "Analytics add-on",
+              "price": 180,
+              "stock": 999,
+              "max": 999,
+              "category": "Add-ons",
+              "status": "",
+              "sold": 304,
+              "kind": "box",
+              "tone": 3
+            },
+            {
+              "name": "Conference speaker",
+              "price": 249,
               "stock": 0,
+              "max": 80,
+              "category": "Hardware",
+              "status": "Out of stock",
+              "sold": 142,
+              "kind": "bottle",
+              "tone": 0
+            },
+            {
+              "name": "Barcode scanner",
               "price": 129,
-              "status": "Out of stock"
+              "stock": 64,
+              "max": 120,
+              "category": "Hardware",
+              "status": "",
+              "sold": 188,
+              "kind": "box",
+              "tone": 1
             },
             {
-              "name": "Wool beanie",
-              "sku": "SKU-3139",
-              "category": "Apparel",
-              "stock": 342,
-              "price": 24,
-              "status": "In stock"
+              "name": "Premium support",
+              "price": 600,
+              "stock": 999,
+              "max": 999,
+              "category": "Services",
+              "status": "",
+              "sold": 76,
+              "kind": "bag",
+              "tone": 2
             },
             {
-              "name": "Desk lamp mini",
-              "sku": "SKU-3152",
-              "category": "Home",
-              "stock": 57,
-              "price": 59,
-              "status": "In stock"
-            },
-            {
-              "name": "Canvas tote",
-              "sku": "SKU-3165",
-              "category": "Bags",
-              "stock": 9,
-              "price": 19,
-              "status": "Low stock"
-            },
-            {
-              "name": "Bamboo cutlery set",
-              "sku": "SKU-3178",
-              "category": "Kitchen",
-              "stock": 210,
-              "price": 16,
-              "status": "In stock"
-            },
-            {
-              "name": "Weekender bag",
-              "sku": "SKU-3191",
-              "category": "Bags",
-              "stock": 33,
-              "price": 148,
-              "status": "In stock"
-            },
-            {
-              "name": "Glass water bottle",
-              "sku": "SKU-3204",
-              "category": "Apparel",
-              "stock": 124,
-              "price": 68,
-              "status": "In stock"
-            },
-            {
-              "name": "Merino socks (3)",
-              "sku": "SKU-3217",
-              "category": "Kitchen",
-              "stock": 18,
-              "price": 42,
-              "status": "Low stock"
+              "name": "Extra storage 1 TB",
+              "price": 60,
+              "stock": 999,
+              "max": 999,
+              "category": "Add-ons",
+              "status": "Draft",
+              "sold": 0,
+              "kind": "box",
+              "tone": 3
             }
-          ],
-          "searchable": true
+          ]
         }
       ],
-      "subtitle": "10 products",
+      "subtitle": "Sort by best selling",
       "actions": [
         {
           "label": "Add product"
         }
-      ],
-      "group": "Commerce"
+      ]
     },
     {
-      "id": "pipeline",
-      "title": "Deals board",
+      "id": "contacts",
+      "title": "Customers",
+      "icon": "user",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Total",
+          "value": 2846,
+          "icon": "users"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Active",
+          "value": 2112,
+          "icon": "activity",
+          "delta": 3.1
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Lifetime value",
+          "value": 1840,
+          "format": "currency",
+          "icon": "wallet"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Churn rate",
+          "value": 2.4,
+          "format": "percent",
+          "icon": "refresh",
+          "delta": -0.3,
+          "invert": true
+        },
+        {
+          "type": "table",
+          "span": 12,
+          "title": "Customers",
+          "columns": [
+            {
+              "key": "n",
+              "label": "Name",
+              "type": "person"
+            },
+            {
+              "key": "co",
+              "label": "Company · role"
+            },
+            {
+              "key": "st",
+              "label": "Status",
+              "type": "badge"
+            },
+            {
+              "key": "o",
+              "label": "Owner"
+            },
+            {
+              "key": "v",
+              "label": "Lifetime value",
+              "type": "money"
+            },
+            {
+              "key": "sc",
+              "label": "Score",
+              "type": "progress"
+            },
+            {
+              "key": "lt",
+              "label": "Last touch"
+            }
+          ],
+          "rows": [
+            {
+              "n": "Maya Okafor",
+              "co": "Brightline Labs · CEO",
+              "st": "Customer",
+              "o": "Elena Varga",
+              "v": 48000,
+              "sc": 92,
+              "lt": "Today"
+            },
+            {
+              "n": "Leo Brandt",
+              "co": "Kestrel Foods · Head of Ops",
+              "st": "Lead",
+              "o": "Marcus Lee",
+              "v": 6000,
+              "sc": 41,
+              "lt": "3d ago"
+            },
+            {
+              "n": "Priya Raman",
+              "co": "Halden Group · CFO",
+              "st": "Qualified",
+              "o": "Nia Okoro",
+              "v": 22000,
+              "sc": 77,
+              "lt": "Yesterday"
+            },
+            {
+              "n": "Tomás Ruiz",
+              "co": "Northpeak Media · CTO",
+              "st": "Customer",
+              "o": "Sam Whitfield",
+              "v": 31000,
+              "sc": 84,
+              "lt": "1w ago"
+            },
+            {
+              "n": "Hana Sato",
+              "co": "Verde Logistics · VP Sales",
+              "st": "At risk",
+              "o": "Yara Haddad",
+              "v": 12000,
+              "sc": 28,
+              "lt": "24d ago"
+            },
+            {
+              "n": "Noah Fischer",
+              "co": "Quillstone · Founder",
+              "st": "Customer",
+              "o": "Diego Alves",
+              "v": 64000,
+              "sc": 95,
+              "lt": "Today"
+            },
+            {
+              "n": "Amara Diallo",
+              "co": "Atlas Dental · Buyer",
+              "st": "Lead",
+              "o": "Elena Varga",
+              "v": 3000,
+              "sc": 36,
+              "lt": "2d ago"
+            },
+            {
+              "n": "Ivan Petrov",
+              "co": "Bluefin Studio · COO",
+              "st": "Qualified",
+              "o": "Marcus Lee",
+              "v": 18000,
+              "sc": 69,
+              "lt": "5d ago"
+            },
+            {
+              "n": "Sofia Marin",
+              "co": "Cobalt Energy · Director IT",
+              "st": "Customer",
+              "o": "Nia Okoro",
+              "v": 27000,
+              "sc": 81,
+              "lt": "2w ago"
+            }
+          ],
+          "badges": {
+            "Lead": "muted",
+            "Qualified": "info",
+            "Proposal": "warn",
+            "Negotiation": "info",
+            "Won": "good",
+            "Customer": "good",
+            "At risk": "bad",
+            "Prospect": "info",
+            "Viewed": "info",
+            "Sent": "warn",
+            "Accepted": "good",
+            "Draft": "muted",
+            "Paid": "good",
+            "Overdue": "bad",
+            "Pending": "warn",
+            "Unfulfilled": "warn",
+            "Fulfilled": "good",
+            "Refunded": "bad",
+            "In stock": "good",
+            "Low stock": "warn",
+            "Out of stock": "bad",
+            "New": "info",
+            "Hot": "bad",
+            "Warm": "warn",
+            "Cold": "info"
+          },
+          "tabs": [
+            "All 2,184",
+            "Leads 412",
+            "Qualified 268",
+            "Customers 1,322",
+            "At risk 46"
+          ],
+          "searchable": true,
+          "action": "Export CSV"
+        }
+      ],
+      "subtitle": "2,846 customers",
+      "actions": [
+        {
+          "label": "Add customer"
+        }
+      ]
+    },
+    {
+      "id": "deals",
+      "title": "Deals pipeline",
       "icon": "kanban",
       "widgets": [
         {
           "type": "kpi",
           "span": 3,
-          "label": "Open pipeline",
-          "value": 412800,
+          "label": "Open",
+          "value": 1240000,
           "format": "currency",
-          "icon": "briefcase",
-          "delta": 8.4
+          "icon": "briefcase"
         },
         {
           "type": "kpi",
           "span": 3,
           "label": "Weighted",
-          "value": 186300,
+          "value": 586000,
           "format": "currency",
-          "icon": "target",
-          "delta": 5.1
-        },
-        {
-          "type": "kpi",
-          "span": 3,
-          "label": "Avg deal size",
-          "value": 18400,
-          "format": "currency",
-          "icon": "tag",
-          "delta": -2.3
+          "icon": "target"
         },
         {
           "type": "kpi",
           "span": 3,
           "label": "Win rate",
-          "value": 31.5,
+          "value": 31,
           "format": "percent",
-          "icon": "trophy",
-          "delta": 3.2
+          "icon": "trophy"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Average deal",
+          "value": 24800,
+          "format": "currency",
+          "icon": "wallet"
         },
         {
           "type": "kanban",
           "span": 12,
-          "title": "Deal board",
-          "subtitle": "Drag cards between columns",
+          "title": "Pipeline",
+          "subtitle": "Total · probability per stage",
+          "format": "currency",
+          "tabs": [
+            "All",
+            "Elena’s",
+            "Over $20k"
+          ],
           "columns": [
             {
               "title": "Lead",
               "cards": [
                 {
-                  "title": "Website revamp",
-                  "subtitle": "Halden Group",
-                  "value": 12000,
-                  "owner": "Tomás Ruiz",
-                  "due": "Dec 9",
+                  "title": "Brightline Labs",
+                  "subtitle": "Platform · 10% · closes Dec 9",
+                  "value": 12400,
+                  "owner": "Elena Varga",
                   "tags": [
-                    "Hot"
+                    "10%"
                   ]
                 },
                 {
-                  "title": "Fleet tracking",
-                  "subtitle": "Northpeak Media",
-                  "value": 8400,
-                  "owner": "Hana Sato",
-                  "due": "Dec 12",
+                  "title": "Kestrel Foods",
+                  "subtitle": "Seats · 10% · closes Dec 10",
+                  "value": 28800,
+                  "owner": "Marcus Lee",
                   "tags": [
-                    "Renewal"
+                    "10%"
                   ]
                 },
                 {
-                  "title": "POS hardware",
-                  "subtitle": "Verde Logistics",
-                  "value": 26500,
-                  "owner": "Noah Fischer",
-                  "due": "Dec 15"
+                  "title": "Halden Group",
+                  "subtitle": "Analytics add-on · 10% · closes Dec 11",
+                  "value": 9600,
+                  "owner": "Nia Okoro",
+                  "tags": [
+                    "10%"
+                  ]
                 }
               ]
             },
@@ -634,21 +1845,31 @@
               "title": "Qualified",
               "cards": [
                 {
-                  "title": "Annual audit",
-                  "subtitle": "Quillstone",
-                  "value": 4200,
-                  "owner": "Amara Diallo",
-                  "due": "Dec 19",
+                  "title": "Northpeak Media",
+                  "subtitle": "Seats · 30% · closes Dec 12",
+                  "value": 41200,
+                  "owner": "Marcus Lee",
                   "tags": [
-                    "Hot"
+                    "30%"
                   ]
                 },
                 {
-                  "title": "Clinic software",
-                  "subtitle": "Atlas Dental",
-                  "value": 61000,
-                  "owner": "Ivan Petrov",
-                  "due": "Jan 4"
+                  "title": "Verde Logistics",
+                  "subtitle": "Analytics add-on · 30% · closes Dec 13",
+                  "value": 64800,
+                  "owner": "Nia Okoro",
+                  "tags": [
+                    "30%"
+                  ]
+                },
+                {
+                  "title": "Quillstone",
+                  "subtitle": "Renewal · 30% · closes Dec 14",
+                  "value": 18500,
+                  "owner": "Sam Whitfield",
+                  "tags": [
+                    "30%"
+                  ]
                 }
               ]
             },
@@ -656,31 +1877,22 @@
               "title": "Proposal",
               "cards": [
                 {
-                  "title": "Brand refresh",
-                  "subtitle": "Bluefin Studio",
-                  "value": 17800,
-                  "owner": "Sofia Marin",
-                  "due": "Jan 9",
+                  "title": "Atlas Dental",
+                  "subtitle": "Analytics add-on · 55% · closes Dec 15",
+                  "value": 27300,
+                  "owner": "Nia Okoro",
                   "tags": [
-                    "Renewal"
+                    "55%"
                   ]
                 },
                 {
-                  "title": "Cloud backup",
-                  "subtitle": "Cobalt Energy",
-                  "value": 9300,
-                  "owner": "Ethan Clarke",
-                  "due": "Dec 9",
+                  "title": "Bluefin Studio",
+                  "subtitle": "Renewal · 55% · closes Dec 16",
+                  "value": 15900,
+                  "owner": "Sam Whitfield",
                   "tags": [
-                    "Hot"
+                    "55%"
                   ]
-                },
-                {
-                  "title": "Loyalty app",
-                  "subtitle": "Marigold Retail",
-                  "value": 33000,
-                  "owner": "Zara Haddad",
-                  "due": "Dec 12"
                 }
               ]
             },
@@ -688,20 +1900,21 @@
               "title": "Negotiation",
               "cards": [
                 {
-                  "title": "Solar install",
-                  "subtitle": "Pinewood Health",
-                  "value": 74000,
-                  "owner": "Kenji Mori",
-                  "due": "Dec 15"
+                  "title": "Marigold Retail",
+                  "subtitle": "Renewal · 75% · closes Dec 18",
+                  "value": 22100,
+                  "owner": "Sam Whitfield",
+                  "tags": [
+                    "75%"
+                  ]
                 },
                 {
-                  "title": "Warehouse WMS",
-                  "subtitle": "Sable Motors",
-                  "value": 21000,
-                  "owner": "Lucia Romano",
-                  "due": "Dec 19",
+                  "title": "Pinewood Health",
+                  "subtitle": "Platform · 75% · closes Dec 19",
+                  "value": 52000,
+                  "owner": "Yara Haddad",
                   "tags": [
-                    "Hot"
+                    "75%"
                   ]
                 }
               ]
@@ -710,166 +1923,35 @@
               "title": "Won",
               "cards": [
                 {
-                  "title": "Payroll setup",
-                  "subtitle": "Brightline Labs",
-                  "value": 6600,
-                  "owner": "Omar Haidari",
-                  "due": "Jan 4"
+                  "title": "Brightline Labs",
+                  "subtitle": "Platform · 100% · closes Dec 9",
+                  "value": 12400,
+                  "owner": "Yara Haddad",
+                  "tags": [
+                    "100%"
+                  ]
                 },
                 {
-                  "title": "Training program",
-                  "subtitle": "Kestrel Foods",
-                  "value": 14500,
-                  "owner": "Grace Lin",
-                  "due": "Jan 9"
+                  "title": "Kestrel Foods",
+                  "subtitle": "Seats · 100% · closes Dec 10",
+                  "value": 28800,
+                  "owner": "Diego Alves",
+                  "tags": [
+                    "100%"
+                  ]
                 }
-              ]
+              ],
+              "onDrop": "🎉 {title} won!"
             }
           ]
         }
       ],
-      "subtitle": "Move deals through stages",
+      "subtitle": "Drag deals between stages",
       "actions": [
         {
           "label": "New deal"
         }
-      ],
-      "group": "Sales"
-    },
-    {
-      "id": "contacts",
-      "title": "Customers",
-      "icon": "users",
-      "widgets": [
-        {
-          "type": "table",
-          "span": 12,
-          "title": "Customers",
-          "columns": [
-            {
-              "key": "name",
-              "label": "Name",
-              "type": "person"
-            },
-            {
-              "key": "company",
-              "label": "Company"
-            },
-            {
-              "key": "email",
-              "label": "Email"
-            },
-            {
-              "key": "status",
-              "label": "Status",
-              "type": "badge"
-            },
-            {
-              "key": "last",
-              "label": "Last touch"
-            },
-            {
-              "key": "value",
-              "label": "Lifetime value",
-              "type": "money"
-            }
-          ],
-          "rows": [
-            {
-              "name": "Maya Okafor",
-              "company": "Brightline Labs",
-              "email": "maya.okafor@example.com",
-              "status": "Active",
-              "value": 24000,
-              "last": "2h ago"
-            },
-            {
-              "name": "Leo Brandt",
-              "company": "Kestrel Foods",
-              "email": "leo.brandt@example.com",
-              "status": "Lead",
-              "value": 8000,
-              "last": "Yesterday"
-            },
-            {
-              "name": "Priya Raman",
-              "company": "Halden Group",
-              "email": "priya.raman@example.com",
-              "status": "Active",
-              "value": 52000,
-              "last": "3d ago"
-            },
-            {
-              "name": "Tomás Ruiz",
-              "company": "Northpeak Media",
-              "email": "tom.s.ruiz@example.com",
-              "status": "Away",
-              "value": 3100,
-              "last": "Today"
-            },
-            {
-              "name": "Hana Sato",
-              "company": "Verde Logistics",
-              "email": "hana.sato@example.com",
-              "status": "Lead",
-              "value": 12800,
-              "last": "1w ago"
-            },
-            {
-              "name": "Noah Fischer",
-              "company": "Quillstone",
-              "email": "noah.fischer@example.com",
-              "status": "Active",
-              "value": 41000,
-              "last": "Today"
-            },
-            {
-              "name": "Amara Diallo",
-              "company": "Atlas Dental",
-              "email": "amara.diallo@example.com",
-              "status": "Churned",
-              "value": 0,
-              "last": "2mo ago"
-            },
-            {
-              "name": "Ivan Petrov",
-              "company": "Bluefin Studio",
-              "email": "ivan.petrov@example.com",
-              "status": "Active",
-              "value": 18500,
-              "last": "4d ago"
-            },
-            {
-              "name": "Sofia Marin",
-              "company": "Cobalt Energy",
-              "email": "sofia.marin@example.com",
-              "status": "Active",
-              "value": 24000,
-              "last": "2h ago"
-            },
-            {
-              "name": "Ethan Clarke",
-              "company": "Marigold Retail",
-              "email": "ethan.clarke@example.com",
-              "status": "Lead",
-              "value": 8000,
-              "last": "Yesterday"
-            }
-          ],
-          "searchable": true
-        }
-      ],
-      "subtitle": "10 people · 8 companies",
-      "actions": [
-        {
-          "label": "Add contact"
-        },
-        {
-          "label": "Import CSV",
-          "icon": "download"
-        }
-      ],
-      "group": "Sales"
+      ]
     },
     {
       "id": "inbox",
@@ -879,85 +1961,85 @@
         {
           "type": "list",
           "span": 5,
-          "title": "Messages",
+          "title": "Threads",
           "items": [
             {
-              "title": "Noah Fischer",
-              "subtitle": "Can we move our call to Thursday?",
-              "meta": "9:41",
+              "title": "Maya Okafor · Brightline Labs",
+              "subtitle": "Can we move the demo to Thursday?",
+              "meta": "4m",
               "unread": true
             },
             {
-              "title": "Amara Diallo",
-              "subtitle": "Signed contract attached",
-              "meta": "9:12",
+              "title": "Leo Brandt · Kestrel Foods",
+              "subtitle": "Signed copy attached",
+              "meta": "22m",
               "unread": true
             },
             {
-              "title": "Ivan Petrov",
-              "subtitle": "Quick question about the invoice",
+              "title": "Priya Raman · Halden Group",
+              "subtitle": "Pricing for 40 seats?",
+              "meta": "1h",
+              "unread": true
+            },
+            {
+              "title": "Tomás Ruiz · Northpeak Media",
+              "subtitle": "Quick question on onboarding",
+              "meta": "3h",
+              "unread": false
+            },
+            {
+              "title": "Hana Sato · Verde Logistics",
+              "subtitle": "Renewal terms look good",
               "meta": "Yesterday",
               "unread": false
             },
             {
-              "title": "Sofia Marin",
-              "subtitle": "Thanks for the walkthrough today!",
-              "meta": "Yesterday",
-              "unread": false
-            },
-            {
-              "title": "Ethan Clarke",
-              "subtitle": "Updated the forecast sheet",
+              "title": "Noah Fischer · Quillstone",
+              "subtitle": "Who owns our account now?",
               "meta": "Mon",
-              "unread": false
-            },
-            {
-              "title": "Zara Haddad",
-              "subtitle": "Are the new mockups ready?",
-              "meta": "Sun",
-              "unread": false
-            },
-            {
-              "title": "Kenji Mori",
-              "subtitle": "Can we move our call to Thursday?",
-              "meta": "9:41",
-              "unread": false
-            },
-            {
-              "title": "Lucia Romano",
-              "subtitle": "Signed contract attached",
-              "meta": "9:12",
               "unread": false
             }
           ],
-          "variant": "inbox"
+          "variant": "inbox",
+          "tabs": [
+            "All",
+            "Unread",
+            "Starred"
+          ]
         },
         {
           "type": "chat",
           "span": 7,
-          "title": "Noah Fischer",
-          "subtitle": "Online",
+          "title": "Maya Okafor · Brightline Labs",
+          "subtitle": "Linked deal: Platform · $41,200 · Negotiation",
           "messages": [
             {
-              "text": "Hi! Can we move our call to Thursday?"
+              "text": "Hi! Can we move the demo to Thursday afternoon?"
             },
             {
-              "text": "Sure, does 2pm work for you?",
+              "text": "Of course. Does 2 pm work for your team?",
               "me": true
             },
             {
-              "text": "Perfect. I’ll send the agenda."
+              "text": "Perfect, I’ll bring our CFO."
             }
           ],
           "suggestions": [
-            "Sounds good",
-            "Send agenda",
-            "Reschedule"
-          ]
+            "Booked, invite sent",
+            "Sharing the agenda now",
+            "Thanks!"
+          ],
+          "placeholder": "Write a reply…",
+          "autoReply": "See you Thursday!"
         }
       ],
-      "badge": "2",
-      "group": "Workspace"
+      "subtitle": "3 unread",
+      "badge": "3",
+      "actions": [
+        {
+          "label": "Compose"
+        }
+      ]
     },
     {
       "id": "calendar",
@@ -965,96 +2047,430 @@
       "icon": "calendar",
       "widgets": [
         {
-          "type": "calendar",
-          "span": 5,
-          "title": "December",
+          "type": "monthgrid",
+          "span": 8,
+          "month": "2026-12",
           "today": "2026-12-07",
+          "kinds": {
+            "Meeting": "#4ea3ff",
+            "Call": "#a78bfa",
+            "Demo": "#34d399",
+            "Deadline": "#fb7185"
+          },
+          "filters": [
+            "Meeting",
+            "Call",
+            "Demo",
+            "Deadline"
+          ],
           "events": [
             {
-              "date": "2026-12-03",
-              "title": "Team sync",
-              "time": "10:00"
+              "date": "2026-12-07",
+              "time": "09:00",
+              "title": "Pipeline review",
+              "kind": "Meeting"
             },
             {
               "date": "2026-12-07",
-              "title": "Client demo",
-              "time": "14:30"
+              "time": "14:00",
+              "title": "Halden Group call",
+              "kind": "Call"
             },
             {
-              "date": "2026-12-09",
-              "title": "Design review",
-              "time": "11:00"
+              "date": "2026-12-08",
+              "time": "11:00",
+              "title": "Verde Logistics demo",
+              "kind": "Demo"
             },
             {
-              "date": "2026-12-12",
-              "title": "Quarterly review",
-              "time": "09:00"
+              "date": "2026-12-10",
+              "time": "15:00",
+              "title": "Quote deadline",
+              "kind": "Deadline"
             },
             {
-              "date": "2026-12-15",
-              "title": "Launch day",
-              "time": "All day"
+              "date": "2026-12-14",
+              "time": "10:00",
+              "title": "Quarter kickoff",
+              "kind": "Meeting"
+            },
+            {
+              "date": "2026-12-16",
+              "time": "13:00",
+              "title": "Bluefin Studio demo",
+              "kind": "Demo"
             },
             {
               "date": "2026-12-18",
-              "title": "Board meeting",
-              "time": "16:00"
+              "time": "16:00",
+              "title": "Board pack due",
+              "kind": "Deadline"
             },
             {
-              "date": "2026-12-22",
-              "title": "Holiday party",
-              "time": "18:00"
-            },
-            {
-              "date": "2026-12-28",
-              "title": "Year-end close",
-              "time": "12:00"
+              "date": "2026-12-21",
+              "time": "11:00",
+              "title": "Brightline Labs call",
+              "kind": "Call"
             }
-          ],
-          "upcoming": 4
+          ]
         },
         {
-          "type": "agenda",
-          "span": 7,
-          "title": "Today",
+          "type": "checklist",
+          "span": 4,
+          "title": "Tasks",
+          "subtitle": "2 of 6 done",
+          "tabs": [
+            "Open",
+            "Done",
+            "All"
+          ],
+          "action": "Add task",
           "items": [
             {
-              "time": "09:00",
-              "title": "Stand-up",
-              "subtitle": "Daily sync · 15 min"
+              "title": "Prep pipeline review",
+              "tag": "Today",
+              "due": "08:30",
+              "done": true
             },
             {
-              "time": "10:30",
-              "title": "Discovery call",
-              "subtitle": "Kestrel Foods",
-              "people": [
-                "Leo Brandt",
-                "Tomás Ruiz"
-              ]
+              "title": "Send Verde Logistics demo invite",
+              "tag": "Today",
+              "due": "10:00",
+              "done": true
             },
             {
-              "time": "13:00",
-              "title": "Lunch & learn",
-              "subtitle": "Pricing strategy"
+              "title": "Approve discounts",
+              "tag": "Today",
+              "due": "12:00",
+              "done": false
             },
             {
-              "time": "15:00",
-              "title": "Contract review",
-              "subtitle": "Northpeak Media",
-              "people": [
-                "Tomás Ruiz",
-                "Noah Fischer"
-              ]
+              "title": "Draft board pack",
+              "tag": "Upcoming",
+              "due": "Thu",
+              "done": false
             },
             {
-              "time": "17:30",
-              "title": "Wrap-up notes",
-              "subtitle": "Personal"
+              "title": "Call Brightline Labs",
+              "tag": "Upcoming",
+              "due": "Fri",
+              "done": false
+            },
+            {
+              "title": "Plan Q1 targets",
+              "tag": "Upcoming",
+              "due": "Mon",
+              "done": false
             }
           ]
         }
       ],
-      "group": "Workspace"
+      "subtitle": "December",
+      "actions": [
+        {
+          "label": "Today"
+        },
+        {
+          "label": "Event"
+        }
+      ]
+    },
+    {
+      "id": "reports",
+      "title": "Reports",
+      "icon": "pie",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Revenue YTD",
+          "value": 2480000,
+          "format": "currency",
+          "icon": "wallet",
+          "delta": 14.6
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Average monthly growth",
+          "value": 3.8,
+          "format": "percent",
+          "icon": "activity"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Lead → won",
+          "value": 6.1,
+          "format": "percent",
+          "icon": "target"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Deals won",
+          "value": 412,
+          "icon": "trophy",
+          "delta": 9
+        },
+        {
+          "type": "bar",
+          "span": 8,
+          "title": "Revenue vs target",
+          "labels": [
+            "Jan",
+            "Feb",
+            "Mar",
+            "Apr",
+            "May",
+            "Jun",
+            "Jul",
+            "Aug",
+            "Sep",
+            "Oct",
+            "Nov",
+            "Dec"
+          ],
+          "series": [
+            {
+              "name": "Revenue",
+              "data": [
+                281962,
+                350845,
+                298279,
+                299029,
+                273166,
+                308537,
+                308893,
+                359129,
+                363002,
+                315391,
+                321700,
+                320022
+              ]
+            },
+            {
+              "name": "Target",
+              "data": [
+                320000,
+                320000,
+                320000,
+                320000,
+                320000,
+                320000,
+                320000,
+                320000,
+                320000,
+                320000,
+                320000,
+                320000
+              ]
+            }
+          ],
+          "format": "currency",
+          "tabs": [
+            "Year",
+            "H2",
+            "Q4"
+          ]
+        },
+        {
+          "type": "donut",
+          "span": 4,
+          "title": "Revenue by channel",
+          "items": [
+            {
+              "label": "Online store",
+              "value": 46
+            },
+            {
+              "label": "Sales reps",
+              "value": 34
+            },
+            {
+              "label": "Marketplace",
+              "value": 20
+            }
+          ],
+          "format": "percent"
+        },
+        {
+          "type": "funnel",
+          "span": 4,
+          "title": "Conversion funnel",
+          "stages": [
+            {
+              "label": "Leads",
+              "value": 1840
+            },
+            {
+              "label": "Qualified",
+              "value": 742
+            },
+            {
+              "label": "Proposal",
+              "value": 318
+            },
+            {
+              "label": "Negotiation",
+              "value": 186
+            },
+            {
+              "label": "Won",
+              "value": 112
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "span": 8,
+          "title": "Customer retention · monthly cohorts",
+          "columns": [
+            {
+              "key": "c",
+              "label": "Cohort",
+              "type": "strong"
+            },
+            {
+              "key": "m0",
+              "label": "M0"
+            },
+            {
+              "key": "m1",
+              "label": "M1"
+            },
+            {
+              "key": "m2",
+              "label": "M2"
+            },
+            {
+              "key": "m3",
+              "label": "M3"
+            },
+            {
+              "key": "m4",
+              "label": "M4"
+            },
+            {
+              "key": "m5",
+              "label": "M5"
+            }
+          ],
+          "rows": [
+            {
+              "c": "Jul",
+              "m0": "100%",
+              "m1": "82%",
+              "m2": "74%",
+              "m3": "69%",
+              "m4": "66%",
+              "m5": "63%"
+            },
+            {
+              "c": "Aug",
+              "m0": "100%",
+              "m1": "84%",
+              "m2": "76%",
+              "m3": "71%",
+              "m4": "67%"
+            },
+            {
+              "c": "Sep",
+              "m0": "100%",
+              "m1": "85%",
+              "m2": "78%",
+              "m3": "72%"
+            },
+            {
+              "c": "Oct",
+              "m0": "100%",
+              "m1": "87%",
+              "m2": "79%"
+            },
+            {
+              "c": "Nov",
+              "m0": "100%",
+              "m1": "88%"
+            },
+            {
+              "c": "Dec",
+              "m0": "100%"
+            }
+          ]
+        },
+        {
+          "type": "progress",
+          "span": 6,
+          "title": "Top performers vs quota",
+          "items": [
+            {
+              "label": "Elena Varga",
+              "value": 124,
+              "max": 130
+            },
+            {
+              "label": "Marcus Lee",
+              "value": 108,
+              "max": 130
+            },
+            {
+              "label": "Nia Okoro",
+              "value": 97,
+              "max": 130
+            },
+            {
+              "label": "Sam Whitfield",
+              "value": 88,
+              "max": 130
+            }
+          ]
+        },
+        {
+          "type": "bar",
+          "span": 6,
+          "title": "Monthly revenue",
+          "labels": [
+            "Jan",
+            "Feb",
+            "Mar",
+            "Apr",
+            "May",
+            "Jun",
+            "Jul",
+            "Aug",
+            "Sep",
+            "Oct",
+            "Nov",
+            "Dec"
+          ],
+          "series": [
+            {
+              "name": "Revenue",
+              "data": [
+                198334,
+                212821,
+                226357,
+                197219,
+                209214,
+                209967,
+                206974,
+                231737,
+                252943,
+                237009,
+                225435,
+                214534
+              ]
+            }
+          ],
+          "format": "currency"
+        }
+      ],
+      "subtitle": "Year to date",
+      "actions": [
+        {
+          "label": "Export"
+        }
+      ]
     },
     {
       "id": "invoices",
@@ -1063,35 +2479,39 @@
       "widgets": [
         {
           "type": "kpi",
-          "span": 4,
+          "span": 3,
           "label": "Outstanding",
-          "value": 30425,
+          "value": 86400,
+          "format": "currency",
+          "icon": "wallet"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Collected · 30 days",
+          "value": 198000,
+          "format": "currency",
+          "icon": "check"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Overdue",
+          "value": 14200,
           "format": "currency",
           "icon": "clock"
         },
         {
           "type": "kpi",
-          "span": 4,
-          "label": "Paid this month",
-          "value": 42890,
-          "format": "currency",
-          "icon": "check",
-          "delta": 12
-        },
-        {
-          "type": "kpi",
-          "span": 4,
-          "label": "Overdue",
-          "value": 12750,
-          "format": "currency",
-          "icon": "bell",
-          "delta": 4,
-          "invert": true
+          "span": 3,
+          "label": "Drafts",
+          "value": 6,
+          "icon": "file"
         },
         {
           "type": "table",
           "span": 12,
-          "title": "Recent invoices",
+          "title": "Invoices",
           "columns": [
             {
               "key": "id",
@@ -1099,538 +2519,345 @@
               "type": "mono"
             },
             {
-              "key": "client",
-              "label": "Client"
+              "key": "c",
+              "label": "Customer"
             },
             {
-              "key": "issued",
-              "label": "Issued"
-            },
-            {
-              "key": "due",
-              "label": "Due"
-            },
-            {
-              "key": "status",
+              "key": "st",
               "label": "Status",
               "type": "badge"
             },
             {
-              "key": "amount",
+              "key": "d",
+              "label": "Due"
+            },
+            {
+              "key": "v",
               "label": "Amount",
               "type": "money"
             }
           ],
           "rows": [
             {
-              "id": "INV-2041",
-              "client": "Kestrel Foods",
-              "issued": "Nov 02",
-              "due": "Dec 02",
-              "amount": 4200,
-              "status": "Paid"
+              "id": "INV-3108",
+              "c": "Brightline Labs",
+              "st": "Pending",
+              "d": "in 6 days",
+              "v": 12400
             },
             {
-              "id": "INV-2042",
-              "client": "Halden Group",
-              "issued": "Nov 09",
-              "due": "Dec 09",
-              "amount": 1890,
-              "status": "Paid"
+              "id": "INV-3107",
+              "c": "Halden Group",
+              "st": "Overdue",
+              "d": "9 days late",
+              "v": 8800
             },
             {
-              "id": "INV-2043",
-              "client": "Northpeak Media",
-              "issued": "Nov 15",
-              "due": "Dec 15",
-              "amount": 12750,
-              "status": "Overdue"
+              "id": "INV-3106",
+              "c": "Verde Logistics",
+              "st": "Paid",
+              "d": "Paid Dec 4",
+              "v": 22100
             },
             {
-              "id": "INV-2044",
-              "client": "Verde Logistics",
-              "issued": "Nov 21",
-              "due": "Dec 21",
-              "amount": 640,
-              "status": "Pending"
+              "id": "INV-3105",
+              "c": "Kestrel Foods",
+              "st": "Draft",
+              "d": "—",
+              "v": 3200
             },
             {
-              "id": "INV-2045",
-              "client": "Quillstone",
-              "issued": "Nov 28",
-              "due": "Dec 28",
-              "amount": 8300,
-              "status": "Paid"
+              "id": "INV-3104",
+              "c": "Quillstone",
+              "st": "Overdue",
+              "d": "3 days late",
+              "v": 5400
             },
             {
-              "id": "INV-2046",
-              "client": "Atlas Dental",
-              "issued": "Dec 01",
-              "due": "Dec 31",
-              "amount": 2275,
-              "status": "Draft"
-            },
-            {
-              "id": "INV-2047",
-              "client": "Bluefin Studio",
-              "issued": "Dec 04",
-              "due": "Jan 03",
-              "amount": 15400,
-              "status": "Pending"
+              "id": "INV-3103",
+              "c": "Atlas Dental",
+              "st": "Paid",
+              "d": "Paid Dec 1",
+              "v": 18500
             }
+          ],
+          "badges": {
+            "Lead": "muted",
+            "Qualified": "info",
+            "Proposal": "warn",
+            "Negotiation": "info",
+            "Won": "good",
+            "Customer": "good",
+            "At risk": "bad",
+            "Prospect": "info",
+            "Viewed": "info",
+            "Sent": "warn",
+            "Accepted": "good",
+            "Draft": "muted",
+            "Paid": "good",
+            "Overdue": "bad",
+            "Pending": "warn",
+            "Unfulfilled": "warn",
+            "Fulfilled": "good",
+            "Refunded": "bad",
+            "In stock": "good",
+            "Low stock": "warn",
+            "Out of stock": "bad",
+            "New": "info",
+            "Hot": "bad",
+            "Warm": "warn",
+            "Cold": "info"
+          },
+          "tabs": [
+            "All",
+            "Paid",
+            "Pending",
+            "Overdue",
+            "Draft"
           ],
           "searchable": true
         }
       ],
-      "subtitle": "Billing and payments",
+      "subtitle": "Billing",
       "actions": [
         {
           "label": "New invoice"
-        },
-        {
-          "label": "Export CSV",
-          "icon": "download",
-          "toast": "invoices.csv exported"
         }
-      ],
-      "group": "Workspace"
+      ]
     },
     {
-      "id": "reports",
-      "title": "Reports",
-      "icon": "chart",
-      "widgets": [
-        {
-          "type": "bar",
-          "span": 8,
-          "title": "Revenue by quarter",
-          "labels": [
-            "Q1",
-            "Q2",
-            "Q3",
-            "Q4"
-          ],
-          "series": [
-            {
-              "name": "2025",
-              "data": [
-                182000,
-                204000,
-                221000,
-                248000
-              ]
-            },
-            {
-              "name": "2026",
-              "data": [
-                210000,
-                236000,
-                262000,
-                301000
-              ]
-            }
-          ],
-          "format": "currency"
-        },
-        {
-          "type": "donut",
-          "span": 4,
-          "title": "Revenue by region",
-          "items": [
-            {
-              "label": "North America",
-              "value": 48
-            },
-            {
-              "label": "Europe",
-              "value": 31
-            },
-            {
-              "label": "Asia Pacific",
-              "value": 15
-            },
-            {
-              "label": "Other",
-              "value": 6
-            }
-          ],
-          "format": "percent",
-          "center": {
-            "label": "Share",
-            "value": 100
-          }
-        },
-        {
-          "type": "heatmap",
-          "span": 12,
-          "title": "Activity by hour",
-          "rows": [
-            "Mon",
-            "Tue",
-            "Wed",
-            "Thu",
-            "Fri",
-            "Sat",
-            "Sun"
-          ],
-          "cols": [
-            "8",
-            "9",
-            "10",
-            "11",
-            "12",
-            "13",
-            "14",
-            "15",
-            "16",
-            "17",
-            "18"
-          ],
-          "values": [
-            [
-              21,
-              25,
-              29,
-              28,
-              25,
-              22,
-              17,
-              17,
-              12,
-              9,
-              5
-            ],
-            [
-              22,
-              19,
-              29,
-              30,
-              23,
-              21,
-              18,
-              18,
-              11,
-              5,
-              11
-            ],
-            [
-              15,
-              26,
-              26,
-              31,
-              24,
-              27,
-              18,
-              12,
-              11,
-              6,
-              4
-            ],
-            [
-              18,
-              25,
-              25,
-              27,
-              27,
-              27,
-              19,
-              13,
-              11,
-              12,
-              12
-            ],
-            [
-              17,
-              21,
-              26,
-              25,
-              28,
-              28,
-              16,
-              17,
-              13,
-              8,
-              9
-            ],
-            [
-              9,
-              12,
-              8,
-              14,
-              15,
-              14,
-              7,
-              11,
-              10,
-              9,
-              8
-            ],
-            [
-              11,
-              10,
-              14,
-              10,
-              11,
-              9,
-              11,
-              8,
-              3,
-              3,
-              4
-            ]
-          ],
-          "legend": [
-            "Fewer",
-            "More"
-          ]
-        }
-      ],
-      "group": "Workspace"
-    },
-    {
-      "id": "team",
-      "title": "Team",
-      "icon": "users",
-      "widgets": [
-        {
-          "type": "list",
-          "span": 6,
-          "title": "Members",
-          "items": [
-            {
-              "title": "Maya Okafor",
-              "subtitle": "Product designer",
-              "badge": "Online"
-            },
-            {
-              "title": "Leo Brandt",
-              "subtitle": "Frontend engineer",
-              "badge": "Away"
-            },
-            {
-              "title": "Priya Raman",
-              "subtitle": "Account executive",
-              "badge": "Online"
-            },
-            {
-              "title": "Tomás Ruiz",
-              "subtitle": "Data analyst",
-              "badge": "Online"
-            },
-            {
-              "title": "Hana Sato",
-              "subtitle": "Support lead",
-              "badge": "Away"
-            },
-            {
-              "title": "Noah Fischer",
-              "subtitle": "Project manager",
-              "badge": "Online"
-            },
-            {
-              "title": "Amara Diallo",
-              "subtitle": "Backend engineer",
-              "badge": "Online"
-            },
-            {
-              "title": "Ivan Petrov",
-              "subtitle": "Marketing lead",
-              "badge": "Away"
-            }
-          ]
-        },
-        {
-          "type": "progress",
-          "span": 6,
-          "title": "Capacity this week",
-          "items": [
-            {
-              "label": "Maya Okafor",
-              "value": 32,
-              "max": 40,
-              "format": "number",
-              "meta": "hours booked"
-            },
-            {
-              "label": "Leo Brandt",
-              "value": 38,
-              "max": 40,
-              "format": "number",
-              "meta": "hours booked"
-            },
-            {
-              "label": "Priya Raman",
-              "value": 24,
-              "max": 40,
-              "format": "number",
-              "meta": "hours booked"
-            },
-            {
-              "label": "Tomás Ruiz",
-              "value": 40,
-              "max": 40,
-              "format": "number",
-              "meta": "hours booked"
-            },
-            {
-              "label": "Hana Sato",
-              "value": 29,
-              "max": 40,
-              "format": "number",
-              "meta": "hours booked"
-            }
-          ]
-        }
-      ],
-      "group": "Workspace"
-    },
-    {
-      "id": "companies",
-      "title": "Companies",
-      "icon": "briefcase",
+      "id": "admin",
+      "title": "Admin",
+      "icon": "shield",
       "widgets": [
         {
           "type": "kpi",
           "span": 3,
-          "label": "Accounts",
-          "value": 128,
-          "icon": "briefcase",
-          "delta": 4
+          "label": "Active users",
+          "value": 42,
+          "icon": "users"
         },
         {
           "type": "kpi",
           "span": 3,
-          "label": "Active",
-          "value": 96,
-          "icon": "check",
-          "delta": 6
+          "label": "Seats used",
+          "value": 42,
+          "icon": "user",
+          "sub": "of 50 seats"
         },
         {
           "type": "kpi",
           "span": 3,
-          "label": "At risk",
-          "value": 7,
-          "icon": "bell",
-          "delta": -2,
-          "invert": true
+          "label": "Uptime",
+          "value": "99.98%",
+          "icon": "activity",
+          "sub": "last 90 days"
         },
         {
           "type": "kpi",
           "span": 3,
-          "label": "Avg ARR",
-          "value": 42800,
-          "format": "currency",
-          "icon": "wallet",
-          "delta": 3.4
+          "label": "API calls",
+          "value": 1840000,
+          "icon": "zap",
+          "sub": "this month"
         },
         {
           "type": "table",
-          "span": 12,
-          "title": "Companies",
+          "span": 6,
+          "title": "Users & roles",
           "columns": [
             {
-              "key": "name",
-              "label": "Company",
-              "type": "strong"
-            },
-            {
-              "key": "industry",
-              "label": "Industry"
-            },
-            {
-              "key": "owner",
-              "label": "Owner",
+              "key": "n",
+              "label": "User",
               "type": "person"
             },
             {
-              "key": "status",
-              "label": "Status",
+              "key": "r",
+              "label": "Role",
               "type": "badge"
             },
             {
-              "key": "arr",
-              "label": "ARR",
-              "type": "money"
+              "key": "l",
+              "label": "Last active"
             }
           ],
           "rows": [
             {
-              "name": "Brightline Labs",
-              "industry": "Software",
-              "owner": "Leo Brandt",
-              "status": "Active",
-              "arr": 86000
+              "n": "Elena Varga",
+              "r": "Owner",
+              "l": "Now"
             },
             {
-              "name": "Kestrel Foods",
-              "industry": "Food",
-              "owner": "Priya Raman",
-              "status": "Active",
-              "arr": 24000
+              "n": "Marcus Lee",
+              "r": "Admin",
+              "l": "5m ago"
             },
             {
-              "name": "Halden Group",
-              "industry": "Holding",
-              "owner": "Tomás Ruiz",
-              "status": "Lead",
-              "arr": 0
+              "n": "Nia Okoro",
+              "r": "Manager",
+              "l": "1h ago"
             },
             {
-              "name": "Northpeak Media",
-              "industry": "Media",
-              "owner": "Hana Sato",
-              "status": "Active",
-              "arr": 51000
+              "n": "Sam Whitfield",
+              "r": "Rep",
+              "l": "Today"
             },
             {
-              "name": "Verde Logistics",
-              "industry": "Logistics",
-              "owner": "Noah Fischer",
-              "status": "At risk",
-              "arr": 33000
+              "n": "Yara Haddad",
+              "r": "Rep",
+              "l": "Yesterday"
             },
             {
-              "name": "Quillstone",
-              "industry": "Publishing",
-              "owner": "Amara Diallo",
-              "status": "Active",
-              "arr": 18000
-            },
-            {
-              "name": "Atlas Dental",
-              "industry": "Health",
-              "owner": "Ivan Petrov",
-              "status": "Lead",
-              "arr": 0
-            },
-            {
-              "name": "Bluefin Studio",
-              "industry": "Design",
-              "owner": "Sofia Marin",
-              "status": "Active",
-              "arr": 47000
-            },
-            {
-              "name": "Cobalt Energy",
-              "industry": "Energy",
-              "owner": "Ethan Clarke",
-              "status": "Churned",
-              "arr": 12000
+              "n": "Diego Alves",
+              "r": "Viewer",
+              "l": "Mon"
             }
           ],
-          "searchable": true
-        }
-      ],
-      "subtitle": "Accounts and organisations",
-      "actions": [
-        {
-          "label": "Add company"
+          "action": "Invite"
         },
         {
-          "label": "Export CSV",
-          "icon": "download"
+          "type": "matrix",
+          "span": 6,
+          "title": "Roles & permissions",
+          "rows": [
+            "Owner",
+            "Admin",
+            "Manager",
+            "Rep",
+            "Viewer"
+          ],
+          "cols": [
+            "View",
+            "Edit deals",
+            "Approve",
+            "Billing",
+            "Admin"
+          ],
+          "values": [
+            [
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "type": "line",
+          "span": 6,
+          "title": "API requests",
+          "labels": [
+            "00",
+            "04",
+            "08",
+            "12",
+            "16",
+            "20"
+          ],
+          "series": [
+            {
+              "name": "Requests (k)",
+              "data": [
+                42,
+                28,
+                96,
+                128,
+                114,
+                66
+              ]
+            }
+          ],
+          "area": true,
+          "smooth": true,
+          "subtitle": "Storage 68% · uptime 99.98%"
+        },
+        {
+          "type": "settings",
+          "span": 6,
+          "title": "Security",
+          "fields": [
+            {
+              "label": "Two-factor sign-in",
+              "type": "toggle",
+              "value": true
+            },
+            {
+              "label": "Single sign-on",
+              "type": "toggle",
+              "value": true
+            },
+            {
+              "label": "IP allow-list",
+              "type": "toggle",
+              "value": false
+            },
+            {
+              "label": "Auto sign-out after 30 min",
+              "type": "toggle",
+              "value": true
+            }
+          ],
+          "save": "Save"
+        },
+        {
+          "type": "list",
+          "span": 12,
+          "title": "Audit log",
+          "items": [
+            {
+              "title": "Marcus Lee changed a role",
+              "subtitle": "Yara Haddad → Manager · 10m",
+              "icon": "shield"
+            },
+            {
+              "title": "Elena Varga approved a discount",
+              "subtitle": "Halden Group · 1h",
+              "icon": "tag"
+            },
+            {
+              "title": "API key rotated",
+              "subtitle": "System · Today",
+              "icon": "key"
+            },
+            {
+              "title": "Nia Okoro exported customers",
+              "subtitle": "CSV · Yesterday",
+              "icon": "download"
+            }
+          ],
+          "variant": "feed"
         }
-      ]
+      ],
+      "subtitle": "Users, security and system health"
     },
     {
       "id": "settings",
@@ -1639,66 +2866,86 @@
       "widgets": [
         {
           "type": "settings",
-          "span": 7,
-          "title": "Workspace",
+          "span": 6,
+          "title": "Profile",
           "fields": [
             {
-              "label": "Workspace name",
-              "type": "text",
-              "value": "My workspace"
+              "label": "Name",
+              "value": "Clinton Boniface"
             },
             {
-              "label": "Currency",
+              "label": "Email",
+              "value": "clinton@example.com"
+            }
+          ],
+          "save": "Save"
+        },
+        {
+          "type": "settings",
+          "span": 6,
+          "title": "Appearance",
+          "fields": [
+            {
+              "label": "Glass tint",
               "type": "select",
               "options": [
-                "USD",
-                "EUR",
-                "GBP",
-                "NGN"
+                "Frost",
+                "Smoke",
+                "Midnight"
               ],
-              "value": "USD"
+              "value": "Smoke"
             },
             {
-              "label": "Email digests",
-              "help": "Weekly summary every Monday",
-              "type": "toggle",
-              "value": true
+              "label": "Blur strength",
+              "type": "select",
+              "options": [
+                "Low",
+                "Medium",
+                "High"
+              ],
+              "value": "Medium"
             },
             {
-              "label": "Two-factor sign-in",
-              "type": "toggle",
-              "value": true
-            },
-            {
-              "label": "Compact tables",
+              "label": "Reduce motion",
               "type": "toggle",
               "value": false
             }
           ],
-          "save": "Save changes"
+          "save": "Replay intro"
         },
         {
-          "type": "profile",
-          "span": 5,
-          "name": "Maya Okafor",
-          "role": "Owner",
-          "stats": [
+          "type": "settings",
+          "span": 12,
+          "title": "Notifications",
+          "fields": [
             {
-              "label": "Projects",
-              "value": 12
+              "label": "New orders",
+              "type": "toggle",
+              "value": true
             },
             {
-              "label": "Clients",
-              "value": 48
+              "label": "Approvals",
+              "type": "toggle",
+              "value": true
             },
             {
-              "label": "Years",
-              "value": 4
+              "label": "Weekly report",
+              "type": "toggle",
+              "value": false
             }
-          ]
+          ],
+          "save": "Reset everything"
         }
       ],
-      "group": "Workspace"
+      "subtitle": "Profile, appearance and notifications"
     }
-  ]
+  ],
+  "brand": {
+    "name": "TechDSolution",
+    "logo": "../../assets/brand/techdsolution-logo.png",
+    "logoDark": "../../assets/brand/techdsolution-logo-dark.png",
+    "logoMark": "../../assets/brand/techdsolution-mark.png",
+    "logoMarkDark": "../../assets/brand/techdsolution-mark-dark.png",
+    "favicon": "../../assets/brand/techdsolution-icon.png"
+  }
 }
