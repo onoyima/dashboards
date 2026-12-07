@@ -8,30 +8,29 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
 
 **Files:** `quicksend.css`, `quicksend.js`
 
-**Used in 1 versions:** [dashboard-v40](../../../versions/dashboard-v40/)
+**Used in 2 versions:** [ai-dashboard-v2](../../../versions/ai-dashboard-v2/), [dashboard-v40](../../../versions/dashboard-v40/)
 
-## Example (from `dashboard-v40`)
+## Example (from `ai-dashboard-v2`)
 
 ```json
 {
   "type": "quicksend",
-  "span": 5,
-  "title": "Quick deal",
-  "subtitle": "Pick a favourite, choose a value, done",
+  "span": 4,
+  "title": "Quick transfer",
   "people": [
-    "Ayesha Khan",
-    "Rafiq Ahmed",
-    "Lina Park",
-    "Tom Becker"
+    "Maya Chen",
+    "Leo Park",
+    "Ivy Stone",
+    "Omar Ali",
+    "Nia Bell"
   ],
   "amounts": [
-    10000,
-    25000,
-    50000,
-    100000
+    50,
+    100,
+    250,
+    500
   ],
-  "verb": "Create",
-  "suffix": " deal",
-  "toLabel": "Deal with"
+  "selected": 0,
+  "note": "Card ••••4821 · arrives instantly · free"
 }
 ```

@@ -399,8 +399,8 @@
     "id": "ai-dashboard-v2",
     "name": "Piggy",
     "category": "Personal fintech with AI",
-    "style": "Clay pastel green, savings goals, assistant",
-    "bestFor": "Consumer money apps: balances, income vs expenses, savings goals, friendly AI tips.",
+    "style": "Cool grey page, flat white r22 cards, a near-black balance card, grey bars with the active month in orange, peach chips; a fluffy assistant called Codi that can send money; Inter",
+    "bestFor": "Personal finance apps: balance and send / receive, earnings, income and expenses, savings goals, quick transfers, cards and currencies, bills and budgets.",
     "source": {
       "name": "AI Dashboard v2",
       "url": "https://codexrui.com/components/ai-dashboard-v2"

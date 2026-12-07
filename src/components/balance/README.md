@@ -8,7 +8,7 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
 
 **Files:** `balance.css`, `balance.js`
 
-**Used in 3 versions:** [ai-admin-dashboard](../../../versions/ai-admin-dashboard/), [dashboard-v40](../../../versions/dashboard-v40/), [dashboard-v64](../../../versions/dashboard-v64/)
+**Used in 4 versions:** [ai-admin-dashboard](../../../versions/ai-admin-dashboard/), [ai-dashboard-v2](../../../versions/ai-dashboard-v2/), [dashboard-v40](../../../versions/dashboard-v40/), [dashboard-v64](../../../versions/dashboard-v64/)
 
 ## Example (from `ai-admin-dashboard`)
 

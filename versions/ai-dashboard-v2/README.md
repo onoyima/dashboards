@@ -1,8 +1,8 @@
 # Piggy · `ai-dashboard-v2`
 
-**Personal fintech with AI.** Clay pastel green, savings goals, assistant.
+**Personal fintech with AI.** Cool grey page, flat white r22 cards, a near-black balance card, grey bars with the active month in orange, peach chips; a fluffy assistant called Codi that can send money; Inter.
 
-**Best for:** Consumer money apps: balances, income vs expenses, savings goals, friendly AI tips.
+**Best for:** Personal finance apps: balance and send / receive, earnings, income and expenses, savings goals, quick transfers, cards and currencies, bills and budgets.
 
 Inspired by: [AI Dashboard v2](https://codexrui.com/components/ai-dashboard-v2) (layout reference only; code, names and data are original).
 
@@ -17,8 +17,8 @@ Inspired by: [AI Dashboard v2](https://codexrui.com/components/ai-dashboard-v2) 
 
 | | |
 |---|---|
-| Theme | preset `clay`, accent `#2f9e44` |
+| Theme | preset `clean`, accent `#ef6c2f` |
 | Navigation | `sidebar` |
-| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo` |
-| Pages (3) | Home, Transactions, Settings |
-| Components | [bar](../../src/components/bar/), [chat](../../src/components/chat/), [kpi](../../src/components/kpi/), [profile](../../src/components/profile/), [progress](../../src/components/progress/), [settings](../../src/components/settings/), [table](../../src/components/table/) |
+| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo`, `searchPlaceholder`, `palettes` |
+| Pages (5) | Dashboard, Analytics, Transfer, Wallet, Budget |
+| Components | [balance](../../src/components/balance/), [bar](../../src/components/bar/), [cards](../../src/components/cards/), [cardstack](../../src/components/cardstack/), [donut](../../src/components/donut/), [heatmap](../../src/components/heatmap/), [kpi](../../src/components/kpi/), [line](../../src/components/line/), [list](../../src/components/list/), [progress](../../src/components/progress/), [quicksend](../../src/components/quicksend/), [table](../../src/components/table/) |
