@@ -8,7 +8,7 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
 
 **Files:** `actions.css`, `actions.js`
 
-**Used in 9 versions:** [admin-dashboard-v2](../../../versions/admin-dashboard-v2/), [admin-dashboard-v20](../../../versions/admin-dashboard-v20/), [admin-dashboard-v7](../../../versions/admin-dashboard-v7/), [dashboard-v13](../../../versions/dashboard-v13/), [dashboard-v14](../../../versions/dashboard-v14/), [dashboard-v17](../../../versions/dashboard-v17/), [dashboard-v5](../../../versions/dashboard-v5/), [dashboard-v63](../../../versions/dashboard-v63/), [glassy-dashboard-v2](../../../versions/glassy-dashboard-v2/)
+**Used in 10 versions:** [admin-dashboard-v2](../../../versions/admin-dashboard-v2/), [admin-dashboard-v20](../../../versions/admin-dashboard-v20/), [admin-dashboard-v7](../../../versions/admin-dashboard-v7/), [dashboard-v13](../../../versions/dashboard-v13/), [dashboard-v14](../../../versions/dashboard-v14/), [dashboard-v17](../../../versions/dashboard-v17/), [dashboard-v5](../../../versions/dashboard-v5/), [dashboard-v63](../../../versions/dashboard-v63/), [dashboard-v8](../../../versions/dashboard-v8/), [glassy-dashboard-v2](../../../versions/glassy-dashboard-v2/)
 
 ## Example (from `admin-dashboard-v2`)
 

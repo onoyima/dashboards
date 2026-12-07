@@ -1,12 +1,13 @@
 {
   "id": "dashboard-v8",
-  "order": 48,
-  "name": "Pulse Health",
-  "category": "Health & wellness",
-  "style": "Soft warm, rose accent, habit grid",
-  "bestFor": "Health trackers: activity, steps, sleep, habits; wellness and care apps.",
+  "order": 49,
+  "name": "Pulse Home",
+  "category": "Health and smart home (dark)",
+  "style": "Charcoal page, raised #222 r20 cards with hairlines, royal blue and lime with orange, a glass sidebar with a dashboard switcher and Premium button; system font",
+  "bestFor": "Wellness and home apps: steps, calories and activity time, active days, sleep, weight plan, planned activities; plus a smart home with cameras, lighting, climate, energy, devices, security, rooms, automations and family access.",
   "source": {
     "name": "Dashboard v8",
     "url": "https://codexrui.com/components/dashboard-v8"
-  }
+  },
+  "rebuilt": true
 }

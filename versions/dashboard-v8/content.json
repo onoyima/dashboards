@@ -5,424 +5,41 @@
   "currency": "USD",
   "notifications": [
     {
-      "title": "New deal assigned to you",
-      "time": "2 min ago",
-      "from": "Priya Raman"
+      "title": "You hit 7,000 steps 🎉",
+      "time": "14:20",
+      "from": "Health"
     },
     {
-      "title": "Invoice INV-2043 is overdue",
-      "time": "1 h ago",
-      "from": "Billing"
+      "title": "Motion at the front door",
+      "time": "13:05",
+      "from": "Security"
     },
     {
-      "title": "Noah Fischer mentioned you",
-      "time": "3 h ago",
-      "from": "Noah Fischer"
+      "title": "AC adjusted to 22°C",
+      "time": "12:00",
+      "from": "Automations"
     }
   ],
-  "brand": {
-    "name": "TechDSolution",
-    "logo": "../../assets/brand/techdsolution-logo.png",
-    "logoDark": "../../assets/brand/techdsolution-logo-dark.png",
-    "logoMark": "../../assets/brand/techdsolution-mark.png",
-    "logoMarkDark": "../../assets/brand/techdsolution-mark-dark.png",
-    "favicon": "../../assets/brand/techdsolution-icon.png"
-  },
   "user": {
     "name": "Clinton Boniface",
-    "role": "Member"
+    "role": "Premium member"
   },
   "theme": {
-    "preset": "soft",
-    "accent": "#e64980",
-    "accent2": "#f783ac"
+    "preset": "midnight",
+    "skin": "charcoal",
+    "accent": "#3b5bf6",
+    "accent2": "#c7f240",
+    "radius": 20,
+    "mode": "dark"
   },
   "layout": {
-    "nav": "sidebar"
-  },
-  "pages": [
-    {
-      "id": "today",
-      "title": "Today",
-      "icon": "heart",
-      "widgets": [
-        {
-          "type": "kpi",
-          "span": 3,
-          "label": "Steps",
-          "value": 8432,
-          "icon": "activity",
-          "delta": 12,
-          "trend": [
-            6200,
-            7100,
-            5400,
-            9100,
-            8800,
-            10200,
-            8432
-          ],
-          "trendStyle": "bars"
-        },
-        {
-          "type": "kpi",
-          "span": 3,
-          "label": "Sleep",
-          "value": 7.4,
-          "unit": "h",
-          "icon": "moon",
-          "delta": 5
-        },
-        {
-          "type": "kpi",
-          "span": 3,
-          "label": "Heart rate",
-          "value": 64,
-          "unit": "bpm",
-          "icon": "heart",
-          "delta": -2,
-          "invert": true
-        },
-        {
-          "type": "kpi",
-          "span": 3,
-          "label": "Active minutes",
-          "value": 48,
-          "icon": "flame",
-          "delta": 9
-        },
-        {
-          "type": "bar",
-          "span": 6,
-          "title": "Activity this week",
-          "labels": [
-            "Mon",
-            "Tue",
-            "Wed",
-            "Thu",
-            "Fri",
-            "Sat",
-            "Sun"
-          ],
-          "series": [
-            {
-              "name": "Active minutes",
-              "data": [
-                32,
-                45,
-                28,
-                60,
-                52,
-                75,
-                48
-              ]
-            }
-          ],
-          "highlight": 6
-        },
-        {
-          "type": "line",
-          "span": 6,
-          "title": "Sleep",
-          "labels": [
-            "Mon",
-            "Tue",
-            "Wed",
-            "Thu",
-            "Fri",
-            "Sat",
-            "Sun"
-          ],
-          "series": [
-            {
-              "name": "Hours",
-              "data": [
-                6.8,
-                7.2,
-                6.1,
-                7.9,
-                7.4,
-                8.6,
-                7.4
-              ]
-            }
-          ],
-          "area": true
-        },
-        {
-          "type": "heatmap",
-          "span": 6,
-          "title": "Habit grid",
-          "rows": [
-            "Meditate",
-            "Stretch",
-            "Water",
-            "No sugar",
-            "Read"
-          ],
-          "cols": [
-            "M",
-            "T",
-            "W",
-            "T",
-            "F",
-            "S",
-            "S"
-          ],
-          "values": [
-            [
-              1,
-              1,
-              1,
-              0,
-              1,
-              1,
-              1
-            ],
-            [
-              0,
-              1,
-              0,
-              1,
-              1,
-              0,
-              1
-            ],
-            [
-              1,
-              1,
-              1,
-              1,
-              1,
-              1,
-              0
-            ],
-            [
-              1,
-              0,
-              0,
-              1,
-              0,
-              1,
-              1
-            ],
-            [
-              1,
-              1,
-              0,
-              1,
-              1,
-              1,
-              1
-            ]
-          ],
-          "legend": [
-            "Missed",
-            "Done"
-          ]
-        },
-        {
-          "type": "list",
-          "span": 6,
-          "title": "Activities",
-          "items": [
-            {
-              "title": "Morning run · 5.2 km",
-              "subtitle": "Today 7:10",
-              "value": 412,
-              "meta": "kcal",
-              "icon": "activity"
-            },
-            {
-              "title": "Yoga · 30 min",
-              "subtitle": "Yesterday",
-              "value": 120,
-              "meta": "kcal",
-              "icon": "heart"
-            },
-            {
-              "title": "Cycling · 14 km",
-              "subtitle": "Thu",
-              "value": 380,
-              "meta": "kcal",
-              "icon": "zap"
-            },
-            {
-              "title": "Swim · 1 km",
-              "subtitle": "Tue",
-              "value": 290,
-              "meta": "kcal",
-              "icon": "globe"
-            }
-          ]
-        }
-      ],
-      "greeting": "Hi {name}"
-    },
-    {
-      "id": "calendar",
-      "title": "Calendar",
-      "icon": "calendar",
-      "widgets": [
-        {
-          "type": "calendar",
-          "span": 5,
-          "title": "December",
-          "today": "2026-12-07",
-          "events": [
-            {
-              "date": "2026-12-03",
-              "title": "Team sync",
-              "time": "10:00"
-            },
-            {
-              "date": "2026-12-07",
-              "title": "Client demo",
-              "time": "14:30"
-            },
-            {
-              "date": "2026-12-09",
-              "title": "Design review",
-              "time": "11:00"
-            },
-            {
-              "date": "2026-12-12",
-              "title": "Quarterly review",
-              "time": "09:00"
-            },
-            {
-              "date": "2026-12-15",
-              "title": "Launch day",
-              "time": "All day"
-            },
-            {
-              "date": "2026-12-18",
-              "title": "Board meeting",
-              "time": "16:00"
-            },
-            {
-              "date": "2026-12-22",
-              "title": "Holiday party",
-              "time": "18:00"
-            },
-            {
-              "date": "2026-12-28",
-              "title": "Year-end close",
-              "time": "12:00"
-            }
-          ],
-          "upcoming": 4
-        },
-        {
-          "type": "agenda",
-          "span": 7,
-          "title": "Today",
-          "items": [
-            {
-              "time": "09:00",
-              "title": "Stand-up",
-              "subtitle": "Daily sync · 15 min"
-            },
-            {
-              "time": "10:30",
-              "title": "Discovery call",
-              "subtitle": "Kestrel Foods",
-              "people": [
-                "Leo Brandt",
-                "Tomás Ruiz"
-              ]
-            },
-            {
-              "time": "13:00",
-              "title": "Lunch & learn",
-              "subtitle": "Pricing strategy"
-            },
-            {
-              "time": "15:00",
-              "title": "Contract review",
-              "subtitle": "Northpeak Media",
-              "people": [
-                "Tomás Ruiz",
-                "Noah Fischer"
-              ]
-            },
-            {
-              "time": "17:30",
-              "title": "Wrap-up notes",
-              "subtitle": "Personal"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "settings",
-      "title": "Settings",
-      "icon": "settings",
-      "widgets": [
-        {
-          "type": "settings",
-          "span": 7,
-          "title": "Workspace",
-          "fields": [
-            {
-              "label": "Workspace name",
-              "type": "text",
-              "value": "My workspace"
-            },
-            {
-              "label": "Currency",
-              "type": "select",
-              "options": [
-                "USD",
-                "EUR",
-                "GBP",
-                "NGN"
-              ],
-              "value": "USD"
-            },
-            {
-              "label": "Email digests",
-              "help": "Weekly summary every Monday",
-              "type": "toggle",
-              "value": true
-            },
-            {
-              "label": "Two-factor sign-in",
-              "type": "toggle",
-              "value": true
-            },
-            {
-              "label": "Compact tables",
-              "type": "toggle",
-              "value": false
-            }
-          ],
-          "save": "Save changes"
-        },
-        {
-          "type": "profile",
-          "span": 5,
-          "name": "Maya Okafor",
-          "role": "Owner",
-          "stats": [
-            {
-              "label": "Projects",
-              "value": 12
-            },
-            {
-              "label": "Clients",
-              "value": 48
-            },
-            {
-              "label": "Years",
-              "value": 4
-            }
-          ]
-        }
-      ]
+    "nav": "sidebar",
+    "promo": {
+      "title": "Go Premium",
+      "text": "Coach plans, deeper sleep insights and family sharing.",
+      "cta": "Upgrade"
     }
-  ],
+  },
   "features": {
     "commandPalette": true,
     "themeToggle": true,
@@ -436,6 +53,1266 @@
     "entrance": true,
     "live": true,
     "sound": true,
-    "undo": true
+    "undo": true,
+    "searchPlaceholder": "Search for some activities",
+    "palettes": [
+      {
+        "name": "Royal",
+        "accent": "#3b5bf6",
+        "accent2": "#c7f240"
+      },
+      {
+        "name": "Lime",
+        "accent": "#c7f240",
+        "accent2": "#3b5bf6"
+      },
+      {
+        "name": "Orange",
+        "accent": "#ff9f43",
+        "accent2": "#3b5bf6"
+      },
+      {
+        "name": "Violet",
+        "accent": "#8b5cf6",
+        "accent2": "#c7f240"
+      }
+    ]
+  },
+  "pages": [
+    {
+      "id": "health",
+      "title": "Home",
+      "icon": "home",
+      "widgets": [
+        {
+          "type": "hero",
+          "span": 8,
+          "eyebrow": "Monday, December 7",
+          "title": "Hello, Clinton! Ready for *today’s* challenges?",
+          "text": "You’re 779 steps from your goal and 15 minutes from a perfect night of sleep.",
+          "stats": [
+            {
+              "label": "Steps",
+              "value": "7,221"
+            },
+            {
+              "label": "Calories",
+              "value": "700 kcal"
+            },
+            {
+              "label": "Active",
+              "value": "2h 45m"
+            }
+          ],
+          "cta": {
+            "label": "Start workout"
+          },
+          "secondary": {
+            "label": "Premium"
+          },
+          "icon": "heart"
+        },
+        {
+          "type": "rings",
+          "span": 4,
+          "title": "Sleep time",
+          "subtitle": "You’re almost there",
+          "items": [
+            {
+              "label": "7.45 h of 8 h",
+              "value": 93
+            }
+          ]
+        },
+        {
+          "type": "bar",
+          "span": 4,
+          "title": "Steps",
+          "labels": [
+            "6a",
+            "8a",
+            "10a",
+            "12p",
+            "2p",
+            "4p",
+            "6p",
+            "8p"
+          ],
+          "series": [
+            {
+              "name": "Steps",
+              "data": [
+                320,
+                1450,
+                980,
+                640,
+                1210,
+                870,
+                1290,
+                461
+              ]
+            }
+          ],
+          "highlight": 1,
+          "subtitle": "7,221 · goal 8,000 · avg 9,450",
+          "tabs": [
+            "Today",
+            "Week"
+          ]
+        },
+        {
+          "type": "bar",
+          "span": 4,
+          "title": "Calories",
+          "labels": [
+            "6a",
+            "8a",
+            "10a",
+            "12p",
+            "2p",
+            "4p",
+            "6p",
+            "8p"
+          ],
+          "series": [
+            {
+              "name": "Burned",
+              "data": [
+                40,
+                160,
+                90,
+                60,
+                120,
+                70,
+                110,
+                50
+              ]
+            },
+            {
+              "name": "Consumed",
+              "data": [
+                0,
+                420,
+                0,
+                650,
+                0,
+                120,
+                780,
+                0
+              ]
+            }
+          ],
+          "subtitle": "700 burned · goal 500 · avg 646"
+        },
+        {
+          "type": "kpi",
+          "span": 4,
+          "label": "Activity time",
+          "value": 165,
+          "icon": "clock",
+          "unit": " min",
+          "sub": "goal 2h · 2h 45m today",
+          "trend": [
+            20,
+            35,
+            30,
+            45,
+            40,
+            55,
+            60
+          ]
+        },
+        {
+          "type": "calendar",
+          "span": 4,
+          "month": "2026-11",
+          "today": "2026-11-30",
+          "events": [
+            {
+              "date": "2026-11-03",
+              "title": "Active day",
+              "time": ""
+            },
+            {
+              "date": "2026-11-05",
+              "title": "Active day",
+              "time": ""
+            },
+            {
+              "date": "2026-11-08",
+              "title": "Active day",
+              "time": ""
+            },
+            {
+              "date": "2026-11-10",
+              "title": "Active day",
+              "time": ""
+            },
+            {
+              "date": "2026-11-12",
+              "title": "Active day",
+              "time": ""
+            },
+            {
+              "date": "2026-11-15",
+              "title": "Active day",
+              "time": ""
+            },
+            {
+              "date": "2026-11-17",
+              "title": "Active day",
+              "time": ""
+            },
+            {
+              "date": "2026-11-19",
+              "title": "Active day",
+              "time": ""
+            },
+            {
+              "date": "2026-11-22",
+              "title": "Active day",
+              "time": ""
+            },
+            {
+              "date": "2026-11-24",
+              "title": "Active day",
+              "time": ""
+            },
+            {
+              "date": "2026-11-26",
+              "title": "Active day",
+              "time": ""
+            },
+            {
+              "date": "2026-11-29",
+              "title": "Active day",
+              "time": ""
+            }
+          ],
+          "upcoming": 0
+        },
+        {
+          "type": "progress",
+          "span": 4,
+          "title": "Weight loss plan",
+          "subtitle": "80 kg → 70 kg",
+          "items": [
+            {
+              "label": "Plan progress",
+              "value": 80
+            },
+            {
+              "label": "Weekly workouts",
+              "value": 4,
+              "max": 5
+            },
+            {
+              "label": "Protein goal",
+              "value": 72
+            }
+          ]
+        },
+        {
+          "type": "agenda",
+          "span": 4,
+          "title": "My activities",
+          "subtitle": "3 planned today",
+          "action": "Add activity",
+          "items": [
+            {
+              "time": "7:00 AM",
+              "title": "Running",
+              "subtitle": "5 km · park loop · with friends",
+              "people": [
+                "Maya Lin",
+                "Leo Park"
+              ]
+            },
+            {
+              "time": "8:00 PM",
+              "title": "Gym",
+              "subtitle": "Upper body · 45 min · alone"
+            },
+            {
+              "time": "10:30 PM",
+              "title": "Meditation",
+              "subtitle": "15 min · breathing · alone"
+            }
+          ]
+        }
+      ],
+      "group": "Health",
+      "subtitle": "Physical activity · today",
+      "actions": [
+        {
+          "label": "Add activity"
+        }
+      ]
+    },
+    {
+      "id": "schedule",
+      "title": "Schedule",
+      "icon": "calendar",
+      "widgets": [
+        {
+          "type": "weekgrid",
+          "span": 8,
+          "days": [
+            "Mon 7",
+            "Tue 8",
+            "Wed 9",
+            "Thu 10",
+            "Fri 11",
+            "Sat 12",
+            "Sun 13"
+          ],
+          "start": 6,
+          "end": 22,
+          "kinds": {
+            "Run": "#c7f240",
+            "Gym": "#3b5bf6",
+            "Mind": "#ff9f43"
+          },
+          "events": [
+            [
+              0,
+              7,
+              1,
+              "Running",
+              "Run"
+            ],
+            [
+              0,
+              20,
+              1,
+              "Gym",
+              "Gym"
+            ],
+            [
+              1,
+              21,
+              1,
+              "Meditation",
+              "Mind"
+            ],
+            [
+              2,
+              7,
+              1,
+              "Running",
+              "Run"
+            ],
+            [
+              3,
+              19,
+              2,
+              "Gym",
+              "Gym"
+            ],
+            [
+              5,
+              9,
+              2,
+              "Long run",
+              "Run"
+            ],
+            [
+              6,
+              18,
+              1,
+              "Yoga",
+              "Mind"
+            ]
+          ]
+        },
+        {
+          "type": "agenda",
+          "span": 4,
+          "title": "My activities",
+          "subtitle": "3 planned today",
+          "action": "Add activity",
+          "items": [
+            {
+              "time": "7:00 AM",
+              "title": "Running",
+              "subtitle": "5 km · park loop · with friends",
+              "people": [
+                "Maya Lin",
+                "Leo Park"
+              ]
+            },
+            {
+              "time": "8:00 PM",
+              "title": "Gym",
+              "subtitle": "Upper body · 45 min · alone"
+            },
+            {
+              "time": "10:30 PM",
+              "title": "Meditation",
+              "subtitle": "15 min · breathing · alone"
+            }
+          ]
+        }
+      ],
+      "group": "Health",
+      "subtitle": "Your training week"
+    },
+    {
+      "id": "analytics",
+      "title": "Analytics",
+      "icon": "analytics",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Avg steps",
+          "value": 9450,
+          "icon": "activity",
+          "delta": 6.1
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Avg calories",
+          "value": 646,
+          "icon": "flame",
+          "delta": 3.4
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Avg sleep",
+          "value": 7.3,
+          "icon": "moonz",
+          "unit": " h"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Weight",
+          "value": 72,
+          "icon": "target",
+          "unit": " kg",
+          "delta": -1.4,
+          "invert": true
+        },
+        {
+          "type": "line",
+          "span": 8,
+          "title": "Steps this month",
+          "labels": [
+            "Nov 1",
+            "Nov 2",
+            "Nov 3",
+            "Nov 4",
+            "Nov 5",
+            "Nov 6",
+            "Nov 7",
+            "Nov 8",
+            "Nov 9",
+            "Nov 10",
+            "Nov 11",
+            "Nov 12",
+            "Nov 13",
+            "Nov 14",
+            "Nov 15",
+            "Nov 16",
+            "Nov 17",
+            "Nov 18",
+            "Nov 19",
+            "Nov 20",
+            "Nov 21",
+            "Nov 22",
+            "Nov 23",
+            "Nov 24",
+            "Nov 25",
+            "Nov 26",
+            "Nov 27",
+            "Nov 28",
+            "Nov 29",
+            "Nov 30"
+          ],
+          "series": [
+            {
+              "name": "Steps",
+              "data": [
+                7000,
+                8777,
+                10554,
+                7131,
+                8908,
+                10685,
+                7262,
+                9039,
+                10816,
+                7393,
+                9170,
+                10947,
+                7524,
+                9301,
+                11078,
+                7655,
+                9432,
+                11209,
+                7786,
+                9563,
+                11340,
+                7917,
+                9694,
+                11471,
+                8048,
+                9825,
+                11602,
+                8179,
+                9956,
+                11733
+              ]
+            }
+          ]
+        },
+        {
+          "type": "donut",
+          "span": 4,
+          "title": "Activity mix",
+          "items": [
+            {
+              "label": "Running",
+              "value": 42
+            },
+            {
+              "label": "Gym",
+              "value": 33
+            },
+            {
+              "label": "Meditation",
+              "value": 15
+            },
+            {
+              "label": "Walking",
+              "value": 10
+            }
+          ],
+          "format": "percent"
+        }
+      ],
+      "group": "Health",
+      "subtitle": "Trends over the last 30 days"
+    },
+    {
+      "id": "settings",
+      "title": "Settings",
+      "icon": "settings",
+      "widgets": [
+        {
+          "type": "settings",
+          "span": 6,
+          "title": "Goals",
+          "fields": [
+            {
+              "label": "Daily steps",
+              "type": "select",
+              "options": [
+                "6,000",
+                "8,000",
+                "10,000"
+              ],
+              "value": "8,000"
+            },
+            {
+              "label": "Sleep",
+              "type": "select",
+              "options": [
+                "7 h",
+                "8 h",
+                "9 h"
+              ],
+              "value": "8 h"
+            },
+            {
+              "label": "Target weight",
+              "value": "70 kg"
+            }
+          ],
+          "save": "Save"
+        },
+        {
+          "type": "settings",
+          "span": 6,
+          "title": "Profile",
+          "fields": [
+            {
+              "label": "Name",
+              "value": "Clinton Boniface"
+            },
+            {
+              "label": "Units",
+              "type": "select",
+              "options": [
+                "Metric",
+                "Imperial"
+              ],
+              "value": "Metric"
+            },
+            {
+              "label": "Share with family",
+              "type": "toggle",
+              "value": true
+            }
+          ]
+        }
+      ],
+      "group": "Health",
+      "subtitle": "Goals and profile"
+    },
+    {
+      "id": "house",
+      "title": "Smart home",
+      "icon": "building",
+      "widgets": [
+        {
+          "type": "gallery",
+          "span": 8,
+          "title": "CCTV · live",
+          "cols": 2,
+          "items": [
+            {
+              "title": "Front door",
+              "subtitle": "Live",
+              "badge": "Live",
+              "icon": "video",
+              "tone": 1
+            },
+            {
+              "title": "Garden",
+              "subtitle": "Live",
+              "badge": "Live",
+              "icon": "video",
+              "tone": 4
+            }
+          ]
+        },
+        {
+          "type": "gauge",
+          "span": 4,
+          "title": "Climate",
+          "value": 24,
+          "max": 35,
+          "caption": "Target 22°C · Auto",
+          "items": [
+            {
+              "label": "Humidity",
+              "value": 48,
+              "format": "percent"
+            }
+          ]
+        },
+        {
+          "type": "switchtile",
+          "span": 3,
+          "label": "Ceiling lights",
+          "subtitle": "Living room",
+          "on": true,
+          "icon": "sun",
+          "tone": "accent",
+          "onLabel": "On",
+          "offLabel": "Off"
+        },
+        {
+          "type": "switchtile",
+          "span": 3,
+          "label": "Floor lamp",
+          "subtitle": "Bedroom",
+          "on": false,
+          "icon": "sun",
+          "tone": "green",
+          "onLabel": "On",
+          "offLabel": "Off"
+        },
+        {
+          "type": "switchtile",
+          "span": 3,
+          "label": "Air conditioner",
+          "subtitle": "Living room",
+          "on": true,
+          "icon": "fan",
+          "tone": "pink",
+          "onLabel": "On",
+          "offLabel": "Off"
+        },
+        {
+          "type": "switchtile",
+          "span": 3,
+          "label": "Front door lock",
+          "subtitle": "Hallway",
+          "on": true,
+          "icon": "lock",
+          "tone": "accent",
+          "onLabel": "On",
+          "offLabel": "Off"
+        },
+        {
+          "type": "kpi",
+          "span": 4,
+          "label": "Today's power",
+          "value": 7.8,
+          "icon": "bolt",
+          "unit": " kWh",
+          "delta": -8,
+          "invert": true
+        },
+        {
+          "type": "stats",
+          "span": 4,
+          "title": "Automation summary",
+          "items": [
+            {
+              "label": "Lights auto-off",
+              "value": 6
+            },
+            {
+              "label": "AC adjusted",
+              "value": 12
+            },
+            {
+              "label": "Doors locked",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "span": 4,
+          "title": "Weather · 27°C",
+          "text": "Partly cloudy · AQI 75 Moderate · close windows after 6 pm.",
+          "icon": "sun"
+        },
+        {
+          "type": "progress",
+          "span": 6,
+          "title": "Robot vacuum",
+          "subtitle": "12 min left",
+          "items": [
+            {
+              "label": "Battery",
+              "value": 78
+            },
+            {
+              "label": "Area cleaned",
+              "value": 64
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "span": 6,
+          "title": "Notification center",
+          "items": [
+            {
+              "title": "Motion at the front door",
+              "meta": "13:05",
+              "icon": "video"
+            },
+            {
+              "title": "AC adjusted to 22°C",
+              "meta": "12:00",
+              "icon": "fan"
+            },
+            {
+              "title": "Bedroom lights turned off",
+              "meta": "09:40",
+              "icon": "sun"
+            }
+          ],
+          "variant": "feed"
+        }
+      ],
+      "group": "Smart home",
+      "greeting": "Good morning, *{name}*",
+      "subtitle": "Monday, December 7 · 6 devices on"
+    },
+    {
+      "id": "devices",
+      "title": "Devices",
+      "icon": "zap",
+      "widgets": [
+        {
+          "type": "switchtile",
+          "span": 3,
+          "label": "Ceiling lights",
+          "subtitle": "Living room",
+          "on": true,
+          "icon": "sun",
+          "tone": "accent",
+          "onLabel": "On",
+          "offLabel": "Off"
+        },
+        {
+          "type": "switchtile",
+          "span": 3,
+          "label": "Floor lamp",
+          "subtitle": "Bedroom",
+          "on": false,
+          "icon": "sun",
+          "tone": "green",
+          "onLabel": "On",
+          "offLabel": "Off"
+        },
+        {
+          "type": "switchtile",
+          "span": 3,
+          "label": "Air conditioner",
+          "subtitle": "Living room",
+          "on": true,
+          "icon": "fan",
+          "tone": "pink",
+          "onLabel": "On",
+          "offLabel": "Off"
+        },
+        {
+          "type": "switchtile",
+          "span": 3,
+          "label": "Front door lock",
+          "subtitle": "Hallway",
+          "on": true,
+          "icon": "lock",
+          "tone": "accent",
+          "onLabel": "On",
+          "offLabel": "Off"
+        },
+        {
+          "type": "switchtile",
+          "span": 3,
+          "label": "Robot vacuum",
+          "subtitle": "Kitchen",
+          "on": true,
+          "icon": "zap",
+          "tone": "green",
+          "onLabel": "On",
+          "offLabel": "Off"
+        },
+        {
+          "type": "switchtile",
+          "span": 3,
+          "label": "Speaker",
+          "subtitle": "Living room",
+          "on": false,
+          "icon": "volume",
+          "tone": "pink",
+          "onLabel": "On",
+          "offLabel": "Off"
+        },
+        {
+          "type": "cards",
+          "span": 12,
+          "cols": 3,
+          "title": "Smart devices hub",
+          "subtitle": "6 connected",
+          "filters": [
+            "All",
+            "Lights",
+            "Climate",
+            "Security",
+            "Appliances",
+            "Media"
+          ],
+          "items": [
+            {
+              "title": "Ceiling lights",
+              "tag": "Lights · Living room",
+              "status": "On",
+              "actions": [
+                "Turn off"
+              ]
+            },
+            {
+              "title": "Floor lamp",
+              "tag": "Lights · Bedroom",
+              "status": "Off",
+              "actions": [
+                "Turn on"
+              ]
+            },
+            {
+              "title": "Air conditioner",
+              "tag": "Climate · Living room",
+              "status": "On",
+              "actions": [
+                "Turn off"
+              ]
+            },
+            {
+              "title": "Front door lock",
+              "tag": "Security · Hallway",
+              "status": "On",
+              "actions": [
+                "Turn off"
+              ]
+            },
+            {
+              "title": "Robot vacuum",
+              "tag": "Appliances · Kitchen",
+              "status": "On",
+              "actions": [
+                "Turn off"
+              ]
+            },
+            {
+              "title": "Speaker",
+              "tag": "Media · Living room",
+              "status": "Off",
+              "actions": [
+                "Turn on"
+              ]
+            }
+          ]
+        }
+      ],
+      "group": "Smart home",
+      "subtitle": "Every device in the house"
+    },
+    {
+      "id": "security",
+      "title": "Security",
+      "icon": "shield",
+      "widgets": [
+        {
+          "type": "actions",
+          "span": 12,
+          "title": "Mode",
+          "cols": 3,
+          "items": [
+            {
+              "label": "Armed away",
+              "subtitle": "All sensors",
+              "icon": "lock"
+            },
+            {
+              "label": "Armed home",
+              "subtitle": "Doors and windows",
+              "icon": "home"
+            },
+            {
+              "label": "Disarmed",
+              "subtitle": "Sensors idle",
+              "icon": "key"
+            }
+          ]
+        },
+        {
+          "type": "gallery",
+          "span": 12,
+          "cols": 4,
+          "title": "Cameras",
+          "items": [
+            {
+              "title": "Front door",
+              "subtitle": "Motion alert",
+              "badge": "Motion alert",
+              "icon": "video",
+              "tone": 0
+            },
+            {
+              "title": "Garden",
+              "subtitle": "Live",
+              "badge": "Live",
+              "icon": "video",
+              "tone": 1
+            },
+            {
+              "title": "Garage",
+              "subtitle": "Live",
+              "badge": "Live",
+              "icon": "video",
+              "tone": 2
+            },
+            {
+              "title": "Hallway",
+              "subtitle": "Live",
+              "badge": "Live",
+              "icon": "video",
+              "tone": 3
+            }
+          ]
+        }
+      ],
+      "group": "Smart home",
+      "subtitle": "All 18 sensors online and armed"
+    },
+    {
+      "id": "rooms",
+      "title": "Rooms",
+      "icon": "grid",
+      "widgets": [
+        {
+          "type": "cards",
+          "span": 12,
+          "cols": 3,
+          "items": [
+            {
+              "title": "Living room",
+              "text": "23°C · 46%",
+              "meta": "6 devices",
+              "actions": [
+                "⚡ Relax"
+              ]
+            },
+            {
+              "title": "Bedroom",
+              "text": "21°C · 50%",
+              "meta": "4 devices",
+              "actions": [
+                "⚡ Sleep"
+              ]
+            },
+            {
+              "title": "Kitchen",
+              "text": "24°C · 52%",
+              "meta": "5 devices",
+              "actions": [
+                "⚡ Dinner"
+              ]
+            },
+            {
+              "title": "Hallway",
+              "text": "22°C · 44%",
+              "meta": "3 devices",
+              "actions": [
+                "⚡ Path lights"
+              ]
+            },
+            {
+              "title": "Office",
+              "text": "22°C · 45%",
+              "meta": "4 devices",
+              "actions": [
+                "⚡ Focus"
+              ]
+            }
+          ]
+        }
+      ],
+      "group": "Smart home",
+      "subtitle": "Floor plan and room controls · 5 active zones"
+    },
+    {
+      "id": "automations",
+      "title": "Automations",
+      "icon": "refresh",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 4,
+          "label": "System health",
+          "value": 99.8,
+          "format": "percent",
+          "icon": "activity"
+        },
+        {
+          "type": "kpi",
+          "span": 4,
+          "label": "Energy saved",
+          "value": 18.4,
+          "icon": "bolt",
+          "unit": " kWh"
+        },
+        {
+          "type": "kpi",
+          "span": 4,
+          "label": "Bridges online",
+          "value": 3,
+          "icon": "wifi"
+        },
+        {
+          "type": "flows",
+          "span": 8,
+          "cols": 2,
+          "items": [
+            {
+              "name": "Good night",
+              "when": "23:00 every day",
+              "then": "Lights off, doors locked, AC 21°C",
+              "runs": 31,
+              "last": "Yesterday",
+              "icon": "moonz",
+              "on": true
+            },
+            {
+              "name": "Welcome home",
+              "when": "Clinton arrives",
+              "then": "Hallway lights on, music on",
+              "runs": 18,
+              "last": "17:40",
+              "icon": "home",
+              "on": true
+            },
+            {
+              "name": "Away mode",
+              "when": "Everyone leaves",
+              "then": "Arm security, vacuum starts",
+              "runs": 12,
+              "last": "08:15",
+              "icon": "lock",
+              "on": true
+            },
+            {
+              "name": "Heat guard",
+              "when": "Inside above 27°C",
+              "then": "AC on, blinds down",
+              "runs": 5,
+              "last": "Dec 2",
+              "icon": "fan",
+              "on": false
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "span": 4,
+          "title": "Mesh & network bridges",
+          "columns": [
+            {
+              "key": "n",
+              "label": "Bridge",
+              "type": "strong"
+            },
+            {
+              "key": "d",
+              "label": "Devices",
+              "type": "number"
+            },
+            {
+              "key": "st",
+              "label": "Status",
+              "type": "badge"
+            }
+          ],
+          "rows": [
+            {
+              "n": "Zigbee",
+              "d": 9,
+              "st": "Online"
+            },
+            {
+              "n": "Matter",
+              "d": 6,
+              "st": "Online"
+            },
+            {
+              "n": "Wi-Fi gateway",
+              "d": 14,
+              "st": "Online"
+            }
+          ],
+          "badges": {
+            "Online": "good"
+          }
+        }
+      ],
+      "group": "Smart home",
+      "subtitle": "Scenes, schedules and the hub"
+    },
+    {
+      "id": "family",
+      "title": "Family",
+      "icon": "users",
+      "widgets": [
+        {
+          "type": "profile",
+          "span": 4,
+          "name": "Clinton Boniface",
+          "role": "Master administrator",
+          "about": "NFC pass active · last login today 08:02",
+          "tags": [
+            "Owner",
+            "2FA on"
+          ],
+          "stats": [
+            {
+              "label": "Devices",
+              "value": 24
+            },
+            {
+              "label": "Members",
+              "value": 4
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "span": 8,
+          "title": "Household members",
+          "columns": [
+            {
+              "key": "n",
+              "label": "Member",
+              "type": "person"
+            },
+            {
+              "key": "a",
+              "label": "Access",
+              "type": "badge"
+            },
+            {
+              "key": "l",
+              "label": "Last login"
+            }
+          ],
+          "rows": [
+            {
+              "n": "Ada Boniface",
+              "a": "Full",
+              "l": "Today"
+            },
+            {
+              "n": "Tobi Boniface",
+              "a": "Restricted",
+              "l": "Yesterday"
+            },
+            {
+              "n": "Nana (guest)",
+              "a": "Scheduled guest pin",
+              "l": "Dec 1"
+            }
+          ],
+          "badges": {
+            "Full": "good",
+            "Restricted": "warn",
+            "Scheduled guest pin": "info"
+          }
+        },
+        {
+          "type": "list",
+          "span": 12,
+          "title": "Connected ecosystems",
+          "items": [
+            {
+              "title": "Voice assistant A",
+              "badge": "Linked",
+              "icon": "mic"
+            },
+            {
+              "title": "Voice assistant B",
+              "badge": "Linked",
+              "icon": "mic"
+            },
+            {
+              "title": "Car integration",
+              "badge": "Not linked",
+              "icon": "mic"
+            }
+          ]
+        }
+      ],
+      "group": "Smart home",
+      "subtitle": "Profile, access and linked services"
+    }
+  ],
+  "brand": {
+    "name": "TechDSolution",
+    "logo": "../../assets/brand/techdsolution-logo.png",
+    "logoDark": "../../assets/brand/techdsolution-logo-dark.png",
+    "logoMark": "../../assets/brand/techdsolution-mark.png",
+    "logoMarkDark": "../../assets/brand/techdsolution-mark-dark.png",
+    "favicon": "../../assets/brand/techdsolution-icon.png"
   }
 }

@@ -1329,6 +1329,34 @@ html, body { margin: 0; height: 100%; }
 .dk-root[data-skin="candy"][data-mode="dark"] .dk-btn:not(.dk-btn-sec) { color: #0f1418 !important; }
 .dk-root[data-skin="candy"][data-mode="dark"] { --accent: #e0a8ee !important; --s5: #f1f1ef; }
 
+/* ---- src/skins/charcoal.css ---- */
+/* Skin "charcoal" (dashboard-v8): charcoal page, raised #222 r20 cards with hairlines, royal blue and lime with orange, a glass sidebar
+   with a Premium card; system font. Light mode is a soft grey version. */
+.dk-root.dk-root[data-skin="charcoal"] {
+  --bg: #121516; --panel: #222528; --panel-solid: #222528; --panel-border: rgba(255, 255, 255, .08); --tile: #2a2e32; --chip: #2e3236; --nav-bg: rgba(22, 25, 28, .88);
+  --panel-shadow: none; --text: #f2f3f4; --muted: #9a9fa5; --line: rgba(255, 255, 255, .07); --track: #2e3236; --ink: #f2f3f4; --radius: 20px; --gap: 14px;
+  --accent: #3b5bf6; --accent-2: #c7f240; --s1: #3b5bf6; --s2: #c7f240; --s3: #ff9f43; --s4: #8b5cf6; --s5: #38bdf8; --s6: #f472b6; --s7: #4b5056;
+  --hero-bg: linear-gradient(135deg, #3b5bf6, #2a3fb5); --hero-ink: #fff; --dark-card: #1a1c1e; --tab-active: #c7f240; --tab-active-ink: #121516;
+  --font: -apple-system, BlinkMacSystemFont, "SF Pro Text", Inter, ui-sans-serif, system-ui, sans-serif; color-scheme: dark;
+}
+.dk-root.dk-root[data-skin="charcoal"][data-mode="light"] {
+  --bg: #eef0f2; --panel: #fff; --panel-solid: #fff; --panel-border: #e4e6e9; --tile: #f4f5f7; --chip: #eceef1; --nav-bg: rgba(255, 255, 255, .9);
+  --text: #15171a; --muted: #6b7076; --line: #eceef1; --track: #e9ebee; --ink: #15171a; --s2: #8fb312; --s7: #cfd3d8; --tab-active: #15171a; --tab-active-ink: #fff; color-scheme: light;
+}
+.dk-root[data-skin="charcoal"] .dk-nav { border-right: 1px solid var(--line); backdrop-filter: blur(16px); }
+.dk-root[data-skin="charcoal"] .dk-nav-g { text-transform: uppercase; letter-spacing: .08em; font-size: 10.5px; }
+.dk-root[data-skin="charcoal"] .dk-nav-i { border-radius: 14px; }
+.dk-root[data-skin="charcoal"] .dk-nav-i.on { background: #c7f240; color: #121516; }
+.dk-root[data-skin="charcoal"] .dk-head-t h1 { font-size: 28px; font-weight: 700; letter-spacing: -.02em; }
+.dk-root[data-skin="charcoal"] .dk-search, .dk-root[data-skin="charcoal"] .dk-icon-btn { background: var(--panel); border: 1px solid var(--panel-border); border-radius: 14px; }
+.dk-root[data-skin="charcoal"] .dk-btn { border-radius: 14px; background: #3b5bf6; color: #fff !important; --accent-ink: #fff; }
+.dk-root[data-skin="charcoal"] .dk-btn-sec { background: var(--panel); color: var(--text) !important; border: 1px solid var(--panel-border); }
+.dk-root[data-skin="charcoal"] .dk-promo { background: linear-gradient(135deg, #c7f240, #9fd11c); color: #121516; }
+.dk-root[data-skin="charcoal"] .dk-promo * { color: #121516; } .dk-root[data-skin="charcoal"] .dk-promo .dk-btn { background: #121516 !important; color: #fff !important; }
+.dk-root[data-skin="charcoal"] .dk-w-hero .dk-btn-inv { background: #c7f240 !important; color: #121516 !important; }
+.dk-root[data-skin="charcoal"] .dk-ichip { background: rgba(199, 242, 64, .14); color: #c7f240; }
+.dk-root[data-skin="charcoal"][data-mode="light"] .dk-ichip { background: #eef7d0; color: #5b7a00; }
+
 /* ---- src/skins/claret.css ---- */
 /* Skin "claret" (dashboard-v60): rosy frosted glass over a blurred burgundy room. A big frosted window (r34), a thin
    dark-wine glass icon rail with a pink-glow active key, Outfit type, white glass cards (r30) with an inset highlight,
