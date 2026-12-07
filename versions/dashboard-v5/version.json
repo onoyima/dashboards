@@ -1,12 +1,13 @@
 {
   "id": "dashboard-v5",
-  "order": 50,
-  "name": "Smart Spend",
-  "category": "Personal finance",
-  "style": "Clean light orange, spending wheel, tips",
-  "bestFor": "Budgeting apps: transactions, spending wheel, transfers, budgets, tips.",
+  "order": 52,
+  "name": "FinOS",
+  "category": "Personal and business banking",
+  "style": "Cool off-white page, a black icon rail, white r22 cards with a faint border, a lime accent with sage, cream and sky tints; Plus Jakarta Sans",
+  "bestFor": "Banking apps: recent transactions, spending this month vs average, quick transfer to favourites, cards with credit limit, budget curve and a reports menu.",
   "source": {
     "name": "Dashboard v5",
     "url": "https://codexrui.com/components/dashboard-v5"
-  }
+  },
+  "rebuilt": true
 }

@@ -5,187 +5,279 @@
   "currency": "USD",
   "notifications": [
     {
-      "title": "New deal assigned to you",
-      "time": "2 min ago",
-      "from": "Priya Raman"
+      "title": "Salary received · $8,400",
+      "time": "Dec 1",
+      "from": "Income"
     },
     {
-      "title": "Invoice INV-2043 is overdue",
-      "time": "1 h ago",
-      "from": "Billing"
+      "title": "Credit used reached 38%",
+      "time": "Today",
+      "from": "Cards"
     },
     {
-      "title": "Noah Fischer mentioned you",
-      "time": "3 h ago",
-      "from": "Noah Fischer"
+      "title": "Q2 tax invoice summary ready",
+      "time": "Yesterday",
+      "from": "Reports"
     }
   ],
-  "brand": {
-    "name": "TechDSolution",
-    "logo": "../../assets/brand/techdsolution-logo.png",
-    "logoDark": "../../assets/brand/techdsolution-logo-dark.png",
-    "logoMark": "../../assets/brand/techdsolution-mark.png",
-    "logoMarkDark": "../../assets/brand/techdsolution-mark-dark.png",
-    "favicon": "../../assets/brand/techdsolution-icon.png"
-  },
   "user": {
     "name": "Clinton Boniface",
-    "role": "Personal"
+    "role": "Personal + business"
   },
   "theme": {
     "preset": "clean",
-    "accent": "#f76707",
-    "accent2": "#ffa94d"
+    "skin": "railime",
+    "accent": "#0e1113",
+    "accent2": "#cbf22f",
+    "radius": 22
   },
   "layout": {
-    "nav": "sidebar"
+    "nav": "rail"
+  },
+  "features": {
+    "commandPalette": true,
+    "themeToggle": true,
+    "customizer": true,
+    "sidebarCollapse": true,
+    "fullscreen": true,
+    "shortcuts": true,
+    "exportCsv": true,
+    "rowDetails": true,
+    "forms": true,
+    "entrance": true,
+    "live": true,
+    "sound": true,
+    "undo": true,
+    "searchPlaceholder": "Search transactions…",
+    "palettes": [
+      {
+        "name": "Lime",
+        "accent": "#0e1113",
+        "accent2": "#cbf22f"
+      },
+      {
+        "name": "Sage",
+        "accent": "#0e1113",
+        "accent2": "#b5d39a"
+      },
+      {
+        "name": "Sky",
+        "accent": "#0e1113",
+        "accent2": "#9cc5ff"
+      },
+      {
+        "name": "Peach",
+        "accent": "#0e1113",
+        "accent2": "#ffc29a"
+      }
+    ]
   },
   "pages": [
     {
-      "id": "home",
-      "title": "Home",
-      "icon": "home",
+      "id": "dashboard",
+      "title": "Dashboard",
+      "icon": "grid",
       "widgets": [
         {
-          "type": "donut",
-          "span": 5,
-          "title": "Spending wheel",
+          "type": "list",
+          "span": 4,
+          "title": "Recent transactions",
           "items": [
             {
-              "label": "Housing",
-              "value": 1400
+              "title": "Fresh Market",
+              "subtitle": "Dec 7 · 09:14 · Food",
+              "value": -84.2,
+              "format": "currency"
             },
             {
-              "label": "Food",
-              "value": 620
+              "title": "Power & Light Co",
+              "subtitle": "Dec 6 · 18:02 · Bills",
+              "value": -142.5,
+              "format": "currency"
             },
             {
-              "label": "Transport",
-              "value": 280
+              "title": "Peak Sports",
+              "subtitle": "Dec 6 · 12:40 · Sporting goods",
+              "value": -219,
+              "format": "currency"
             },
             {
-              "label": "Fun",
-              "value": 240
+              "title": "Casa Home",
+              "subtitle": "Dec 5 · 16:21 · Home goods",
+              "value": -365.8,
+              "format": "currency"
             },
             {
-              "label": "Other",
-              "value": 180
+              "title": "Threadline",
+              "subtitle": "Dec 4 · 11:05 · Clothing",
+              "value": -129.99,
+              "format": "currency"
+            }
+          ],
+          "action": "View all"
+        },
+        {
+          "type": "bar",
+          "span": 4,
+          "title": "Spending",
+          "labels": [
+            "Food",
+            "Bills",
+            "Sporting",
+            "Home",
+            "Clothing",
+            "Other"
+          ],
+          "series": [
+            {
+              "name": "This month",
+              "data": [
+                820,
+                640,
+                380,
+                560,
+                310,
+                240
+              ]
+            },
+            {
+              "name": "Average",
+              "data": [
+                740,
+                610,
+                220,
+                420,
+                290,
+                260
+              ]
             }
           ],
           "format": "currency",
-          "size": 190
+          "tabs": [
+            "Radar",
+            "Breakdown"
+          ]
         },
         {
-          "type": "actions",
-          "span": 3,
-          "title": "Transfer",
+          "type": "quicksend",
+          "span": 4,
+          "title": "Quick transfer",
+          "people": [
+            "Maya Lin",
+            "Jonas Berg",
+            "Ada Nwosu",
+            "Leo Park",
+            "Sara Lind",
+            "Omar Ali",
+            "Nia Bell",
+            "Ivy Stone",
+            "Kofi Mensah",
+            "Lena Fox",
+            "Raj Patel",
+            "Grace Kim"
+          ],
+          "amounts": [
+            50,
+            100,
+            500,
+            1000,
+            2500
+          ],
+          "selected": 1,
+          "note": "Custom amount allowed · from Universal ••9423"
+        },
+        {
+          "type": "cardstack",
+          "span": 4,
+          "title": "Cards",
+          "action": "Add new card",
           "items": [
             {
-              "label": "Maya",
-              "icon": "user",
-              "toast": "Transfer to Maya Okafor"
+              "last4": "1180",
+              "expiry": "02/27",
+              "network": "VISA",
+              "status": "Platina · $500.25"
             },
             {
-              "label": "Leo",
-              "icon": "user",
-              "toast": "Transfer to Leo Brandt"
-            },
-            {
-              "label": "Priya",
-              "icon": "user",
-              "toast": "Transfer to Priya Raman"
-            },
-            {
-              "label": "Tomás",
-              "icon": "user",
-              "toast": "Transfer to Tomás Ruiz"
+              "last4": "9423",
+              "expiry": "06/28",
+              "network": "VISA",
+              "status": "Universal · $8,523.20"
             }
           ]
         },
         {
-          "type": "progress",
+          "type": "segbar",
           "span": 4,
-          "title": "Budget",
+          "title": "Credit limit",
+          "subtitle": "$22,000 · USD",
           "items": [
             {
-              "label": "Food",
-              "value": 620,
-              "max": 700
+              "label": "Platina",
+              "value": 3100
             },
             {
-              "label": "Transport",
-              "value": 280,
-              "max": 250
-            },
-            {
-              "label": "Fun",
-              "value": 240,
-              "max": 300
+              "label": "Universal",
+              "value": 5300
             }
           ],
-          "format": "currency"
-        },
-        {
-          "type": "list",
-          "span": 8,
-          "title": "Transactions",
-          "items": [
-            {
-              "title": "Grocery market",
-              "subtitle": "Food · Card 4821",
-              "value": -84.2,
-              "meta": "Today",
-              "icon": "cart",
-              "format": "currency"
-            },
-            {
-              "title": "Salary",
-              "subtitle": "Income · Transfer",
-              "value": 5400,
-              "meta": "Dec 05",
-              "icon": "wallet",
-              "format": "currency"
-            },
-            {
-              "title": "Streaming plan",
-              "subtitle": "Subscriptions",
-              "value": -15.99,
-              "meta": "Dec 04",
-              "icon": "play",
-              "format": "currency"
-            },
-            {
-              "title": "Coffee corner",
-              "subtitle": "Food · Card 4821",
-              "value": -6.5,
-              "meta": "Dec 04",
-              "icon": "gift",
-              "format": "currency"
-            },
-            {
-              "title": "Electric bill",
-              "subtitle": "Utilities",
-              "value": -112.4,
-              "meta": "Dec 03",
-              "icon": "zap",
-              "format": "currency"
-            },
-            {
-              "title": "Freelance payout",
-              "subtitle": "Income · Transfer",
-              "value": 1250,
-              "meta": "Dec 02",
-              "icon": "briefcase",
-              "format": "currency"
-            }
-          ]
+          "max": 22000,
+          "format": "currency",
+          "caption": "Credit used $8,400 of $22,000"
         },
         {
           "type": "note",
           "span": 4,
+          "title": "How to reduce expenses by 25%?",
+          "text": "Three changes that cut the average household budget by a quarter.",
           "icon": "sparkle",
-          "title": "Tip",
-          "text": "You’re $30 over on transport. Switching two rides a week to transit would get you back under budget."
+          "cta": {
+            "label": "Learn more"
+          }
+        },
+        {
+          "type": "line",
+          "span": 12,
+          "title": "Budget",
+          "labels": [
+            "W1",
+            "W2",
+            "W3",
+            "W4",
+            "W5",
+            "W6"
+          ],
+          "series": [
+            {
+              "name": "Spent",
+              "data": [
+                3900,
+                8200,
+                12600,
+                17800,
+                22400,
+                26590.4
+              ]
+            }
+          ],
+          "format": "currency",
+          "subtitle": "$26,590.40 this month",
+          "tabs": [
+            "Month",
+            "Quarter"
+          ]
+        }
+      ],
+      "subtitle": "Financial overview",
+      "tabs": [
+        "Financial overview",
+        "Personal expenses",
+        "Business accounts",
+        "Crypto & assets"
+      ],
+      "actions": [
+        {
+          "label": "Reports & statements"
         }
       ]
     },
@@ -200,175 +292,380 @@
           "title": "Transactions",
           "columns": [
             {
-              "key": "title",
-              "label": "Description",
-              "type": "strong"
+              "key": "m",
+              "label": "Merchant",
+              "type": "person"
             },
             {
-              "key": "subtitle",
-              "label": "Category"
+              "key": "d",
+              "label": "Date · time"
             },
             {
-              "key": "meta",
-              "label": "Date"
+              "key": "c",
+              "label": "Category",
+              "type": "badge"
             },
             {
-              "key": "value",
+              "key": "a",
               "label": "Amount",
               "type": "money"
             }
           ],
           "rows": [
             {
-              "title": "Grocery market",
-              "subtitle": "Food · Card 4821",
-              "value": -84.2,
-              "meta": "Today",
-              "icon": "cart",
-              "format": "currency"
+              "m": "Fresh Market",
+              "d": "Dec 7 · 09:14",
+              "a": -84.2,
+              "c": "Food"
             },
             {
-              "title": "Salary",
-              "subtitle": "Income · Transfer",
-              "value": 5400,
-              "meta": "Dec 05",
-              "icon": "wallet",
-              "format": "currency"
+              "m": "Power & Light Co",
+              "d": "Dec 6 · 18:02",
+              "a": -142.5,
+              "c": "Bills"
             },
             {
-              "title": "Streaming plan",
-              "subtitle": "Subscriptions",
-              "value": -15.99,
-              "meta": "Dec 04",
-              "icon": "play",
-              "format": "currency"
+              "m": "Peak Sports",
+              "d": "Dec 6 · 12:40",
+              "a": -219,
+              "c": "Sporting goods"
             },
             {
-              "title": "Coffee corner",
-              "subtitle": "Food · Card 4821",
-              "value": -6.5,
-              "meta": "Dec 04",
-              "icon": "gift",
-              "format": "currency"
+              "m": "Casa Home",
+              "d": "Dec 5 · 16:21",
+              "a": -365.8,
+              "c": "Home goods"
             },
             {
-              "title": "Electric bill",
-              "subtitle": "Utilities",
-              "value": -112.4,
-              "meta": "Dec 03",
-              "icon": "zap",
-              "format": "currency"
+              "m": "Threadline",
+              "d": "Dec 4 · 11:05",
+              "a": -129.99,
+              "c": "Clothing"
             },
             {
-              "title": "Freelance payout",
-              "subtitle": "Income · Transfer",
-              "value": 1250,
-              "meta": "Dec 02",
-              "icon": "briefcase",
-              "format": "currency"
-            },
-            {
-              "title": "Airline ticket",
-              "subtitle": "Travel",
-              "value": -389,
-              "meta": "Nov 30",
-              "icon": "globe",
-              "format": "currency"
-            },
-            {
-              "title": "Gym membership",
-              "subtitle": "Health",
-              "value": -45,
-              "meta": "Nov 29",
-              "icon": "heart",
-              "format": "currency"
+              "m": "Salary · Halden",
+              "d": "Dec 1 · 08:00",
+              "a": 8400,
+              "c": "Income"
             }
           ],
-          "searchable": true
+          "searchable": true,
+          "tabs": [
+            "All",
+            "Income",
+            "Spending"
+          ]
+        }
+      ],
+      "subtitle": "Every payment in and out"
+    },
+    {
+      "id": "cards",
+      "title": "Cards",
+      "icon": "card",
+      "widgets": [
+        {
+          "type": "cardstack",
+          "span": 4,
+          "title": "Cards",
+          "action": "Add new card",
+          "items": [
+            {
+              "last4": "1180",
+              "expiry": "02/27",
+              "network": "VISA",
+              "status": "Platina · $500.25"
+            },
+            {
+              "last4": "9423",
+              "expiry": "06/28",
+              "network": "VISA",
+              "status": "Universal · $8,523.20"
+            }
+          ]
+        },
+        {
+          "type": "progress",
+          "span": 8,
+          "title": "Card limits",
+          "items": [
+            {
+              "label": "Platina · $500.25 used of $2,000",
+              "value": 25
+            },
+            {
+              "label": "Universal · $8,523.20 used of $20,000",
+              "value": 43
+            }
+          ]
+        }
+      ],
+      "subtitle": "Cards and credit",
+      "actions": [
+        {
+          "label": "Add new card"
         }
       ]
     },
     {
-      "id": "settings",
-      "title": "Settings",
-      "icon": "settings",
+      "id": "transfers",
+      "title": "Transfers",
+      "icon": "send",
       "widgets": [
         {
-          "type": "settings",
-          "span": 7,
-          "title": "Workspace",
-          "fields": [
-            {
-              "label": "Workspace name",
-              "type": "text",
-              "value": "My workspace"
-            },
-            {
-              "label": "Currency",
-              "type": "select",
-              "options": [
-                "USD",
-                "EUR",
-                "GBP",
-                "NGN"
-              ],
-              "value": "USD"
-            },
-            {
-              "label": "Email digests",
-              "help": "Weekly summary every Monday",
-              "type": "toggle",
-              "value": true
-            },
-            {
-              "label": "Two-factor sign-in",
-              "type": "toggle",
-              "value": true
-            },
-            {
-              "label": "Compact tables",
-              "type": "toggle",
-              "value": false
-            }
+          "type": "quicksend",
+          "span": 6,
+          "title": "Quick transfer",
+          "people": [
+            "Maya Lin",
+            "Jonas Berg",
+            "Ada Nwosu",
+            "Leo Park",
+            "Sara Lind",
+            "Omar Ali",
+            "Nia Bell",
+            "Ivy Stone",
+            "Kofi Mensah",
+            "Lena Fox",
+            "Raj Patel",
+            "Grace Kim"
           ],
-          "save": "Save changes"
+          "amounts": [
+            50,
+            100,
+            500,
+            1000,
+            2500
+          ],
+          "selected": 1,
+          "note": "Custom amount allowed · from Universal ••9423"
         },
         {
-          "type": "profile",
-          "span": 5,
-          "name": "Maya Okafor",
-          "role": "Owner",
-          "stats": [
+          "type": "list",
+          "span": 6,
+          "title": "Recent transfers",
+          "items": [
             {
-              "label": "Projects",
-              "value": 12
+              "title": "Maya Lin",
+              "subtitle": "Today",
+              "value": -100,
+              "format": "currency"
             },
             {
-              "label": "Clients",
-              "value": 48
+              "title": "Jonas Berg",
+              "subtitle": "Yesterday",
+              "value": -50,
+              "format": "currency"
             },
             {
-              "label": "Years",
-              "value": 4
+              "title": "Ada Nwosu",
+              "subtitle": "Dec 4",
+              "value": -500,
+              "format": "currency"
+            },
+            {
+              "title": "Leo Park",
+              "subtitle": "Dec 2",
+              "value": -1000,
+              "format": "currency"
+            },
+            {
+              "title": "Sara Lind",
+              "subtitle": "Nov 29",
+              "value": -50,
+              "format": "currency"
             }
           ]
         }
-      ]
+      ],
+      "subtitle": "Send money to favourites"
+    },
+    {
+      "id": "budget",
+      "title": "Budget",
+      "icon": "pie",
+      "widgets": [
+        {
+          "type": "line",
+          "span": 8,
+          "title": "Budget",
+          "labels": [
+            "W1",
+            "W2",
+            "W3",
+            "W4",
+            "W5",
+            "W6"
+          ],
+          "series": [
+            {
+              "name": "Spent",
+              "data": [
+                3900,
+                8200,
+                12600,
+                17800,
+                22400,
+                26590.4
+              ]
+            }
+          ],
+          "format": "currency",
+          "subtitle": "$26,590.40 this month",
+          "tabs": [
+            "Month",
+            "Quarter"
+          ]
+        },
+        {
+          "type": "donut",
+          "span": 4,
+          "title": "By category",
+          "items": [
+            {
+              "label": "Food",
+              "value": 820
+            },
+            {
+              "label": "Bills",
+              "value": 640
+            },
+            {
+              "label": "Sporting goods",
+              "value": 380
+            },
+            {
+              "label": "Home goods",
+              "value": 560
+            },
+            {
+              "label": "Clothing",
+              "value": 310
+            },
+            {
+              "label": "Other",
+              "value": 240
+            }
+          ],
+          "format": "currency",
+          "center": {
+            "label": "This month",
+            "value": "$2,950"
+          }
+        },
+        {
+          "type": "bar",
+          "span": 12,
+          "title": "Spending",
+          "labels": [
+            "Food",
+            "Bills",
+            "Sporting",
+            "Home",
+            "Clothing",
+            "Other"
+          ],
+          "series": [
+            {
+              "name": "This month",
+              "data": [
+                820,
+                640,
+                380,
+                560,
+                310,
+                240
+              ]
+            },
+            {
+              "name": "Average",
+              "data": [
+                740,
+                610,
+                220,
+                420,
+                290,
+                260
+              ]
+            }
+          ],
+          "format": "currency",
+          "tabs": [
+            "Radar",
+            "Breakdown"
+          ]
+        }
+      ],
+      "subtitle": "Where the month is going"
+    },
+    {
+      "id": "reports",
+      "title": "Reports",
+      "icon": "file",
+      "widgets": [
+        {
+          "type": "list",
+          "span": 6,
+          "title": "Reports & statements",
+          "items": [
+            {
+              "title": "Monthly statement",
+              "subtitle": "PDF · November 2026",
+              "icon": "file",
+              "badge": "Download"
+            },
+            {
+              "title": "Tax invoice summary Q2",
+              "subtitle": "PDF · Apr–Jun 2026",
+              "icon": "file",
+              "badge": "Download"
+            },
+            {
+              "title": "Full expenses",
+              "subtitle": "CSV · year to date",
+              "icon": "file",
+              "badge": "Download"
+            }
+          ]
+        },
+        {
+          "type": "settings",
+          "span": 6,
+          "title": "Account",
+          "fields": [
+            {
+              "label": "Name",
+              "value": "Clinton Boniface"
+            },
+            {
+              "label": "Default view",
+              "type": "select",
+              "options": [
+                "Financial overview",
+                "Personal expenses",
+                "Business accounts",
+                "Crypto & assets"
+              ],
+              "value": "Financial overview"
+            },
+            {
+              "label": "Monthly statement by email",
+              "type": "toggle",
+              "value": true
+            }
+          ],
+          "save": "Save"
+        }
+      ],
+      "subtitle": "Statements and exports"
     }
   ],
-  "features": {
-    "commandPalette": true,
-    "themeToggle": true,
-    "customizer": true,
-    "sidebarCollapse": true,
-    "fullscreen": true,
-    "shortcuts": true,
-    "exportCsv": true,
-    "rowDetails": true,
-    "forms": true,
-    "entrance": true,
-    "live": true,
-    "sound": true,
-    "undo": true
+  "brand": {
+    "name": "TechDSolution",
+    "logo": "../../assets/brand/techdsolution-logo.png",
+    "logoDark": "../../assets/brand/techdsolution-logo-dark.png",
+    "logoMark": "../../assets/brand/techdsolution-mark.png",
+    "logoMarkDark": "../../assets/brand/techdsolution-mark-dark.png",
+    "favicon": "../../assets/brand/techdsolution-icon.png"
   }
 }

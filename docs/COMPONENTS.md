@@ -6,14 +6,14 @@ All widgets also accept: `title`, `subtitle`, `span` (1–12), `rowSpan`, `actio
 
 | Component | What it is | Used by |
 |---|---|---|
-| [`actions`](../src/components/actions/) | Grid of quick-action buttons. | 10 versions |
+| [`actions`](../src/components/actions/) | Grid of quick-action buttons. | 9 versions |
 | [`agenda`](../src/components/agenda/) | Timeline of the day with coloured blocks and attendees. | 21 versions |
 | [`balance`](../src/components/balance/) |  | 7 versions |
 | [`bankcard`](../src/components/bankcard/) | Payment card visual with balance and action buttons. | 3 versions |
-| [`bar`](../src/components/bar/) | Grouped or stacked bar chart with per-bar tooltips. | 43 versions |
+| [`bar`](../src/components/bar/) | Grouped or stacked bar chart with per-bar tooltips. | 44 versions |
 | [`calendar`](../src/components/calendar/) | Month grid with event dots and an upcoming list. | 13 versions |
 | [`cards`](../src/components/cards/) |  | 24 versions |
-| [`cardstack`](../src/components/cardstack/) |  | 6 versions |
+| [`cardstack`](../src/components/cardstack/) |  | 7 versions |
 | [`chat`](../src/components/chat/) | Message thread with suggestions and an input (assistant or inbox). | 29 versions |
 | [`checklist`](../src/components/checklist/) | Tickable task list; updates the “x of y done” subtitle. | 17 versions |
 | [`daystrip`](../src/components/daystrip/) |  | 7 versions |
@@ -32,7 +32,7 @@ All widgets also accept: `title`, `subtitle`, `span` (1–12), `rowSpan`, `actio
 | [`kanban`](../src/components/kanban/) | Drag-and-drop board with per-column counts and totals. | 22 versions |
 | [`kpi`](../src/components/kpi/) | KPI tile: label, big number, change badge and optional sparkline. | 49 versions |
 | [`kpigrid`](../src/components/kpigrid/) |  | 10 versions |
-| [`line`](../src/components/line/) | Line or area chart with hover crosshair and tooltip. Also registered as type "area". | 33 versions |
+| [`line`](../src/components/line/) | Line or area chart with hover crosshair and tooltip. Also registered as type "area". | 34 versions |
 | [`list`](../src/components/list/) | Rows with avatar or icon, title, subtitle, value, badge and meta. Variants for feeds, inboxes and leaderboards. | 48 versions |
 | [`matrix`](../src/components/matrix/) |  | 6 versions |
 | [`monthgrid`](../src/components/monthgrid/) |  | 12 versions |
@@ -40,14 +40,14 @@ All widgets also accept: `title`, `subtitle`, `span` (1–12), `rowSpan`, `actio
 | [`nowplaying`](../src/components/nowplaying/) |  | 1 versions |
 | [`player`](../src/components/player/) |  | 4 versions |
 | [`products`](../src/components/products/) |  | 2 versions |
-| [`profile`](../src/components/profile/) | Person card with avatar, about, tags and stats. | 29 versions |
+| [`profile`](../src/components/profile/) | Person card with avatar, about, tags and stats. | 28 versions |
 | [`progress`](../src/components/progress/) | Labelled progress bars (goals, limits, capacity). | 34 versions |
 | [`projector`](../src/components/projector/) |  | 1 versions |
-| [`quicksend`](../src/components/quicksend/) |  | 4 versions |
+| [`quicksend`](../src/components/quicksend/) |  | 5 versions |
 | [`radar`](../src/components/radar/) |  | 1 versions |
 | [`reps`](../src/components/reps/) |  | 3 versions |
 | [`rings`](../src/components/rings/) |  | 14 versions |
-| [`segbar`](../src/components/segbar/) |  | 12 versions |
+| [`segbar`](../src/components/segbar/) |  | 13 versions |
 | [`settings`](../src/components/settings/) | Settings form with text, select and toggle fields. | 50 versions |
 | [`slots`](../src/components/slots/) |  | 1 versions |
 | [`spotlight`](../src/components/spotlight/) |  | 5 versions |

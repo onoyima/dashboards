@@ -2469,6 +2469,38 @@ html, body { margin: 0; height: 100%; }
 .dk-root[data-skin="planora"] .dk-accent .dk-btn { background: #fff; color: #5a4be6 !important; } .dk-root[data-skin="planora"] .dk-accent p { color: inherit; opacity: .85; }
 .dk-root[data-skin="planora"][data-mode="dark"] .dk-nav .dk-brand-img .dk-logo-i:not(.dk-logo-d) { display: block !important; } .dk-root[data-skin="planora"] .dk-nav .dk-brand-img .dk-logo-d { display: none !important; }
 
+/* ---- src/skins/railime.css ---- */
+/* Skin "railime" (dashboard-v5): cool off-white page, a black 68px icon rail, white r22 cards with a faint border, a lime accent
+   with sage, cream and sky tints; Plus Jakarta Sans. */
+.dk-root.dk-root[data-skin="railime"] {
+  --bg: #f3f5f9; --panel: #fff; --panel-solid: #fff; --panel-border: #eceef3; --tile: #f5f4ed; --chip: #dde7cb; --nav-bg: #0e1113;
+  --panel-shadow: none; --text: #0e1113; --muted: #6b7078; --line: #eef0f4; --track: #eef0f4; --ink: #0e1113; --radius: 22px; --gap: 14px;
+  --accent: #0e1113; --accent-2: #cbf22f; --s1: #0e1113; --s2: #cbf22f; --s3: #9fb88a; --s4: #8fb6f0; --s5: #f0c35a; --s6: #e8908f; --s7: #cfd3da;
+  --hero-bg: #cbf22f; --hero-ink: #0e1113; --dark-card: #0e1113; --tab-active: #0e1113; --tab-active-ink: #fff; --font: "Plus Jakarta Sans", Inter, ui-sans-serif, system-ui, sans-serif;
+}
+.dk-root.dk-root[data-skin="railime"][data-mode="dark"] {
+  --bg: #0b0d0f; --panel: #15181b; --panel-solid: #15181b; --panel-border: rgba(255, 255, 255, .06); --tile: #1b1f22; --chip: #2a3320; --text: #f2f4f6; --muted: #9aa0a8; --line: rgba(255, 255, 255, .07); --track: #22262a; --ink: #f2f4f6;
+  --accent: #cbf22f !important; --s1: #cbf22f; --s2: #7a8f2a; --tab-active: #cbf22f; --tab-active-ink: #0b0d0f;
+}
+.dk-root[data-skin="railime"] .dk-app { grid-template-columns: 68px minmax(0, 1fr); gap: 22px; }
+.dk-root[data-skin="railime"] .dk-nav { background: #0e1113; border: 0; width: 68px; align-items: center; }
+.dk-root[data-skin="railime"] .dk-nav .dk-brand-img .dk-logo-d { display: block !important; } .dk-root[data-skin="railime"] .dk-nav .dk-brand-img .dk-logo-i:not(.dk-logo-d) { display: none !important; }
+.dk-root[data-skin="railime"] .dk-nav > .dk-brand b { display: none; } .dk-root[data-skin="railime"] .dk-brand-img { width: 44px; }
+.dk-root[data-skin="railime"] .dk-nav-i { color: #8a9098; border-radius: 14px; }
+.dk-root[data-skin="railime"] .dk-nav-i:hover { background: rgba(255, 255, 255, .08); color: #fff; }
+.dk-root[data-skin="railime"] .dk-nav-i.on { background: #cbf22f; color: #0e1113; }
+.dk-root[data-skin="railime"] .dk-collapse, .dk-root[data-skin="railime"] .dk-nav-user { color: #e5e7eb; }
+.dk-root[data-skin="railime"] .dk-head-t h1 { font-size: 30px; font-weight: 700; letter-spacing: -.03em; }
+.dk-root[data-skin="railime"] .dk-search, .dk-root[data-skin="railime"] .dk-icon-btn { background: var(--panel-solid); border: 1px solid var(--panel-border); border-radius: 14px; }
+.dk-root[data-skin="railime"] .dk-btn { border-radius: 14px; background: #0e1113; color: #fff !important; --accent-ink: #fff; }
+.dk-root[data-skin="railime"][data-mode="dark"] .dk-btn:not(.dk-btn-sec) { background: #cbf22f; color: #0e1113 !important; }
+.dk-root[data-skin="railime"] .dk-btn-sec { background: var(--panel-solid); color: var(--text) !important; border: 1px solid var(--panel-border); }
+.dk-root[data-skin="railime"] .dk-w-note { background: #cbf22f; border-color: transparent; } .dk-root[data-skin="railime"] .dk-w-note * { color: #0e1113; }
+.dk-root[data-skin="railime"] .dk-w-note .dk-btn { background: #0e1113 !important; color: #fff !important; }
+.dk-root[data-skin="railime"] .dk-ichip { background: #dde7cb; color: #0e1113; }
+.dk-root[data-skin="railime"][data-mode="dark"] .dk-ichip { background: #2a3320; color: #cbf22f; }
+.dk-root[data-skin="railime"] .dk-nav .dk-brand-img .dk-logo-i { width: 40px; height: auto; } .dk-root[data-skin="railime"] .dk-nav > .dk-brand { justify-content: center; padding-left: 0; padding-right: 0; }
+
 /* ---- src/skins/slate.css ---- */
 /* Skin "slate" (ai-dashboard-v2): cool grey page, light panels, flat white r22 cards, a near-black balance card, grey bars with
    the active one in orange, peach chips; Inter. */
