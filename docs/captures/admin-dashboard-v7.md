@@ -1,4 +1,4 @@
-# admin-dashboard-v7 — Full preview capture (2026-12-07, partial: Orders…Roadmap pages did not switch during capture, recapture later)
+# admin-dashboard-v7 — Full preview capture (2026-12-07; Roadmap page not reached)
 
 Domain: liquid-glass digital-product store admin (sells UI kits/templates: one-time sales + subscriptions).
 
@@ -27,5 +27,29 @@ Overview, Orders (2), Products (2), Customers, Analytics, Plans, Coupons, Review
 ## Settings
 Store profile (name, domain, contact/support email, catalogue limit 20/40, Save); Checkout & alerts toggles (Guest checkout, Sales tax, Abandoned-cart emails, Order alerts, Review alerts, Weekly digest); Background wallpapers Pine / Midnight / Graphite / Sandstone / Mist; Glass tint Clear / Frost / Linen / Sage / Stone / Slate / Onyx; Effects (Card tilt, Glow, Animations); Sample data Reset.
 
-## Still to capture
-Orders, Products, Customers, Analytics, Plans, Coupons, Reviews, Goals, Roadmap.
+## Orders
+"1,123 orders since September 1 · 2 today", Export CSV. KPIs Revenue today, Orders today, Pending payments, Refunded 30d. Tabs All 380 / Paid 352 / Pending 2 / Refunded 16 / Failed 10; range Today / 7 / 30 days / All. Table Order #CX-##### + age / Customer (initials, country) / Items (product + category, "+2 more") / Payment (Card, Apple Pay) / Total / Status.
+
+## Products
+"21 products · 20 of 40 catalogue slots used", New product. KPIs Revenue 30d, Sold 30d, Avg rating, Best seller. Tabs All 21 / Published 18 / Draft 2 / Archived 1; sort Best selling / Newest / Highest price / Top rated; category chips (Dashboards 5, Login & auth 3, Navigation 3, Commerce 3, Cards & sections 4, Motion 3). Product cards: status, BESTSELLER badge, name, price, category, star rating, sales 30d, 30-day revenue, sold total.
+
+## Customers
+"600 customers · 193 on a plan", Export CSV. KPIs Customers, New 30d, Subscribers, Avg lifetime value. Tabs All 600 / New 72 / Returning 315 / VIP 2 / Subscribers 193. Table Customer (+VIP tag, email) / Country flag code / Orders / Lifetime value / Last order / Plan.
+
+## Analytics
+Date range "Nov 8 – Dec 7", 7/30/90 days, Export CSV, Ask the assistant. KPIs Revenue, Paid orders, Visitors, Conversion (vs previous 30 days). Tabs Overview / Revenue / Traffic / Products / Customers. Revenue per day bars (best day marked); "What stands out" tiles (Best day, Top source Instagram 31%, Busiest hour 1PM, Top category, Top country, Average order); Conversion funnel; Revenue forecast (+3M/+6M, next month, trend per month).
+
+## Plans
+"193 subscribers · $4,647 a month". KPIs MRR, Subscribers, Avg per subscriber, Churn. Plan cards Starter $9/mo (93 subs, 18% MRR), Business 2.0 $29/mo BEST SELLING / MOST POPULAR (87, 54%), Enterprise $99/mo (13, 28%) with feature lists, "On the pricing page" toggle, editable price. Recurring revenue by plan stacked 12 months; This month: New subscriptions +$600, Cancellations −$18, Net change; Latest subscriptions feed.
+
+## Coupons
+"3 running now", New coupon. KPIs Running, Times used, Discount given, Sales with a coupon. Tabs All 5 / Running 3 / Paused 1 / Ended 1. Coupon tiles: code, status, discount, used/limit bar, $ in sales, end date.
+
+## Reviews
+"2 waiting for you"; rating summary with 5★–1★ bars, Replied to 19%, 4★ and up 81%. Tabs All 64 / Waiting 2 / Live 58 / Hidden 4 + star filter. Review rows: product, reviewer · time, status, stars, text, actions Publish / Hide / Reply.
+
+## Goals
+"8 goals · 4 on track · 1 at risk", New goal; average progress ring; counts On track / At risk / Behind / Done; tabs. Goal cards: scope · metric, title, status chip, value / target bar %, due date · days left, "$X a day to finish", Updates itself / Checked in by hand.
+
+## Roadmap
+Not captured (nav badge "2 in review").
