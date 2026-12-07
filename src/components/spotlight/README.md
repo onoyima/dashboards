@@ -8,55 +8,36 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
 
 **Files:** `spotlight.css`, `spotlight.js`
 
-**Used in 3 versions:** [dashboard-v29](../../../versions/dashboard-v29/), [dashboard-v55](../../../versions/dashboard-v55/), [dashboard-v60](../../../versions/dashboard-v60/)
+**Used in 4 versions:** [admin-dashboard-v5](../../../versions/admin-dashboard-v5/), [dashboard-v29](../../../versions/dashboard-v29/), [dashboard-v55](../../../versions/dashboard-v55/), [dashboard-v60](../../../versions/dashboard-v60/)
 
-## Example (from `dashboard-v29`)
+## Example (from `admin-dashboard-v5`)
 
 ```json
 {
   "type": "spotlight",
   "span": 4,
   "dark": true,
-  "title": "Top deal",
-  "eyebrow": "Hottest in the pipeline",
-  "headline": "Zenith Retail",
-  "chip": "Negotiation",
-  "text": "Store rollout · $96,000",
+  "eyebrow": "Team spotlight · Riverside (HQ)",
+  "title": "Olena Marchenko",
+  "subtitle": "Team lead",
+  "chip": "23% of this month",
   "facts": [
     {
-      "label": "Closes",
-      "value": "11 Dec"
+      "label": "Commission",
+      "value": "$9,850"
     },
     {
-      "label": "Owner",
-      "value": "Amara"
-    }
-  ],
-  "meter": {
-    "label": "Likely to close",
-    "value": 75
-  },
-  "steps": [
-    {
-      "label": "Discovery",
-      "done": true
+      "label": "Open deals",
+      "value": "9"
     },
     {
-      "label": "Demo",
-      "done": true
-    },
-    {
-      "label": "Proposal",
-      "done": true
-    },
-    {
-      "label": "Final terms",
-      "now": true
+      "label": "Closed",
+      "value": "23"
     }
   ],
   "actions": [
-    "Open deal",
-    "Call"
+    "Message",
+    "Profile"
   ]
 }
 ```

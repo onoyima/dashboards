@@ -354,9 +354,9 @@
   {
     "id": "admin-dashboard-v5",
     "name": "Studio Desk",
-    "category": "Agency admin",
-    "style": "Clean with violet accent, team spotlight + performance gauge",
-    "bestFor": "Agency and studio admins: team spotlight, performance, reports, analytics.",
+    "category": "Real-estate agency admin",
+    "style": "Reddish liquid glass: frosted white cards with a sheen over a deep wine and crimson wallpaper, glass sidebar, dark glass pills, orange-red tints; Inter Tight",
+    "bestFor": "Agencies with agents and offices: commissions, payouts, listings moderation, clients, a support desk, roles, billing, activity and system health.",
     "source": {
       "name": "Admin Dashboard v5",
       "url": "https://codexrui.com/components/admin-dashboard-v5"
@@ -365,9 +365,9 @@
   {
     "id": "admin-dashboard-v2",
     "name": "Commission",
-    "category": "Agency / sales commissions",
-    "style": "Mono dark with lime accent, animated stats, team tiles",
-    "bestFor": "Commission and incentive tracking: affiliate programs, agency payouts, broker teams.",
+    "category": "Real-estate agency admin",
+    "style": "Deep navy liquid glass over a blue aurora wallpaper, transparent sidebar with the full nav, frosted white cards with green / amber / red status tints; Inter",
+    "bestFor": "The same agency control centre as Studio Desk in a calm ocean look: commission, offices, people, listings review, payouts, support and system health.",
     "source": {
       "name": "Admin Dashboard v2",
       "url": "https://codexrui.com/components/admin-dashboard-v2"

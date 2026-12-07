@@ -8,35 +8,59 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
 
 **Files:** `kpigrid.css`, `kpigrid.js`
 
-**Used in 7 versions:** [admin-dashboard-v20](../../../versions/admin-dashboard-v20/), [admin-dashboard-v7](../../../versions/admin-dashboard-v7/), [dashboard-v26](../../../versions/dashboard-v26/), [dashboard-v29](../../../versions/dashboard-v29/), [dashboard-v40](../../../versions/dashboard-v40/), [dashboard-v60](../../../versions/dashboard-v60/), [dashboard-v64](../../../versions/dashboard-v64/)
+**Used in 9 versions:** [admin-dashboard-v2](../../../versions/admin-dashboard-v2/), [admin-dashboard-v20](../../../versions/admin-dashboard-v20/), [admin-dashboard-v5](../../../versions/admin-dashboard-v5/), [admin-dashboard-v7](../../../versions/admin-dashboard-v7/), [dashboard-v26](../../../versions/dashboard-v26/), [dashboard-v29](../../../versions/dashboard-v29/), [dashboard-v40](../../../versions/dashboard-v40/), [dashboard-v60](../../../versions/dashboard-v60/), [dashboard-v64](../../../versions/dashboard-v64/)
 
-## Example (from `admin-dashboard-v20`)
+## Example (from `admin-dashboard-v2`)
 
 ```json
 {
   "type": "kpigrid",
-  "span": 8,
-  "cols": 3,
+  "span": 12,
+  "cols": 4,
   "items": [
     {
-      "label": "Waiting to ship",
-      "value": 13,
-      "icon": "truck",
-      "deltaLabel": "oldest 2 days ago"
+      "label": "Active people",
+      "value": "11",
+      "highlight": false
     },
     {
-      "label": "New customers · 30d",
-      "value": 93,
-      "icon": "users",
-      "delta": 13.4
+      "label": "Waiting for review",
+      "value": "6",
+      "highlight": false
     },
     {
-      "label": "Subscription MRR",
-      "value": 7063,
-      "icon": "refresh",
+      "label": "Open deals",
+      "value": "49 · $4.9M",
+      "highlight": false
+    },
+    {
+      "label": "Commission this month",
+      "value": 42500,
       "format": "currency",
-      "delta": 3.2,
+      "delta": 5,
       "highlight": true
+    },
+    {
+      "label": "New leads · 7d",
+      "value": 109,
+      "format": null,
+      "delta": 22,
+      "highlight": false
+    },
+    {
+      "label": "Lead conversion",
+      "value": "2.9%",
+      "highlight": false
+    },
+    {
+      "label": "Open support",
+      "value": "4",
+      "highlight": false
+    },
+    {
+      "label": "System uptime",
+      "value": "99.96%",
+      "highlight": false
     }
   ]
 }

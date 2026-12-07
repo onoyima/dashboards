@@ -34,3 +34,6 @@
 .dk-root[data-skin="pine"] .dk-btn-sec { background: rgba(255, 255, 255, .72); color: #131816; border: 1px solid rgba(255, 255, 255, .55); }
 .dk-root[data-skin="pine"] .dk-nav > .dk-brand .dk-logo-i { height: 18px; } .dk-root[data-skin="pine"] .dk-nav > .dk-brand b { font-size: 14px; }
 .dk-root[data-skin="pine"], .dk-root[data-skin="clay"] { min-height: 100vh; }
+.dk-root[data-skin="pine"] .dk-promo { background: linear-gradient(155deg, rgba(255, 255, 255, .22), rgba(255, 255, 255, .08)); border: 1px solid rgba(255, 255, 255, .2); color: #fff; }
+.dk-root[data-skin="pine"] .dk-promo .dk-btn { background: #fff; color: #121417 !important; }
+.dk-root[data-skin="pine"][data-mode="dark"] .dk-btn-sec { background: rgba(255, 255, 255, .08); color: var(--text); border-color: rgba(255, 255, 255, .12); }

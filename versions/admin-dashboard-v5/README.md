@@ -1,8 +1,8 @@
 # Studio Desk · `admin-dashboard-v5`
 
-**Agency admin.** Clean with violet accent, team spotlight + performance gauge.
+**Real-estate agency admin.** Reddish liquid glass: frosted white cards with a sheen over a deep wine and crimson wallpaper, glass sidebar, dark glass pills, orange-red tints; Inter Tight.
 
-**Best for:** Agency and studio admins: team spotlight, performance, reports, analytics.
+**Best for:** Agencies with agents and offices: commissions, payouts, listings moderation, clients, a support desk, roles, billing, activity and system health.
 
 Inspired by: [Admin Dashboard v5](https://codexrui.com/components/admin-dashboard-v5) (layout reference only; code, names and data are original).
 
@@ -17,8 +17,8 @@ Inspired by: [Admin Dashboard v5](https://codexrui.com/components/admin-dashboar
 
 | | |
 |---|---|
-| Theme | preset `clean`, accent `#7048e8` |
+| Theme | preset `clean`, accent `#e5402a` |
 | Navigation | `sidebar` |
-| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo` |
-| Pages (5) | Home, Team, Clients, Reports, Settings |
-| Components | [bar](../../src/components/bar/), [donut](../../src/components/donut/), [gauge](../../src/components/gauge/), [heatmap](../../src/components/heatmap/), [line](../../src/components/line/), [list](../../src/components/list/), [profile](../../src/components/profile/), [progress](../../src/components/progress/), [settings](../../src/components/settings/), [stats](../../src/components/stats/), [table](../../src/components/table/) |
+| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo`, `searchPlaceholder`, `palettes` |
+| Pages (15) | Overview, Reports, Tasks, Team, Roles & access, Clients, Support, Announcements, Moderation, Finance, Billing, Activity log, Integrations, System, Settings |
+| Components | [bar](../../src/components/bar/), [cards](../../src/components/cards/), [chat](../../src/components/chat/), [checklist](../../src/components/checklist/), [donut](../../src/components/donut/), [funnel](../../src/components/funnel/), [gauge](../../src/components/gauge/), [kpi](../../src/components/kpi/), [kpigrid](../../src/components/kpigrid/), [line](../../src/components/line/), [list](../../src/components/list/), [matrix](../../src/components/matrix/), [segbar](../../src/components/segbar/), [settings](../../src/components/settings/), [spotlight](../../src/components/spotlight/), [table](../../src/components/table/) |

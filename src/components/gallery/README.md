@@ -8,40 +8,86 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
 
 **Files:** `gallery.css`, `gallery.js`
 
-**Used in 9 versions:** [admin-dashboard-v2](../../../versions/admin-dashboard-v2/), [dashboard-v18](../../../versions/dashboard-v18/), [dashboard-v22](../../../versions/dashboard-v22/), [dashboard-v26](../../../versions/dashboard-v26/), [dashboard-v29](../../../versions/dashboard-v29/), [dashboard-v60](../../../versions/dashboard-v60/), [dashboard-v63](../../../versions/dashboard-v63/), [glassy-analytics-dashboard](../../../versions/glassy-analytics-dashboard/), [skeuomorphism-crm-dashboard](../../../versions/skeuomorphism-crm-dashboard/)
+**Used in 8 versions:** [dashboard-v18](../../../versions/dashboard-v18/), [dashboard-v22](../../../versions/dashboard-v22/), [dashboard-v26](../../../versions/dashboard-v26/), [dashboard-v29](../../../versions/dashboard-v29/), [dashboard-v60](../../../versions/dashboard-v60/), [dashboard-v63](../../../versions/dashboard-v63/), [glassy-analytics-dashboard](../../../versions/glassy-analytics-dashboard/), [skeuomorphism-crm-dashboard](../../../versions/skeuomorphism-crm-dashboard/)
 
-## Example (from `admin-dashboard-v2`)
+## Example (from `dashboard-v18`)
 
 ```json
 {
   "type": "gallery",
   "span": 12,
-  "title": "Team",
   "cols": 4,
+  "title": "All videos",
+  "tabs": [
+    "All",
+    "Surgery",
+    "Lectures",
+    "Uploads"
+  ],
   "items": [
     {
-      "title": "Maya Okafor",
-      "subtitle": "$14.2k earned",
-      "icon": "user",
-      "tone": 0
+      "title": "Cranial approach · step by step",
+      "subtitle": "Dr. Amina Yusuf",
+      "icon": "play",
+      "tone": 0,
+      "badge": "Surgery",
+      "meta": "14:22"
     },
     {
-      "title": "Leo Brandt",
-      "subtitle": "$12.9k earned",
-      "icon": "user",
-      "tone": 2
+      "title": "Spinal fusion planning",
+      "subtitle": "Dr. Daniel Osei",
+      "icon": "play",
+      "tone": 1,
+      "badge": "Surgery",
+      "meta": "11:08"
     },
     {
-      "title": "Priya Raman",
-      "subtitle": "$11.3k earned",
-      "icon": "user",
-      "tone": 4
+      "title": "Neuro-anatomy refresher",
+      "subtitle": "Mei Tanaka",
+      "icon": "play",
+      "tone": 2,
+      "badge": "Lectures",
+      "meta": "18:40"
     },
     {
-      "title": "Tomás Ruiz",
-      "subtitle": "$9.8k earned",
-      "icon": "user",
-      "tone": 6
+      "title": "Microscope set-up checklist",
+      "subtitle": "Rafael Costa",
+      "icon": "play",
+      "tone": 3,
+      "badge": "Uploads",
+      "meta": "06:15"
+    },
+    {
+      "title": "Case review · tumour resection",
+      "subtitle": "Dr. Amina Yusuf",
+      "icon": "play",
+      "tone": 4,
+      "badge": "Surgery",
+      "meta": "09:52"
+    },
+    {
+      "title": "Ward rounds handover",
+      "subtitle": "Leah Brennan",
+      "icon": "play",
+      "tone": 5,
+      "badge": "Lectures",
+      "meta": "07:30"
+    },
+    {
+      "title": "Suturing masterclass",
+      "subtitle": "Kofi Mensah",
+      "icon": "play",
+      "tone": 6,
+      "badge": "Lectures",
+      "meta": "04:44"
+    },
+    {
+      "title": "Post-op imaging walkthrough",
+      "subtitle": "Mei Tanaka",
+      "icon": "play",
+      "tone": 7,
+      "badge": "Uploads",
+      "meta": "03:20"
     }
   ]
 }

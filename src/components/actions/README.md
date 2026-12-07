@@ -8,47 +8,46 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
 
 **Files:** `actions.css`, `actions.js`
 
-**Used in 6 versions:** [admin-dashboard-v20](../../../versions/admin-dashboard-v20/), [admin-dashboard-v7](../../../versions/admin-dashboard-v7/), [dashboard-v14](../../../versions/dashboard-v14/), [dashboard-v5](../../../versions/dashboard-v5/), [dashboard-v63](../../../versions/dashboard-v63/), [glassy-dashboard-v2](../../../versions/glassy-dashboard-v2/)
+**Used in 7 versions:** [admin-dashboard-v2](../../../versions/admin-dashboard-v2/), [admin-dashboard-v20](../../../versions/admin-dashboard-v20/), [admin-dashboard-v7](../../../versions/admin-dashboard-v7/), [dashboard-v14](../../../versions/dashboard-v14/), [dashboard-v5](../../../versions/dashboard-v5/), [dashboard-v63](../../../versions/dashboard-v63/), [glassy-dashboard-v2](../../../versions/glassy-dashboard-v2/)
 
-## Example (from `admin-dashboard-v20`)
+## Example (from `admin-dashboard-v2`)
 
 ```json
 {
   "type": "actions",
-  "span": 5,
+  "span": 4,
   "title": "Quick actions",
-  "variant": "tiles",
   "cols": 2,
   "items": [
     {
-      "label": "Ship orders",
-      "subtitle": "13 waiting",
-      "icon": "truck"
+      "label": "Review listings",
+      "subtitle": "6 waiting",
+      "icon": "listing"
     },
     {
-      "label": "Add a product",
-      "subtitle": "Catalogue 23/40",
-      "icon": "plus"
+      "label": "Pay agents",
+      "subtitle": "$8.4K due",
+      "icon": "wallet"
     },
     {
-      "label": "Create a coupon",
-      "subtitle": "4 running",
-      "icon": "tag"
+      "label": "New announcement",
+      "subtitle": "1 scheduled",
+      "icon": "send"
     },
     {
-      "label": "Check reviews",
-      "subtitle": "7 waiting",
-      "icon": "star"
+      "label": "Answer support",
+      "subtitle": "4 open",
+      "icon": "help"
     },
     {
-      "label": "Answer tickets",
-      "subtitle": "6 open",
-      "icon": "message"
+      "label": "Download a report",
+      "subtitle": "6 ready",
+      "icon": "download"
     },
     {
-      "label": "Plan the week",
-      "subtitle": "3 events",
-      "icon": "calendar"
+      "label": "Back up now",
+      "subtitle": "Last 2 h ago",
+      "icon": "refresh"
     }
   ]
 }

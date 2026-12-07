@@ -1,0 +1,39 @@
+/* Skin "ocean" (admin-dashboard-v2): liquid glass. Deep pine wallpaper with soft light pools, a transparent sidebar with white
+   ink, frosted white cards (sheen, 1px white border, inset top highlight, deep green drop), green / red tinted chips;
+   Plus Jakarta Sans. */
+.dk-root.dk-root[data-skin="ocean"] {
+  --bg: radial-gradient(50% 45% at 80% 5%, rgba(60, 200, 220, .35), transparent 70%), radial-gradient(45% 45% at 15% 85%, rgba(90, 110, 255, .3), transparent 70%), linear-gradient(160deg, #06315a, #021626 60%);
+  --panel: linear-gradient(155deg, rgba(255, 255, 255, .9), rgba(255, 255, 255, .76) 40%, rgba(255, 255, 255, .7)); --panel-solid: #f1f4f2; --panel-border: rgba(255, 255, 255, .55);
+  --tile: rgba(255, 255, 255, .55); --chip: rgba(47, 128, 237, .12); --panel-shadow: inset 0 1px 0 rgba(255, 255, 255, .9), 0 24px 50px -24px rgba(10, 8, 6, .5);
+  --text: #121417; --muted: #55635d; --line: rgba(19, 24, 22, .08); --track: rgba(19, 24, 22, .08); --ink: #131816; --radius: 22px; --gap: 14px;
+  --accent: #2f80ed; --accent-2: #11804b; --s1: #2f80ed; --s2: #11804b; --s3: #d69614; --s4: #d2373e; --s5: #5b8def; --s6: #8b6fd6; --s7: #9aa8a1;
+  --good-bg: rgba(17, 128, 75, .12); --bad-bg: rgba(210, 55, 62, .11);
+  --hero-bg: linear-gradient(155deg, #0b4a86, #04213d); --hero-ink: #fff; --dark-card: #04213d; --tab-active: #131816; --tab-active-ink: #fff; --font: Inter, ui-sans-serif, system-ui, sans-serif;
+}
+.dk-root.dk-root[data-skin="ocean"][data-mode="dark"] {
+  --panel: linear-gradient(155deg, rgba(18, 40, 66, .78), rgba(6, 22, 40, .66)); --panel-solid: #0b2038; --panel-border: rgba(255, 255, 255, .09); --tile: rgba(255, 255, 255, .06); --chip: rgba(201, 162, 107, .2);
+  --panel-shadow: inset 0 1px 0 rgba(255, 255, 255, .08), 0 24px 50px -24px #000; --text: #eef5f1; --muted: #9db3aa; --line: rgba(255, 255, 255, .08); --track: rgba(255, 255, 255, .08); --ink: #eef5f1; --s1: #5aa2ff; --accent: #5aa2ff; --tab-active: #5aa2ff; --tab-active-ink: #021626;
+}
+.dk-root[data-skin="ocean"] { background: var(--bg); }
+.dk-root[data-skin="ocean"] .dk-app { grid-template-columns: 224px minmax(0, 1fr); gap: 18px; padding: 16px 22px 28px 14px; }
+.dk-root[data-skin="ocean"] .dk-nav { background: transparent; border: 0; box-shadow: none; color: #eef5f1; }
+.dk-root[data-skin="ocean"] .dk-nav .dk-brand b, .dk-root[data-skin="ocean"] .dk-nav-user b { color: #fff; } .dk-root[data-skin="ocean"] .dk-nav-user span, .dk-root[data-skin="ocean"] .dk-nav-g, .dk-root[data-skin="ocean"] .dk-collapse { color: rgba(238, 245, 241, .65); }
+.dk-root[data-skin="ocean"] .dk-brand-img { background: #fff; border-radius: 12px; padding: 3px 6px; }
+.dk-root[data-skin="ocean"] .dk-nav .dk-brand-img .dk-logo-i:not(.dk-logo-d) { display: block !important; } .dk-root[data-skin="ocean"] .dk-nav .dk-brand-img .dk-logo-d { display: none !important; }
+.dk-root[data-skin="ocean"] .dk-nav-i { color: rgba(238, 245, 241, .78); border-radius: 14px; }
+.dk-root[data-skin="ocean"] .dk-nav-i:hover { background: rgba(255, 255, 255, .08); color: #fff; }
+.dk-root[data-skin="ocean"] .dk-nav-i.on { background: rgba(255, 255, 255, .82); color: #131816; font-weight: 600; box-shadow: inset 0 1px 0 #fff, 0 10px 24px -14px rgba(0, 0, 0, .6); }
+.dk-root[data-skin="ocean"] .dk-nav-i em { background: rgba(214, 150, 20, .9); color: #121417; }
+.dk-root[data-skin="ocean"] .dk-head-t h1 { color: #fff; font-weight: 650; letter-spacing: -.03em; } .dk-root[data-skin="ocean"] .dk-head-t p { color: rgba(238, 245, 241, .75); }
+.dk-root[data-skin="ocean"] .dk-head-user b { color: #fff; } .dk-root[data-skin="ocean"] .dk-head-user span { color: rgba(238, 245, 241, .7); }
+.dk-root[data-skin="ocean"] .dk-search, .dk-root[data-skin="ocean"] .dk-icon-btn { background: rgba(255, 255, 255, .72); border: 1px solid rgba(255, 255, 255, .55); border-radius: 14px; backdrop-filter: blur(16px); }
+.dk-root[data-skin="ocean"][data-mode="dark"] .dk-search, .dk-root[data-skin="ocean"][data-mode="dark"] .dk-icon-btn { background: rgba(8, 28, 50, .7); border-color: rgba(255, 255, 255, .08); }
+.dk-root[data-skin="ocean"] .dk-card { backdrop-filter: blur(22px) saturate(1.3); border: 1px solid var(--panel-border); }
+.dk-root[data-skin="ocean"] .dk-btn { border-radius: 12px; background: #131816; color: #fff; --accent-ink: #fff; }
+.dk-root[data-skin="ocean"][data-mode="dark"] .dk-btn:not(.dk-btn-sec) { background: #5aa2ff; color: #021626; }
+.dk-root[data-skin="ocean"] .dk-btn-sec { background: rgba(255, 255, 255, .72); color: #131816; border: 1px solid rgba(255, 255, 255, .55); }
+.dk-root[data-skin="ocean"] .dk-nav > .dk-brand .dk-logo-i { height: 18px; } .dk-root[data-skin="ocean"] .dk-nav > .dk-brand b { font-size: 14px; }
+.dk-root[data-skin="ocean"], .dk-root[data-skin="clay"] { min-height: 100vh; }
+.dk-root[data-skin="ocean"] .dk-promo { background: linear-gradient(155deg, rgba(255, 255, 255, .22), rgba(255, 255, 255, .08)); border: 1px solid rgba(255, 255, 255, .2); color: #fff; }
+.dk-root[data-skin="ocean"] .dk-promo .dk-btn { background: #fff; color: #121417 !important; }
+.dk-root[data-skin="ocean"][data-mode="dark"] .dk-btn-sec { background: rgba(255, 255, 255, .08); color: var(--text); border-color: rgba(255, 255, 255, .12); }

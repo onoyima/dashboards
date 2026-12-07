@@ -89,7 +89,7 @@ Serve the same JSON shape from Sanity, Strapi, Contentful, Supabase or your own 
 
 Each version id matches the dashboard name on the inspiration site, so "Glassy Dashboard v58" there is `glassy-dashboard-v58` here.
 
-### CRM & sales (17)
+### CRM & sales (16)
 
 | Version | Name | Look | Best for |
 |---|---|---|---|
@@ -107,7 +107,6 @@ Each version id matches the dashboard name on the inspiration site, so "Glassy D
 | [`dashboard-v29`](versions/dashboard-v29/) | Quota | Off-white frame on a light-grey page, a black pill rail with a coral active key, Outfit type, flat white cards, coral gradient deal cards, black contrast cards, pale-peach tiles, hatched progress and odometer digits | Sales CRMs and agency workspaces with many modules (14 pages): pipeline, leads, calls, meetings, projects, notes, files and recordings. |
 | [`dashboard-v26`](versions/dashboard-v26/) | Daybook | Lavender page, big white frame; a violet rail that flows into the frame with a wave, top tabs Dashboard / Workflows / Integrations, Light/Dark pill, black "Add new board" key; Plus Jakarta Sans, white r28 cards with violet-tinted shadows and line-art onboarding cards | Small sales teams that want a friendly CRM: deals, contacts, analytics, an activity timeline, calendar, inbox, task board, chat, automations and integrations. |
 | [`dashboard-v20`](versions/dashboard-v20/) | Puffy CRM | Claymorphism: lavender page with soft glows, violet gradient sidebar with clay pills, puffy peach-cream cards with inner highlights, pastel pink / butter / sand chips, deep-violet ink; Poppins | Friendly sales CRMs for small businesses: contacts, a drag-and-drop deal board, inbox, invoices, tasks, calendar, reports and a playful settings page. |
-| [`admin-dashboard-v2`](versions/admin-dashboard-v2/) | Commission | Mono dark with lime accent, animated stats, team tiles | Commission and incentive tracking: affiliate programs, agency payouts, broker teams. |
 | [`crm-dashboard-v2`](versions/crm-dashboard-v2/) | Contactly | Clean light, staggered entrance, module tabs on top | Straightforward CRMs: deals, contacts, companies, tasks, reports. |
 | [`dashboard-v16`](versions/dashboard-v16/) | Globe CRM | Clean light, region breakdown, targets | International sales CRMs: customers by country, deal stats, targets, recent deals. |
 
@@ -144,7 +143,7 @@ Each version id matches the dashboard name on the inspiration site, so "Glassy D
 | [`glassy-crm-dashboard`](versions/glassy-crm-dashboard/) | Obsidian Sales | Dark glass, monthly bars, category donut | Compact dark sales overviews: revenue, orders, customers, category split. |
 | [`glassy-analytics-dashboard`](versions/glassy-analytics-dashboard/) | Arcade Analytics | Neon dark, banner tiles, release gallery | Content and channel analytics: game studios, streamers, creators, media catalogs. |
 
-### Teams, agencies & operations (12)
+### Teams, agencies & operations (13)
 
 | Version | Name | Look | Best for |
 |---|---|---|---|
@@ -154,7 +153,8 @@ Each version id matches the dashboard name on the inspiration site, so "Glassy D
 | [`dashboard-v63`](versions/dashboard-v63/) | Studio | Warm amber liquid glass, grouped caramel sidebar, hero with progress ring, odometer numbers, timer | Studios and agencies: projects, clients, invoices, time tracking and team in one workspace. |
 | [`dashboard-v22`](versions/dashboard-v22/) | Crew | Mint-to-sand gradient frame, deep-green pill icon rail with a mint active circle, dark-green radial hero cards, white r24 cards, mint keys and odometer numbers; Geist type | Teams that share a video library and meet on calls: members, focus hours, a video player, saved items, cloud storage, chat, calls and settings. |
 | [`3d-dashboard`](versions/3d-dashboard/) | Isometric Office | Light grey page, slim transparent icon rail, a full-width isometric sales floor drawn in CSS 3D with rep tokens, live speech bubbles and +$ floaters, frosted white glass cards, near-black buttons, orange and green accents; Inter | Sales teams that like a playful live view: an office floor of AI reps, pipeline board, contacts, team coaching, reports and workspace settings. |
-| [`admin-dashboard-v5`](versions/admin-dashboard-v5/) | Studio Desk | Clean with violet accent, team spotlight + performance gauge | Agency and studio admins: team spotlight, performance, reports, analytics. |
+| [`admin-dashboard-v5`](versions/admin-dashboard-v5/) | Studio Desk | Reddish liquid glass: frosted white cards with a sheen over a deep wine and crimson wallpaper, glass sidebar, dark glass pills, orange-red tints; Inter Tight | Agencies with agents and offices: commissions, payouts, listings moderation, clients, a support desk, roles, billing, activity and system health. |
+| [`admin-dashboard-v2`](versions/admin-dashboard-v2/) | Commission | Deep navy liquid glass over a blue aurora wallpaper, transparent sidebar with the full nav, frosted white cards with green / amber / red status tints; Inter | The same agency control centre as Studio Desk in a calm ocean look: commission, offices, people, listings review, payouts, support and system health. |
 | [`ai-dashboard-v5`](versions/ai-dashboard-v5/) | Buddy Projects | Soft warm, mascot assistant, time tracker | Project and productivity apps: reminders, collaboration, progress and time tracking with an AI buddy. |
 | [`dashboard-v18`](versions/dashboard-v18/) | Huddle | White page, slim black-gradient icon rail with a white active pill, soft lavender highlight cards (r24, no shadow) and pastel peach / salmon / steel-blue accents; Inter | The same team video workspace as Crew in a calmer pastel look: members, focus hours, videos, saved items, cloud, chat, calls and settings. |
 | [`dashboard-v13`](versions/dashboard-v13/) | Campus Control | Clean light green, approvals queue | Course and school administration: approvals, admin desk, learner progress. |

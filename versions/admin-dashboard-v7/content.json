@@ -191,35 +191,36 @@
           "items": [
             {
               "label": "Add a product",
-              "sub": "Starts as a draft",
+              "subtitle": "Starts as a draft",
               "icon": "plus"
             },
             {
               "label": "Create a coupon",
-              "sub": "3 running",
+              "subtitle": "3 running",
               "icon": "tag"
             },
             {
               "label": "Check reviews",
-              "sub": "2 waiting",
+              "subtitle": "2 waiting",
               "icon": "star"
             },
             {
               "label": "Pending payments",
-              "sub": "2 orders",
+              "subtitle": "2 orders",
               "icon": "clock"
             },
             {
               "label": "Open the roadmap",
-              "sub": "2 in review",
+              "subtitle": "2 in review",
               "icon": "kanban"
             },
             {
               "label": "Plan the week",
-              "sub": "9 events",
+              "subtitle": "9 events",
               "icon": "calendar"
             }
-          ]
+          ],
+          "cols": 2
         },
         {
           "type": "list",

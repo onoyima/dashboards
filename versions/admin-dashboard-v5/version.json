@@ -2,11 +2,12 @@
   "id": "admin-dashboard-v5",
   "order": 33,
   "name": "Studio Desk",
-  "category": "Agency admin",
-  "style": "Clean with violet accent, team spotlight + performance gauge",
-  "bestFor": "Agency and studio admins: team spotlight, performance, reports, analytics.",
+  "category": "Real-estate agency admin",
+  "style": "Reddish liquid glass: frosted white cards with a sheen over a deep wine and crimson wallpaper, glass sidebar, dark glass pills, orange-red tints; Inter Tight",
+  "bestFor": "Agencies with agents and offices: commissions, payouts, listings moderation, clients, a support desk, roles, billing, activity and system health.",
   "source": {
     "name": "Admin Dashboard v5",
     "url": "https://codexrui.com/components/admin-dashboard-v5"
-  }
+  },
+  "rebuilt": true
 }

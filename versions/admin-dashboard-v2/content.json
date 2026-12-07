@@ -5,522 +5,40 @@
   "currency": "USD",
   "notifications": [
     {
-      "title": "New deal assigned to you",
-      "time": "2 min ago",
-      "from": "Priya Raman"
+      "title": "6 listings wait for review",
+      "time": "Now",
+      "from": "Moderation"
     },
     {
-      "title": "Invoice INV-2043 is overdue",
-      "time": "1 h ago",
-      "from": "Billing"
+      "title": "$8.4K is due to agents",
+      "time": "Today",
+      "from": "Finance"
     },
     {
-      "title": "Noah Fischer mentioned you",
-      "time": "3 h ago",
-      "from": "Noah Fischer"
+      "title": "Background queue is slow",
+      "time": "20 min ago",
+      "from": "System"
     }
   ],
-  "brand": {
-    "name": "TechDSolution",
-    "logo": "../../assets/brand/techdsolution-logo.png",
-    "logoDark": "../../assets/brand/techdsolution-logo-dark.png",
-    "logoMark": "../../assets/brand/techdsolution-mark.png",
-    "logoMarkDark": "../../assets/brand/techdsolution-mark-dark.png",
-    "favicon": "../../assets/brand/techdsolution-icon.png"
-  },
   "user": {
     "name": "Clinton Boniface",
-    "role": "Partner"
+    "role": "Owner"
   },
   "theme": {
-    "preset": "mono",
-    "mode": "dark",
-    "accent": "#a9e34b",
-    "accent2": "#69db7c"
+    "preset": "clean",
+    "skin": "ocean",
+    "accent": "#2f80ed",
+    "accent2": "#11804b",
+    "radius": 22
   },
   "layout": {
-    "nav": "topbar"
-  },
-  "pages": [
-    {
-      "id": "overview",
-      "title": "Overview",
-      "icon": "home",
-      "widgets": [
-        {
-          "type": "kpi",
-          "span": 4,
-          "label": "Commission earned",
-          "value": 48290,
-          "format": "currency",
-          "icon": "wallet",
-          "delta": 14
-        },
-        {
-          "type": "kpi",
-          "span": 4,
-          "label": "Pending payout",
-          "value": 12800,
-          "format": "currency",
-          "icon": "clock"
-        },
-        {
-          "type": "kpi",
-          "span": 4,
-          "label": "Avg rate",
-          "value": 8.5,
-          "format": "percent",
-          "icon": "tag",
-          "delta": 0.5
-        },
-        {
-          "type": "bar",
-          "span": 8,
-          "title": "Commission by month",
-          "labels": [
-            "Jan",
-            "Feb",
-            "Mar",
-            "Apr",
-            "May",
-            "Jun",
-            "Jul",
-            "Aug",
-            "Sep",
-            "Oct",
-            "Nov",
-            "Dec"
-          ],
-          "series": [
-            {
-              "name": "Commission",
-              "data": [
-                39000,
-                44000,
-                44000,
-                40000,
-                34000,
-                35000,
-                40000,
-                50000,
-                51000,
-                45000,
-                42000,
-                41000
-              ]
-            }
-          ],
-          "format": "currency"
-        },
-        {
-          "type": "donut",
-          "span": 4,
-          "title": "By product",
-          "items": [
-            {
-              "label": "Software",
-              "value": 21800
-            },
-            {
-              "label": "Services",
-              "value": 16400
-            },
-            {
-              "label": "Hardware",
-              "value": 10090
-            }
-          ],
-          "format": "currency"
-        },
-        {
-          "type": "gallery",
-          "span": 12,
-          "title": "Team",
-          "cols": 4,
-          "items": [
-            {
-              "title": "Maya Okafor",
-              "subtitle": "$14.2k earned",
-              "icon": "user",
-              "tone": 0
-            },
-            {
-              "title": "Leo Brandt",
-              "subtitle": "$12.9k earned",
-              "icon": "user",
-              "tone": 2
-            },
-            {
-              "title": "Priya Raman",
-              "subtitle": "$11.3k earned",
-              "icon": "user",
-              "tone": 4
-            },
-            {
-              "title": "Tomás Ruiz",
-              "subtitle": "$9.8k earned",
-              "icon": "user",
-              "tone": 6
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "team",
-      "title": "Team",
-      "icon": "users",
-      "widgets": [
-        {
-          "type": "list",
-          "span": 6,
-          "title": "Members",
-          "items": [
-            {
-              "title": "Maya Okafor",
-              "subtitle": "Product designer",
-              "badge": "Online"
-            },
-            {
-              "title": "Leo Brandt",
-              "subtitle": "Frontend engineer",
-              "badge": "Away"
-            },
-            {
-              "title": "Priya Raman",
-              "subtitle": "Account executive",
-              "badge": "Online"
-            },
-            {
-              "title": "Tomás Ruiz",
-              "subtitle": "Data analyst",
-              "badge": "Online"
-            },
-            {
-              "title": "Hana Sato",
-              "subtitle": "Support lead",
-              "badge": "Away"
-            },
-            {
-              "title": "Noah Fischer",
-              "subtitle": "Project manager",
-              "badge": "Online"
-            },
-            {
-              "title": "Amara Diallo",
-              "subtitle": "Backend engineer",
-              "badge": "Online"
-            },
-            {
-              "title": "Ivan Petrov",
-              "subtitle": "Marketing lead",
-              "badge": "Away"
-            }
-          ]
-        },
-        {
-          "type": "progress",
-          "span": 6,
-          "title": "Capacity this week",
-          "items": [
-            {
-              "label": "Maya Okafor",
-              "value": 32,
-              "max": 40,
-              "format": "number",
-              "meta": "hours booked"
-            },
-            {
-              "label": "Leo Brandt",
-              "value": 38,
-              "max": 40,
-              "format": "number",
-              "meta": "hours booked"
-            },
-            {
-              "label": "Priya Raman",
-              "value": 24,
-              "max": 40,
-              "format": "number",
-              "meta": "hours booked"
-            },
-            {
-              "label": "Tomás Ruiz",
-              "value": 40,
-              "max": 40,
-              "format": "number",
-              "meta": "hours booked"
-            },
-            {
-              "label": "Hana Sato",
-              "value": 29,
-              "max": 40,
-              "format": "number",
-              "meta": "hours booked"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "reports",
-      "title": "Reports",
-      "icon": "chart",
-      "widgets": [
-        {
-          "type": "bar",
-          "span": 8,
-          "title": "Revenue by quarter",
-          "labels": [
-            "Q1",
-            "Q2",
-            "Q3",
-            "Q4"
-          ],
-          "series": [
-            {
-              "name": "2025",
-              "data": [
-                182000,
-                204000,
-                221000,
-                248000
-              ]
-            },
-            {
-              "name": "2026",
-              "data": [
-                210000,
-                236000,
-                262000,
-                301000
-              ]
-            }
-          ],
-          "format": "currency"
-        },
-        {
-          "type": "donut",
-          "span": 4,
-          "title": "Revenue by region",
-          "items": [
-            {
-              "label": "North America",
-              "value": 48
-            },
-            {
-              "label": "Europe",
-              "value": 31
-            },
-            {
-              "label": "Asia Pacific",
-              "value": 15
-            },
-            {
-              "label": "Other",
-              "value": 6
-            }
-          ],
-          "format": "percent",
-          "center": {
-            "label": "Share",
-            "value": 100
-          }
-        },
-        {
-          "type": "heatmap",
-          "span": 12,
-          "title": "Activity by hour",
-          "rows": [
-            "Mon",
-            "Tue",
-            "Wed",
-            "Thu",
-            "Fri",
-            "Sat",
-            "Sun"
-          ],
-          "cols": [
-            "8",
-            "9",
-            "10",
-            "11",
-            "12",
-            "13",
-            "14",
-            "15",
-            "16",
-            "17",
-            "18"
-          ],
-          "values": [
-            [
-              21,
-              27,
-              24,
-              29,
-              25,
-              28,
-              19,
-              16,
-              8,
-              8,
-              8
-            ],
-            [
-              15,
-              23,
-              25,
-              31,
-              23,
-              24,
-              22,
-              12,
-              11,
-              4,
-              9
-            ],
-            [
-              16,
-              21,
-              28,
-              25,
-              29,
-              21,
-              18,
-              13,
-              11,
-              5,
-              6
-            ],
-            [
-              17,
-              20,
-              27,
-              24,
-              28,
-              23,
-              23,
-              17,
-              7,
-              5,
-              11
-            ],
-            [
-              17,
-              25,
-              28,
-              29,
-              29,
-              22,
-              21,
-              18,
-              13,
-              5,
-              9
-            ],
-            [
-              9,
-              10,
-              8,
-              14,
-              14,
-              8,
-              10,
-              7,
-              9,
-              8,
-              2
-            ],
-            [
-              6,
-              12,
-              11,
-              13,
-              11,
-              13,
-              7,
-              10,
-              9,
-              2,
-              5
-            ]
-          ],
-          "legend": [
-            "Fewer",
-            "More"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "settings",
-      "title": "Settings",
-      "icon": "settings",
-      "widgets": [
-        {
-          "type": "settings",
-          "span": 7,
-          "title": "Workspace",
-          "fields": [
-            {
-              "label": "Workspace name",
-              "type": "text",
-              "value": "My workspace"
-            },
-            {
-              "label": "Currency",
-              "type": "select",
-              "options": [
-                "USD",
-                "EUR",
-                "GBP",
-                "NGN"
-              ],
-              "value": "USD"
-            },
-            {
-              "label": "Email digests",
-              "help": "Weekly summary every Monday",
-              "type": "toggle",
-              "value": true
-            },
-            {
-              "label": "Two-factor sign-in",
-              "type": "toggle",
-              "value": true
-            },
-            {
-              "label": "Compact tables",
-              "type": "toggle",
-              "value": false
-            }
-          ],
-          "save": "Save changes"
-        },
-        {
-          "type": "profile",
-          "span": 5,
-          "name": "Maya Okafor",
-          "role": "Owner",
-          "stats": [
-            {
-              "label": "Projects",
-              "value": 12
-            },
-            {
-              "label": "Clients",
-              "value": 48
-            },
-            {
-              "label": "Years",
-              "value": 4
-            }
-          ]
-        }
-      ]
+    "nav": "sidebar",
+    "promo": {
+      "title": "Business plan",
+      "text": "13 of 20 seats used",
+      "cta": "Manage seats"
     }
-  ],
+  },
   "features": {
     "commandPalette": true,
     "themeToggle": true,
@@ -535,6 +53,2194 @@
     "live": true,
     "sound": true,
     "undo": true,
-    "countUp": true
+    "searchPlaceholder": "Search people, clients, listings…",
+    "palettes": [
+      {
+        "name": "Ocean",
+        "accent": "#2f80ed",
+        "accent2": "#11804b"
+      },
+      {
+        "name": "Aurora",
+        "accent": "#14b8a6",
+        "accent2": "#8b5cf6"
+      },
+      {
+        "name": "Sunset",
+        "accent": "#f97316",
+        "accent2": "#e11d48"
+      },
+      {
+        "name": "Sand",
+        "accent": "#b45309",
+        "accent2": "#0f766e"
+      }
+    ]
+  },
+  "pages": [
+    {
+      "id": "overview",
+      "title": "Overview",
+      "icon": "home",
+      "widgets": [
+        {
+          "type": "line",
+          "span": 8,
+          "title": "Agency commission",
+          "labels": [
+            "Jul",
+            "Aug",
+            "Sep",
+            "Oct",
+            "Nov",
+            "Dec"
+          ],
+          "series": [
+            {
+              "name": "Commission",
+              "data": [
+                36100,
+                38900,
+                35400,
+                40200,
+                41900,
+                42500
+              ]
+            }
+          ],
+          "format": "currency",
+          "tabs": [
+            "3 months",
+            "6 months",
+            "8 months"
+          ],
+          "subtitle": "$236,700 from 37 deals"
+        },
+        {
+          "type": "bar",
+          "span": 4,
+          "title": "Commission by office",
+          "labels": [
+            "Riverside (HQ)",
+            "Old Town",
+            "Northgate",
+            "East Bank"
+          ],
+          "series": [
+            {
+              "name": "6 months",
+              "data": [
+                48100,
+                26400,
+                109300,
+                53000
+              ]
+            }
+          ],
+          "format": "currency",
+          "subtitle": "6 months · $236.7K · click a bar to filter"
+        },
+        {
+          "type": "kpigrid",
+          "span": 12,
+          "cols": 4,
+          "items": [
+            {
+              "label": "Active people",
+              "value": "11",
+              "highlight": false
+            },
+            {
+              "label": "Waiting for review",
+              "value": "6",
+              "highlight": false
+            },
+            {
+              "label": "Open deals",
+              "value": "49 · $4.9M",
+              "highlight": false
+            },
+            {
+              "label": "Commission this month",
+              "value": 42500,
+              "format": "currency",
+              "delta": 5,
+              "highlight": true
+            },
+            {
+              "label": "New leads · 7d",
+              "value": 109,
+              "format": null,
+              "delta": 22,
+              "highlight": false
+            },
+            {
+              "label": "Lead conversion",
+              "value": "2.9%",
+              "highlight": false
+            },
+            {
+              "label": "Open support",
+              "value": "4",
+              "highlight": false
+            },
+            {
+              "label": "System uptime",
+              "value": "99.96%",
+              "highlight": false
+            }
+          ]
+        },
+        {
+          "type": "actions",
+          "span": 4,
+          "title": "Quick actions",
+          "cols": 2,
+          "items": [
+            {
+              "label": "Review listings",
+              "subtitle": "6 waiting",
+              "icon": "listing"
+            },
+            {
+              "label": "Pay agents",
+              "subtitle": "$8.4K due",
+              "icon": "wallet"
+            },
+            {
+              "label": "New announcement",
+              "subtitle": "1 scheduled",
+              "icon": "send"
+            },
+            {
+              "label": "Answer support",
+              "subtitle": "4 open",
+              "icon": "help"
+            },
+            {
+              "label": "Download a report",
+              "subtitle": "6 ready",
+              "icon": "download"
+            },
+            {
+              "label": "Back up now",
+              "subtitle": "Last 2 h ago",
+              "icon": "refresh"
+            }
+          ]
+        },
+        {
+          "type": "funnel",
+          "span": 4,
+          "title": "Agency pipeline",
+          "subtitle": "49 open deals · $4.9M",
+          "stages": [
+            {
+              "label": "New",
+              "value": 21
+            },
+            {
+              "label": "Showing",
+              "value": 14
+            },
+            {
+              "label": "Negotiation",
+              "value": 9
+            },
+            {
+              "label": "Deposit",
+              "value": 5
+            },
+            {
+              "label": "Closed",
+              "value": 12
+            }
+          ]
+        },
+        {
+          "type": "segbar",
+          "span": 4,
+          "title": "Plan seats",
+          "subtitle": "Business plan · 13 of 20 seats",
+          "max": 20,
+          "usedLabel": "seats used of",
+          "items": [
+            {
+              "label": "Online",
+              "value": 5
+            },
+            {
+              "label": "Active",
+              "value": 6
+            },
+            {
+              "label": "Invited",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "type": "gauge",
+          "span": 4,
+          "title": "Monthly target",
+          "subtitle": "$12.5K to go · 24 days · $521 a day",
+          "value": 77,
+          "max": 100,
+          "format": "percent",
+          "caption": "$42.5K of $55,000",
+          "stroke": 16
+        },
+        {
+          "type": "list",
+          "span": 4,
+          "title": "Lead sources",
+          "items": [
+            {
+              "title": "ListHub",
+              "value": 148,
+              "pct": 100
+            },
+            {
+              "title": "HomeBoard",
+              "value": 96,
+              "pct": 65
+            },
+            {
+              "title": "Website",
+              "value": 74,
+              "pct": 50
+            },
+            {
+              "title": "Referrals",
+              "value": 41,
+              "pct": 28
+            },
+            {
+              "title": "Social",
+              "value": 38,
+              "pct": 26
+            },
+            {
+              "title": "Walk-ins",
+              "value": 23,
+              "pct": 16
+            }
+          ],
+          "subtitle": "420 leads"
+        },
+        {
+          "type": "segbar",
+          "span": 4,
+          "title": "Agent payouts",
+          "subtitle": "$13.8K this month",
+          "items": [
+            {
+              "label": "Paid",
+              "value": 5400
+            },
+            {
+              "label": "Due",
+              "value": 5700
+            },
+            {
+              "label": "Overdue",
+              "value": 2700
+            }
+          ],
+          "format": "currency",
+          "usedLabel": "in payouts of"
+        },
+        {
+          "type": "list",
+          "span": 6,
+          "title": "Top agents",
+          "items": [
+            {
+              "title": "Olena Marchenko",
+              "subtitle": "Team lead · Riverside (HQ)",
+              "value": 9850,
+              "format": "currency"
+            },
+            {
+              "title": "Taras Bondar",
+              "subtitle": "Agent · Northgate",
+              "value": 8120,
+              "format": "currency"
+            },
+            {
+              "title": "Iryna Koval",
+              "subtitle": "Agent · Old Town",
+              "value": 6940,
+              "format": "currency"
+            },
+            {
+              "title": "Max Hart",
+              "subtitle": "Agent · East Bank",
+              "value": 5480,
+              "format": "currency"
+            },
+            {
+              "title": "Dana Petrenko",
+              "subtitle": "Agent · Northgate",
+              "value": 4210,
+              "format": "currency"
+            }
+          ],
+          "ranked": true
+        },
+        {
+          "type": "chat",
+          "span": 6,
+          "title": "Agency assistant",
+          "subtitle": "How can I help?",
+          "messages": [
+            {
+              "text": "Hi Clinton! 6 listings wait for review and $8.4K is due to agents."
+            }
+          ],
+          "suggestions": [
+            "What’s waiting for review?",
+            "Who do we still need to pay?",
+            "Any suspicious sign-ins?"
+          ],
+          "placeholder": "Ask the assistant…",
+          "autoReply": "6 listings are in review; 2 have no documents yet. Olena and Taras are due payouts."
+        }
+      ],
+      "group": "Workspace",
+      "subtitle": "Good morning, Clinton · Monday, December 7 · 7 things need your attention",
+      "actions": [
+        {
+          "label": "Activity log"
+        },
+        {
+          "label": "Invite an agent"
+        }
+      ]
+    },
+    {
+      "id": "reports",
+      "title": "Reports",
+      "icon": "chart",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Commission · 8-mo avg",
+          "value": 37800,
+          "format": "currency",
+          "icon": "wallet"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "This month vs target",
+          "value": 77,
+          "format": "percent",
+          "icon": "target"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Lead conversion",
+          "value": 2.9,
+          "format": "percent",
+          "icon": "zap"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Average deal",
+          "value": 99800,
+          "format": "currency",
+          "icon": "building"
+        },
+        {
+          "type": "bar",
+          "span": 6,
+          "title": "Commission by month",
+          "labels": [
+            "May",
+            "Jun",
+            "Jul",
+            "Aug",
+            "Sep",
+            "Oct",
+            "Nov",
+            "Dec"
+          ],
+          "series": [
+            {
+              "name": "Commission",
+              "data": [
+                31200,
+                34800,
+                36100,
+                38900,
+                35400,
+                40200,
+                41900,
+                42500
+              ]
+            }
+          ],
+          "format": "currency"
+        },
+        {
+          "type": "line",
+          "span": 6,
+          "title": "New leads per day",
+          "labels": [
+            "Nov 24",
+            "Nov 25",
+            "Nov 26",
+            "Nov 27",
+            "Nov 28",
+            "Nov 29",
+            "Nov 30",
+            "Dec 1",
+            "Dec 2",
+            "Dec 3",
+            "Dec 4",
+            "Dec 5",
+            "Dec 6",
+            "Dec 7"
+          ],
+          "series": [
+            {
+              "name": "Leads",
+              "data": [
+                13,
+                20,
+                16,
+                13,
+                11,
+                15,
+                17,
+                18,
+                18,
+                18,
+                18,
+                17,
+                16,
+                21
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "span": 12,
+          "title": "Office performance",
+          "columns": [
+            {
+              "key": "office",
+              "label": "Office",
+              "type": "strong"
+            },
+            {
+              "key": "people",
+              "label": "People",
+              "type": "number"
+            },
+            {
+              "key": "open",
+              "label": "Open",
+              "type": "number"
+            },
+            {
+              "key": "closed",
+              "label": "Closed",
+              "type": "number"
+            },
+            {
+              "key": "comm",
+              "label": "Commission",
+              "type": "money"
+            }
+          ],
+          "rows": [
+            {
+              "office": "Riverside (HQ)",
+              "people": 5,
+              "open": 18,
+              "closed": 14,
+              "comm": 47000
+            },
+            {
+              "office": "Old Town",
+              "people": 3,
+              "open": 9,
+              "closed": 6,
+              "comm": 26600
+            },
+            {
+              "office": "Northgate",
+              "people": 4,
+              "open": 14,
+              "closed": 11,
+              "comm": 110500
+            },
+            {
+              "office": "East Bank",
+              "people": 2,
+              "open": 8,
+              "closed": 6,
+              "comm": 52600
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "span": 6,
+          "title": "Lead sources",
+          "columns": [
+            {
+              "key": "src",
+              "label": "Source",
+              "type": "strong"
+            },
+            {
+              "key": "leads",
+              "label": "Leads",
+              "type": "number"
+            },
+            {
+              "key": "deals",
+              "label": "Deals",
+              "type": "number"
+            },
+            {
+              "key": "conv",
+              "label": "Conversion"
+            }
+          ],
+          "rows": [
+            {
+              "src": "ListHub",
+              "leads": 148,
+              "deals": 4,
+              "conv": "2.7%"
+            },
+            {
+              "src": "HomeBoard",
+              "leads": 96,
+              "deals": 3,
+              "conv": "3.1%"
+            },
+            {
+              "src": "Website",
+              "leads": 74,
+              "deals": 3,
+              "conv": "4.1%"
+            },
+            {
+              "src": "Referrals",
+              "leads": 41,
+              "deals": 1,
+              "conv": "2.4%"
+            },
+            {
+              "src": "Social",
+              "leads": 38,
+              "deals": 1,
+              "conv": "2.6%"
+            },
+            {
+              "src": "Walk-ins",
+              "leads": 23,
+              "deals": 0,
+              "conv": "0.0%"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "span": 6,
+          "title": "Report library",
+          "items": [
+            {
+              "title": "Monthly commission",
+              "subtitle": "CSV · every Monday",
+              "icon": "download"
+            },
+            {
+              "title": "Office performance",
+              "subtitle": "CSV",
+              "icon": "download"
+            },
+            {
+              "title": "Agent ranking",
+              "subtitle": "CSV · every Monday",
+              "icon": "download"
+            },
+            {
+              "title": "Lead sources",
+              "subtitle": "CSV",
+              "icon": "download"
+            },
+            {
+              "title": "Payouts",
+              "subtitle": "CSV",
+              "icon": "download"
+            },
+            {
+              "title": "Support summary",
+              "subtitle": "CSV",
+              "icon": "download"
+            }
+          ],
+          "subtitle": "6 reports"
+        }
+      ],
+      "subtitle": "Agency performance",
+      "actions": [
+        {
+          "label": "Download CSV"
+        }
+      ]
+    },
+    {
+      "id": "tasks",
+      "title": "Tasks",
+      "icon": "check",
+      "widgets": [
+        {
+          "type": "checklist",
+          "span": 12,
+          "title": "Tasks",
+          "subtitle": "7 open · 1 overdue",
+          "tabs": [
+            "Open",
+            "Overdue",
+            "Mine",
+            "Done",
+            "All"
+          ],
+          "items": [
+            {
+              "title": "Renew contract · Podil office lease",
+              "tag": "Overdue"
+            },
+            {
+              "title": "Approve 6 listings in review",
+              "tag": "High"
+            },
+            {
+              "title": "Pay Taras for the Obolon flat",
+              "tag": "High"
+            },
+            {
+              "title": "Fix the HomeBoard API key",
+              "tag": "Medium"
+            },
+            {
+              "title": "Onboard Yuri (intern)",
+              "tag": "Medium"
+            },
+            {
+              "title": "Publish December announcement",
+              "tag": "Low"
+            },
+            {
+              "title": "Back up client documents",
+              "tag": "Low"
+            }
+          ]
+        }
+      ],
+      "subtitle": "7 open · 1 overdue",
+      "badge": 1,
+      "actions": [
+        {
+          "label": "Add task"
+        }
+      ]
+    },
+    {
+      "id": "team",
+      "title": "Team",
+      "icon": "users",
+      "widgets": [
+        {
+          "type": "table",
+          "span": 12,
+          "title": "People",
+          "columns": [
+            {
+              "key": "name",
+              "label": "Person",
+              "type": "person"
+            },
+            {
+              "key": "role",
+              "label": "Role"
+            },
+            {
+              "key": "office",
+              "label": "Office"
+            },
+            {
+              "key": "ld",
+              "label": "Listings / deals"
+            },
+            {
+              "key": "comm",
+              "label": "Commission",
+              "type": "money"
+            },
+            {
+              "key": "seen",
+              "label": "Last seen"
+            },
+            {
+              "key": "status",
+              "label": "Status",
+              "type": "badge"
+            }
+          ],
+          "rows": [
+            {
+              "name": "Olena Marchenko",
+              "role": "Team lead",
+              "office": "Riverside (HQ)",
+              "ld": "21 / 23",
+              "comm": 9850,
+              "seen": "Online",
+              "status": "Active"
+            },
+            {
+              "name": "Taras Bondar",
+              "role": "Agent",
+              "office": "Northgate",
+              "ld": "17 / 19",
+              "comm": 8120,
+              "seen": "Online",
+              "status": "Active"
+            },
+            {
+              "name": "Iryna Koval",
+              "role": "Agent",
+              "office": "Old Town",
+              "ld": "15 / 16",
+              "comm": 6940,
+              "seen": "12 min ago",
+              "status": "Active"
+            },
+            {
+              "name": "Max Hart",
+              "role": "Agent",
+              "office": "East Bank",
+              "ld": "19 / 12",
+              "comm": 5480,
+              "seen": "Online",
+              "status": "Active"
+            },
+            {
+              "name": "Dana Petrenko",
+              "role": "Agent",
+              "office": "Northgate",
+              "ld": "13 / 10",
+              "comm": 4210,
+              "seen": "1 h ago",
+              "status": "Active"
+            },
+            {
+              "name": "Yuri Sokol",
+              "role": "Intern",
+              "office": "Riverside (HQ)",
+              "ld": "9 / 4",
+              "comm": 1650,
+              "seen": "Yesterday",
+              "status": "Active"
+            },
+            {
+              "name": "Clinton Boniface",
+              "role": "Owner",
+              "office": "Riverside (HQ)",
+              "ld": "7 / 9",
+              "comm": 0,
+              "seen": "Online",
+              "status": "Active"
+            },
+            {
+              "name": "Nina Volk",
+              "role": "Agent",
+              "office": "East Bank",
+              "ld": "3 / 0",
+              "comm": 0,
+              "seen": "Invited",
+              "status": "Invited"
+            },
+            {
+              "name": "Petro Lys",
+              "role": "Agent",
+              "office": "Old Town",
+              "ld": "3 / 0",
+              "comm": 0,
+              "seen": "Blocked",
+              "status": "Blocked"
+            }
+          ],
+          "tabs": [
+            "All",
+            "Managers",
+            "Agents",
+            "Interns"
+          ],
+          "search": true
+        }
+      ],
+      "subtitle": "14 people · 7 free seats",
+      "actions": [
+        {
+          "label": "Export CSV"
+        },
+        {
+          "label": "Invite"
+        }
+      ]
+    },
+    {
+      "id": "roles",
+      "title": "Roles & access",
+      "icon": "shield",
+      "widgets": [
+        {
+          "type": "list",
+          "span": 4,
+          "title": "Roles",
+          "items": [
+            {
+              "title": "Owner",
+              "subtitle": "17 of 17 permissions",
+              "icon": "key"
+            },
+            {
+              "title": "Administrator",
+              "subtitle": "16 of 17 permissions",
+              "icon": "key"
+            },
+            {
+              "title": "Team lead",
+              "subtitle": "12 of 17 permissions",
+              "icon": "key"
+            },
+            {
+              "title": "Agent",
+              "subtitle": "6 of 17 permissions",
+              "icon": "key"
+            },
+            {
+              "title": "Intern",
+              "subtitle": "2 of 17 permissions",
+              "icon": "key"
+            }
+          ]
+        },
+        {
+          "type": "matrix",
+          "span": 8,
+          "title": "Permissions",
+          "rows": [
+            "Owner",
+            "Administrator",
+            "Team lead",
+            "Agent",
+            "Intern"
+          ],
+          "cols": [
+            "View listings",
+            "Publish",
+            "All deals",
+            "Contracts",
+            "Commissions",
+            "Pay agents",
+            "Invite",
+            "System"
+          ],
+          "values": [
+            [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      ],
+      "subtitle": "5 roles",
+      "actions": [
+        {
+          "label": "Undo"
+        },
+        {
+          "label": "Save changes"
+        }
+      ]
+    },
+    {
+      "id": "clients",
+      "title": "Clients",
+      "icon": "user",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Active",
+          "value": 5,
+          "icon": "users",
+          "sub": "$260.3K in deals"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "New leads",
+          "value": 3,
+          "icon": "zap"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Without an agent",
+          "value": 1,
+          "icon": "bell"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Closed",
+          "value": 4,
+          "icon": "check",
+          "sub": "80% win"
+        },
+        {
+          "type": "table",
+          "span": 12,
+          "title": "Clients",
+          "columns": [
+            {
+              "key": "name",
+              "label": "Client",
+              "type": "person"
+            },
+            {
+              "key": "type",
+              "label": "Type"
+            },
+            {
+              "key": "agent",
+              "label": "Agent"
+            },
+            {
+              "key": "value",
+              "label": "Value"
+            },
+            {
+              "key": "last",
+              "label": "Last contact"
+            },
+            {
+              "key": "status",
+              "label": "Status",
+              "type": "badge"
+            }
+          ],
+          "rows": [
+            {
+              "name": "Andriy Savchenko",
+              "type": "Buyer",
+              "agent": "Olena Marchenko",
+              "value": "$148,000",
+              "last": "Today",
+              "status": "Active"
+            },
+            {
+              "name": "Maria Hnatiuk",
+              "type": "Seller",
+              "agent": "Taras Bondar",
+              "value": "$96,500",
+              "last": "Yesterday",
+              "status": "Active"
+            },
+            {
+              "name": "Ben Carter",
+              "type": "Tenant",
+              "agent": "Iryna Koval",
+              "value": "$1,200/mo",
+              "last": "Dec 5",
+              "status": "Lead"
+            },
+            {
+              "name": "Sofia Lev",
+              "type": "Landlord",
+              "agent": "Max Hart",
+              "value": "$1,850/mo",
+              "last": "Dec 4",
+              "status": "Active"
+            },
+            {
+              "name": "Oleh Tkach",
+              "type": "Buyer",
+              "agent": "No agent",
+              "value": "$72,000",
+              "last": "Dec 3",
+              "status": "Lead"
+            },
+            {
+              "name": "Kateryna Ilyina",
+              "type": "Seller",
+              "agent": "Dana Petrenko",
+              "value": "$210,000",
+              "last": "Nov 30",
+              "status": "Closed"
+            },
+            {
+              "name": "Mark Duda",
+              "type": "Buyer",
+              "agent": "Taras Bondar",
+              "value": "$88,000",
+              "last": "Nov 22",
+              "status": "Lost"
+            }
+          ],
+          "tabs": [
+            "All 13",
+            "Lead",
+            "Active",
+            "Closed",
+            "Lost"
+          ],
+          "search": true
+        }
+      ],
+      "subtitle": "13 clients · 1 without an agent",
+      "badge": 1,
+      "actions": [
+        {
+          "label": "Export CSV"
+        },
+        {
+          "label": "Add client"
+        }
+      ]
+    },
+    {
+      "id": "support",
+      "title": "Support",
+      "icon": "help",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Open",
+          "value": 4,
+          "icon": "inbox",
+          "sub": "2 without owner"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Urgent",
+          "value": 1,
+          "icon": "flame",
+          "sub": "reply within 1 h"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Past response time",
+          "value": 1,
+          "icon": "clock"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "First response",
+          "value": "59 min",
+          "icon": "message"
+        },
+        {
+          "type": "table",
+          "span": 12,
+          "title": "Requests",
+          "columns": [
+            {
+              "key": "id",
+              "label": "Request",
+              "type": "strong"
+            },
+            {
+              "key": "topic",
+              "label": "Topic"
+            },
+            {
+              "key": "prio",
+              "label": "Priority",
+              "type": "badge"
+            },
+            {
+              "key": "owner",
+              "label": "Owner"
+            },
+            {
+              "key": "upd",
+              "label": "Updated"
+            },
+            {
+              "key": "status",
+              "label": "Status",
+              "type": "badge"
+            }
+          ],
+          "rows": [
+            {
+              "id": "T-2210 · Can’t sign in on my phone",
+              "topic": "Account",
+              "prio": "Urgent",
+              "owner": "Unassigned",
+              "upd": "12 min ago",
+              "status": "Open"
+            },
+            {
+              "id": "T-2209 · Commission looks wrong for November",
+              "topic": "Money",
+              "prio": "High",
+              "owner": "Olena Marchenko",
+              "upd": "1 h ago",
+              "status": "Open"
+            },
+            {
+              "id": "T-2208 · Listing photos not uploading",
+              "topic": "Listings",
+              "prio": "Medium",
+              "owner": "Unassigned",
+              "upd": "3 h ago",
+              "status": "Open"
+            },
+            {
+              "id": "T-2207 · HomeBoard sync shows an error",
+              "topic": "Integrations",
+              "prio": "High",
+              "owner": "Max Hart",
+              "upd": "Yesterday",
+              "status": "Open"
+            },
+            {
+              "id": "T-2206 · Add a map view for listings",
+              "topic": "Idea",
+              "prio": "Low",
+              "owner": "Iryna Koval",
+              "upd": "Dec 4",
+              "status": "Waiting"
+            },
+            {
+              "id": "T-2205 · Change my payout card",
+              "topic": "Money",
+              "prio": "Medium",
+              "owner": "Olena Marchenko",
+              "upd": "Dec 3",
+              "status": "Solved"
+            }
+          ],
+          "tabs": [
+            "Needs work 6",
+            "Open 4",
+            "Waiting 2",
+            "Solved 2",
+            "All 8"
+          ],
+          "search": true
+        }
+      ],
+      "subtitle": "4 open requests",
+      "badge": 4,
+      "actions": [
+        {
+          "label": "New request"
+        }
+      ]
+    },
+    {
+      "id": "announcements",
+      "title": "Announcements",
+      "icon": "send",
+      "widgets": [
+        {
+          "type": "cards",
+          "span": 12,
+          "cols": 3,
+          "filters": [
+            "All",
+            "Sent",
+            "Scheduled",
+            "Pinned"
+          ],
+          "items": [
+            {
+              "title": "Holiday schedule",
+              "status": "Sent",
+              "text": "Offices close Dec 31 – Jan 2. Viewings by appointment only.",
+              "meta": "Everyone · Dec 4 · 9 of 11 read",
+              "pinned": true,
+              "actions": [
+                "Unpin",
+                "Open"
+              ]
+            },
+            {
+              "title": "New commission split from January",
+              "status": "Scheduled",
+              "text": "Agents keep 55% on sales above $150K.",
+              "meta": "Agents · Dec 15",
+              "pinned": false,
+              "actions": [
+                "Pin to the top",
+                "Send now"
+              ]
+            },
+            {
+              "title": "Moderation rules updated",
+              "status": "Sent",
+              "text": "Every listing now needs ownership documents before publishing.",
+              "meta": "Managers · Dec 1 · 3 of 3 read",
+              "pinned": false,
+              "actions": [
+                "Pin to the top",
+                "Open"
+              ]
+            }
+          ]
+        }
+      ],
+      "subtitle": "Message the team in the app and in team chat",
+      "actions": [
+        {
+          "label": "New announcement"
+        }
+      ]
+    },
+    {
+      "id": "moderation",
+      "title": "Moderation",
+      "icon": "listing",
+      "widgets": [
+        {
+          "type": "cards",
+          "span": 12,
+          "cols": 3,
+          "filters": [
+            "In review 6",
+            "Approved 3",
+            "Rejected 1"
+          ],
+          "items": [
+            {
+              "title": "2-bed flat with river view",
+              "tag": "Sale · $148,000",
+              "status": "Ready",
+              "text": "Riverside · 14 Quay St · 12 photos",
+              "meta": "Olena Marchenko · CX-5120 · All checks passed",
+              "actions": [
+                "Review",
+                "Approve"
+              ]
+            },
+            {
+              "title": "Studio near the metro",
+              "tag": "Rent · $650/mo",
+              "status": "Needs work",
+              "text": "Old Town · 3 Market Ln · 6 photos",
+              "meta": "Taras Bondar · CX-5121 · Short description",
+              "actions": [
+                "Review",
+                "Approve"
+              ]
+            },
+            {
+              "title": "Family house with garden",
+              "tag": "Sale · $310,000",
+              "status": "Needs work",
+              "text": "Northgate · 8 Elm Rd · 18 photos",
+              "meta": "Iryna Koval · CX-5122 · No documents",
+              "actions": [
+                "Review",
+                "Approve"
+              ]
+            },
+            {
+              "title": "Loft in a converted mill",
+              "tag": "Sale · $189,000",
+              "status": "Needs work",
+              "text": "East Bank · 21 Mill Yard · 9 photos",
+              "meta": "Max Hart · CX-5123 · Check address",
+              "actions": [
+                "Review",
+                "Approve"
+              ]
+            },
+            {
+              "title": "1-bed for long let",
+              "tag": "Rent · $900/mo",
+              "status": "Needs work",
+              "text": "Riverside · 5 Bridge St · 3 photos",
+              "meta": "Dana Petrenko · CX-5124 · Few photos",
+              "actions": [
+                "Review",
+                "Approve"
+              ]
+            },
+            {
+              "title": "Penthouse, 3 terraces",
+              "tag": "Sale · $540,000",
+              "status": "Ready",
+              "text": "Old Town · 1 Tower Sq · 24 photos",
+              "meta": "Olena Marchenko · CX-5125 · All checks passed",
+              "actions": [
+                "Review",
+                "Approve"
+              ]
+            }
+          ]
+        }
+      ],
+      "subtitle": "6 listings waiting for review",
+      "badge": 6,
+      "actions": [
+        {
+          "label": "Review rules"
+        },
+        {
+          "label": "Approve ready ones"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "title": "Finance",
+      "icon": "wallet",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Agency commission",
+          "value": 42500,
+          "format": "currency",
+          "icon": "wallet",
+          "delta": 10
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Owed to agents",
+          "value": 8400,
+          "format": "currency",
+          "icon": "clock",
+          "sub": "2 overdue"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Paid out",
+          "value": 5400,
+          "format": "currency",
+          "icon": "check"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Average commission",
+          "value": 3540,
+          "format": "currency",
+          "icon": "chart"
+        },
+        {
+          "type": "bar",
+          "span": 8,
+          "title": "Commission by month",
+          "labels": [
+            "May",
+            "Jun",
+            "Jul",
+            "Aug",
+            "Sep",
+            "Oct",
+            "Nov",
+            "Dec"
+          ],
+          "series": [
+            {
+              "name": "Agency",
+              "data": [
+                18700,
+                20900,
+                21700,
+                23300,
+                21200,
+                24100,
+                25100,
+                25500
+              ]
+            },
+            {
+              "name": "Agents",
+              "data": [
+                12500,
+                13900,
+                14400,
+                15600,
+                14200,
+                16100,
+                16800,
+                17000
+              ]
+            }
+          ],
+          "format": "currency",
+          "stacked": true
+        },
+        {
+          "type": "donut",
+          "span": 4,
+          "title": "Who keeps what",
+          "items": [
+            {
+              "label": "Agency",
+              "value": 60
+            },
+            {
+              "label": "Agents",
+              "value": 40
+            }
+          ],
+          "format": "percent"
+        },
+        {
+          "type": "table",
+          "span": 12,
+          "title": "Agent payouts",
+          "columns": [
+            {
+              "key": "agent",
+              "label": "Agent",
+              "type": "person"
+            },
+            {
+              "key": "prop",
+              "label": "Property"
+            },
+            {
+              "key": "comm",
+              "label": "Commission",
+              "type": "money"
+            },
+            {
+              "key": "pct",
+              "label": "% to agent"
+            },
+            {
+              "key": "pay",
+              "label": "To pay",
+              "type": "money"
+            },
+            {
+              "key": "status",
+              "label": "Status",
+              "type": "badge"
+            }
+          ],
+          "rows": [
+            {
+              "agent": "Olena Marchenko",
+              "prop": "D-881 · 2-bed, Riverside · A. Savchenko",
+              "comm": 7400,
+              "pct": "50%",
+              "pay": 3700,
+              "status": "Due"
+            },
+            {
+              "agent": "Taras Bondar",
+              "prop": "D-879 · House, Northgate · M. Hnatiuk",
+              "comm": 6200,
+              "pct": "45%",
+              "pay": 2790,
+              "status": "Overdue"
+            },
+            {
+              "agent": "Iryna Koval",
+              "prop": "D-874 · Studio rent, Old Town",
+              "comm": 1100,
+              "pct": "40%",
+              "pay": 440,
+              "status": "Paid"
+            },
+            {
+              "agent": "Max Hart",
+              "prop": "D-870 · Loft, East Bank",
+              "comm": 5600,
+              "pct": "45%",
+              "pay": 2520,
+              "status": "Due"
+            },
+            {
+              "agent": "Dana Petrenko",
+              "prop": "D-866 · 1-bed, Riverside",
+              "comm": 3000,
+              "pct": "40%",
+              "pay": 1200,
+              "status": "Overdue"
+            }
+          ],
+          "tabs": [
+            "Due",
+            "Overdue",
+            "Paid",
+            "All"
+          ]
+        }
+      ],
+      "subtitle": "Agency commission and agent payouts · December",
+      "badge": 2,
+      "actions": [
+        {
+          "label": "Export CSV"
+        },
+        {
+          "label": "Pay all due"
+        }
+      ]
+    },
+    {
+      "id": "billing",
+      "title": "Billing",
+      "icon": "card",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Current plan",
+          "value": "Business · $149/mo",
+          "icon": "star",
+          "sub": "Next charge Dec 25 · Visa ••4242"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Seats",
+          "value": "13 / 20",
+          "icon": "users"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Paid so far",
+          "value": 1788,
+          "format": "currency",
+          "icon": "wallet"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Next invoice",
+          "value": 149,
+          "format": "currency",
+          "icon": "invoice"
+        },
+        {
+          "type": "cards",
+          "span": 8,
+          "cols": 3,
+          "items": [
+            {
+              "title": "Starter",
+              "tag": "$49 / month",
+              "text": "5 seats · warning when over",
+              "status": "",
+              "pinned": false,
+              "actions": [
+                "Switch"
+              ]
+            },
+            {
+              "title": "Business",
+              "tag": "$149 / month",
+              "text": "20 seats · moderation · finance",
+              "status": "Current",
+              "pinned": true,
+              "actions": [
+                "Manage"
+              ]
+            },
+            {
+              "title": "Enterprise",
+              "tag": "$349 / month",
+              "text": "50 seats · SSO · priority support",
+              "status": "",
+              "pinned": false,
+              "actions": [
+                "Switch"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "span": 4,
+          "title": "Invoices",
+          "items": [
+            {
+              "title": "Dec 2026",
+              "subtitle": "Business plan · Visa ••4242",
+              "value": 149,
+              "format": "currency",
+              "badge": "Upcoming"
+            },
+            {
+              "title": "Nov 2026",
+              "subtitle": "Business plan · Visa ••4242",
+              "value": 149,
+              "format": "currency",
+              "badge": "Paid"
+            },
+            {
+              "title": "Oct 2026",
+              "subtitle": "Business plan · Visa ••4242",
+              "value": 149,
+              "format": "currency",
+              "badge": "Paid"
+            },
+            {
+              "title": "Sep 2026",
+              "subtitle": "Business plan · Visa ••4242",
+              "value": 149,
+              "format": "currency",
+              "badge": "Paid"
+            }
+          ]
+        }
+      ],
+      "subtitle": "Business plan",
+      "actions": [
+        {
+          "label": "Change plan"
+        }
+      ]
+    },
+    {
+      "id": "activity",
+      "title": "Activity log",
+      "icon": "activity",
+      "widgets": [
+        {
+          "type": "list",
+          "span": 6,
+          "title": "Today",
+          "items": [
+            {
+              "title": "Olena approved “2-bed flat with river view”",
+              "subtitle": "Listings · MacBook · 10.0.4.21 · 09:42",
+              "icon": "activity"
+            },
+            {
+              "title": "New sign-in from a new device",
+              "subtitle": "Sign-ins · Android · 91.200.14.7 · 08:55",
+              "badge": "Alert",
+              "icon": "activity"
+            },
+            {
+              "title": "Taras moved D-879 to Deposit",
+              "subtitle": "Deals · iPhone · 08:31",
+              "icon": "activity"
+            },
+            {
+              "title": "Clinton paid Iryna $1,100",
+              "subtitle": "Money · MacBook · 08:02",
+              "badge": "Check",
+              "icon": "activity"
+            }
+          ],
+          "tabs": [
+            "All",
+            "Sign-ins",
+            "Listings",
+            "Deals",
+            "Team",
+            "Money",
+            "System"
+          ]
+        },
+        {
+          "type": "list",
+          "span": 6,
+          "title": "Yesterday",
+          "items": [
+            {
+              "title": "Max invited Nina Volk",
+              "subtitle": "Team · 18:20",
+              "icon": "clock"
+            },
+            {
+              "title": "HomeBoard sync failed",
+              "subtitle": "System · 14:02",
+              "badge": "Alert",
+              "icon": "clock"
+            },
+            {
+              "title": "Dana published 2 listings",
+              "subtitle": "Listings · 11:45",
+              "icon": "clock"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "span": 12,
+          "title": "Signed-in devices",
+          "items": [
+            {
+              "title": "MacBook Pro · Kyiv",
+              "subtitle": "This device",
+              "icon": "lock"
+            },
+            {
+              "title": "iPhone 15 · Kyiv",
+              "subtitle": "2 h ago",
+              "icon": "lock"
+            },
+            {
+              "title": "Android · unknown city",
+              "subtitle": "Today 08:55 · sign out?",
+              "icon": "lock"
+            }
+          ],
+          "action": "Sign out all"
+        }
+      ],
+      "subtitle": "Everything that happened",
+      "actions": [
+        {
+          "label": "Security rules"
+        },
+        {
+          "label": "Export CSV"
+        }
+      ]
+    },
+    {
+      "id": "integrations",
+      "title": "Integrations",
+      "icon": "zap",
+      "widgets": [
+        {
+          "type": "cards",
+          "span": 12,
+          "cols": 4,
+          "filters": [
+            "All",
+            "Connected",
+            "Error",
+            "Off"
+          ],
+          "items": [
+            {
+              "title": "Team chat bot",
+              "status": "Connected",
+              "text": "Alerts and sign-in codes",
+              "meta": "2 min ago · 1.2K messages",
+              "actions": [
+                "Settings",
+                "Disconnect"
+              ]
+            },
+            {
+              "title": "ListHub",
+              "status": "Connected",
+              "text": "Publish listings",
+              "meta": "5 min ago · 148 leads",
+              "actions": [
+                "Settings",
+                "Disconnect"
+              ]
+            },
+            {
+              "title": "HomeBoard",
+              "status": "Error",
+              "text": "API key invalid",
+              "meta": "1 day ago",
+              "actions": [
+                "Settings",
+                "Connect"
+              ]
+            },
+            {
+              "title": "FlatFinder",
+              "status": "Off",
+              "text": "Rental leads",
+              "meta": "Never synced",
+              "actions": [
+                "Settings",
+                "Connect"
+              ]
+            },
+            {
+              "title": "Calendar",
+              "status": "Connected",
+              "text": "Viewings and meetings",
+              "meta": "10 min ago",
+              "actions": [
+                "Settings",
+                "Disconnect"
+              ]
+            },
+            {
+              "title": "Bank account",
+              "status": "Connected",
+              "text": "Payout matching",
+              "meta": "1 h ago",
+              "actions": [
+                "Settings",
+                "Disconnect"
+              ]
+            },
+            {
+              "title": "Webhooks",
+              "status": "Off",
+              "text": "Send events to your tools",
+              "meta": "—",
+              "actions": [
+                "Settings",
+                "Connect"
+              ]
+            },
+            {
+              "title": "Daily backup",
+              "status": "Connected",
+              "text": "Encrypted, 30 days",
+              "meta": "2 h ago · 3 GB",
+              "actions": [
+                "Settings",
+                "Disconnect"
+              ]
+            }
+          ]
+        }
+      ],
+      "subtitle": "5 of 8 services connected",
+      "actions": [
+        {
+          "label": "API keys"
+        },
+        {
+          "label": "Sync all"
+        }
+      ]
+    },
+    {
+      "id": "system",
+      "title": "System",
+      "icon": "tool",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Uptime",
+          "value": 99.96,
+          "format": "percent",
+          "icon": "activity"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Services",
+          "value": "4 / 5",
+          "icon": "grid",
+          "sub": "1 degraded"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Storage",
+          "value": 59,
+          "format": "percent",
+          "icon": "folder",
+          "sub": "148 of 250 GB"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Last backup",
+          "value": "2 h ago",
+          "icon": "refresh"
+        },
+        {
+          "type": "list",
+          "span": 4,
+          "title": "Services",
+          "items": [
+            {
+              "title": "Public API",
+              "subtitle": "84 ms",
+              "badge": "Online",
+              "icon": "radar"
+            },
+            {
+              "title": "Database",
+              "subtitle": "12 ms",
+              "badge": "Online",
+              "icon": "radar"
+            },
+            {
+              "title": "File storage",
+              "subtitle": "140 ms",
+              "badge": "Online",
+              "icon": "radar"
+            },
+            {
+              "title": "Email delivery",
+              "subtitle": "220 ms",
+              "badge": "Online",
+              "icon": "radar"
+            },
+            {
+              "title": "Background queue",
+              "subtitle": "1.8 s",
+              "badge": "Slow",
+              "icon": "radar"
+            }
+          ]
+        },
+        {
+          "type": "donut",
+          "span": 4,
+          "title": "Storage",
+          "items": [
+            {
+              "label": "Listing photos",
+              "value": 112
+            },
+            {
+              "label": "Documents",
+              "value": 24
+            },
+            {
+              "label": "Database",
+              "value": 9
+            },
+            {
+              "label": "Backups",
+              "value": 3
+            }
+          ],
+          "center": {
+            "label": "GB used",
+            "value": 148
+          }
+        },
+        {
+          "type": "list",
+          "span": 4,
+          "title": "Scheduled jobs",
+          "items": [
+            {
+              "title": "Nightly backup",
+              "subtitle": "02:00 · worked",
+              "icon": "clock",
+              "badge": "Done"
+            },
+            {
+              "title": "Lead import",
+              "subtitle": "Every 15 min · worked",
+              "icon": "clock",
+              "badge": "Done"
+            },
+            {
+              "title": "HomeBoard sync",
+              "subtitle": "Hourly · failed",
+              "icon": "clock",
+              "badge": "Failed"
+            },
+            {
+              "title": "Payout reminders",
+              "subtitle": "Mon 09:00 · worked",
+              "icon": "clock",
+              "badge": "Done"
+            }
+          ]
+        },
+        {
+          "type": "settings",
+          "span": 12,
+          "title": "Maintenance",
+          "fields": [
+            {
+              "label": "Maintenance mode",
+              "help": "Agents see a notice and can’t publish",
+              "type": "toggle",
+              "value": false
+            },
+            {
+              "label": "Reset sample data",
+              "type": "toggle",
+              "value": false
+            }
+          ]
+        }
+      ],
+      "subtitle": "Version 2.4.1",
+      "actions": [
+        {
+          "label": "Clear cache"
+        },
+        {
+          "label": "Back up now"
+        }
+      ]
+    },
+    {
+      "id": "settings",
+      "title": "Settings",
+      "icon": "settings",
+      "widgets": [
+        {
+          "type": "settings",
+          "span": 6,
+          "title": "Agency profile",
+          "fields": [
+            {
+              "label": "Agency name",
+              "value": "TechDSolution Realty"
+            },
+            {
+              "label": "City",
+              "value": "Kyiv"
+            },
+            {
+              "label": "Address",
+              "value": "14 Quay St, Riverside"
+            },
+            {
+              "label": "Phone",
+              "value": "+380 44 000 1200"
+            },
+            {
+              "label": "Email",
+              "value": "hello@techdsolution.com"
+            },
+            {
+              "label": "Website",
+              "value": "realty.techdsolution.com"
+            }
+          ],
+          "save": "Save"
+        },
+        {
+          "type": "settings",
+          "span": 6,
+          "title": "Security",
+          "fields": [
+            {
+              "label": "Require two-factor sign-in",
+              "type": "toggle",
+              "value": true
+            },
+            {
+              "label": "Team chat sign-in only",
+              "type": "toggle",
+              "value": false
+            },
+            {
+              "label": "Sign out after 30 min idle",
+              "type": "toggle",
+              "value": true
+            },
+            {
+              "label": "Alert on new sign-ins",
+              "type": "toggle",
+              "value": true
+            }
+          ]
+        },
+        {
+          "type": "settings",
+          "span": 12,
+          "title": "Look",
+          "fields": [
+            {
+              "label": "Card tilt",
+              "type": "toggle",
+              "value": true
+            },
+            {
+              "label": "Glow",
+              "type": "toggle",
+              "value": true
+            },
+            {
+              "label": "Animations",
+              "type": "toggle",
+              "value": true
+            }
+          ]
+        }
+      ],
+      "subtitle": "Agency, security and look",
+      "actions": [
+        {
+          "label": "Save"
+        }
+      ]
+    }
+  ],
+  "brand": {
+    "name": "TechDSolution",
+    "logo": "../../assets/brand/techdsolution-logo.png",
+    "logoDark": "../../assets/brand/techdsolution-logo-dark.png",
+    "logoMark": "../../assets/brand/techdsolution-mark.png",
+    "logoMarkDark": "../../assets/brand/techdsolution-mark-dark.png",
+    "favicon": "../../assets/brand/techdsolution-icon.png"
   }
 }
