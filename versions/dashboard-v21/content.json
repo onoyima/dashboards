@@ -466,8 +466,10 @@
               "value": 9
             }
           ],
-          "centerLabel": "$6.01K",
-          "format": "percent"
+          "center": {
+            "label": "Spent",
+            "value": "$6.01K"
+          }
         },
         {
           "type": "table",

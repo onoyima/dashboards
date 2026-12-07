@@ -1,8 +1,8 @@
 # Puffy CRM · `dashboard-v20`
 
-**CRM.** Claymorphism: pastel, puffy shadows, illustrated hero.
+**CRM.** Claymorphism: lavender page with soft glows, violet gradient sidebar with clay pills, puffy peach-cream cards with inner highlights, pastel pink / butter / sand chips, deep-violet ink; Poppins.
 
-**Best for:** Friendly CRMs for small businesses, education or consumer-facing teams.
+**Best for:** Friendly sales CRMs for small businesses: contacts, a drag-and-drop deal board, inbox, invoices, tasks, calendar, reports and a playful settings page.
 
 Inspired by: [Dashboard v20](https://codexrui.com/components/dashboard-v20) (layout reference only; code, names and data are original).
 
@@ -17,8 +17,8 @@ Inspired by: [Dashboard v20](https://codexrui.com/components/dashboard-v20) (lay
 
 | | |
 |---|---|
-| Theme | preset `clay`, accent `#845ef7` |
+| Theme | preset `clean`, accent `#8b6fd6` |
 | Navigation | `sidebar` |
-| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo` |
-| Pages (5) | Home, Pipeline, Contacts, Tasks, Settings |
-| Components | [agenda](../../src/components/agenda/), [checklist](../../src/components/checklist/), [hero](../../src/components/hero/), [kanban](../../src/components/kanban/), [kpi](../../src/components/kpi/), [line](../../src/components/line/), [list](../../src/components/list/), [profile](../../src/components/profile/), [settings](../../src/components/settings/), [table](../../src/components/table/) |
+| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo`, `searchPlaceholder`, `palettes` |
+| Pages (9) | Dashboard, Contacts, Deals, Inbox, Invoices, Tasks, Calendar, Reports, Settings |
+| Components | [agenda](../../src/components/agenda/), [bar](../../src/components/bar/), [chat](../../src/components/chat/), [checklist](../../src/components/checklist/), [donut](../../src/components/donut/), [funnel](../../src/components/funnel/), [gauge](../../src/components/gauge/), [heatmap](../../src/components/heatmap/), [hero](../../src/components/hero/), [kanban](../../src/components/kanban/), [kpi](../../src/components/kpi/), [line](../../src/components/line/), [list](../../src/components/list/), [monthgrid](../../src/components/monthgrid/), [settings](../../src/components/settings/), [stats](../../src/components/stats/), [table](../../src/components/table/) |

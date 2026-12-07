@@ -30,7 +30,7 @@ export default version({ id: 'dashboard-v21', order: 29, name: 'Ledger Lite', ca
     page('analytics', 'Analytics', 'analytics', [
       kpi('Total income', 117200, { format: 'currency', icon: 'down', delta: 8.2 }), kpi('Expenses', 82900, { format: 'currency', icon: 'card', delta: 3.1, invert: true }), kpi('Net saved', 34300, { format: 'currency', icon: 'wallet', delta: 14 }), kpi('Savings rate', 29.3, { format: 'percent', icon: 'target', delta: 2.4 }),
       bar('Cash flow', M12, [s('Income', [9200, 9400, 9100, 9800, 9600, 10100, 9900, 9700, 10200, 9800, 10400, 9940]), s('Expenses', [7100, 6800, 6500, 7200, 6900, 7300, 6600, 7000, 6800, 6700, 7100, 6900])], { span: 8, format: 'currency', tabs: ['3M', '6M', '12M'] }),
-      donut('Spending', [['Housing', 36], ['Groceries', 24], ['Fashion', 14], ['Electronics', 11], ['Transport', 7], ['Other', 9]].map(([label, value]) => ({ label, value })), { span: 4, centerLabel: '$6.01K', format: 'percent' }),
+      donut('Spending', [['Housing', 36], ['Groceries', 24], ['Fashion', 14], ['Electronics', 11], ['Transport', 7], ['Other', 9]].map(([label, value]) => ({ label, value })), { span: 4, center: { label: 'Spent', value: '$6.01K' } }),
       table('Transactions', [{ key: 'title', label: 'Merchant', type: 'strong' }, { key: 'subtitle', label: 'Category · card' }, { key: 'meta', label: 'Date' }, { key: 'value', label: 'Amount', type: 'money' }], TX.map(([title, subtitle, meta, value]) => ({ title, subtitle, meta, value })), { search: true })
     ], { subtitle: 'Last 12 months', actions: [{ label: 'Export' }] }),
     page('invoice', 'Invoice', 'invoice', [

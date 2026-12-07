@@ -3,10 +3,11 @@
   "order": 30,
   "name": "Puffy CRM",
   "category": "CRM",
-  "style": "Claymorphism: pastel, puffy shadows, illustrated hero",
-  "bestFor": "Friendly CRMs for small businesses, education or consumer-facing teams.",
+  "style": "Claymorphism: lavender page with soft glows, violet gradient sidebar with clay pills, puffy peach-cream cards with inner highlights, pastel pink / butter / sand chips, deep-violet ink; Poppins",
+  "bestFor": "Friendly sales CRMs for small businesses: contacts, a drag-and-drop deal board, inbox, invoices, tasks, calendar, reports and a playful settings page.",
   "source": {
     "name": "Dashboard v20",
     "url": "https://codexrui.com/components/dashboard-v20"
-  }
+  },
+  "rebuilt": true
 }

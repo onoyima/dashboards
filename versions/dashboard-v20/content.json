@@ -5,37 +5,36 @@
   "currency": "USD",
   "notifications": [
     {
-      "title": "New deal assigned to you",
-      "time": "2 min ago",
-      "from": "Priya Raman"
+      "title": "New lead · Orbit Logistics",
+      "time": "Just now",
+      "from": "Website"
     },
     {
-      "title": "Invoice INV-2043 is overdue",
+      "title": "Marble Bank opened your proposal",
+      "time": "12 min ago",
+      "from": "Deals"
+    },
+    {
+      "title": "Invoice INV-3021 paid · $12,400",
       "time": "1 h ago",
       "from": "Billing"
     },
     {
-      "title": "Noah Fischer mentioned you",
-      "time": "3 h ago",
-      "from": "Noah Fischer"
+      "title": "Zoe moved Store rollout to Negotiation",
+      "time": "2 h ago",
+      "from": "Zoe Martin"
     }
   ],
-  "brand": {
-    "name": "TechDSolution",
-    "logo": "../../assets/brand/techdsolution-logo.png",
-    "logoDark": "../../assets/brand/techdsolution-logo-dark.png",
-    "logoMark": "../../assets/brand/techdsolution-mark.png",
-    "logoMarkDark": "../../assets/brand/techdsolution-mark-dark.png",
-    "favicon": "../../assets/brand/techdsolution-icon.png"
-  },
   "user": {
     "name": "Clinton Boniface",
-    "role": "Owner"
+    "role": "Sales manager"
   },
   "theme": {
-    "preset": "clay",
-    "accent": "#845ef7",
-    "accent2": "#f783ac"
+    "preset": "clean",
+    "skin": "clay",
+    "accent": "#8b6fd6",
+    "accent2": "#f28aa0",
+    "radius": 26
   },
   "layout": {
     "nav": "sidebar"
@@ -53,70 +52,1144 @@
     "entrance": true,
     "live": true,
     "sound": true,
-    "undo": true
+    "undo": true,
+    "searchPlaceholder": "Search contacts, deals…",
+    "palettes": [
+      {
+        "name": "Lavender",
+        "accent": "#8b6fd6",
+        "accent2": "#f28aa0"
+      },
+      {
+        "name": "Mint",
+        "accent": "#3fb68b",
+        "accent2": "#f6c453"
+      },
+      {
+        "name": "Peach",
+        "accent": "#f08a5d",
+        "accent2": "#8b6fd6"
+      },
+      {
+        "name": "Sky",
+        "accent": "#4f9be8",
+        "accent2": "#f28aa0"
+      }
+    ]
   },
   "pages": [
     {
-      "id": "home",
-      "title": "Home",
-      "icon": "home",
+      "id": "dashboard",
+      "title": "Dashboard",
+      "icon": "grid",
       "widgets": [
         {
-          "type": "hero",
-          "span": 8,
-          "eyebrow": "This week",
-          "title": "You closed 6 deals, nice!",
-          "text": "Three more follow-ups are waiting. Keep the streak going.",
-          "cta": {
-            "label": "See follow-ups"
-          },
-          "icon": "trophy"
+          "type": "kpi",
+          "span": 3,
+          "label": "Total revenue",
+          "value": 128400,
+          "format": "currency",
+          "icon": "wallet",
+          "delta": 18,
+          "trend": [
+            21,
+            23,
+            23,
+            22,
+            22,
+            23,
+            27,
+            28,
+            31,
+            29,
+            28,
+            29
+          ]
         },
         {
           "type": "kpi",
-          "span": 4,
-          "label": "Revenue",
-          "value": 42800,
+          "span": 3,
+          "label": "New leads",
+          "value": 248,
+          "icon": "user",
+          "delta": 14.8,
+          "deltaLabel": "+32",
+          "trend": [
+            21,
+            25,
+            21,
+            20,
+            21,
+            22,
+            25,
+            29,
+            27,
+            26,
+            26,
+            25
+          ]
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Deals won",
+          "value": 64,
+          "icon": "trophy",
+          "delta": 23,
+          "deltaLabel": "+12",
+          "trend": [
+            22,
+            22,
+            24,
+            22,
+            21,
+            20,
+            22,
+            25,
+            26,
+            27,
+            25,
+            22
+          ]
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Conversion",
+          "value": 24.6,
+          "format": "percent",
+          "icon": "target",
+          "delta": 2.4,
+          "trend": [
+            18,
+            23,
+            21,
+            20,
+            18,
+            19,
+            26,
+            25,
+            25,
+            23,
+            19,
+            20
+          ]
+        },
+        {
+          "type": "bar",
+          "span": 8,
+          "title": "Revenue overview",
+          "labels": [
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri",
+            "Sat",
+            "Sun"
+          ],
+          "series": [
+            {
+              "name": "Revenue",
+              "data": [
+                14200,
+                18600,
+                16900,
+                21400,
+                19800,
+                12100,
+                11300
+              ]
+            }
+          ],
           "format": "currency",
-          "icon": "wallet",
-          "delta": 9
+          "tabs": [
+            "This week",
+            "Last week"
+          ],
+          "subtitle": "$114.3K this week · daily target $18K"
+        },
+        {
+          "type": "donut",
+          "span": 4,
+          "title": "Lead sources",
+          "items": [
+            {
+              "label": "Website",
+              "value": 45
+            },
+            {
+              "label": "Referral",
+              "value": 25
+            },
+            {
+              "label": "Social",
+              "value": 15
+            },
+            {
+              "label": "Email",
+              "value": 10
+            },
+            {
+              "label": "Events",
+              "value": 5
+            }
+          ],
+          "center": {
+            "label": "Leads",
+            "value": 248
+          }
         },
         {
           "type": "list",
-          "span": 6,
-          "title": "Deal cards",
+          "span": 4,
+          "title": "Recent deals",
           "items": [
             {
-              "title": "Platform renewal",
-              "subtitle": "Brightline Labs",
-              "value": 48200,
-              "badge": "Won"
+              "title": "Store rollout",
+              "subtitle": "Bloomfield Co · Negotiation",
+              "value": 52000,
+              "format": "currency",
+              "icon": "briefcase"
             },
             {
-              "title": "Annual license",
-              "subtitle": "Kestrel Foods",
-              "value": 12500,
-              "badge": "Negotiation"
+              "title": "Advisor tools",
+              "subtitle": "Marble Bank · Proposal",
+              "value": 46000,
+              "format": "currency",
+              "icon": "briefcase"
             },
             {
-              "title": "Pilot expansion",
-              "subtitle": "Halden Group",
-              "value": 86400,
-              "badge": "Proposal"
-            },
-            {
-              "title": "Onboarding package",
-              "subtitle": "Northpeak Media",
-              "value": 9800,
-              "badge": "Won"
+              "title": "Support plan",
+              "subtitle": "Lumen Labs · Won",
+              "value": 64000,
+              "format": "currency",
+              "icon": "briefcase"
             }
           ],
-          "format": "currency"
+          "action": "View all"
+        },
+        {
+          "type": "gauge",
+          "span": 4,
+          "title": "Monthly target",
+          "subtitle": "24 days left",
+          "value": 71,
+          "max": 100,
+          "format": "percent",
+          "caption": "Won $128.4K · Target $180K · To go $51.6K",
+          "stroke": 16
+        },
+        {
+          "type": "checklist",
+          "span": 4,
+          "title": "Today’s tasks",
+          "subtitle": "1 of 4 done",
+          "items": [
+            {
+              "title": "Call Orbit Logistics about fleet tracking",
+              "tag": "High",
+              "done": true
+            },
+            {
+              "title": "Send proposal to Nimbus Health",
+              "tag": "High"
+            },
+            {
+              "title": "Demo for Pepper & Pine",
+              "tag": "Medium"
+            },
+            {
+              "title": "Update Q1 forecast",
+              "tag": "Low"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "span": 8,
+          "title": "Top performers",
+          "items": [
+            {
+              "title": "Zoe Martin",
+              "subtitle": "14 deals closed",
+              "value": 42800,
+              "format": "currency"
+            },
+            {
+              "title": "Kwame Asante",
+              "subtitle": "12 deals closed",
+              "value": 36400,
+              "format": "currency"
+            },
+            {
+              "title": "Lina Park",
+              "subtitle": "9 deals closed",
+              "value": 24100,
+              "format": "currency"
+            },
+            {
+              "title": "Clinton Boniface",
+              "subtitle": "8 deals closed",
+              "value": 18900,
+              "format": "currency"
+            },
+            {
+              "title": "Diego Alvarez",
+              "subtitle": "6 deals closed",
+              "value": 12200,
+              "format": "currency"
+            }
+          ],
+          "ranked": true,
+          "action": "Report"
+        },
+        {
+          "type": "hero",
+          "span": 4,
+          "eyebrow": "AI sales insights",
+          "title": "4 smart *tips* for this week",
+          "text": "Marble Bank replies fastest on Tuesdays; two deals have gone quiet for 9 days.",
+          "cta": {
+            "label": "Explore now"
+          }
+        }
+      ],
+      "subtitle": "Good morning, Clinton! ☀️ You have 5 deals closing soon and 3 meetings today.",
+      "actions": [
+        {
+          "label": "Add new lead"
+        }
+      ]
+    },
+    {
+      "id": "contacts",
+      "title": "Contacts",
+      "icon": "users",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Contacts",
+          "value": 12,
+          "icon": "users"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Customers",
+          "value": 4,
+          "icon": "heart"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Hot leads",
+          "value": 4,
+          "icon": "flame"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Total value",
+          "value": 359500,
+          "format": "currency",
+          "icon": "wallet"
+        },
+        {
+          "type": "table",
+          "span": 12,
+          "title": "All contacts",
+          "columns": [
+            {
+              "key": "name",
+              "label": "Name",
+              "type": "person"
+            },
+            {
+              "key": "company",
+              "label": "Company"
+            },
+            {
+              "key": "status",
+              "label": "Status",
+              "type": "badge"
+            },
+            {
+              "key": "owner",
+              "label": "Owner",
+              "type": "person"
+            },
+            {
+              "key": "value",
+              "label": "Value",
+              "type": "money"
+            },
+            {
+              "key": "last",
+              "label": "Last touch"
+            }
+          ],
+          "rows": [
+            {
+              "name": "Maya Chen",
+              "company": "Orbit Logistics · CEO",
+              "status": "Customer",
+              "owner": "Zoe Martin",
+              "value": 48000,
+              "last": "Today"
+            },
+            {
+              "name": "Owen Price",
+              "company": "Bloomfield Co · Ops lead",
+              "status": "Lead",
+              "owner": "Kwame Asante",
+              "value": 12000,
+              "last": "Yesterday"
+            },
+            {
+              "name": "Sara Lind",
+              "company": "Nimbus Health · CTO",
+              "status": "Prospect",
+              "owner": "Lina Park",
+              "value": 24500,
+              "last": "Dec 5"
+            },
+            {
+              "name": "Tomi Adebayo",
+              "company": "Kite Studio · Founder",
+              "status": "Customer",
+              "owner": "Clinton Boniface",
+              "value": 9500,
+              "last": "Dec 4"
+            },
+            {
+              "name": "Ines Duarte",
+              "company": "Marble Bank · CFO",
+              "status": "Prospect",
+              "owner": "Diego Alvarez",
+              "value": 46000,
+              "last": "Dec 3"
+            },
+            {
+              "name": "Liam Ward",
+              "company": "Pepper & Pine · Owner",
+              "status": "Lead",
+              "owner": "Zoe Martin",
+              "value": 32000,
+              "last": "Dec 2"
+            },
+            {
+              "name": "Hana Sato",
+              "company": "Atlas Freight · COO",
+              "status": "Customer",
+              "owner": "Kwame Asante",
+              "value": 52000,
+              "last": "Nov 30"
+            },
+            {
+              "name": "Felix Roth",
+              "company": "Saffron Hotels · GM",
+              "status": "Churned",
+              "owner": "Lina Park",
+              "value": 6000,
+              "last": "Nov 22"
+            }
+          ],
+          "tabs": [
+            "All 12",
+            "Lead 4",
+            "Prospect 3",
+            "Customer 4",
+            "Churned 1"
+          ],
+          "search": true
+        }
+      ],
+      "subtitle": "Sorted by last contacted",
+      "actions": [
+        {
+          "label": "Add contact"
+        }
+      ]
+    },
+    {
+      "id": "deals",
+      "title": "Deals",
+      "icon": "kanban",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Open pipeline",
+          "value": 258500,
+          "format": "currency",
+          "icon": "briefcase"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Weighted forecast",
+          "value": 126900,
+          "format": "currency",
+          "icon": "target"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Won this month",
+          "value": 101000,
+          "format": "currency",
+          "icon": "trophy",
+          "delta": 12
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Avg deal",
+          "value": 30000,
+          "format": "currency",
+          "icon": "chart"
+        },
+        {
+          "type": "kanban",
+          "span": 12,
+          "title": "Pipeline",
+          "subtitle": "Drag a card to a new stage",
+          "tabs": [
+            "All deals",
+            "My deals"
+          ],
+          "format": "currency",
+          "columns": [
+            {
+              "title": "New",
+              "cards": [
+                {
+                  "title": "Fleet tracking",
+                  "subtitle": "Orbit Logistics",
+                  "value": 18000,
+                  "priority": "High",
+                  "due": "Jan 12",
+                  "tags": [
+                    "10%"
+                  ],
+                  "owner": "Zoe Martin"
+                },
+                {
+                  "title": "Clinic portal",
+                  "subtitle": "Nimbus Health",
+                  "value": 24500,
+                  "priority": "Medium",
+                  "due": "Jan 20",
+                  "tags": [
+                    "15%"
+                  ],
+                  "owner": "Kwame Asante"
+                }
+              ]
+            },
+            {
+              "title": "Contacted",
+              "cards": [
+                {
+                  "title": "Brand refresh",
+                  "subtitle": "Kite Studio",
+                  "value": 9500,
+                  "priority": "Low",
+                  "due": "Jan 8",
+                  "tags": [
+                    "30%"
+                  ],
+                  "owner": "Kwame Asante"
+                },
+                {
+                  "title": "Loyalty app",
+                  "subtitle": "Pepper & Pine",
+                  "value": 32000,
+                  "priority": "High",
+                  "due": "Dec 30",
+                  "tags": [
+                    "35%"
+                  ],
+                  "owner": "Lina Park"
+                }
+              ]
+            },
+            {
+              "title": "Proposal",
+              "cards": [
+                {
+                  "title": "Advisor tools",
+                  "subtitle": "Marble Bank",
+                  "value": 46000,
+                  "priority": "High",
+                  "due": "Dec 22",
+                  "tags": [
+                    "55%"
+                  ],
+                  "owner": "Lina Park"
+                },
+                {
+                  "title": "Guest CRM",
+                  "subtitle": "Saffron Hotels",
+                  "value": 28500,
+                  "priority": "Medium",
+                  "due": "Dec 19",
+                  "tags": [
+                    "50%"
+                  ],
+                  "owner": "Clinton Boniface"
+                }
+              ]
+            },
+            {
+              "title": "Negotiation",
+              "cards": [
+                {
+                  "title": "Store rollout",
+                  "subtitle": "Bloomfield Co",
+                  "value": 52000,
+                  "priority": "High",
+                  "due": "Dec 14",
+                  "tags": [
+                    "80%"
+                  ],
+                  "owner": "Clinton Boniface"
+                },
+                {
+                  "title": "Field service",
+                  "subtitle": "Granite Works",
+                  "value": 48000,
+                  "priority": "Medium",
+                  "due": "Dec 16",
+                  "tags": [
+                    "75%"
+                  ],
+                  "owner": "Diego Alvarez"
+                }
+              ]
+            },
+            {
+              "title": "Won",
+              "cards": [
+                {
+                  "title": "Support plan",
+                  "subtitle": "Lumen Labs",
+                  "value": 64000,
+                  "priority": "Low",
+                  "due": "Won Dec 2",
+                  "tags": [
+                    "100%"
+                  ],
+                  "owner": "Diego Alvarez"
+                },
+                {
+                  "title": "Dental suite",
+                  "subtitle": "Harbor Dental",
+                  "value": 37000,
+                  "priority": "Medium",
+                  "due": "Won Nov 28",
+                  "tags": [
+                    "100%"
+                  ],
+                  "owner": "Zoe Martin"
+                }
+              ],
+              "onDrop": "🎉 Won! “{title}” closed"
+            }
+          ]
+        }
+      ],
+      "subtitle": "10 open deals",
+      "actions": [
+        {
+          "label": "New deal"
+        }
+      ]
+    },
+    {
+      "id": "inbox",
+      "title": "Inbox",
+      "icon": "inbox",
+      "widgets": [
+        {
+          "type": "list",
+          "span": 4,
+          "title": "Conversations",
+          "items": [
+            {
+              "title": "Maya Chen",
+              "subtitle": "Sounds good! See you Tuesday",
+              "meta": "09:40",
+              "unread": true
+            },
+            {
+              "title": "Owen Price",
+              "subtitle": "Can you resend the quote?",
+              "meta": "09:12",
+              "unread": true
+            },
+            {
+              "title": "Sara Lind",
+              "subtitle": "We loved the demo 🙌",
+              "meta": "Yesterday",
+              "unread": true
+            },
+            {
+              "title": "Tomi Adebayo",
+              "subtitle": "Invoice received, thanks",
+              "meta": "Yesterday",
+              "unread": false
+            },
+            {
+              "title": "Ines Duarte",
+              "subtitle": "Who else joins the call?",
+              "meta": "Dec 5",
+              "unread": false
+            },
+            {
+              "title": "Liam Ward",
+              "subtitle": "Let’s revisit in Q1",
+              "meta": "Dec 4",
+              "unread": false
+            }
+          ]
+        },
+        {
+          "type": "chat",
+          "span": 8,
+          "title": "Maya Chen",
+          "subtitle": "Orbit Logistics · online",
+          "messages": [
+            {
+              "text": "Hi Clinton! The fleet tracking proposal looks great."
+            },
+            {
+              "text": "Amazing! Want me to set up a pilot for 20 trucks?",
+              "me": true
+            },
+            {
+              "text": "Yes please, and include driver training."
+            }
+          ],
+          "suggestions": [
+            "Sounds good! 👍",
+            "Let’s book a quick call",
+            "Sending it now"
+          ],
+          "placeholder": "Reply to Maya…",
+          "autoReply": "Perfect, thank you! 🙌"
+        }
+      ],
+      "subtitle": "3 unread",
+      "badge": 3,
+      "actions": [
+        {
+          "label": "Compose"
+        }
+      ]
+    },
+    {
+      "id": "invoices",
+      "title": "Invoices",
+      "icon": "invoice",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Collected",
+          "value": 110200,
+          "format": "currency",
+          "icon": "check"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Awaiting",
+          "value": 48000,
+          "format": "currency",
+          "icon": "clock"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Overdue",
+          "value": 20500,
+          "format": "currency",
+          "icon": "bell",
+          "sub": "2 invoices"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Drafts",
+          "value": 46000,
+          "format": "currency",
+          "icon": "file",
+          "sub": "2 drafts"
+        },
+        {
+          "type": "table",
+          "span": 12,
+          "title": "Invoices",
+          "columns": [
+            {
+              "key": "id",
+              "label": "Invoice",
+              "type": "mono"
+            },
+            {
+              "key": "client",
+              "label": "Client",
+              "type": "strong"
+            },
+            {
+              "key": "issued",
+              "label": "Issued"
+            },
+            {
+              "key": "due",
+              "label": "Due"
+            },
+            {
+              "key": "amount",
+              "label": "Amount",
+              "type": "money"
+            },
+            {
+              "key": "status",
+              "label": "Status",
+              "type": "badge"
+            }
+          ],
+          "rows": [
+            {
+              "id": "INV-3021",
+              "client": "Orbit Logistics",
+              "issued": "Nov 2",
+              "due": "Dec 2",
+              "amount": 12400,
+              "status": "Paid"
+            },
+            {
+              "id": "INV-3022",
+              "client": "Bloomfield Co",
+              "issued": "Nov 9",
+              "due": "Dec 9",
+              "amount": 24000,
+              "status": "Pending"
+            },
+            {
+              "id": "INV-3023",
+              "client": "Nimbus Health",
+              "issued": "Nov 10",
+              "due": "Nov 30",
+              "amount": 8500,
+              "status": "Overdue"
+            },
+            {
+              "id": "INV-3024",
+              "client": "Kite Studio",
+              "issued": "Nov 15",
+              "due": "Dec 15",
+              "amount": 31200,
+              "status": "Paid"
+            },
+            {
+              "id": "INV-3025",
+              "client": "Marble Bank",
+              "issued": "Nov 21",
+              "due": "Dec 21",
+              "amount": 24000,
+              "status": "Pending"
+            },
+            {
+              "id": "INV-3026",
+              "client": "Pepper & Pine",
+              "issued": "Nov 22",
+              "due": "Dec 1",
+              "amount": 12000,
+              "status": "Overdue"
+            },
+            {
+              "id": "INV-3027",
+              "client": "Atlas Freight",
+              "issued": "Dec 1",
+              "due": "—",
+              "amount": 18000,
+              "status": "Draft"
+            },
+            {
+              "id": "INV-3028",
+              "client": "Saffron Hotels",
+              "issued": "Dec 3",
+              "due": "Jan 3",
+              "amount": 66600,
+              "status": "Paid"
+            },
+            {
+              "id": "INV-3029",
+              "client": "Granite Works",
+              "issued": "Dec 6",
+              "due": "—",
+              "amount": 28000,
+              "status": "Draft"
+            }
+          ],
+          "tabs": [
+            "All",
+            "Paid",
+            "Pending",
+            "Overdue",
+            "Draft"
+          ],
+          "search": true
+        }
+      ],
+      "subtitle": "Billing",
+      "actions": [
+        {
+          "label": "Export CSV"
+        },
+        {
+          "label": "New invoice"
+        }
+      ]
+    },
+    {
+      "id": "tasks",
+      "title": "Tasks",
+      "icon": "check",
+      "widgets": [
+        {
+          "type": "checklist",
+          "span": 8,
+          "title": "Today",
+          "subtitle": "1 of 4 done today",
+          "tabs": [
+            "Today",
+            "Upcoming",
+            "Completed",
+            "All"
+          ],
+          "items": [
+            {
+              "title": "Call Orbit Logistics about fleet tracking",
+              "tag": "High",
+              "done": true
+            },
+            {
+              "title": "Send proposal to Nimbus Health",
+              "tag": "High"
+            },
+            {
+              "title": "Demo for Pepper & Pine",
+              "tag": "Medium"
+            },
+            {
+              "title": "Update Q1 forecast",
+              "tag": "Low"
+            },
+            {
+              "title": "Email Marble Bank the case study",
+              "tag": "Medium"
+            },
+            {
+              "title": "Prep renewal for Lumen Labs",
+              "tag": "Low"
+            }
+          ]
+        },
+        {
+          "type": "stats",
+          "span": 4,
+          "title": "Open by type",
+          "items": [
+            {
+              "label": "Calls",
+              "value": 3,
+              "icon": "phone"
+            },
+            {
+              "label": "Emails",
+              "value": 1,
+              "icon": "mail"
+            },
+            {
+              "label": "Meetings",
+              "value": 2,
+              "icon": "calendar"
+            },
+            {
+              "label": "To-dos",
+              "value": 2,
+              "icon": "check"
+            }
+          ]
+        }
+      ],
+      "subtitle": "3 due today",
+      "badge": 3,
+      "actions": [
+        {
+          "label": "New task"
+        }
+      ]
+    },
+    {
+      "id": "calendar",
+      "title": "Calendar",
+      "icon": "calendar",
+      "widgets": [
+        {
+          "type": "monthgrid",
+          "span": 8,
+          "month": "2026-12",
+          "today": "2026-12-07",
+          "filters": true,
+          "kinds": {
+            "Meeting": "#8b6fd6",
+            "Demo": "#f28aa0",
+            "Call": "#3fb68b",
+            "Review": "#f6b84b"
+          },
+          "events": [
+            {
+              "date": "2026-12-02",
+              "time": "10:00",
+              "title": "Kick-off · Orbit",
+              "kind": "Meeting"
+            },
+            {
+              "date": "2026-12-04",
+              "time": "14:00",
+              "title": "Demo · Pepper & Pine",
+              "kind": "Demo"
+            },
+            {
+              "date": "2026-12-07",
+              "time": "09:30",
+              "title": "Call · Maya Chen",
+              "kind": "Call"
+            },
+            {
+              "date": "2026-12-07",
+              "time": "11:00",
+              "title": "Demo · Nimbus",
+              "kind": "Demo"
+            },
+            {
+              "date": "2026-12-07",
+              "time": "15:00",
+              "title": "Pipeline review",
+              "kind": "Review"
+            },
+            {
+              "date": "2026-12-09",
+              "time": "13:00",
+              "title": "Marble Bank",
+              "kind": "Meeting"
+            },
+            {
+              "date": "2026-12-11",
+              "time": "16:00",
+              "title": "Forecast review",
+              "kind": "Review"
+            },
+            {
+              "date": "2026-12-15",
+              "time": "10:00",
+              "title": "Call · Kite Studio",
+              "kind": "Call"
+            },
+            {
+              "date": "2026-12-17",
+              "time": "11:30",
+              "title": "QBR · Lumen Labs",
+              "kind": "Meeting"
+            },
+            {
+              "date": "2026-12-22",
+              "time": "09:00",
+              "title": "Year-end review",
+              "kind": "Review"
+            }
+          ]
+        },
+        {
+          "type": "agenda",
+          "span": 4,
+          "title": "Today",
+          "items": [
+            {
+              "time": "09:30–10:00",
+              "title": "Call · Maya Chen",
+              "subtitle": "Orbit Logistics · Call"
+            },
+            {
+              "time": "11:00–11:45",
+              "title": "Product demo",
+              "subtitle": "Nimbus Health · Demo"
+            },
+            {
+              "time": "15:00–15:30",
+              "title": "Pipeline review",
+              "subtitle": "Team · Review"
+            }
+          ]
+        }
+      ],
+      "subtitle": "December 2026",
+      "actions": [
+        {
+          "label": "New meeting"
+        }
+      ]
+    },
+    {
+      "id": "reports",
+      "title": "Reports",
+      "icon": "chart",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Pipeline value",
+          "value": 258500,
+          "format": "currency",
+          "icon": "briefcase",
+          "delta": 9.4
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Forecast",
+          "value": 126900,
+          "format": "currency",
+          "icon": "target",
+          "delta": 6.1
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Win rate",
+          "value": 31.2,
+          "format": "percent",
+          "icon": "trophy",
+          "delta": 2.2
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Avg sales cycle",
+          "value": "18 days",
+          "icon": "clock"
         },
         {
           "type": "line",
-          "span": 6,
-          "title": "Revenue overview",
+          "span": 8,
+          "title": "Revenue trend",
           "labels": [
             "Jan",
             "Feb",
@@ -133,435 +1206,190 @@
           ],
           "series": [
             {
-              "name": "Revenue",
+              "name": "2026",
               "data": [
-                32000,
-                38000,
-                33000,
-                27000,
-                29000,
-                37000,
-                35000,
-                43000,
-                44000,
-                36000,
-                46000,
-                38000
+                62000,
+                68000,
+                71000,
+                75000,
+                80000,
+                84000,
+                88000,
+                93000,
+                97000,
+                104000,
+                112000,
+                128000
+              ]
+            },
+            {
+              "name": "2025",
+              "data": [
+                52000,
+                55000,
+                58000,
+                61000,
+                63000,
+                66000,
+                70000,
+                72000,
+                75000,
+                80000,
+                88000,
+                99000
               ]
             }
           ],
           "format": "currency",
-          "height": 200
-        }
-      ],
-      "greeting": "Hello {name}"
-    },
-    {
-      "id": "pipeline",
-      "title": "Pipeline",
-      "icon": "kanban",
-      "widgets": [
-        {
-          "type": "kpi",
-          "span": 3,
-          "label": "Open pipeline",
-          "value": 412800,
-          "format": "currency",
-          "icon": "briefcase",
-          "delta": 8.4
+          "subtitle": "+28.9% vs last year"
         },
         {
-          "type": "kpi",
-          "span": 3,
-          "label": "Weighted",
-          "value": 186300,
-          "format": "currency",
-          "icon": "target",
-          "delta": 5.1
-        },
-        {
-          "type": "kpi",
-          "span": 3,
-          "label": "Avg deal size",
-          "value": 18400,
-          "format": "currency",
-          "icon": "tag",
-          "delta": -2.3
-        },
-        {
-          "type": "kpi",
-          "span": 3,
-          "label": "Win rate",
-          "value": 31.5,
-          "format": "percent",
-          "icon": "trophy",
-          "delta": 3.2
-        },
-        {
-          "type": "kanban",
-          "span": 12,
-          "title": "Deal board",
-          "subtitle": "Drag cards between columns",
-          "columns": [
+          "type": "funnel",
+          "span": 4,
+          "title": "Sales funnel",
+          "stages": [
             {
-              "title": "Lead",
-              "cards": [
-                {
-                  "title": "Website revamp",
-                  "subtitle": "Halden Group",
-                  "value": 12000,
-                  "owner": "Tomás Ruiz",
-                  "due": "Dec 9",
-                  "tags": [
-                    "Hot"
-                  ]
-                },
-                {
-                  "title": "Fleet tracking",
-                  "subtitle": "Northpeak Media",
-                  "value": 8400,
-                  "owner": "Hana Sato",
-                  "due": "Dec 12",
-                  "tags": [
-                    "Renewal"
-                  ]
-                },
-                {
-                  "title": "POS hardware",
-                  "subtitle": "Verde Logistics",
-                  "value": 26500,
-                  "owner": "Noah Fischer",
-                  "due": "Dec 15"
-                }
-              ]
+              "label": "Leads",
+              "value": 248
             },
             {
-              "title": "Qualified",
-              "cards": [
-                {
-                  "title": "Annual audit",
-                  "subtitle": "Quillstone",
-                  "value": 4200,
-                  "owner": "Amara Diallo",
-                  "due": "Dec 19",
-                  "tags": [
-                    "Hot"
-                  ]
-                },
-                {
-                  "title": "Clinic software",
-                  "subtitle": "Atlas Dental",
-                  "value": 61000,
-                  "owner": "Ivan Petrov",
-                  "due": "Jan 4"
-                }
-              ]
+              "label": "Contacted",
+              "value": 176
             },
             {
-              "title": "Proposal",
-              "cards": [
-                {
-                  "title": "Brand refresh",
-                  "subtitle": "Bluefin Studio",
-                  "value": 17800,
-                  "owner": "Sofia Marin",
-                  "due": "Jan 9",
-                  "tags": [
-                    "Renewal"
-                  ]
-                },
-                {
-                  "title": "Cloud backup",
-                  "subtitle": "Cobalt Energy",
-                  "value": 9300,
-                  "owner": "Ethan Clarke",
-                  "due": "Dec 9",
-                  "tags": [
-                    "Hot"
-                  ]
-                },
-                {
-                  "title": "Loyalty app",
-                  "subtitle": "Marigold Retail",
-                  "value": 33000,
-                  "owner": "Zara Haddad",
-                  "due": "Dec 12"
-                }
-              ]
+              "label": "Proposal",
+              "value": 98
             },
             {
-              "title": "Negotiation",
-              "cards": [
-                {
-                  "title": "Solar install",
-                  "subtitle": "Pinewood Health",
-                  "value": 74000,
-                  "owner": "Kenji Mori",
-                  "due": "Dec 15"
-                },
-                {
-                  "title": "Warehouse WMS",
-                  "subtitle": "Sable Motors",
-                  "value": 21000,
-                  "owner": "Lucia Romano",
-                  "due": "Dec 19",
-                  "tags": [
-                    "Hot"
-                  ]
-                }
-              ]
+              "label": "Negotiation",
+              "value": 61
             },
             {
-              "title": "Won",
-              "cards": [
-                {
-                  "title": "Payroll setup",
-                  "subtitle": "Brightline Labs",
-                  "value": 6600,
-                  "owner": "Omar Haidari",
-                  "due": "Jan 4"
-                },
-                {
-                  "title": "Training program",
-                  "subtitle": "Kestrel Foods",
-                  "value": 14500,
-                  "owner": "Grace Lin",
-                  "due": "Jan 9"
-                }
-              ]
+              "label": "Won",
+              "value": 38
             }
           ]
-        }
-      ],
-      "subtitle": "Move deals through stages",
-      "actions": [
+        },
         {
-          "label": "New deal"
-        }
-      ]
-    },
-    {
-      "id": "contacts",
-      "title": "Contacts",
-      "icon": "users",
-      "widgets": [
-        {
-          "type": "table",
-          "span": 12,
-          "title": "All contacts",
-          "columns": [
+          "type": "donut",
+          "span": 4,
+          "title": "Revenue by region",
+          "items": [
             {
-              "key": "name",
-              "label": "Name",
-              "type": "person"
+              "label": "North America",
+              "value": 42
             },
             {
-              "key": "company",
-              "label": "Company"
+              "label": "Europe",
+              "value": 26
             },
             {
-              "key": "email",
-              "label": "Email"
+              "label": "APAC",
+              "value": 18
             },
             {
-              "key": "status",
-              "label": "Status",
-              "type": "badge"
+              "label": "LATAM",
+              "value": 9
             },
             {
-              "key": "last",
-              "label": "Last touch"
-            },
-            {
-              "key": "value",
-              "label": "Lifetime value",
-              "type": "money"
+              "label": "Other",
+              "value": 5
             }
+          ],
+          "center": {
+            "label": "Regions",
+            "value": 5
+          }
+        },
+        {
+          "type": "heatmap",
+          "span": 8,
+          "title": "Best time to call",
+          "cols": [
+            "9a",
+            "10a",
+            "11a",
+            "12p",
+            "1p",
+            "2p",
+            "3p",
+            "4p",
+            "5p"
           ],
           "rows": [
-            {
-              "name": "Maya Okafor",
-              "company": "Brightline Labs",
-              "email": "maya.okafor@example.com",
-              "status": "Active",
-              "value": 24000,
-              "last": "2h ago"
-            },
-            {
-              "name": "Leo Brandt",
-              "company": "Kestrel Foods",
-              "email": "leo.brandt@example.com",
-              "status": "Lead",
-              "value": 8000,
-              "last": "Yesterday"
-            },
-            {
-              "name": "Priya Raman",
-              "company": "Halden Group",
-              "email": "priya.raman@example.com",
-              "status": "Active",
-              "value": 52000,
-              "last": "3d ago"
-            },
-            {
-              "name": "Tomás Ruiz",
-              "company": "Northpeak Media",
-              "email": "tom.s.ruiz@example.com",
-              "status": "Away",
-              "value": 3100,
-              "last": "Today"
-            },
-            {
-              "name": "Hana Sato",
-              "company": "Verde Logistics",
-              "email": "hana.sato@example.com",
-              "status": "Lead",
-              "value": 12800,
-              "last": "1w ago"
-            },
-            {
-              "name": "Noah Fischer",
-              "company": "Quillstone",
-              "email": "noah.fischer@example.com",
-              "status": "Active",
-              "value": 41000,
-              "last": "Today"
-            },
-            {
-              "name": "Amara Diallo",
-              "company": "Atlas Dental",
-              "email": "amara.diallo@example.com",
-              "status": "Churned",
-              "value": 0,
-              "last": "2mo ago"
-            },
-            {
-              "name": "Ivan Petrov",
-              "company": "Bluefin Studio",
-              "email": "ivan.petrov@example.com",
-              "status": "Active",
-              "value": 18500,
-              "last": "4d ago"
-            },
-            {
-              "name": "Sofia Marin",
-              "company": "Cobalt Energy",
-              "email": "sofia.marin@example.com",
-              "status": "Active",
-              "value": 24000,
-              "last": "2h ago"
-            },
-            {
-              "name": "Ethan Clarke",
-              "company": "Marigold Retail",
-              "email": "ethan.clarke@example.com",
-              "status": "Lead",
-              "value": 8000,
-              "last": "Yesterday"
-            }
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri"
           ],
-          "searchable": true
+          "values": [
+            [
+              2,
+              5,
+              7,
+              3,
+              2,
+              6,
+              8,
+              5,
+              2
+            ],
+            [
+              4,
+              8,
+              9,
+              4,
+              3,
+              7,
+              9,
+              6,
+              3
+            ],
+            [
+              3,
+              6,
+              7,
+              3,
+              2,
+              5,
+              7,
+              4,
+              2
+            ],
+            [
+              5,
+              9,
+              8,
+              4,
+              3,
+              8,
+              9,
+              7,
+              3
+            ],
+            [
+              2,
+              4,
+              5,
+              2,
+              1,
+              3,
+              4,
+              2,
+              1
+            ]
+          ],
+          "legend": [
+            "Fewer answers",
+            "More answers"
+          ]
         }
       ],
-      "subtitle": "10 people · 8 companies",
+      "subtitle": "Sales performance",
       "actions": [
         {
-          "label": "Add contact"
-        },
-        {
-          "label": "Import CSV",
-          "icon": "download"
-        }
-      ]
-    },
-    {
-      "id": "tasks",
-      "title": "Tasks",
-      "icon": "check",
-      "widgets": [
-        {
-          "type": "checklist",
-          "span": 7,
-          "title": "My tasks",
-          "subtitle": "2 of 6 done",
-          "items": [
-            {
-              "title": "Send proposal to Halden Group",
-              "done": false,
-              "tag": "Sales",
-              "due": "Today"
-            },
-            {
-              "title": "Prepare Q1 forecast",
-              "done": true,
-              "tag": "Finance",
-              "due": "Done"
-            },
-            {
-              "title": "Follow up with Hana Sato",
-              "done": false,
-              "tag": "Sales",
-              "due": "Tomorrow"
-            },
-            {
-              "title": "Review onboarding flow",
-              "done": false,
-              "tag": "Product",
-              "due": "Fri"
-            },
-            {
-              "title": "Update pricing page copy",
-              "done": true,
-              "tag": "Marketing",
-              "due": "Done"
-            },
-            {
-              "title": "Book venue for offsite",
-              "done": false,
-              "tag": "Ops",
-              "due": "Next wk"
-            }
-          ]
-        },
-        {
-          "type": "agenda",
-          "span": 5,
-          "title": "Today",
-          "items": [
-            {
-              "time": "09:00",
-              "title": "Stand-up",
-              "subtitle": "Daily sync · 15 min"
-            },
-            {
-              "time": "10:30",
-              "title": "Discovery call",
-              "subtitle": "Kestrel Foods",
-              "people": [
-                "Leo Brandt",
-                "Tomás Ruiz"
-              ]
-            },
-            {
-              "time": "13:00",
-              "title": "Lunch & learn",
-              "subtitle": "Pricing strategy"
-            },
-            {
-              "time": "15:00",
-              "title": "Contract review",
-              "subtitle": "Northpeak Media",
-              "people": [
-                "Tomás Ruiz",
-                "Noah Fischer"
-              ]
-            },
-            {
-              "time": "17:30",
-              "title": "Wrap-up notes",
-              "subtitle": "Personal"
-            }
-          ]
+          "label": "Export"
         }
       ]
     },
@@ -572,14 +1400,29 @@
       "widgets": [
         {
           "type": "settings",
-          "span": 7,
-          "title": "Workspace",
+          "span": 6,
+          "title": "Profile",
           "fields": [
             {
-              "label": "Workspace name",
-              "type": "text",
-              "value": "My workspace"
+              "label": "Display name",
+              "value": "Clinton Boniface"
             },
+            {
+              "label": "Role",
+              "value": "Sales manager"
+            },
+            {
+              "label": "Email",
+              "value": "clinton@techdsolution.com"
+            }
+          ],
+          "save": "Save"
+        },
+        {
+          "type": "settings",
+          "span": 6,
+          "title": "CRM preferences",
+          "fields": [
             {
               "label": "Currency",
               "type": "select",
@@ -587,50 +1430,108 @@
                 "USD",
                 "EUR",
                 "GBP",
-                "NGN"
+                "INR"
               ],
               "value": "USD"
             },
             {
-              "label": "Email digests",
-              "help": "Weekly summary every Monday",
+              "label": "Auto-assign leads",
               "type": "toggle",
               "value": true
             },
             {
-              "label": "Two-factor sign-in",
+              "label": "Celebrate wins",
+              "help": "Confetti when a deal is won",
+              "type": "toggle",
+              "value": true
+            }
+          ]
+        },
+        {
+          "type": "settings",
+          "span": 6,
+          "title": "Appearance",
+          "fields": [
+            {
+              "label": "Clay depth",
+              "type": "select",
+              "options": [
+                "Soft",
+                "Medium",
+                "Puffy"
+              ],
+              "value": "Puffy"
+            },
+            {
+              "label": "Roundness",
+              "type": "select",
+              "options": [
+                "60%",
+                "80%",
+                "100%"
+              ],
+              "value": "80%"
+            },
+            {
+              "label": "Animation speed",
+              "type": "select",
+              "options": [
+                "Off",
+                "Quick",
+                "Normal",
+                "Slow"
+              ],
+              "value": "Normal"
+            },
+            {
+              "label": "Interface size",
+              "type": "select",
+              "options": [
+                "S",
+                "M",
+                "L"
+              ],
+              "value": "M"
+            }
+          ]
+        },
+        {
+          "type": "settings",
+          "span": 6,
+          "title": "Notifications",
+          "fields": [
+            {
+              "label": "New leads",
               "type": "toggle",
               "value": true
             },
             {
-              "label": "Compact tables",
+              "label": "Deal updates",
+              "type": "toggle",
+              "value": true
+            },
+            {
+              "label": "Task reminders",
               "type": "toggle",
               "value": false
             }
-          ],
-          "save": "Save changes"
-        },
-        {
-          "type": "profile",
-          "span": 5,
-          "name": "Maya Okafor",
-          "role": "Owner",
-          "stats": [
-            {
-              "label": "Projects",
-              "value": 12
-            },
-            {
-              "label": "Clients",
-              "value": 48
-            },
-            {
-              "label": "Years",
-              "value": 4
-            }
           ]
+        }
+      ],
+      "subtitle": "Make it yours",
+      "actions": [
+        {
+          "label": "Reset"
         }
       ]
     }
-  ]
+  ],
+  "brand": {
+    "name": "TechDSolution",
+    "logo": "../../assets/brand/techdsolution-logo.png",
+    "logoDark": "../../assets/brand/techdsolution-logo-dark.png",
+    "logoMark": "../../assets/brand/techdsolution-mark.png",
+    "logoMarkDark": "../../assets/brand/techdsolution-mark-dark.png",
+    "favicon": "../../assets/brand/techdsolution-icon.png"
+  }
 }
