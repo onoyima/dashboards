@@ -464,9 +464,9 @@
   {
     "id": "dashboard-v14",
     "name": "Vault",
-    "category": "Business banking",
-    "style": "Clean light navy, limits and activity table",
-    "bestFor": "Business banking and spend management: balances, transfers, spending limits, activity.",
+    "category": "Personal and business banking",
+    "style": "Light grey page, white sidebar with two nav groups, near-flat white r22 cards, black balance and payment-card surfaces with translucent overlays, mint positive chips; Inter",
+    "bestFor": "Banking and money apps: total balance, multi-currency wallets, cards and controls, activity, rewards programme, reports, bill schedule, invoices with a preview, contacts with quick transfer, savings goals.",
     "source": {
       "name": "Dashboard v14",
       "url": "https://codexrui.com/components/dashboard-v14"

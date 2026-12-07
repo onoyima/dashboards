@@ -8,36 +8,41 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
 
 **Files:** `invoicedoc.css`, `invoicedoc.js`
 
-**Used in 1 versions:** [dashboard-v40](../../../versions/dashboard-v40/)
+**Used in 2 versions:** [dashboard-v14](../../../versions/dashboard-v14/), [dashboard-v40](../../../versions/dashboard-v40/)
 
-## Example (from `dashboard-v40`)
+## Example (from `dashboard-v14`)
 
 ```json
 {
   "type": "invoicedoc",
   "span": 5,
-  "number": "INV-2207",
-  "status": "Overdue",
+  "number": "INV-1042",
+  "status": "Pending",
   "from": {
     "name": "TechDSolution",
     "sub": "billing@techdsolution.com"
   },
   "to": {
-    "name": "Lumen Retail",
-    "sub": "accounts@lumenretail.com"
+    "name": "Halden Studio",
+    "sub": "accounts@haldenstudio.com"
   },
-  "issued": "Nov 18, 2026",
-  "due": "Dec 2, 2026",
+  "issued": "Dec 6, 2026",
+  "due": "Dec 20, 2026",
   "items": [
     {
-      "label": "CRM seats · 40 users",
-      "qty": 40,
-      "price": 480
+      "label": "Brand identity system",
+      "qty": 1,
+      "price": 5200
     },
     {
-      "label": "Onboarding & training",
+      "label": "Web design · 6 pages",
+      "qty": 6,
+      "price": 400
+    },
+    {
+      "label": "Hosting setup",
       "qty": 1,
-      "price": 4600
+      "price": 438
     }
   ],
   "tax": 5

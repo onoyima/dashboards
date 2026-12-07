@@ -5,37 +5,31 @@
   "currency": "USD",
   "notifications": [
     {
-      "title": "New deal assigned to you",
-      "time": "2 min ago",
-      "from": "Priya Raman"
+      "title": "Payroll · December is pending approval",
+      "time": "Today",
+      "from": "Activity"
     },
     {
-      "title": "Invoice INV-2043 is overdue",
-      "time": "1 h ago",
-      "from": "Billing"
+      "title": "INV-1038 is 5 days overdue",
+      "time": "Yesterday",
+      "from": "Invoices"
     },
     {
-      "title": "Noah Fischer mentioned you",
-      "time": "3 h ago",
-      "from": "Noah Fischer"
+      "title": "You earned 240 points",
+      "time": "Dec 5",
+      "from": "Program"
     }
   ],
-  "brand": {
-    "name": "TechDSolution",
-    "logo": "../../assets/brand/techdsolution-logo.png",
-    "logoDark": "../../assets/brand/techdsolution-logo-dark.png",
-    "logoMark": "../../assets/brand/techdsolution-mark.png",
-    "logoMarkDark": "../../assets/brand/techdsolution-mark-dark.png",
-    "favicon": "../../assets/brand/techdsolution-icon.png"
-  },
   "user": {
     "name": "Clinton Boniface",
-    "role": "CFO"
+    "role": "Business account"
   },
   "theme": {
     "preset": "clean",
-    "accent": "#364fc7",
-    "accent2": "#4c6ef5"
+    "skin": "noir",
+    "accent": "#141414",
+    "accent2": "#3fb871",
+    "radius": 22
   },
   "layout": {
     "nav": "sidebar"
@@ -53,277 +47,1278 @@
     "entrance": true,
     "live": true,
     "sound": true,
-    "undo": true
+    "undo": true,
+    "searchPlaceholder": "Search transactions, contacts…",
+    "palettes": [
+      {
+        "name": "Noir",
+        "accent": "#141414",
+        "accent2": "#3fb871"
+      },
+      {
+        "name": "Navy",
+        "accent": "#1e3a8a",
+        "accent2": "#3fb871"
+      },
+      {
+        "name": "Emerald",
+        "accent": "#047857",
+        "accent2": "#a7f3d0"
+      },
+      {
+        "name": "Plum",
+        "accent": "#6b21a8",
+        "accent2": "#f0abfc"
+      }
+    ]
   },
   "pages": [
     {
-      "id": "accounts",
-      "title": "Accounts",
-      "icon": "wallet",
+      "id": "dashboard",
+      "title": "Dashboard",
+      "icon": "grid",
       "widgets": [
         {
-          "type": "kpi",
+          "type": "balance",
           "span": 4,
-          "label": "Operating",
-          "value": 412800,
+          "dark": true,
+          "label": "Total balance · USD",
+          "value": 689278.89,
           "format": "currency",
-          "icon": "wallet",
-          "delta": 2.1,
-          "accent": true
-        },
-        {
-          "type": "kpi",
-          "span": 4,
-          "label": "Savings",
-          "value": 1250000,
-          "format": "compactCurrency",
-          "icon": "shield",
-          "delta": 0.4
-        },
-        {
-          "type": "kpi",
-          "span": 4,
-          "label": "Cards spend",
-          "value": 38400,
-          "format": "currency",
-          "icon": "card",
-          "delta": 6,
-          "invert": true
-        },
-        {
-          "type": "actions",
-          "span": 4,
-          "title": "Transfers",
-          "items": [
-            {
-              "label": "Pay bill",
-              "icon": "invoice"
-            },
+          "delta": 5,
+          "deltaLabel": "vs last month",
+          "actions": [
             {
               "label": "Transfer",
-              "icon": "transfer"
+              "icon": "send"
             },
             {
-              "label": "Payroll",
-              "icon": "users"
-            },
-            {
-              "label": "New card",
-              "icon": "card"
+              "label": "Request",
+              "icon": "down"
             }
           ]
         },
         {
-          "type": "progress",
+          "type": "cards",
           "span": 8,
-          "title": "Spending limits",
+          "cols": 3,
+          "title": "Wallets",
+          "subtitle": "6 currencies · 4 active",
+          "action": "Manage",
           "items": [
             {
-              "label": "Marketing team",
-              "value": 8200,
-              "max": 10000
+              "title": "USD · US Dollar",
+              "text": "412,880.40 USD",
+              "meta": "Limit 20K",
+              "status": "Active",
+              "actions": [
+                "Send"
+              ]
             },
             {
-              "label": "Engineering",
-              "value": 14600,
-              "max": 20000
+              "title": "EUR · Euro",
+              "text": "128,340.12 EUR",
+              "meta": "Limit 15K",
+              "status": "Active",
+              "actions": [
+                "Send"
+              ]
             },
             {
-              "label": "Sales travel",
-              "value": 6900,
-              "max": 6000
+              "title": "GBP · British Pound",
+              "text": "74,210.55 GBP",
+              "meta": "Limit 10K",
+              "status": "Active",
+              "actions": [
+                "Send"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Total earnings",
+          "value": 950,
+          "format": "currency",
+          "icon": "coins",
+          "delta": 7
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Total spending",
+          "value": 700,
+          "format": "currency",
+          "icon": "card",
+          "delta": -3,
+          "invert": true
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Total income",
+          "value": 1050,
+          "format": "currency",
+          "icon": "down",
+          "delta": 4
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Total revenue",
+          "value": 850,
+          "format": "currency",
+          "icon": "chart",
+          "delta": 6
+        },
+        {
+          "type": "bar",
+          "span": 8,
+          "title": "Total income · profit and loss",
+          "labels": [
+            "Jan",
+            "Feb",
+            "Mar",
+            "Apr",
+            "May",
+            "Jun",
+            "Jul",
+            "Aug"
+          ],
+          "series": [
+            {
+              "name": "Profit",
+              "data": [
+                42000,
+                51000,
+                47000,
+                60000,
+                66000,
+                58000,
+                71000,
+                78000
+              ]
             },
             {
-              "label": "Office",
-              "value": 1200,
-              "max": 3000
+              "name": "Loss",
+              "data": [
+                18000,
+                22000,
+                19000,
+                24000,
+                21000,
+                26000,
+                23000,
+                20000
+              ]
             }
           ],
-          "format": "currency"
+          "format": "currency",
+          "stacked": true
+        },
+        {
+          "type": "segbar",
+          "span": 4,
+          "title": "Monthly spending limit",
+          "subtitle": "25% used",
+          "items": [
+            {
+              "label": "Bills",
+              "value": 620
+            },
+            {
+              "label": "Shopping",
+              "value": 480
+            },
+            {
+              "label": "Travel",
+              "value": 300
+            }
+          ],
+          "max": 5500,
+          "format": "currency",
+          "caption": "$1,400 of $5,500 · Adjust limit"
+        },
+        {
+          "type": "cardstack",
+          "span": 4,
+          "title": "My cards",
+          "action": "Add new",
+          "items": [
+            {
+              "last4": "6782",
+              "expiry": "09/29",
+              "cvv": "341",
+              "network": "VISA",
+              "status": "Active"
+            },
+            {
+              "last4": "4356",
+              "expiry": "02/28",
+              "cvv": "908",
+              "network": "MC",
+              "status": "Active"
+            }
+          ]
         },
         {
           "type": "table",
-          "span": 12,
-          "title": "Activity",
+          "span": 8,
+          "title": "Recent activities",
           "columns": [
             {
-              "key": "title",
-              "label": "Description",
+              "key": "id",
+              "label": "Order ID",
+              "type": "mono"
+            },
+            {
+              "key": "a",
+              "label": "Activity",
               "type": "strong"
             },
             {
-              "key": "subtitle",
-              "label": "Category"
-            },
-            {
-              "key": "meta",
-              "label": "Date"
-            },
-            {
-              "key": "value",
-              "label": "Amount",
+              "key": "p",
+              "label": "Price",
               "type": "money"
+            },
+            {
+              "key": "st",
+              "label": "Status",
+              "type": "badge"
+            },
+            {
+              "key": "d",
+              "label": "Date"
             }
           ],
           "rows": [
             {
-              "title": "Grocery market",
-              "subtitle": "Food · Card 4821",
-              "value": -84.2,
-              "meta": "Today",
-              "icon": "cart",
-              "format": "currency"
+              "id": "#OR-8841",
+              "a": "Transfer to Halden Studio",
+              "p": 12400,
+              "st": "Completed",
+              "d": "Dec 7"
             },
             {
-              "title": "Salary",
-              "subtitle": "Income · Transfer",
-              "value": 5400,
-              "meta": "Dec 05",
-              "icon": "wallet",
-              "format": "currency"
+              "id": "#OR-8840",
+              "a": "Card payment · CloudNest",
+              "p": 299,
+              "st": "Completed",
+              "d": "Dec 7"
             },
             {
-              "title": "Streaming plan",
-              "subtitle": "Subscriptions",
-              "value": -15.99,
-              "meta": "Dec 04",
-              "icon": "play",
-              "format": "currency"
+              "id": "#OR-8839",
+              "a": "Invoice INV-1042 received",
+              "p": 8650,
+              "st": "Pending",
+              "d": "Dec 6"
             },
             {
-              "title": "Coffee corner",
-              "subtitle": "Food · Card 4821",
-              "value": -6.5,
-              "meta": "Dec 04",
-              "icon": "gift",
-              "format": "currency"
+              "id": "#OR-8838",
+              "a": "FX · USD → EUR",
+              "p": 20000,
+              "st": "In Progress",
+              "d": "Dec 6"
             },
             {
-              "title": "Electric bill",
-              "subtitle": "Utilities",
-              "value": -112.4,
-              "meta": "Dec 03",
-              "icon": "zap",
-              "format": "currency"
-            },
-            {
-              "title": "Freelance payout",
-              "subtitle": "Income · Transfer",
-              "value": 1250,
-              "meta": "Dec 02",
-              "icon": "briefcase",
-              "format": "currency"
-            },
-            {
-              "title": "Airline ticket",
-              "subtitle": "Travel",
-              "value": -389,
-              "meta": "Nov 30",
-              "icon": "globe",
-              "format": "currency"
+              "id": "#OR-8837",
+              "a": "Payroll · December",
+              "p": 64200,
+              "st": "Pending",
+              "d": "Dec 5"
             }
-          ]
+          ],
+          "badges": {
+            "Completed": "good",
+            "Pending": "warn",
+            "In Progress": "info",
+            "Active": "good",
+            "Inactive": "muted",
+            "Paid": "good",
+            "Overdue": "bad"
+          },
+          "action": "Filter"
+        }
+      ],
+      "group": "Overview",
+      "subtitle": "Good morning, Clinton — stay on top of your money, monitor progress and track status",
+      "actions": [
+        {
+          "label": "Transfer"
+        },
+        {
+          "label": "Request"
         }
       ]
     },
     {
-      "id": "transactions",
-      "title": "Transactions",
-      "icon": "transfer",
+      "id": "activity",
+      "title": "Activity",
+      "icon": "activity",
       "widgets": [
         {
+          "type": "kpi",
+          "span": 3,
+          "label": "Transactions",
+          "value": 18,
+          "icon": "transfer"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Money in",
+          "value": 155150,
+          "format": "currency",
+          "icon": "down"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Money out",
+          "value": 236509,
+          "format": "currency",
+          "icon": "up"
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Awaiting",
+          "value": 5,
+          "icon": "clock",
+          "sub": "$114,050 on hold"
+        },
+        {
           "type": "table",
-          "span": 12,
-          "title": "Transactions",
+          "span": 8,
+          "title": "All activity",
           "columns": [
             {
-              "key": "title",
-              "label": "Description",
+              "key": "id",
+              "label": "Order ID",
+              "type": "mono"
+            },
+            {
+              "key": "a",
+              "label": "Activity",
               "type": "strong"
             },
             {
-              "key": "subtitle",
-              "label": "Category"
-            },
-            {
-              "key": "meta",
-              "label": "Date"
-            },
-            {
-              "key": "value",
-              "label": "Amount",
+              "key": "p",
+              "label": "Price",
               "type": "money"
+            },
+            {
+              "key": "st",
+              "label": "Status",
+              "type": "badge"
+            },
+            {
+              "key": "d",
+              "label": "Date"
             }
           ],
           "rows": [
             {
-              "title": "Grocery market",
-              "subtitle": "Food · Card 4821",
-              "value": -84.2,
-              "meta": "Today",
-              "icon": "cart",
+              "id": "#OR-8841",
+              "a": "Transfer to Halden Studio",
+              "p": 12400,
+              "st": "Completed",
+              "d": "Dec 7"
+            },
+            {
+              "id": "#OR-8840",
+              "a": "Card payment · CloudNest",
+              "p": 299,
+              "st": "Completed",
+              "d": "Dec 7"
+            },
+            {
+              "id": "#OR-8839",
+              "a": "Invoice INV-1042 received",
+              "p": 8650,
+              "st": "Pending",
+              "d": "Dec 6"
+            },
+            {
+              "id": "#OR-8838",
+              "a": "FX · USD → EUR",
+              "p": 20000,
+              "st": "In Progress",
+              "d": "Dec 6"
+            },
+            {
+              "id": "#OR-8837",
+              "a": "Payroll · December",
+              "p": 64200,
+              "st": "Pending",
+              "d": "Dec 5"
+            },
+            {
+              "id": "#OR-8836",
+              "a": "Refund · Northline Air",
+              "p": 1180,
+              "st": "Completed",
+              "d": "Dec 4"
+            },
+            {
+              "id": "#OR-8835",
+              "a": "Top up · EUR wallet",
+              "p": 15000,
+              "st": "Completed",
+              "d": "Dec 3"
+            }
+          ],
+          "badges": {
+            "Completed": "good",
+            "Pending": "warn",
+            "In Progress": "info",
+            "Active": "good",
+            "Inactive": "muted",
+            "Paid": "good",
+            "Overdue": "bad"
+          },
+          "action": "Filter",
+          "tabs": [
+            "All",
+            "Completed",
+            "Pending",
+            "In Progress"
+          ],
+          "searchable": true
+        },
+        {
+          "type": "list",
+          "span": 4,
+          "title": "Live feed",
+          "items": [
+            {
+              "title": "Card payment",
+              "subtitle": "CloudNest · ••6782",
+              "value": -299,
               "format": "currency"
             },
             {
-              "title": "Salary",
-              "subtitle": "Income · Transfer",
-              "value": 5400,
-              "meta": "Dec 05",
-              "icon": "wallet",
+              "title": "Money in",
+              "subtitle": "Invoice INV-1042",
+              "value": 8650,
               "format": "currency"
             },
             {
-              "title": "Streaming plan",
-              "subtitle": "Subscriptions",
-              "value": -15.99,
-              "meta": "Dec 04",
-              "icon": "play",
+              "title": "FX",
+              "subtitle": "USD → EUR",
+              "value": -20000,
               "format": "currency"
             },
             {
-              "title": "Coffee corner",
-              "subtitle": "Food · Card 4821",
-              "value": -6.5,
-              "meta": "Dec 04",
-              "icon": "gift",
-              "format": "currency"
-            },
-            {
-              "title": "Electric bill",
-              "subtitle": "Utilities",
-              "value": -112.4,
-              "meta": "Dec 03",
-              "icon": "zap",
-              "format": "currency"
-            },
-            {
-              "title": "Freelance payout",
-              "subtitle": "Income · Transfer",
-              "value": 1250,
-              "meta": "Dec 02",
-              "icon": "briefcase",
-              "format": "currency"
-            },
-            {
-              "title": "Airline ticket",
-              "subtitle": "Travel",
-              "value": -389,
-              "meta": "Nov 30",
-              "icon": "globe",
-              "format": "currency"
-            },
-            {
-              "title": "Gym membership",
-              "subtitle": "Health",
-              "value": -45,
-              "meta": "Nov 29",
-              "icon": "heart",
+              "title": "Refund",
+              "subtitle": "Northline Air",
+              "value": 1180,
               "format": "currency"
             }
           ],
-          "searchable": true
+          "variant": "feed",
+          "live": [
+            {
+              "title": "Money in",
+              "subtitle": "Transfer · Jonas Berg",
+              "value": 420,
+              "format": "currency"
+            }
+          ]
+        }
+      ],
+      "subtitle": "Every transaction across wallets and cards",
+      "group": "Overview",
+      "actions": [
+        {
+          "label": "Request"
+        },
+        {
+          "label": "New transfer"
         }
       ]
+    },
+    {
+      "id": "manage",
+      "title": "Manage",
+      "icon": "card",
+      "widgets": [
+        {
+          "type": "cardstack",
+          "span": 4,
+          "title": "My cards",
+          "action": "Add new",
+          "items": [
+            {
+              "last4": "6782",
+              "expiry": "09/29",
+              "cvv": "341",
+              "network": "VISA",
+              "status": "Active"
+            },
+            {
+              "last4": "4356",
+              "expiry": "02/28",
+              "cvv": "908",
+              "network": "MC",
+              "status": "Active"
+            }
+          ]
+        },
+        {
+          "type": "settings",
+          "span": 4,
+          "title": "Card controls · ••6782",
+          "fields": [
+            {
+              "label": "Online payments",
+              "type": "toggle",
+              "value": true
+            },
+            {
+              "label": "Contactless up to $250",
+              "type": "toggle",
+              "value": true
+            },
+            {
+              "label": "ATM up to $1,000 a day",
+              "type": "toggle",
+              "value": false
+            },
+            {
+              "label": "Use abroad",
+              "type": "toggle",
+              "value": true
+            },
+            {
+              "label": "Monthly spending limit",
+              "type": "select",
+              "options": [
+                "$1,000",
+                "$5,000",
+                "$10,000",
+                "$20,000"
+              ],
+              "value": "$5,000"
+            }
+          ],
+          "save": "Save"
+        },
+        {
+          "type": "actions",
+          "span": 4,
+          "title": "Card actions",
+          "cols": 2,
+          "items": [
+            {
+              "label": "Freeze",
+              "subtitle": "Pause all payments",
+              "icon": "lock"
+            },
+            {
+              "label": "Show number",
+              "subtitle": "For 30 seconds",
+              "icon": "key"
+            },
+            {
+              "label": "Copy number",
+              "subtitle": "To clipboard",
+              "icon": "file"
+            },
+            {
+              "label": "Flip card",
+              "subtitle": "See CVV",
+              "icon": "refresh"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "span": 12,
+          "title": "Wallets",
+          "columns": [
+            {
+              "key": "c",
+              "label": "Currency",
+              "type": "strong"
+            },
+            {
+              "key": "n",
+              "label": "Name"
+            },
+            {
+              "key": "b",
+              "label": "Balance",
+              "type": "number"
+            },
+            {
+              "key": "l",
+              "label": "Monthly limit",
+              "type": "number"
+            },
+            {
+              "key": "st",
+              "label": "Status",
+              "type": "badge"
+            }
+          ],
+          "rows": [
+            {
+              "c": "USD",
+              "n": "US Dollar",
+              "b": 412880.4,
+              "l": 20000,
+              "st": "Active"
+            },
+            {
+              "c": "EUR",
+              "n": "Euro",
+              "b": 128340.12,
+              "l": 15000,
+              "st": "Active"
+            },
+            {
+              "c": "GBP",
+              "n": "British Pound",
+              "b": 74210.55,
+              "l": 10000,
+              "st": "Active"
+            },
+            {
+              "c": "JPY",
+              "n": "Japanese Yen",
+              "b": 3120400,
+              "l": 2000000,
+              "st": "Inactive"
+            },
+            {
+              "c": "CAD",
+              "n": "Canadian Dollar",
+              "b": 38650,
+              "l": 8000,
+              "st": "Active"
+            },
+            {
+              "c": "AED",
+              "n": "UAE Dirham",
+              "b": 55200,
+              "l": 12000,
+              "st": "Inactive"
+            }
+          ],
+          "badges": {
+            "Completed": "good",
+            "Pending": "warn",
+            "In Progress": "info",
+            "Active": "good",
+            "Inactive": "muted",
+            "Paid": "good",
+            "Overdue": "bad"
+          },
+          "subtitle": "4 of 6 active",
+          "action": "Top up"
+        }
+      ],
+      "subtitle": "Cards, controls and wallets",
+      "group": "Overview",
+      "actions": [
+        {
+          "label": "New card"
+        }
+      ]
+    },
+    {
+      "id": "program",
+      "title": "Program",
+      "icon": "gift",
+      "widgets": [
+        {
+          "type": "balance",
+          "span": 4,
+          "dark": true,
+          "label": "Gold member · points",
+          "value": 12480,
+          "deltaLabel": "7,520 pts to Platinum",
+          "actions": [
+            {
+              "label": "Redeem ≈ $125",
+              "icon": "gift"
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "span": 8,
+          "cols": 3,
+          "title": "Tiers",
+          "items": [
+            {
+              "title": "Silver",
+              "text": "1% cashback · free transfers",
+              "status": "Unlocked"
+            },
+            {
+              "title": "Gold",
+              "text": "2% cashback · airport lounge 2×/yr · priority support",
+              "status": "Current"
+            },
+            {
+              "title": "Platinum",
+              "text": "3% cashback · unlimited lounges · concierge",
+              "status": "20,000 pts"
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "span": 6,
+          "cols": 2,
+          "title": "Offers for you",
+          "subtitle": "2 active",
+          "items": [
+            {
+              "title": "5% back at CloudNest",
+              "meta": "Ends Dec 31",
+              "status": "Active",
+              "actions": [
+                "Activated"
+              ]
+            },
+            {
+              "title": "Double points on travel",
+              "meta": "Ends Jan 15",
+              "status": "Active",
+              "actions": [
+                "Activated"
+              ]
+            },
+            {
+              "title": "$20 off Fresh Market",
+              "meta": "Ends Dec 20",
+              "status": "Available",
+              "actions": [
+                "Activate"
+              ]
+            },
+            {
+              "title": "3× points on fuel",
+              "meta": "Ends Jan 31",
+              "status": "Available",
+              "actions": [
+                "Activate"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "span": 6,
+          "title": "Points history",
+          "items": [
+            {
+              "title": "Card spend · December",
+              "value": "+240",
+              "icon": "star"
+            },
+            {
+              "title": "Redeemed · travel credit",
+              "value": "−2,000",
+              "icon": "star"
+            },
+            {
+              "title": "Referral bonus",
+              "value": "+500",
+              "icon": "star"
+            },
+            {
+              "title": "Card spend · November",
+              "value": "+412",
+              "icon": "star"
+            }
+          ]
+        }
+      ],
+      "subtitle": "Rewards programme",
+      "group": "Overview"
+    },
+    {
+      "id": "reports",
+      "title": "Reports",
+      "icon": "pie",
+      "widgets": [
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Income",
+          "value": 425000,
+          "format": "currency",
+          "icon": "down",
+          "delta": 8.4
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Expenses",
+          "value": 314000,
+          "format": "currency",
+          "icon": "up",
+          "delta": 3.1,
+          "invert": true
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Net profit",
+          "value": 111000,
+          "format": "currency",
+          "icon": "coins",
+          "delta": 14.2
+        },
+        {
+          "type": "kpi",
+          "span": 3,
+          "label": "Savings rate",
+          "value": 26.1,
+          "format": "percent",
+          "icon": "target"
+        },
+        {
+          "type": "line",
+          "span": 8,
+          "title": "Income vs expenses",
+          "labels": [
+            "Apr 1",
+            "Apr 2",
+            "Apr 3",
+            "Apr 4",
+            "Apr 5",
+            "Apr 6",
+            "Apr 7",
+            "Apr 8",
+            "Apr 9",
+            "Apr 10",
+            "Apr 11",
+            "Apr 12",
+            "Apr 13",
+            "Apr 14",
+            "Apr 15",
+            "Apr 16",
+            "Apr 17",
+            "Apr 18",
+            "Apr 19",
+            "Apr 20",
+            "Apr 21",
+            "Apr 22",
+            "Apr 23",
+            "Apr 24",
+            "Apr 25",
+            "Apr 26",
+            "Apr 27",
+            "Apr 28",
+            "Apr 29",
+            "Apr 30"
+          ],
+          "series": [
+            {
+              "name": "Income",
+              "data": [
+                14116,
+                16108,
+                16601,
+                13356,
+                13279,
+                11824,
+                14257,
+                16399,
+                14880,
+                15948,
+                13566,
+                12843,
+                12472,
+                15513,
+                17337,
+                16473,
+                16995,
+                12669,
+                13864,
+                14488,
+                16405,
+                16120,
+                15301,
+                17392,
+                14398,
+                13810,
+                14796,
+                16127,
+                17283,
+                17307
+              ]
+            },
+            {
+              "name": "Expenses",
+              "data": [
+                10860,
+                11272,
+                9778,
+                9165,
+                9560,
+                9969,
+                12783,
+                11473,
+                11345,
+                11295,
+                10532,
+                8487,
+                9898,
+                10452,
+                11183,
+                11756,
+                12346,
+                10164,
+                9435,
+                11200,
+                9989,
+                13313,
+                11958,
+                11077,
+                10613,
+                10457,
+                9788,
+                10250,
+                11348,
+                12669
+              ]
+            }
+          ],
+          "format": "currency",
+          "tabs": [
+            "This week",
+            "This month",
+            "This year"
+          ]
+        },
+        {
+          "type": "donut",
+          "span": 4,
+          "title": "Spending by category",
+          "items": [
+            {
+              "label": "Travel",
+              "value": 35
+            },
+            {
+              "label": "Shopping",
+              "value": 26
+            },
+            {
+              "label": "Software",
+              "value": 20
+            },
+            {
+              "label": "Bills",
+              "value": 13
+            },
+            {
+              "label": "Food",
+              "value": 6
+            }
+          ],
+          "format": "percent",
+          "center": {
+            "label": "Spent",
+            "value": "$314K"
+          }
+        },
+        {
+          "type": "list",
+          "span": 12,
+          "title": "Statements",
+          "items": [
+            {
+              "title": "Monthly statement",
+              "subtitle": "November 2026 · PDF",
+              "icon": "file",
+              "badge": "Download"
+            },
+            {
+              "title": "Quarterly summary",
+              "subtitle": "Q3 2026 · PDF",
+              "icon": "file",
+              "badge": "Download"
+            },
+            {
+              "title": "Tax year",
+              "subtitle": "2025 · CSV + PDF",
+              "icon": "file",
+              "badge": "Download"
+            }
+          ]
+        }
+      ],
+      "subtitle": "Income, expenses and statements",
+      "group": "Overview",
+      "actions": [
+        {
+          "label": "Export CSV"
+        }
+      ]
+    },
+    {
+      "id": "alerts",
+      "title": "Alerts",
+      "icon": "bell",
+      "widgets": [
+        {
+          "type": "list",
+          "span": 8,
+          "title": "Alerts",
+          "items": [
+            {
+              "title": "Large transfer",
+              "subtitle": "$64,200 payroll needs approval",
+              "meta": "Today",
+              "icon": "bell",
+              "unread": true
+            },
+            {
+              "title": "Invoice overdue",
+              "subtitle": "INV-1038 · Brightline · 5 days",
+              "meta": "Yesterday",
+              "icon": "invoice",
+              "unread": true
+            },
+            {
+              "title": "Low balance",
+              "subtitle": "CAD wallet below 10,000",
+              "meta": "Dec 5",
+              "icon": "wallet",
+              "unread": true
+            },
+            {
+              "title": "New device sign-in",
+              "subtitle": "Chrome · Lagos",
+              "meta": "Dec 4",
+              "icon": "shield",
+              "unread": true
+            }
+          ],
+          "variant": "feed"
+        },
+        {
+          "type": "settings",
+          "span": 4,
+          "title": "Alert rules",
+          "fields": [
+            {
+              "label": "Transfers over $10,000",
+              "type": "toggle",
+              "value": true
+            },
+            {
+              "label": "Overdue invoices",
+              "type": "toggle",
+              "value": true
+            },
+            {
+              "label": "Low wallet balance",
+              "type": "toggle",
+              "value": true
+            },
+            {
+              "label": "New sign-ins",
+              "type": "toggle",
+              "value": true
+            }
+          ]
+        }
+      ],
+      "subtitle": "4 alerts need a look",
+      "group": "Overview",
+      "badge": "4"
+    },
+    {
+      "id": "schedule",
+      "title": "Schedule",
+      "icon": "calendar",
+      "widgets": [
+        {
+          "type": "monthgrid",
+          "span": 8,
+          "month": "2026-12",
+          "today": "2026-12-07",
+          "kinds": {
+            "Bill": "#e5484d",
+            "Income": "#3fb871",
+            "Transfer": "#64748b",
+            "Subscription": "#8b5cf6",
+            "Reminder": "#f59e0b",
+            "Travel": "#3b82f6"
+          },
+          "filters": [
+            "All",
+            "Bill",
+            "Income",
+            "Transfer",
+            "Subscription"
+          ],
+          "note": "Net scheduled −$100,698.99",
+          "events": [
+            {
+              "date": "2026-12-01",
+              "time": "09:00",
+              "title": "Rent",
+              "kind": "Bill"
+            },
+            {
+              "date": "2026-12-05",
+              "time": "08:00",
+              "title": "Payroll",
+              "kind": "Transfer"
+            },
+            {
+              "date": "2026-12-08",
+              "time": "10:00",
+              "title": "Client payment",
+              "kind": "Income"
+            },
+            {
+              "date": "2026-12-10",
+              "time": "00:00",
+              "title": "Design suite",
+              "kind": "Subscription"
+            },
+            {
+              "date": "2026-12-15",
+              "time": "12:00",
+              "title": "Quarterly tax",
+              "kind": "Bill"
+            },
+            {
+              "date": "2026-12-18",
+              "time": "07:30",
+              "title": "Flight to Lisbon",
+              "kind": "Travel"
+            },
+            {
+              "date": "2026-12-22",
+              "time": "09:00",
+              "title": "Renew insurance",
+              "kind": "Reminder"
+            },
+            {
+              "date": "2026-12-28",
+              "time": "10:00",
+              "title": "Retainer · Halden",
+              "kind": "Income"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "span": 4,
+          "title": "Coming up next",
+          "items": [
+            {
+              "title": "Client payment",
+              "subtitle": "Dec 8 · Income",
+              "value": 8650,
+              "format": "currency"
+            },
+            {
+              "title": "Design suite",
+              "subtitle": "Dec 10 · Subscription",
+              "value": -59,
+              "format": "currency"
+            },
+            {
+              "title": "Quarterly tax",
+              "subtitle": "Dec 15 · Bill",
+              "value": -18400,
+              "format": "currency"
+            },
+            {
+              "title": "Flight to Lisbon",
+              "subtitle": "Dec 18 · Travel",
+              "value": -640,
+              "format": "currency"
+            }
+          ],
+          "action": "Add reminder"
+        }
+      ],
+      "group": "Main menu",
+      "subtitle": "Bills, income and reminders"
+    },
+    {
+      "id": "messages",
+      "title": "Messages",
+      "icon": "message",
+      "widgets": [
+        {
+          "type": "list",
+          "span": 4,
+          "title": "Chats",
+          "items": [
+            {
+              "title": "Vault support",
+              "subtitle": "Your card limit was updated ✓",
+              "meta": "2m",
+              "unread": true
+            },
+            {
+              "title": "Maya Lin",
+              "subtitle": "Thanks for the transfer!",
+              "meta": "1h",
+              "unread": true
+            },
+            {
+              "title": "Halden Studio",
+              "subtitle": "Invoice INV-1042 sent",
+              "meta": "Dec 6",
+              "unread": false
+            },
+            {
+              "title": "Jonas Berg",
+              "subtitle": "Lunch next week?",
+              "meta": "Dec 4",
+              "unread": false
+            }
+          ],
+          "variant": "inbox",
+          "tabs": [
+            "All",
+            "Unread"
+          ]
+        },
+        {
+          "type": "chat",
+          "span": 8,
+          "title": "Vault support",
+          "subtitle": "Typically replies in 2 min",
+          "messages": [
+            {
+              "text": "Hi Clinton, how can we help today?"
+            },
+            {
+              "text": "Can you raise my monthly card limit to $10,000?",
+              "me": true
+            },
+            {
+              "text": "Done — your card limit was updated ✓"
+            }
+          ],
+          "suggestions": [
+            "Thanks!",
+            "Freeze my card",
+            "Talk to a person"
+          ],
+          "placeholder": "Write a message…",
+          "autoReply": "Happy to help. Anything else?"
+        }
+      ],
+      "subtitle": "Support, people and businesses",
+      "badge": "2"
     },
     {
       "id": "invoices",
@@ -334,132 +1329,388 @@
           "type": "kpi",
           "span": 4,
           "label": "Outstanding",
-          "value": 30425,
+          "value": 18721.5,
           "format": "currency",
-          "icon": "clock"
+          "icon": "invoice",
+          "sub": "4 invoices"
         },
         {
           "type": "kpi",
           "span": 4,
-          "label": "Paid this month",
-          "value": 42890,
+          "label": "Paid",
+          "value": 7560,
           "format": "currency",
-          "icon": "check",
-          "delta": 12
+          "icon": "check"
         },
         {
           "type": "kpi",
           "span": 4,
           "label": "Overdue",
-          "value": 12750,
+          "value": 5649,
           "format": "currency",
-          "icon": "bell",
-          "delta": 4,
+          "icon": "clock",
+          "sub": "2 invoices",
           "invert": true
         },
         {
           "type": "table",
-          "span": 12,
-          "title": "Recent invoices",
+          "span": 7,
+          "title": "Invoices",
           "columns": [
             {
-              "key": "id",
+              "key": "n",
               "label": "Invoice",
               "type": "mono"
             },
             {
-              "key": "client",
-              "label": "Client"
+              "key": "c",
+              "label": "Client",
+              "type": "strong"
             },
             {
-              "key": "issued",
-              "label": "Issued"
+              "key": "a",
+              "label": "Amount",
+              "type": "money"
             },
             {
-              "key": "due",
+              "key": "d",
               "label": "Due"
             },
             {
-              "key": "status",
+              "key": "st",
               "label": "Status",
               "type": "badge"
-            },
-            {
-              "key": "amount",
-              "label": "Amount",
-              "type": "money"
             }
           ],
           "rows": [
             {
-              "id": "INV-2041",
-              "client": "Kestrel Foods",
-              "issued": "Nov 02",
-              "due": "Dec 02",
-              "amount": 4200,
-              "status": "Paid"
+              "n": "INV-1042",
+              "c": "Halden Studio",
+              "a": 8650,
+              "d": "Dec 20",
+              "st": "Pending"
             },
             {
-              "id": "INV-2042",
-              "client": "Halden Group",
-              "issued": "Nov 09",
-              "due": "Dec 09",
-              "amount": 1890,
-              "status": "Paid"
+              "n": "INV-1041",
+              "c": "Northline Air",
+              "a": 4422.5,
+              "d": "Dec 18",
+              "st": "Pending"
             },
             {
-              "id": "INV-2043",
-              "client": "Northpeak Media",
-              "issued": "Nov 15",
-              "due": "Dec 15",
-              "amount": 12750,
-              "status": "Overdue"
+              "n": "INV-1038",
+              "c": "Brightline",
+              "a": 3249,
+              "d": "Dec 2",
+              "st": "Overdue"
             },
             {
-              "id": "INV-2044",
-              "client": "Verde Logistics",
-              "issued": "Nov 21",
-              "due": "Dec 21",
-              "amount": 640,
-              "status": "Pending"
+              "n": "INV-1036",
+              "c": "Mori Foods",
+              "a": 2400,
+              "d": "Nov 28",
+              "st": "Overdue"
             },
             {
-              "id": "INV-2045",
-              "client": "Quillstone",
-              "issued": "Nov 28",
-              "due": "Dec 28",
-              "amount": 8300,
-              "status": "Paid"
-            },
-            {
-              "id": "INV-2046",
-              "client": "Atlas Dental",
-              "issued": "Dec 01",
-              "due": "Dec 31",
-              "amount": 2275,
-              "status": "Draft"
-            },
-            {
-              "id": "INV-2047",
-              "client": "Bluefin Studio",
-              "issued": "Dec 04",
-              "due": "Jan 03",
-              "amount": 15400,
-              "status": "Pending"
+              "n": "INV-1033",
+              "c": "Kite Logistics",
+              "a": 7560,
+              "d": "Nov 20",
+              "st": "Paid"
             }
           ],
-          "searchable": true
+          "badges": {
+            "Completed": "good",
+            "Pending": "warn",
+            "In Progress": "info",
+            "Active": "good",
+            "Inactive": "muted",
+            "Paid": "good",
+            "Overdue": "bad"
+          },
+          "tabs": [
+            "All",
+            "Paid",
+            "Pending",
+            "Overdue"
+          ]
+        },
+        {
+          "type": "invoicedoc",
+          "span": 5,
+          "number": "INV-1042",
+          "status": "Pending",
+          "from": {
+            "name": "TechDSolution",
+            "sub": "billing@techdsolution.com"
+          },
+          "to": {
+            "name": "Halden Studio",
+            "sub": "accounts@haldenstudio.com"
+          },
+          "issued": "Dec 6, 2026",
+          "due": "Dec 20, 2026",
+          "items": [
+            {
+              "label": "Brand identity system",
+              "qty": 1,
+              "price": 5200
+            },
+            {
+              "label": "Web design · 6 pages",
+              "qty": 6,
+              "price": 400
+            },
+            {
+              "label": "Hosting setup",
+              "qty": 1,
+              "price": 438
+            }
+          ],
+          "tax": 5
         }
       ],
-      "subtitle": "Billing and payments",
+      "subtitle": "4 outstanding · 2 overdue",
       "actions": [
         {
           "label": "New invoice"
+        }
+      ]
+    },
+    {
+      "id": "contacts",
+      "title": "Contacts",
+      "icon": "users",
+      "widgets": [
+        {
+          "type": "quicksend",
+          "span": 5,
+          "title": "Quick transfer",
+          "people": [
+            "Maya Lin",
+            "Halden Studio",
+            "Jonas Berg",
+            "Ada Nwosu"
+          ],
+          "amounts": [
+            50,
+            100,
+            250,
+            500
+          ],
+          "selected": 1,
+          "note": "From USD wallet · arrives instantly"
         },
         {
-          "label": "Export CSV",
-          "icon": "download",
-          "toast": "invoices.csv exported"
+          "type": "table",
+          "span": 7,
+          "title": "Contacts",
+          "columns": [
+            {
+              "key": "n",
+              "label": "Name",
+              "type": "person"
+            },
+            {
+              "key": "h",
+              "label": "Handle"
+            },
+            {
+              "key": "t",
+              "label": "Type",
+              "type": "badge"
+            },
+            {
+              "key": "b",
+              "label": "Bank"
+            },
+            {
+              "key": "l",
+              "label": "Last sent"
+            }
+          ],
+          "rows": [
+            {
+              "n": "Maya Lin",
+              "h": "@mayalin",
+              "t": "Person",
+              "b": "••4821",
+              "l": "Dec 7"
+            },
+            {
+              "n": "Halden Studio",
+              "h": "haldenstudio.com",
+              "t": "Business",
+              "b": "••1190",
+              "l": "Dec 6"
+            },
+            {
+              "n": "Jonas Berg",
+              "h": "@jberg",
+              "t": "Person",
+              "b": "••7702",
+              "l": "Dec 2"
+            },
+            {
+              "n": "Ada Nwosu",
+              "h": "@adan",
+              "t": "Person",
+              "b": "••3310",
+              "l": "Nov 28"
+            },
+            {
+              "n": "Northline Air",
+              "h": "northline.air",
+              "t": "Business",
+              "b": "••5521",
+              "l": "Nov 20"
+            }
+          ],
+          "badges": {
+            "Person": "info",
+            "Business": "muted"
+          },
+          "tabs": [
+            "All",
+            "Favourites",
+            "Businesses"
+          ]
+        }
+      ],
+      "subtitle": "People and businesses you pay",
+      "actions": [
+        {
+          "label": "Add contact"
+        }
+      ]
+    },
+    {
+      "id": "savings",
+      "title": "Savings",
+      "icon": "target",
+      "widgets": [
+        {
+          "type": "balance",
+          "span": 4,
+          "dark": true,
+          "label": "Total saved",
+          "value": 21195,
+          "format": "currency",
+          "deltaLabel": "45% of $47,099 across 5 goals",
+          "actions": [
+            {
+              "label": "Add money",
+              "icon": "plus"
+            }
+          ]
+        },
+        {
+          "type": "bar",
+          "span": 5,
+          "title": "Monthly contributions",
+          "labels": [
+            "Jul",
+            "Aug",
+            "Sep",
+            "Oct",
+            "Nov",
+            "Dec"
+          ],
+          "series": [
+            {
+              "name": "Saved",
+              "data": [
+                2400,
+                2900,
+                3100,
+                2700,
+                3600,
+                3900
+              ]
+            }
+          ],
+          "format": "currency",
+          "highlight": 5
+        },
+        {
+          "type": "settings",
+          "span": 3,
+          "title": "Auto-save",
+          "fields": [
+            {
+              "label": "Round-ups",
+              "type": "toggle",
+              "value": true
+            },
+            {
+              "label": "Payday boost 10%",
+              "type": "toggle",
+              "value": true
+            },
+            {
+              "label": "Weekly $50",
+              "type": "toggle",
+              "value": false
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "span": 12,
+          "cols": 3,
+          "items": [
+            {
+              "title": "Emergency fund",
+              "meta": "Target Jun 2027",
+              "progress": 82,
+              "text": "$12,300 of $15,000",
+              "actions": [
+                "Add money"
+              ]
+            },
+            {
+              "title": "New laptop",
+              "meta": "Target Feb 2027",
+              "progress": 64,
+              "text": "$1,920 of $3,000",
+              "actions": [
+                "Add money"
+              ]
+            },
+            {
+              "title": "Lisbon trip",
+              "meta": "Target Apr 2027",
+              "progress": 38,
+              "text": "$1,520 of $4,000",
+              "actions": [
+                "Add money"
+              ]
+            },
+            {
+              "title": "House deposit",
+              "meta": "Target Dec 2029",
+              "progress": 18,
+              "text": "$4,500 of $25,000",
+              "actions": [
+                "Add money"
+              ]
+            },
+            {
+              "title": "Wedding gift",
+              "meta": "Target Mar 2027",
+              "progress": 95,
+              "text": "$95 of $100",
+              "actions": [
+                "Add money"
+              ]
+            }
+          ]
+        }
+      ],
+      "subtitle": "5 goals",
+      "actions": [
+        {
+          "label": "New goal"
         }
       ]
     },
@@ -470,16 +1721,26 @@
       "widgets": [
         {
           "type": "settings",
-          "span": 7,
-          "title": "Workspace",
+          "span": 6,
+          "title": "General",
           "fields": [
             {
-              "label": "Workspace name",
-              "type": "text",
-              "value": "My workspace"
+              "label": "Name",
+              "value": "Clinton Boniface"
             },
             {
-              "label": "Currency",
+              "label": "Language",
+              "type": "select",
+              "options": [
+                "English",
+                "Français",
+                "Español",
+                "Deutsch"
+              ],
+              "value": "English"
+            },
+            {
+              "label": "Default currency",
               "type": "select",
               "options": [
                 "USD",
@@ -490,45 +1751,59 @@
               "value": "USD"
             },
             {
-              "label": "Email digests",
-              "help": "Weekly summary every Monday",
-              "type": "toggle",
-              "value": true
+              "label": "Time zone",
+              "type": "select",
+              "options": [
+                "Africa/Lagos",
+                "Europe/London",
+                "America/New_York"
+              ],
+              "value": "Africa/Lagos"
             },
             {
-              "label": "Two-factor sign-in",
-              "type": "toggle",
-              "value": true
-            },
-            {
-              "label": "Compact tables",
-              "type": "toggle",
-              "value": false
+              "label": "Week starts on",
+              "type": "select",
+              "options": [
+                "Monday",
+                "Sunday"
+              ],
+              "value": "Monday"
             }
           ],
           "save": "Save changes"
         },
         {
-          "type": "profile",
-          "span": 5,
-          "name": "Maya Okafor",
-          "role": "Owner",
-          "stats": [
+          "type": "settings",
+          "span": 6,
+          "title": "Security",
+          "fields": [
             {
-              "label": "Projects",
-              "value": 12
+              "label": "Two-factor authentication",
+              "type": "toggle",
+              "value": true
             },
             {
-              "label": "Clients",
-              "value": 48
+              "label": "Biometric sign-in",
+              "type": "toggle",
+              "value": true
             },
             {
-              "label": "Years",
-              "value": 4
+              "label": "Email me on new sign-ins",
+              "type": "toggle",
+              "value": true
             }
           ]
         }
-      ]
+      ],
+      "subtitle": "General, notifications, security and appearance"
     }
-  ]
+  ],
+  "brand": {
+    "name": "TechDSolution",
+    "logo": "../../assets/brand/techdsolution-logo.png",
+    "logoDark": "../../assets/brand/techdsolution-logo-dark.png",
+    "logoMark": "../../assets/brand/techdsolution-mark.png",
+    "logoMarkDark": "../../assets/brand/techdsolution-mark-dark.png",
+    "favicon": "../../assets/brand/techdsolution-icon.png"
+  }
 }

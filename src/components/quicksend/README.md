@@ -8,7 +8,7 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
 
 **Files:** `quicksend.css`, `quicksend.js`
 
-**Used in 2 versions:** [ai-dashboard-v2](../../../versions/ai-dashboard-v2/), [dashboard-v40](../../../versions/dashboard-v40/)
+**Used in 3 versions:** [ai-dashboard-v2](../../../versions/ai-dashboard-v2/), [dashboard-v14](../../../versions/dashboard-v14/), [dashboard-v40](../../../versions/dashboard-v40/)
 
 ## Example (from `ai-dashboard-v2`)
 
