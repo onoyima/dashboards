@@ -8,29 +8,38 @@ Plus the shared card fields: `title`, `subtitle`, `span`, `rowSpan`, `action`, `
 
 **Files:** `bankcard.css`, `bankcard.js`
 
-**Used in 2 versions:** [dashboard-v12](../../../versions/dashboard-v12/), [glassy-dashboard-v2](../../../versions/glassy-dashboard-v2/)
+**Used in 3 versions:** [dashboard-v11](../../../versions/dashboard-v11/), [dashboard-v12](../../../versions/dashboard-v12/), [glassy-dashboard-v2](../../../versions/glassy-dashboard-v2/)
 
-## Example (from `dashboard-v12`)
+## Example (from `dashboard-v11`)
 
 ```json
 {
   "type": "bankcard",
   "span": 4,
-  "label": "Payment goal",
-  "balance": 78989.09,
-  "last4": "4092",
+  "label": "Exclusive card · total balance",
+  "balance": 678993.98,
+  "last4": "2210",
   "holder": "Clinton Boniface",
-  "expiry": "11/29",
+  "expiry": "08/30",
   "network": "VISA",
   "actions": [
     {
-      "label": "Send",
-      "icon": "up"
+      "label": "Transfer",
+      "icon": "send"
     },
     {
       "label": "Receive",
       "icon": "down"
+    },
+    {
+      "label": "Bill",
+      "icon": "invoice"
+    },
+    {
+      "label": "Top up",
+      "icon": "plus"
     }
-  ]
+  ],
+  "rowSpan": 2
 }
 ```

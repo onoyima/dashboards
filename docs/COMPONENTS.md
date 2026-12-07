@@ -9,11 +9,11 @@ All widgets also accept: `title`, `subtitle`, `span` (1–12), `rowSpan`, `actio
 | [`actions`](../src/components/actions/) | Grid of quick-action buttons. | 9 versions |
 | [`agenda`](../src/components/agenda/) | Timeline of the day with coloured blocks and attendees. | 22 versions |
 | [`balance`](../src/components/balance/) |  | 7 versions |
-| [`bankcard`](../src/components/bankcard/) | Payment card visual with balance and action buttons. | 2 versions |
-| [`bar`](../src/components/bar/) | Grouped or stacked bar chart with per-bar tooltips. | 41 versions |
+| [`bankcard`](../src/components/bankcard/) | Payment card visual with balance and action buttons. | 3 versions |
+| [`bar`](../src/components/bar/) | Grouped or stacked bar chart with per-bar tooltips. | 42 versions |
 | [`calendar`](../src/components/calendar/) | Month grid with event dots and an upcoming list. | 14 versions |
 | [`cards`](../src/components/cards/) |  | 22 versions |
-| [`cardstack`](../src/components/cardstack/) |  | 5 versions |
+| [`cardstack`](../src/components/cardstack/) |  | 6 versions |
 | [`chat`](../src/components/chat/) | Message thread with suggestions and an input (assistant or inbox). | 29 versions |
 | [`checklist`](../src/components/checklist/) | Tickable task list; updates the “x of y done” subtitle. | 17 versions |
 | [`daystrip`](../src/components/daystrip/) |  | 7 versions |
@@ -36,17 +36,17 @@ All widgets also accept: `title`, `subtitle`, `span` (1–12), `rowSpan`, `actio
 | [`list`](../src/components/list/) | Rows with avatar or icon, title, subtitle, value, badge and meta. Variants for feeds, inboxes and leaderboards. | 48 versions |
 | [`matrix`](../src/components/matrix/) |  | 6 versions |
 | [`monthgrid`](../src/components/monthgrid/) |  | 12 versions |
-| [`note`](../src/components/note/) | Short insight or tip with optional button. | 10 versions |
+| [`note`](../src/components/note/) | Short insight or tip with optional button. | 11 versions |
 | [`nowplaying`](../src/components/nowplaying/) |  | 1 versions |
 | [`player`](../src/components/player/) |  | 4 versions |
 | [`products`](../src/components/products/) |  | 2 versions |
-| [`profile`](../src/components/profile/) | Person card with avatar, about, tags and stats. | 32 versions |
-| [`progress`](../src/components/progress/) | Labelled progress bars (goals, limits, capacity). | 33 versions |
+| [`profile`](../src/components/profile/) | Person card with avatar, about, tags and stats. | 31 versions |
+| [`progress`](../src/components/progress/) | Labelled progress bars (goals, limits, capacity). | 32 versions |
 | [`projector`](../src/components/projector/) |  | 1 versions |
 | [`quicksend`](../src/components/quicksend/) |  | 4 versions |
 | [`radar`](../src/components/radar/) |  | 1 versions |
 | [`reps`](../src/components/reps/) |  | 3 versions |
-| [`rings`](../src/components/rings/) |  | 12 versions |
+| [`rings`](../src/components/rings/) |  | 13 versions |
 | [`segbar`](../src/components/segbar/) |  | 12 versions |
 | [`settings`](../src/components/settings/) | Settings form with text, select and toggle fields. | 51 versions |
 | [`slots`](../src/components/slots/) |  | 1 versions |

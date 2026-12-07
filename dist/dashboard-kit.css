@@ -2162,6 +2162,37 @@ html, body { margin: 0; height: 100%; }
 .dk-root[data-skin="nova"] .dk-page-actions { margin-bottom: 14px; }
 .dk-root[data-skin="nova"] .dk-head { flex-wrap: nowrap; } .dk-root[data-skin="nova"] .dk-head-t { flex: 1; min-width: 0; } .dk-root[data-skin="nova"] .dk-head-user b { white-space: nowrap; }
 
+/* ---- src/skins/obsidian.css ---- */
+/* Skin "obsidian" (dashboard-v11): a near-black room lit by blurred orange and teal light, glass r24 cards with a warm inner glow
+   and hairline highlight, teal and amber accents, a slim glass icon rail; Plus Jakarta Sans. Light mode is a warm frosted room. */
+.dk-root.dk-root[data-skin="obsidian"] {
+  --bg: #0b0c10; --bg-image: radial-gradient(38% 45% at 80% 30%, rgba(255, 120, 30, .32), transparent 70%), radial-gradient(35% 45% at 12% 85%, rgba(44, 213, 196, .22), transparent 70%), radial-gradient(30% 35% at 40% 0%, rgba(235, 145, 60, .16), transparent 70%);
+  --panel: rgba(18, 20, 26, .38); --panel-solid: #14161c; --panel-border: rgba(255, 255, 255, .14); --tile: rgba(255, 255, 255, .05); --chip: rgba(255, 255, 255, .08); --nav-bg: rgba(18, 20, 26, .45);
+  --panel-blur: blur(24px) saturate(140%); --panel-shadow: inset 0 1px 0 rgba(255, 255, 255, .12), 0 24px 48px -28px rgba(0, 0, 0, .7);
+  --text: #f4f2ef; --muted: rgba(244, 242, 239, .58); --line: rgba(255, 255, 255, .08); --track: rgba(255, 255, 255, .1); --ink: #f4f2ef; --radius: 24px; --gap: 16px;
+  --accent: #2cd5c4; --accent-2: #eb913c; --s1: #2cd5c4; --s2: #eb913c; --s3: #f4f2ef; --s4: #a78bfa; --s5: #f472b6; --s6: #60a5fa; --s7: rgba(255, 255, 255, .25);
+  --hero-bg: rgba(255, 255, 255, .08); --hero-ink: #fff; --dark-card: rgba(0, 0, 0, .45); --tab-active: #2cd5c4; --tab-active-ink: #0b0c10; --font: "Plus Jakarta Sans", Inter, ui-sans-serif, system-ui, sans-serif;
+  color-scheme: dark;
+}
+.dk-root.dk-root[data-skin="obsidian"][data-mode="light"] {
+  --bg: #f1ede8; --bg-image: radial-gradient(38% 45% at 80% 30%, rgba(255, 140, 60, .3), transparent 70%), radial-gradient(35% 45% at 12% 85%, rgba(44, 213, 196, .25), transparent 70%);
+  --panel: rgba(255, 255, 255, .55); --panel-solid: #fbf9f6; --panel-border: rgba(255, 255, 255, .8); --tile: rgba(255, 255, 255, .5); --chip: rgba(0, 0, 0, .05); --nav-bg: rgba(255, 255, 255, .5);
+  --panel-shadow: inset 0 1px 0 #fff, 0 24px 48px -30px rgba(80, 50, 20, .3); --text: #1b1a18; --muted: rgba(27, 26, 24, .58); --line: rgba(0, 0, 0, .07); --track: rgba(0, 0, 0, .07); --ink: #1b1a18;
+  --accent: #0fa999; --s1: #0fa999; --s3: #1b1a18; --tab-active: #1b1a18; --tab-active-ink: #fff; color-scheme: light;
+}
+.dk-root[data-skin="obsidian"] .dk-card { background-image: radial-gradient(60% 70% at 86% 42%, rgba(255, 120, 30, .14), transparent 70%); }
+.dk-root[data-skin="obsidian"] .dk-app { grid-template-columns: 74px minmax(0, 1fr); padding: 14px; gap: 18px; }
+.dk-root[data-skin="obsidian"] .dk-nav { width: 58px; margin: 0 auto; border-radius: 30px; border: 1px solid var(--panel-border); background: var(--nav-bg); backdrop-filter: blur(24px); -webkit-backdrop-filter: blur(24px); height: calc(100vh - 28px); top: 14px; padding: 14px 0; }
+.dk-root[data-skin="obsidian"] .dk-nav-i { width: 42px; height: 42px; border-radius: 50%; color: var(--muted); }
+.dk-root[data-skin="obsidian"] .dk-nav-i.on { background: #2cd5c4; color: #0b0c10; box-shadow: 0 0 24px rgba(44, 213, 196, .45); }
+.dk-root[data-skin="obsidian"] .dk-brand-img { width: 40px; } .dk-root[data-skin="obsidian"] .dk-nav > .dk-brand b { display: none; }
+.dk-root[data-skin="obsidian"] .dk-head-t h1 { font-size: 30px; font-weight: 700; letter-spacing: -.03em; }
+.dk-root[data-skin="obsidian"] .dk-search, .dk-root[data-skin="obsidian"] .dk-icon-btn { background: var(--panel); border: 1px solid var(--panel-border); border-radius: 99px; backdrop-filter: blur(20px); }
+.dk-root[data-skin="obsidian"] .dk-btn { border-radius: 99px; background: #2cd5c4; color: #0b0c10 !important; --accent-ink: #0b0c10; }
+.dk-root[data-skin="obsidian"] .dk-btn-sec { background: var(--chip); color: var(--text) !important; border: 1px solid var(--panel-border); }
+.dk-root[data-skin="obsidian"] .dk-ichip { background: rgba(235, 145, 60, .16); color: #eb913c; }
+.dk-root[data-skin="obsidian"] .dk-bcard { background: radial-gradient(70% 90% at 90% 20%, rgba(255, 120, 30, .45), transparent 70%), radial-gradient(60% 80% at 0% 100%, rgba(44, 213, 196, .35), transparent 70%), #15171d !important; color: #fff !important; border: 1px solid rgba(255, 255, 255, .16); }
+
 /* ---- src/skins/ocean.css ---- */
 /* Skin "ocean" (admin-dashboard-v2): liquid glass. Deep pine wallpaper with soft light pools, a transparent sidebar with white
    ink, frosted white cards (sheen, 1px white border, inset top highlight, deep green drop), green / red tinted chips;

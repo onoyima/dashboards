@@ -1,12 +1,13 @@
 {
   "id": "dashboard-v11",
   "order": 46,
-  "name": "Curve",
-  "category": "Personal finance",
-  "style": "Clean light teal, smooth statistics curve",
-  "bestFor": "Savings-focused finance apps: statistics curve, savings, goals, transactions.",
+  "name": "Obsidian",
+  "category": "Premium finance (dark glass)",
+  "style": "A near-black room lit by blurred orange and teal light, glass r24 cards with a warm inner glow and a hairline highlight, teal and amber accents, a slim glass icon rail, emoji page titles; Plus Jakarta Sans",
+  "bestFor": "Premium money apps: balances and statistics, top spending sources, savings goals, cards and limits, a crypto portfolio with instant swap, documents and statements, security settings.",
   "source": {
     "name": "Dashboard v11",
     "url": "https://codexrui.com/components/dashboard-v11"
-  }
+  },
+  "rebuilt": true
 }
