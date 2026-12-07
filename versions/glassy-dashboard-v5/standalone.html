@@ -1941,6 +1941,37 @@ html, body { margin: 0; height: 100%; }
 .dk-root[data-skin="lilac"] .dk-badge[class*=" n"] { color: var(--text); } .dk-root[data-skin="lilac"] .dk-seg button.on { background: #151515; color: #fff; } .dk-root[data-skin="lilac"][data-mode="dark"] .dk-seg button.on { background: #d0c8ee; color: #151515; }
 .dk-root[data-skin="lilac"][data-mode="dark"] .dk-w-hero .dk-btn:not(.dk-btn-inv) { color: #151515 !important; }
 
+/* ---- src/skins/lime.css ---- */
+/* Skin "lime" (crm-dashboard-v2): warm off-white page, top navigation with a tab row, white r28 cards with hairlines and a long
+   soft shadow, a lime hero card with an olive edge, near-black live cards, pastel tints; Geist. */
+.dk-root.dk-root[data-skin="lime"] {
+  --bg: #f3f3ef; --panel: rgba(255, 255, 255, .86); --panel-solid: #fff; --panel-border: rgba(15, 15, 14, .06); --tile: #f5f5f1; --chip: #edede7;
+  --panel-shadow: 0 30px 60px -40px rgba(30, 30, 20, .28); --text: #0f0f0e; --muted: #6f6f69; --line: #ebebe5; --track: #ecece6; --ink: #0f0f0e; --radius: 28px; --gap: 14px;
+  --accent: #0f0f0e; --accent-2: #d4f75c; --s1: #0f0f0e; --s2: #b5d93f; --s3: #8fc9a3; --s4: #f0c35a; --s5: #e8908f; --s6: #8ea6ec; --s7: #bdbdb4;
+  --hero-bg: #d4f75c; --hero-ink: #0f0f0e; --dark-card: #0f0f0e; --tab-active: #0f0f0e; --tab-active-ink: #fff; --font: Geist, Inter, ui-sans-serif, system-ui, sans-serif;
+}
+.dk-root.dk-root[data-skin="lime"][data-mode="dark"] {
+  --bg: #0c0c0b; --panel: rgba(24, 24, 22, .9); --panel-solid: #181816; --tile: #1f1f1c; --chip: #262622; --text: #f3f3ee; --muted: #a0a097; --line: rgba(255, 255, 255, .07); --track: #2a2a25; --ink: #f3f3ee;
+  --accent: #d4f75c; --s1: #d4f75c; --tab-active: #d4f75c; --tab-active-ink: #0f0f0e; --dark-card: #050505;
+}
+.dk-root[data-skin="lime"] .dk-w-hero { border: 1.5px solid #9cbf2a; }
+.dk-root[data-skin="lime"] .dk-w-hero p, .dk-root[data-skin="lime"] .dk-w-hero .dk-eyebrow { color: rgba(15, 15, 14, .7); }
+.dk-root[data-skin="lime"] .dk-w-hero .dk-btn:not(.dk-btn-inv) { background: #0f0f0e; color: #fff !important; }
+.dk-root[data-skin="lime"] .dk-head-t h1 { font-size: 30px; font-weight: 600; letter-spacing: -.035em; }
+.dk-root[data-skin="lime"] .dk-search, .dk-root[data-skin="lime"] .dk-icon-btn { background: var(--panel-solid); border: 1px solid var(--line); border-radius: 99px; }
+.dk-root[data-skin="lime"] .dk-btn { border-radius: 99px; background: #0f0f0e; color: #fff; --accent-ink: #fff; }
+.dk-root[data-skin="lime"][data-mode="dark"] .dk-btn:not(.dk-btn-sec) { background: #d4f75c; color: #0f0f0e; }
+.dk-root[data-skin="lime"] .dk-btn-sec { background: var(--panel-solid); color: var(--text); border: 1px solid var(--line); }
+.dk-root[data-skin="lime"] .dk-card-h h3 { font-size: 13px; letter-spacing: .02em; }
+.dk-root[data-skin="lime"] .dk-dark .dk-chip, .dk-root[data-skin="lime"] .dk-dark .dk-ichip { background: rgba(212, 247, 92, .14); color: #d4f75c; }
+.dk-root[data-skin="lime"] .dk-w-hero .dk-btn-inv { background: #0f0f0e !important; color: #fff !important; }
+.dk-root[data-skin="lime"] .dk-w-hero .dk-btn-ghost-inv { color: #0f0f0e !important; border-color: rgba(15, 15, 14, .3); }
+.dk-root[data-skin="lime"] .dk-nav-i.on { background: #0f0f0e; color: #fff; }
+.dk-root[data-skin="lime"][data-mode="dark"] .dk-nav-i.on { background: #d4f75c; color: #0f0f0e; }
+.dk-root[data-skin="lime"][data-mode="dark"] .dk-btn:not(.dk-btn-sec):not(.dk-btn-inv) { color: #0f0f0e !important; }
+.dk-root[data-skin="lime"] .dk-w-hero .dk-btn-ghost-inv { background: transparent !important; }
+.dk-root[data-skin="lime"][data-mode="dark"] .dk-ichip { background: rgba(212, 247, 92, .14); color: #d4f75c; }
+
 /* ---- src/skins/nova.css ---- */
 /* Skin "nova" (admin-dashboard-v25): a dark smoked-glass "device" floating over a warm blurred backdrop. Glass window (r30)
    with an inset light ring, a separate glass pill rail of round keys (active = electric blue), a voice-search pill with a

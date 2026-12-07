@@ -1,8 +1,8 @@
 # Contactly · `crm-dashboard-v2`
 
-**CRM.** Clean light, staggered entrance, module tabs on top.
+**B2B sales CRM.** Warm off-white page with a top navigation bar and tab row, white r28 cards with hairlines and long soft shadows, a signature lime hero card, near-black live cards, pastel mint / butter / blush / periwinkle tints and numbered section labels; Geist.
 
-**Best for:** Straightforward CRMs: deals, contacts, companies, tasks, reports.
+**Best for:** B2B SaaS sales teams: pipeline KPIs, sales performance, a live sales floor, funnel, quota, leaderboard, deal board, contacts, companies with health, tasks and reports.
 
 Inspired by: [CRM Dashboard v2](https://codexrui.com/components/crm-dashboard-v2) (layout reference only; code, names and data are original).
 
@@ -17,8 +17,8 @@ Inspired by: [CRM Dashboard v2](https://codexrui.com/components/crm-dashboard-v2
 
 | | |
 |---|---|
-| Theme | preset `clean`, accent `#e03131` |
+| Theme | preset `clean`, accent `#0f0f0e` |
 | Navigation | `topbar` |
-| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo` |
-| Pages (5) | Deals, Contacts, Companies, Tasks, Reports |
-| Components | [agenda](../../src/components/agenda/), [bar](../../src/components/bar/), [checklist](../../src/components/checklist/), [donut](../../src/components/donut/), [heatmap](../../src/components/heatmap/), [kpi](../../src/components/kpi/), [list](../../src/components/list/), [table](../../src/components/table/) |
+| Features | `commandPalette`, `themeToggle`, `customizer`, `sidebarCollapse`, `fullscreen`, `shortcuts`, `exportCsv`, `rowDetails`, `forms`, `entrance`, `live`, `sound`, `undo`, `searchPlaceholder`, `palettes` |
+| Pages (7) | Overview, Deals, Contacts, Companies, Tasks, Reports, Settings |
+| Components | [bar](../../src/components/bar/), [cards](../../src/components/cards/), [donut](../../src/components/donut/), [funnel](../../src/components/funnel/), [heatmap](../../src/components/heatmap/), [hero](../../src/components/hero/), [kanban](../../src/components/kanban/), [kpi](../../src/components/kpi/), [line](../../src/components/line/), [list](../../src/components/list/), [note](../../src/components/note/), [progress](../../src/components/progress/), [settings](../../src/components/settings/), [table](../../src/components/table/) |

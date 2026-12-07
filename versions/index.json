@@ -409,9 +409,9 @@
   {
     "id": "crm-dashboard-v2",
     "name": "Contactly",
-    "category": "CRM",
-    "style": "Clean light, staggered entrance, module tabs on top",
-    "bestFor": "Straightforward CRMs: deals, contacts, companies, tasks, reports.",
+    "category": "B2B sales CRM",
+    "style": "Warm off-white page with a top navigation bar and tab row, white r28 cards with hairlines and long soft shadows, a signature lime hero card, near-black live cards, pastel mint / butter / blush / periwinkle tints and numbered section labels; Geist",
+    "bestFor": "B2B SaaS sales teams: pipeline KPIs, sales performance, a live sales floor, funnel, quota, leaderboard, deal board, contacts, companies with health, tasks and reports.",
     "source": {
       "name": "CRM Dashboard v2",
       "url": "https://codexrui.com/components/crm-dashboard-v2"
